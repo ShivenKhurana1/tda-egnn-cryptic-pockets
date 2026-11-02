@@ -449,6 +449,14 @@ exposure geometry:
   0.698 vs P2Rank 0.704, so the newer pool structures did not inflate anything. POST HOC: CryptoBank's exclusion list removed no rows and
   8 of the 22 sites are defined only by additives or buffers (PEG, PGE, MES, imidazole); on the 14 drug-like-ligand sites the model scores
   0.666 vs P2Rank 0.646 (+0.019), so most of the margin over P2Rank comes from the additive sites. Code/results: cryptic-pocket/phase313/.
+* Phase 314 (evolutionary conservation from multiple sequence alignments). 314a: MMseqs2 (sensitivity 7.5, e < 1e-3, up to 2,000
+  hits) of all 990 chains against UniRef50 (38.8M sequences); per residue, 27 features from Henikoff-weighted alignments: 20 amino-acid
+  frequencies, entropy, Jensen-Shannon conservation (Capra-Singh, gap-penalised), its +-3 window, gap fraction, log coverage, wild-type
+  frequency and log hit count. Every chain has hits (CV median 1,280; 56 under 50). 314b: features standardised over all chains and
+  added to stack3 through a zero-initialised branch, Phase 306 instrument. PRE-REGISTERED PRIMARY, pooled PR vs stack3 (0.3848), Holm
+  over two arms: all 27 features 0.3763 (-0.008, 3/8 seeds, Holm p=.15), the 7 scalars only 0.3763 (-0.008, 2/8, Holm p=.14), neither
+  confirmed. Per-protein AUC and AP are slightly down overall and flat on the cryptic-enriched chains (0.757 vs 0.754 / 0.758). The
+  language models already carry what alignment conservation offers. Code/results: cryptic-pocket/phase314/.
 * Phase 316 (teacher-student distillation onto unlabelled chains). Phase 309's 632 homology-clean CryptoBank chains are labelled by
   the model itself instead of by CryptoBank: for each CV fold, the teacher is the 8-seed ensemble of stack3 models fitted without that
   fold, so no held-out label reaches a target. Students train on the fold's chains plus the 632, pulled towards the teacher's
