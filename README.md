@@ -435,6 +435,20 @@ exposure geometry:
   is the model not recognising these sites, not the closed conformation. This falls in the pre-registered "in between" band; with a
   ceiling of +0.05 and 16 proteins, a real sampler's share would not be measurable, so conformational ensembles are not pursued.
   Code/results: cryptic-pocket/phase312/.
+* Phase 313 (prospective validation: cryptic sites discovered after CryptoBench was built). CryptoBench's newest entry was released
+  2024-05-08 (RCSB dates of all 5,003 of its entries). From CryptoBank (snapshot to 2025-08-06): apo chains released before 2024-05-08
+  whose cryptic site is labelled only by holo structures released on or after 2024-07-01, with at most 20% of the site already touching
+  any earlier ligand (288 chains, 48 clusters, one representative each). The pretraining pool turned out to contain structures newer than
+  CryptoBench, so any protein with a homolog (MMseqs2 e < 1e-3) among pool chains released after 2024-05-08 is excluded (26), leaving
+  22 prospective proteins, 12 of them with no homolog in CryptoBench. Final model (Phase 310 training, seeds 0-7; val PR per seed identical
+  to Phase 312), all 48 chains re-attached with exact sequence matches. PRE-REGISTERED PRIMARY, per-protein ROC-AUC on the 22: 0.656
+  (95% protein CI 0.562-0.738), the same as CryptoBench's strictly cryptic test proteins (0.650), so the benchmark number carries over to
+  sites found later. P2Rank 2.5.1 on the same apo structures: 0.605; difference +0.051 (CI -0.051 to +0.153, 15/22 proteins), not
+  established. Top-10 residues contain a site residue for 41% of proteins (P2Rank 27%); pooled PR 0.063 at chance 0.032. Masking
+  residues known from older ligands changes nothing (0.663). CryptoBench-clean 12: 0.642 vs P2Rank 0.623. The 26 excluded proteins score
+  0.698 vs P2Rank 0.704, so the newer pool structures did not inflate anything. POST HOC: CryptoBank's exclusion list removed no rows and
+  8 of the 22 sites are defined only by additives or buffers (PEG, PGE, MES, imidazole); on the 14 drug-like-ligand sites the model scores
+  0.666 vs P2Rank 0.646 (+0.019), so most of the margin over P2Rank comes from the additive sites. Code/results: cryptic-pocket/phase313/.
 
 ## Not in this repository
 
