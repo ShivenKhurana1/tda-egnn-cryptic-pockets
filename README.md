@@ -422,6 +422,19 @@ exposure geometry:
   PocketMiner 0.926 / 0.947, benchmark 0.848 / 0.773. Same false-positive check as Phase 294 on the final model: 73.0% of top-20
   residues have binding evidence (45.9% labelled, 9.4% known non-cryptic binders, 17.8% ligand elsewhere in the PDB). Code/results:
   cryptic-pocket/phase311/, phase294/pdb_wide_fp.py (now takes the predictions file as an argument).
+* Phase 312 (holo-structure oracle: the ceiling for any conformation-sampling approach). Phase 310 training, seeds 0-7; at test time
+  each chain is also scored on its main holo chain, mapped onto the apo residues by sequence alignment (180/182 chains; two holo
+  chains with composite ids failed; 98% of residues mapped), ligand atoms never used. Graph, dihedrals and topology are recomputed with
+  Phase 48's code; recomputing the apo inputs the same way reproduces the stored features exactly (max difference 0) and the
+  predictions to 9e-7. On the 16 strictly cryptic test proteins (main-site labels, 8-model ensemble), per-protein AUC goes
+  0.650 -> 0.701 with the holo structure (pre-registered primary +0.051, 95% protein bootstrap CI -0.004 to +0.113, 12/16 proteins up;
+  per seed +0.054, 8/8, t p=6e-7, W p=.008); pooled ROC 0.749 -> 0.801, PR 0.151 -> 0.208. Holo geometry carries almost all of it
+  (+0.042); holo 3Di alone +0.008. Other 164 proteins: +0.005. The gain does not track how far the site moves (Spearman -0.10 with
+  site CA RMSD), and the proteins the model misses on apo mostly stay missed on holo (e.g. 5yj2 0.30 -> 0.36 with the site 0.2 A from
+  apo). Reading: even a perfect open-state sampler closes about a fifth of the gap to the other proteins (0.650 vs 0.893); the rest
+  is the model not recognising these sites, not the closed conformation. This falls in the pre-registered "in between" band; with a
+  ceiling of +0.05 and 16 proteins, a real sampler's share would not be measurable, so conformational ensembles are not pursued.
+  Code/results: cryptic-pocket/phase312/.
 
 ## Not in this repository
 
