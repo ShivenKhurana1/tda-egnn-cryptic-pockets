@@ -449,6 +449,15 @@ exposure geometry:
   0.698 vs P2Rank 0.704, so the newer pool structures did not inflate anything. POST HOC: CryptoBank's exclusion list removed no rows and
   8 of the 22 sites are defined only by additives or buffers (PEG, PGE, MES, imidazole); on the 14 drug-like-ligand sites the model scores
   0.666 vs P2Rank 0.646 (+0.019), so most of the margin over P2Rank comes from the additive sites. Code/results: cryptic-pocket/phase313/.
+* Phase 316 (teacher-student distillation onto unlabelled chains). Phase 309's 632 homology-clean CryptoBank chains are labelled by
+  the model itself instead of by CryptoBank: for each CV fold, the teacher is the 8-seed ensemble of stack3 models fitted without that
+  fold, so no held-out label reaches a target. Students train on the fold's chains plus the 632, pulled towards the teacher's
+  probabilities with soft BCE (weight 1); early-stopping and held-out sets stay pure CryptoBench (Phase 306 instrument). The teacher
+  agrees with CryptoBank's own labels at AUC 0.785, and the four fold teachers correlate 0.93-0.94. PRE-REGISTERED PRIMARY, pooled PR of
+  the 8-seed ensemble: stack3 0.4466, distilled 0.4471, +0.0005 (95% chain bootstrap CI -0.008 to +0.010), not confirmed. Per seed the
+  students gain +0.009 (0.384 -> 0.393, 5/8, t p=.21), the expected effect of distilling an ensemble into single models, which is why
+  it did not count. Ensemble per-protein AUC and AP are flat or slightly down everywhere, cryptic-enriched chains included (AUC 0.772 ->
+  0.771). Self-labelled extra chains add nothing the ensemble does not already have. Code/results: cryptic-pocket/phase316/.
 
 ## Not in this repository
 
