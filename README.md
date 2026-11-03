@@ -490,6 +490,15 @@ exposure geometry:
   ensemble pooled PR big vs br with a paired 95% chain bootstrap excluding zero: 315b's per-seed differences (SD ~0.025) let 8 seeds
   detect only gains >= ~0.02, and early-stopping noise mostly cancels in the ensemble. Code/results: cryptic-pocket/phase317/.
 
+* Phase 318 (spatial smoothing of predictions, no retraining). Each held-out probability of the current model (Phase 315b's stack3
+  arm, 8 seeds, Phase 306 CV) is blended with a Gaussian-weighted mean of the other residues of its chain (CA-CA, sigma 2-8 A, blend
+  weight 0-1, where weight 1 is no smoothing), with both chosen on the other three CryptoBench folds and applied to the fourth. For the
+  8-seed ensemble the inner folds gain nothing from any setting (selection keeps the raw model in 3 of 4 folds); single seeds pick light
+  smoothing (weight 0.9) in 10 of 32 fold choices, never in fold 3. PRE-REGISTERED PRIMARY, ensemble pooled PR: raw 0.4446, smoothed
+  0.4388, -0.0058 (95% chain bootstrap CI -0.0126 to +0.0007), not confirmed. Per seed -0.0034 (1/8, t p=.08); ensemble per-protein
+  AUC/AP/P@20 within +-0.001 everywhere, cryptic-enriched chains included. Reading: the EGNN's 8 A message passing already makes the
+  output spatially coherent, so post-hoc smoothing has nothing left to add. Code/results: cryptic-pocket/phase318/.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
