@@ -457,6 +457,16 @@ exposure geometry:
   over two arms: all 27 features 0.3763 (-0.008, 3/8 seeds, Holm p=.15), the 7 scalars only 0.3763 (-0.008, 2/8, Holm p=.14), neither
   confirmed. Per-protein AUC and AP are slightly down overall and flat on the cryptic-enriched chains (0.757 vs 0.754 / 0.758). The
   language models already carry what alignment conservation offers. Code/results: cryptic-pocket/phase314/.
+* Phase 315 (pretraining the language-model branches). Until now the ESM2-650M, ProtT5 and SaProt branches started at zero at
+  fine-tuning and learned from ~700 CryptoBench chains only. 315a: Phase 266b's pretraining recipe on the 7,004-chain pool with the
+  branches switched on (br), plus a same-environment re-run without them (nob, control; Python 3.13 image). Pool-val PR, 8 seeds: br
+  0.577-0.586 (mean 0.581), nob 0.539-0.551 (0.544, matching Phase 266b's 0.541-0.551). 315b: stack3 fine-tuned from each set of
+  checkpoints, Phase 306 instrument. PRE-REGISTERED PRIMARY, pooled PR, br vs the current model: 0.3858 vs 0.3786, +0.0071, 4/8 seeds,
+  t p=.45, W p=.74, not confirmed. Secondary, br vs nob (branch effect with the environment fixed): pooled PR +0.0047 (4/8, NS), but
+  per-protein AP +0.0071 (7/8, p=.02/.02) and P@20 +0.0064 (8/8, p=.004/.008). The current model's comparator moved by up to 0.03
+  on single seeds between this kernel and Phases 314/316 (early stopping picks a different epoch), so pooled PR per seed is noisier
+  than the effects being tested. Reading: the pool-val gain mostly does not carry into CryptoBench; a small ranking gain may.
+  Code/results: cryptic-pocket/phase315/.
 * Phase 316 (teacher-student distillation onto unlabelled chains). Phase 309's 632 homology-clean CryptoBank chains are labelled by
   the model itself instead of by CryptoBank: for each CV fold, the teacher is the 8-seed ensemble of stack3 models fitted without that
   fold, so no held-out label reaches a target. Students train on the fold's chains plus the 632, pulled towards the teacher's
