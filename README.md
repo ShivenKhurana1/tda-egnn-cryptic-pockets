@@ -477,6 +477,17 @@ exposure geometry:
   it did not count. Ensemble per-protein AUC and AP are flat or slightly down everywhere, cryptic-enriched chains included (AUC 0.772 ->
   0.771). Self-labelled extra chains add nothing the ensemble does not already have. Code/results: cryptic-pocket/phase316/.
 
+* Phase 317 (bigger pretraining pool; in progress). 317a: all RCSB entries released before 2024-05-08 at <= 3.0 A with a ligand
+  (145,289), clustered at 30%/0.8 with the old pool, CryptoBench and the prospective chains; 10,141 new clusters with no MMseqs2 hit
+  (e < 1e-3) to any CryptoBench or prospective chain. 317b: Phase 49/51/53/96 featurisation spliced verbatim, reproduction gate passed
+  on 40 old chains; 4,360 clusters gave a chain passing Phase 49's predicates. 317c: the seqres-based clustering missed some redundancy
+  with old chains (observed sequences shorter than seqres), so new chains are re-checked on observed sequences and dropped for any
+  e < 1e-3 hit to a pool-val chain (296), >= 30% identity over 80% of either sequence to an old chain (475) or a duplicate key (1);
+  3,679 kept, pool 7,004 -> 10,683 with Phase 315a's val chains unchanged. Branch pretraining (Phase 315a arm br) on it, seeds 0-3:
+  val PR 0.5865/0.5852/0.5912/0.5911 vs 315a br 0.5796/0.5849/0.5798/0.5805, +0.0073 mean, 4/4; the pre-set stage gate (4/4 and mean
+  >= 0.005) passes. Necessary only: Phase 315 showed pool-val gains need not reach CryptoBench. Next: seeds 4-7 and the Phase 306 CV
+  gate (317d, pre-registered primary pooled PR big vs br, t and Wilcoxon < .05). Code/results: cryptic-pocket/phase317/.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

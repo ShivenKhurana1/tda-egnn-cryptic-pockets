@@ -1,0 +1,50 @@
+{
+  "phase317a": {
+    "entries_before_cutoff": 145289,
+    "candidate_clusters_new": 11635,
+    "dropped_homology_cb_prospective": 1494,
+    "kept_clusters": 10141
+  },
+  "phase317b": {
+    "reproduction_gate": "40/40 old chains, worst abs diff pos 0, dihedral 2.4e-4, topo 3.8e-4, centre 0",
+    "accepted_per_chunk": [
+      1435,
+      1489,
+      1436
+    ],
+    "accepted": 4360,
+    "member_tries": 4
+  },
+  "phase317c_filter": {
+    "key_duplicates": 1,
+    "e_lt_1e3_to_val": 296,
+    "ident30_cov80_to_old": 475,
+    "dropped_total": 681,
+    "kept": 3679
+  },
+  "phase317c": {
+    "pool": 10683,
+    "train": 10123,
+    "val": 560,
+    "val_pr_big": [
+      0.5865,
+      0.5852,
+      0.5912,
+      0.5911
+    ],
+    "val_pr_315a_br": [
+      0.5796,
+      0.5849,
+      0.5798,
+      0.5805
+    ],
+    "gain": [
+      0.0069,
+      0.0003,
+      0.0114,
+      0.0106
+    ],
+    "mean_gain": 0.0073,
+    "stage_gate": "pass (4/4, mean >= 0.005)"
+  }
+}
