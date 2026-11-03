@@ -5,8 +5,8 @@ differs. Seed s fine-tunes from pretraining seed s.
   stack3_br    Phase 315a br checkpoints (branches pretrained on the 7,004-chain pool), the comparator, re-run in this kernel
   stack3_big   Phase 317c (seeds 0-3) and 317c2 (seeds 4-7) checkpoints (same, on the 7,004 chains plus the Phase 317b chains)
 The current model (stack3, Phase 266b checkpoints) is not re-run; its Phase 315b predictions serve as a cross-kernel secondary reference.
-PRE-REGISTERED: PRIMARY = pooled held-out PR-AUC over the 760 CV chains, stack3_big vs stack3_br, paired by seed, t AND Wilcoxon < .05.
-Secondary: per-protein AUC/AP overall, on the cryptic-enriched chains (Phase 300) and on the rest; stack3_big vs stack3 (Phase 315b).
+PRE-REGISTERED: PRIMARY = pooled held-out PR-AUC of the 8-seed ensemble over the 760 CV chains, stack3_big vs stack3_br, paired 95% chain bootstrap
+excluding zero (changed from per-seed t/Wilcoxon before any 317d data existed; see analyze317d.py). Secondary: per-seed pooled PR t/Wilcoxon; per-protein AUC/AP overall, on the cryptic-enriched chains (Phase 300) and on the rest; stack3_big vs stack3 (Phase 315b).
 usage: build_nb317d.py <output_root>"""
 import json, subprocess, sys, tempfile
 from pathlib import Path

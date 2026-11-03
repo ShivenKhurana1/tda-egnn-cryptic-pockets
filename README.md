@@ -486,7 +486,9 @@ exposure geometry:
   3,679 kept, pool 7,004 -> 10,683 with Phase 315a's val chains unchanged. Branch pretraining (Phase 315a arm br) on it, seeds 0-3:
   val PR 0.5865/0.5852/0.5912/0.5911 vs 315a br 0.5796/0.5849/0.5798/0.5805, +0.0073 mean, 4/4; the pre-set stage gate (4/4 and mean
   >= 0.005) passes. Necessary only: Phase 315 showed pool-val gains need not reach CryptoBench. Next: seeds 4-7 and the Phase 306 CV
-  gate (317d, pre-registered primary pooled PR big vs br, t and Wilcoxon < .05). Code/results: cryptic-pocket/phase317/.
+  gate (317d). Its primary was changed before any 317d data existed, from per-seed pooled PR (t and Wilcoxon < .05) to 8-seed
+  ensemble pooled PR big vs br with a paired 95% chain bootstrap excluding zero: 315b's per-seed differences (SD ~0.025) let 8 seeds
+  detect only gains >= ~0.02, and early-stopping noise mostly cancels in the ensemble. Code/results: cryptic-pocket/phase317/.
 
 ## Not in this repository
 
