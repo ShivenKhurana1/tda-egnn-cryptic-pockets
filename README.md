@@ -499,6 +499,20 @@ exposure geometry:
   AUC/AP/P@20 within +-0.001 everywhere, cryptic-enriched chains included. Reading: the EGNN's 8 A message passing already makes the
   output spatially coherent, so post-hoc smoothing has nothing left to add. Code/results: cryptic-pocket/phase318/.
 
+* Phase 319 (pocket-diverse re-ranking of the top 20, no retraining, CPU). Motivation: on the 16 strictly cryptic test proteins the
+  final model has the highest precision@20 of any method (0.225) but finds a true residue in its top 20 for only 50% of proteins,
+  against 69% for the external benchmark's model: the 20 picks pile onto one groove. Re-ranking walks residues by ensemble probability
+  and refuses any that would grow a spatial cluster (single linkage, CA-CA <= r) past m members. (r, m) chosen by success@20 on the
+  other three CryptoBench folds, applied to the fourth (760 Phase 306 CV chains, 8-seed ensemble); for test, chosen on all 760.
+  PRE-REGISTERED PRIMARY, per-protein success@20 on CV: raw 0.841, re-ranked 0.891, +0.050 (95% chain bootstrap CI +0.030 to +0.071),
+  confirmed; test +0.055 (CI +0.011 to +0.099); cryptic-enriched chains +0.095. But the selector took m = 2 in three of four folds,
+  which spreads the 20 picks over ten grooves and halves precision@20 (0.437 -> 0.213 on CV, 0.459 -> 0.168 on test). On the strict
+  16, hit@20 50% -> 62% while precision@20 falls from 0.225 to 0.087, below P2Rank's 0.084. The full grid (pareto319.py, post hoc)
+  shows a monotone trade-off with no free region: every setting that raises success@20 lowers precision@20 by two to four times as
+  much. The primary was mis-specified (unconstrained success@20 rewards maximal spreading), so the result is read as an operating
+  point, not an improvement: the raw list stays the headline and AUC/PR are untouched; re-ranking is offered as an optional output
+  mode for screening use where covering several candidate grooves matters more than precision. Code/results: cryptic-pocket/phase319/.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
