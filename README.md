@@ -513,6 +513,27 @@ exposure geometry:
   point, not an improvement: the raw list stays the headline and AUC/PR are untouched; re-ranking is offered as an optional output
   mode for screening use where covering several candidate grooves matters more than precision. Code/results: cryptic-pocket/phase319/.
 
+* Phase 320 (cryptic-weighted fine-tuning; built, waiting for GPU quota). The fine-tune loss weights every chain equally although only the
+  379 cryptic-enriched CV chains (Phase 300, apo voxel count <= 414) carry the signal the project is after, and the model already scores
+  0.94 on pre-formed pockets. Each chain's per-residue BCE is multiplied by 3 if cryptic-enriched, 1 otherwise, normalised by the summed
+  weights (weight 1 everywhere reproduces the current loss exactly); everything else is Phase 315b's deployment-matched CV instrument
+  (stack3, Phase 266b checkpoints, 8 seeds x 4 folds, early stopping on the unweighted inner-set PR). PRE-REGISTERED PRIMARY: pooled PR of
+  the 8-seed ensemble on the 379 cryptic-enriched chains, weighted vs control, paired 95% chain bootstrap excluding zero; GUARD: the same on
+  all 760 chains must not have its CI entirely below zero. Secondary: per-seed t/Wilcoxon on the enriched chains; ensemble per-protein
+  AUC/AP/P@20 on enriched, rest and all. Kernel blackpearls1/phase320-cryptic-weight-cv (~75 min). Code: cryptic-pocket/phase320/.
+
+* Phase 321 (ligand-free sibling structures; 321a data step running on CPU). The external benchmark's leading model uses every deposited
+  X-ray structure of a protein; ours sees one apo chain, and Phase 312 bounded what extra conformations can add at about +0.05 per-protein
+  AUC on the strictly cryptic proteins. 321a: for each of the 942 CryptoBench chains, RCSB entries of the same UniProt (X-ray, <= 3.0 A,
+  released before 2024-05-08, not the chain's own entry or any of its CryptoBench holo entries), one chain per entry, mapped by global
+  alignment with identical residues only (>= 80% of residues and of labelled pocket residues must map). Leak guard: a sibling is dropped
+  if any hetero group of >= 6 heavy atoms, in any chain, has an atom within 6 A of a residue mapped to a labelled pocket residue, so no
+  sibling shows a ligand in any site the labels know. Up to 8 per chain, picked for conformational spread (best resolution, then farthest
+  in mapped CA RMSD). Structure inputs recomputed with Phase 48's code exactly as in Phase 312; sequence inputs stay the apo chain's.
+  Dry run on 1arl_A: 27 candidates, 15 rejected for a ligand at the site, 8 kept (CA RMSD to apo 0.16-0.48 A). 321b (GPU, to build once
+  321a reports coverage): Phase 306 CV instrument, probabilities averaged over the apo chain and its siblings at inference vs apo only;
+  primary on the cryptic-enriched chains as in Phase 320. Code: cryptic-pocket/phase321/.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
