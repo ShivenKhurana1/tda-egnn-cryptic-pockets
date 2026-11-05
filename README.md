@@ -541,7 +541,11 @@ exposure geometry:
   490 covered chains must not have its CI entirely below zero. Secondary: all 760 chains, per-seed, per-protein AUC/AP/P@20, alternative
   combiners (mean logit, siblings only, max; reported, not adopted), the gain split by whether the labelled site moves (> 2 A vs <= 2 A),
   and an fp16 rounding control (the apo chain's own inputs rounded to the siblings' storage precision). Kernel
-  blackpearls1/phase321b-sibling-cv. Code: cryptic-pocket/phase321/.
+  blackpearls1/phase321b-sibling-cv. 321c (GPU, ~45 min, built; runs only if 321b confirms): the same substitution on the 126 covered test
+  chains under Phase 310's deployment protocol (stack3, early stopping on val, seeds 0-7). PRE-REGISTERED PRIMARY: pooled PR on all 182
+  test chains, sibling-averaged vs apo, paired chain bootstrap excluding zero; secondary: pooled ROC, MCC at the val-chosen threshold,
+  per-protein metrics on the covered chains, the 16 strictly cryptic proteins (per-protein AUC, head-to-head P@20 and hit@20). Kernel
+  blackpearls1/phase321c-sibling-test. Code: cryptic-pocket/phase321/.
 
 ## Not in this repository
 
