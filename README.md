@@ -587,7 +587,14 @@ exposure geometry:
   its first post-cutoff holo) for the 34 PocketMiner, 99 cryptic-site-benchmark and 48 prospective chains, then one Phase 310-protocol run
   (321f, GPU, seeds 0-7) predicting apo and per-sibling probabilities on the test set and all three external sets. Every external number is
   then reported sibling-averaged, with the apo-only value from the same run alongside; analyze311.py and analyze313.py are unchanged and run
-  on both arms. Code/results: cryptic-pocket/phase321/.
+  on both arms. 321d (built; siblings as TRAINING augmentation): Phase 306 CV instrument, control arm stack3 and arm stack3_aug in which, every
+  epoch, each training chain with a sibling is presented with probability 0.5 with a random sibling's structure inputs (Phase 312 substitution;
+  sequence inputs and labels unchanged); early stopping and prediction unchanged, both arms predicted apo-only and sibling-averaged.
+  PRE-REGISTERED PRIMARY (analyze321d.py): pooled PR of the 8-seed ensemble over all 760 CV chains, stack3_aug_sib vs stack3_sib (both with
+  the deployed sibling-averaged inference), paired 95% chain bootstrap excluding zero; GUARD: the same on the 379 cryptic-enriched chains
+  must not have its CI entirely below zero. Secondary: apo-only comparison, the 490 covered chains, per-seed t/Wilcoxon, per-protein AUC/AP/P@20,
+  and the within-arm sibling gain against Phase 321b's +0.0094. Kernel blackpearls1/phase321d-sibling-aug-cv (~85 min). Code/results:
+  cryptic-pocket/phase321/.
 
 ## Not in this repository
 
