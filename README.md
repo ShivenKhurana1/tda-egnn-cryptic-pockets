@@ -477,7 +477,7 @@ exposure geometry:
   it did not count. Ensemble per-protein AUC and AP are flat or slightly down everywhere, cryptic-enriched chains included (AUC 0.772 ->
   0.771). Self-labelled extra chains add nothing the ensemble does not already have. Code/results: cryptic-pocket/phase316/.
 
-* Phase 317 (bigger pretraining pool; in progress). 317a: all RCSB entries released before 2024-05-08 at <= 3.0 A with a ligand
+* Phase 317 (bigger pretraining pool; NOT CONFIRMED on the CV gate, not adopted). 317a: all RCSB entries released before 2024-05-08 at <= 3.0 A with a ligand
   (145,289), clustered at 30%/0.8 with the old pool, CryptoBench and the prospective chains; 10,141 new clusters with no MMseqs2 hit
   (e < 1e-3) to any CryptoBench or prospective chain. 317b: Phase 49/51/53/96 featurisation spliced verbatim, reproduction gate passed
   on 40 old chains; 4,360 clusters gave a chain passing Phase 49's predicates. 317c: the seqres-based clustering missed some redundancy
@@ -488,7 +488,15 @@ exposure geometry:
   >= 0.005) passes. Necessary only: Phase 315 showed pool-val gains need not reach CryptoBench. Seeds 4-7 (317c2, 3.9 h): val PR
   0.5881/0.5898/0.5900/0.5912, in line with seeds 0-3. Next: the Phase 306 CV gate (317d). Its primary was changed before any 317d data existed, from per-seed pooled PR (t and Wilcoxon < .05) to 8-seed
   ensemble pooled PR big vs br with a paired 95% chain bootstrap excluding zero: 315b's per-seed differences (SD ~0.025) let 8 seeds
-  detect only gains >= ~0.02, and early-stopping noise mostly cancels in the ensemble. Code/results: cryptic-pocket/phase317/.
+  detect only gains >= ~0.02, and early-stopping noise mostly cancels in the ensemble. 317d (Phase 306 instrument, 8 seeds x 4 folds,
+  arms stack3_br on the old pool and stack3_big on the 10,683-chain pool, 105 min): PRE-REGISTERED PRIMARY, ensemble pooled PR big vs
+  br, 0.4407 vs 0.4456, -0.0049 (95% paired chain bootstrap CI -0.0173 to +0.0062), not confirmed; big vs Phase 315b's stack3 -0.0039
+  (CI -0.0179 to +0.0082). Per seed the single models do improve on the per-protein secondaries (big vs br: AP +0.009 6/8 t p = .02,
+  P@20 +0.007 7/8 p = .01, AUC +0.004 7/8 p = .06; on the cryptic-enriched chains AP +0.010 p = .01), and per-seed pooled PR is +0.004
+  (4/8, NS), but none of it survives the ensemble, the same pattern as Phase 315's branch pretraining: more pretraining data makes each
+  single model a little better at ranking within a protein while leaving the 8-seed ensemble's pooled PR unchanged. The 1.5x larger
+  pool is therefore not adopted; the Phase 266b checkpoints stay the deployed ones. Early-stopping epochs: br median 13, big median 11.
+  Code/results: cryptic-pocket/phase317/.
 
 * Phase 318 (spatial smoothing of predictions, no retraining). Each held-out probability of the current model (Phase 315b's stack3
   arm, 8 seeds, Phase 306 CV) is blended with a Gaussian-weighted mean of the other residues of its chain (CA-CA, sigma 2-8 A, blend
