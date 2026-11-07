@@ -526,7 +526,7 @@ exposure geometry:
   Up-weighting the cryptic chains does not teach the model anything about them; it only trades accuracy on the pre-formed pockets for a
   marginal ranking shift. Rejected. Kernel blackpearls1/phase320-cryptic-weight-cv (76 min). Code/results: cryptic-pocket/phase320/.
 
-* Phase 321 (ligand-free sibling structures; 321a done, 321b built and waiting for GPU quota). The external benchmark's leading model uses
+* Phase 321 (ligand-free sibling structures; 321a and 321b done, 321b CONFIRMED on CV; 321c running on the test set). The external benchmark's leading model uses
   every deposited X-ray structure of a protein; ours sees one apo chain, and Phase 312 bounded what extra conformations can add at about
   +0.05 per-protein AUC on the strictly cryptic proteins. 321a (CPU, 3.3 h): for each of the 942 CryptoBench chains, RCSB entries of the
   same UniProt (X-ray, <= 3.0 A, released before 2024-05-08, not the chain's own entry or any of its CryptoBench holo entries), one chain
@@ -545,7 +545,18 @@ exposure geometry:
   490 covered chains must not have its CI entirely below zero. Secondary: all 760 chains, per-seed, per-protein AUC/AP/P@20, alternative
   combiners (mean logit, siblings only, max; reported, not adopted), the gain split by whether the labelled site moves (> 2 A vs <= 2 A),
   and an fp16 rounding control (the apo chain's own inputs rounded to the siblings' storage precision). Kernel
-  blackpearls1/phase321b-sibling-cv. 321c (GPU, ~45 min, built; runs only if 321b confirms): the same substitution on the 126 covered test
+  blackpearls1/phase321b-sibling-cv (40 min). RESULT: PRIMARY, pooled PR of the 8-seed ensemble on the 289 cryptic-enriched covered
+  chains, apo 0.1917 -> sibling-averaged 0.2018, +0.0101 (95% paired chain bootstrap CI +0.0007 to +0.0232), CONFIRMED. GUARD (490
+  covered): 0.3665 -> 0.3791, +0.0125 (CI +0.0032 to +0.0257), passes. All 760 chains +0.0094 (CI +0.0032 to +0.0188); the 201 covered
+  non-enriched chains +0.0077 (CI +0.0018 to +0.0131). Every one of the 8 seeds improves on the primary set (mean +0.0131, t p = 0.002,
+  Wilcoxon p = 0.008). The fp16 control is null (apo vs apo rounded through fp16: 0.0000, CI -0.00001 to +0.00001), so the gain is the
+  siblings' geometry, not storage precision. The alternative combiners all land in the same place (mean logit +0.0097, siblings only
+  +0.0118, max +0.0090; all CIs above zero), so the result is not an artefact of the mean. Per-protein metrics move the same way but
+  are small and mostly inside their CIs (covered chains: AUC +0.003, AP +0.005 with CI +0.001 to +0.009, P@20 +0.003); the gain is larger
+  where the labelled site moves by more than 2 A in some sibling (213 chains: P@20 +0.007, CI +0.000 to +0.014) than where it does not
+  (277 chains: P@20 +0.000), which is the direction the hypothesis predicts. Read: averaging over ligand-free sibling conformations is
+  a real but modest test-time improvement, about +0.01 pooled PR and 1 to 2 ranks per protein; it costs no training and applies to the
+  65% of chains that have a sibling. 321c (GPU, ~45 min, pushed after 321b confirmed): the same substitution on the 126 covered test
   chains under Phase 310's deployment protocol (stack3, early stopping on val, seeds 0-7). PRE-REGISTERED PRIMARY: pooled PR on all 182
   test chains, sibling-averaged vs apo, paired chain bootstrap excluding zero; secondary: pooled ROC, MCC at the val-chosen threshold,
   per-protein metrics on the covered chains, the 16 strictly cryptic proteins (per-protein AUC, head-to-head P@20 and hit@20). Kernel
