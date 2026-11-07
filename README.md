@@ -620,6 +620,19 @@ exposure geometry:
   geometry nudges pooled PR up in the direction expected but by less than the noise floor of this instrument, and it does not stack with
   the inference-time averaging that already captures most of the structure-spread signal. Early stopping was unaffected (median epoch 11 vs
   12). Code/results: cryptic-pocket/phase321/ (p321d_summary.json, analyze321d.log).
+* Phase 322 (AlphaFold DB models as stand-in siblings for the chains with no ligand-free PDB sibling; pre-registered before any output).
+  Phase 321's gain is only available to the 65% of chains with a PDB sibling (490 of 760 CV, 126 of 182 test). 322a (CPU): the AlphaFold
+  DB model of every CryptoBench chain's accession (all listed entries tried, the one mapping the most residues kept), mapped and featurised
+  exactly as Phase 321a maps a PDB sibling (identical residues, >= 80% of residues and of site residues, Kabsch for unmapped, Phase 48
+  structure path); per-residue pLDDT stored. 322b (GPU): Phase 321b's run with the AlphaFold model predicted as a third structure, raw
+  per-structure probabilities saved. PRE-REGISTERED PRIMARY (analyze322.py): pooled held-out PR of the 8-seed ensemble on the CV chains
+  with NO PDB sibling but an AlphaFold model, mean over apo + model vs apo-only, paired 95% chain bootstrap excluding zero. GUARD: on all
+  CV chains with a model, deployed (apo + PDB siblings) + model vs deployed must not have its CI entirely below zero. Secondary: the
+  cryptic-enriched part of the primary set, pLDDT strata (>= 90 vs < 90 over mapped residues), site motion (> 2 A vs not), model-only
+  prediction, a balanced combiner, per-seed t/Wilcoxon, per-protein AUC/AP/P@20. Prior is lower than Phase 321's: 321b's gain was
+  concentrated where the site actually moves between structures, and a single predicted model usually sits close to one deposited state.
+  Adopted only if PRIMARY is confirmed and the GUARD passes, and then only after a Phase 321c-style deployment run on test. Kernels
+  blackpearls1/phase322a-afdb (CPU) and blackpearls1/phase322b-afdb-cv (~45 min). Code/results: cryptic-pocket/phase322/.
 
 ## Not in this repository
 
