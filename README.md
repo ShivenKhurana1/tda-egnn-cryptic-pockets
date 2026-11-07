@@ -513,14 +513,18 @@ exposure geometry:
   point, not an improvement: the raw list stays the headline and AUC/PR are untouched; re-ranking is offered as an optional output
   mode for screening use where covering several candidate grooves matters more than precision. Code/results: cryptic-pocket/phase319/.
 
-* Phase 320 (cryptic-weighted fine-tuning; built, waiting for GPU quota). The fine-tune loss weights every chain equally although only the
-  379 cryptic-enriched CV chains (Phase 300, apo voxel count <= 414) carry the signal the project is after, and the model already scores
+* Phase 320 (cryptic-weighted fine-tuning; negative). The fine-tune loss weights every chain equally although only the 379
+  cryptic-enriched CV chains (Phase 300, apo voxel count <= 414) carry the signal the project is after, and the model already scores
   0.94 on pre-formed pockets. Each chain's per-residue BCE is multiplied by 3 if cryptic-enriched, 1 otherwise, normalised by the summed
   weights (weight 1 everywhere reproduces the current loss exactly); everything else is Phase 315b's deployment-matched CV instrument
-  (stack3, Phase 266b checkpoints, 8 seeds x 4 folds, early stopping on the unweighted inner-set PR). PRE-REGISTERED PRIMARY: pooled PR of
-  the 8-seed ensemble on the 379 cryptic-enriched chains, weighted vs control, paired 95% chain bootstrap excluding zero; GUARD: the same on
-  all 760 chains must not have its CI entirely below zero. Secondary: per-seed t/Wilcoxon on the enriched chains; ensemble per-protein
-  AUC/AP/P@20 on enriched, rest and all. Kernel blackpearls1/phase320-cryptic-weight-cv (~75 min). Code: cryptic-pocket/phase320/.
+  (stack3, Phase 266b checkpoints, 8 seeds x 4 folds, early stopping on the unweighted inner-set PR; median stopping epoch 11 -> 12).
+  PRE-REGISTERED PRIMARY, pooled PR of the 8-seed ensemble on the 379 cryptic-enriched chains: control 0.2310, weighted 0.2177, -0.0133
+  (95% paired chain bootstrap CI -0.0371 to +0.0126), not confirmed. GUARD (all 760): 0.4450 -> 0.4201, -0.0249 (CI -0.0568 to +0.0016),
+  passes only because the CI touches zero; on the 381 rest chains the loss is significant (0.5985 -> 0.5877, CI -0.0194 to -0.0028).
+  Per seed on the enriched chains 3/8 improve (t p = 0.17, Wilcoxon p = 0.20). Per-protein on the enriched chains: AUC +0.004 (CI +0.000
+  to +0.008), AP -0.005, P@20 -0.001; on the rest chains every per-protein metric falls (AP -0.010, P@20 -0.015, both CIs below zero).
+  Up-weighting the cryptic chains does not teach the model anything about them; it only trades accuracy on the pre-formed pockets for a
+  marginal ranking shift. Rejected. Kernel blackpearls1/phase320-cryptic-weight-cv (76 min). Code/results: cryptic-pocket/phase320/.
 
 * Phase 321 (ligand-free sibling structures; 321a done, 321b built and waiting for GPU quota). The external benchmark's leading model uses
   every deposited X-ray structure of a protein; ours sees one apo chain, and Phase 312 bounded what extra conformations can add at about
