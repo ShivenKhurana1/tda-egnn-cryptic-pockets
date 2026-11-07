@@ -596,8 +596,15 @@ exposure geometry:
   PRE-REGISTERED PRIMARY (analyze321d.py): pooled PR of the 8-seed ensemble over all 760 CV chains, stack3_aug_sib vs stack3_sib (both with
   the deployed sibling-averaged inference), paired 95% chain bootstrap excluding zero; GUARD: the same on the 379 cryptic-enriched chains
   must not have its CI entirely below zero. Secondary: apo-only comparison, the 490 covered chains, per-seed t/Wilcoxon, per-protein AUC/AP/P@20,
-  and the within-arm sibling gain against Phase 321b's +0.0094. Kernel blackpearls1/phase321d-sibling-aug-cv (~85 min). Code/results:
-  cryptic-pocket/phase321/.
+  and the within-arm sibling gain against Phase 321b's +0.0094. Kernel blackpearls1/phase321d-sibling-aug-cv (~85 min). 321d RESULT: NOT
+  CONFIRMED, not adopted. Primary sibling-averaged ensemble pooled PR over 760 chains 0.4548 -> 0.4590, +0.0042 (95% CI -0.0031 to +0.0111);
+  guard (379 cryptic-enriched) +0.0064 (CI -0.0015 to +0.0149), passes. Apo-only +0.0073 (CI -0.0018 to +0.0186); covered 490 chains
+  +0.0079 sib (CI -0.0007 to +0.0155) and +0.0117 apo (CI +0.0001 to +0.0252, secondary). Per-seed +0.0071 in 4/8 seeds (t p=0.31).
+  Per-protein AUC +0.0017, AP -0.0024, P@20 -0.0011, all CIs crossing zero. The within-run sibling-inference gain replicated in both arms
+  (control +0.0097, CI +0.0036 to +0.0191; augmented +0.0065, CI +0.0036 to +0.0093), so 321b/321c stand. Reading: training on sibling
+  geometry nudges pooled PR up in the direction expected but by less than the noise floor of this instrument, and it does not stack with
+  the inference-time averaging that already captures most of the structure-spread signal. Early stopping was unaffected (median epoch 11 vs
+  12). Code/results: cryptic-pocket/phase321/ (p321d_summary.json, analyze321d.log).
 
 ## Not in this repository
 

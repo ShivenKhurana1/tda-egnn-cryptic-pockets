@@ -1,0 +1,30 @@
+seeds [0, 1, 2, 3, 4, 5, 6, 7]; early-stopping epochs: stack3 median 11; stack3_aug median 12
+CV 760 chains, cryptic-enriched 379, rest 381, with a sibling 490
+[stack3_aug_sib vs stack3_sib] ensemble pooled PR all  n=760: 0.4548 -> 0.4590, +0.0042 (95% CI -0.0031 to +0.0111)
+[stack3_aug_sib vs stack3_sib] ensemble pooled PR enr  n=379: 0.2413 -> 0.2477, +0.0064 (95% CI -0.0015 to +0.0149)
+[stack3_aug_sib vs stack3_sib] ensemble pooled PR rest n=381: 0.6023 -> 0.6035, +0.0011 (95% CI -0.0070 to +0.0097)
+[stack3_aug_sib vs stack3_sib] ensemble pooled PR cov  n=490: 0.3804 -> 0.3883, +0.0079 (95% CI -0.0007 to +0.0155)
+[stack3_aug vs stack3] ensemble pooled PR all  n=760: 0.4451 -> 0.4524, +0.0073 (95% CI -0.0018 to +0.0186)
+[stack3_aug vs stack3] ensemble pooled PR enr  n=379: 0.2315 -> 0.2417, +0.0102 (95% CI -0.0003 to +0.0223)
+[stack3_aug vs stack3] ensemble pooled PR rest n=381: 0.5984 -> 0.5991, +0.0007 (95% CI -0.0080 to +0.0092)
+[stack3_aug vs stack3] ensemble pooled PR cov  n=490: 0.3674 -> 0.3791, +0.0117 (95% CI +0.0001 to +0.0252)
+[stack3_sib vs stack3] ensemble pooled PR all  n=760: 0.4451 -> 0.4548, +0.0097 (95% CI +0.0036 to +0.0191)
+[stack3_sib vs stack3] ensemble pooled PR enr  n=379: 0.2315 -> 0.2413, +0.0098 (95% CI +0.0016 to +0.0220)
+[stack3_sib vs stack3] ensemble pooled PR rest n=381: 0.5984 -> 0.6023, +0.0039 (95% CI +0.0011 to +0.0068)
+[stack3_sib vs stack3] ensemble pooled PR cov  n=490: 0.3674 -> 0.3804, +0.0130 (95% CI +0.0034 to +0.0264)
+[stack3_aug_sib vs stack3_aug] ensemble pooled PR all  n=760: 0.4524 -> 0.4590, +0.0065 (95% CI +0.0036 to +0.0093)
+[stack3_aug_sib vs stack3_aug] ensemble pooled PR enr  n=379: 0.2417 -> 0.2477, +0.0060 (95% CI +0.0020 to +0.0102)
+[stack3_aug_sib vs stack3_aug] ensemble pooled PR rest n=381: 0.5991 -> 0.6035, +0.0044 (95% CI +0.0016 to +0.0071)
+[stack3_aug_sib vs stack3_aug] ensemble pooled PR cov  n=490: 0.3791 -> 0.3883, +0.0092 (95% CI +0.0045 to +0.0138)
+PRIMARY -> not confirmed
+[stack3_aug_sib vs stack3_sib] per-seed pooled PR all: 0.3988 -> 0.4060, +0.0071 4/8  t p=0.314  W p=0.641
+[stack3_aug vs stack3] per-seed pooled PR all: 0.3823 -> 0.3935, +0.0112 5/8  t p=0.116  W p=0.109
+  [stack3_aug_sib vs stack3_sib] ensemble per-protein AUC all  n=760: 0.8601 -> 0.8618, +0.0017 (CI -0.0006 to +0.0041), up 367 / down 383
+  [stack3_aug_sib vs stack3_sib] ensemble per-protein AP  all  n=760: 0.4989 -> 0.4965, -0.0024 (CI -0.0057 to +0.0009), up 390 / down 368
+  [stack3_aug_sib vs stack3_sib] ensemble per-protein P20 all  n=760: 0.4388 -> 0.4377, -0.0011 (CI -0.0047 to +0.0026), up 177 / down 177
+  [stack3_aug_sib vs stack3_sib] ensemble per-protein AUC enr  n=379: 0.7743 -> 0.7785, +0.0042 (CI -0.0003 to +0.0088), up 195 / down 178
+  [stack3_aug_sib vs stack3_sib] ensemble per-protein AP  enr  n=379: 0.3497 -> 0.3483, -0.0014 (CI -0.0065 to +0.0034), up 203 / down 175
+  [stack3_aug_sib vs stack3_sib] ensemble per-protein P20 enr  n=379: 0.2730 -> 0.2740, +0.0011 (CI -0.0036 to +0.0054), up 78 / down 67
+  [stack3_aug_sib vs stack3_sib] ensemble per-protein AUC rest n=381: 0.9454 -> 0.9446, -0.0008 (CI -0.0019 to +0.0003), up 172 / down 205
+  [stack3_aug_sib vs stack3_sib] ensemble per-protein AP  rest n=381: 0.6473 -> 0.6440, -0.0033 (CI -0.0078 to +0.0008), up 187 / down 193
+  [stack3_aug_sib vs stack3_sib] ensemble per-protein P20 rest n=381: 0.6038 -> 0.6005, -0.0033 (CI -0.0088 to +0.0022), up 99 / down 110

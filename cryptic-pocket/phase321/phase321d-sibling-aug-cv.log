@@ -1,0 +1,51 @@
+  Installing build dependencies ... [?25l[?25hdone
+  Getting requirements to build wheel ... [?25l[?25hdone
+  Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+  Building wheel for biopython (pyproject.toml) ... [?25l[?25hdone
+GPU: Tesla T4 (probe PASS)
+device cuda | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182
+pool geometry stats loaded; pretrain n_train 7004
+node dim 2638 = 2587 + 34 + 17; splits {'train': 700, 'val': 60, 'test': 182}
+fetched 942/942 structures
+all 942 chains reproduce the stored main labels exactly
+positives main 13,246 -> official 16,450 (+24.2%); chains changed 441
+  train 700 chains: positives 9,803 -> 12,095
+  val   60 chains: positives 846 -> 1,220
+  test  182 chains: positives 2,597 -> 3,135
+POS_WEIGHT 20.728 -> 16.496
+  fold 0: 181 chains, 54,241 residues, 3,113 positives
+  fold 1: 193 chains, 61,761 residues, 3,510 positives
+  fold 2: 191 chains, 58,010 residues, 3,395 positives
+  fold 3: 195 chains, 58,804 residues, 3,297 positives
+frozen 650M embeddings for 942 chains [7.1m]
+ProtT5 embeddings for 942 chains [8.3m]
+foldseek avx2
+PDB write failed (chain gets '#' tokens): 6two AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7av9 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7bn2 BBB PDBIOException
+PDB write failed (chain gets '#' tokens): 7oap EEE PDBIOException
+PDB write failed (chain gets '#' tokens): 7p75 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7qni AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7r00 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 8bp9 BBB PDBIOException
+3Di: 934/942 chains exact, residues without structure token 2003/287808
+SaProt embeddings [1.0m]
+CV chains with >= 1 sibling 490/760; siblings 1994
+augmentation applies to 490 of 760 CV chains with probability 0.5 per epoch
+  seed 0 [stack3] held-out PR apo 0.3974, sibling-averaged 0.4066  epochs [10, 16, 12, 11]  [3.1m]
+  seed 1 [stack3] held-out PR apo 0.3908, sibling-averaged 0.4011  epochs [10, 15, 16, 13]  [6.4m]
+  seed 2 [stack3] held-out PR apo 0.3656, sibling-averaged 0.4000  epochs [11, 10, 16, 10]  [9.4m]
+  seed 3 [stack3] held-out PR apo 0.3895, sibling-averaged 0.3987  epochs [11, 9, 13, 11]  [12.3m]
+  seed 4 [stack3] held-out PR apo 0.3475, sibling-averaged 0.3676  epochs [10, 12, 10, 27]  [16.0m]
+  seed 5 [stack3] held-out PR apo 0.3905, sibling-averaged 0.4177  epochs [13, 14, 10, 10]  [19.1m]
+  seed 6 [stack3] held-out PR apo 0.3905, sibling-averaged 0.4037  epochs [11, 10, 10, 14]  [22.0m]
+  seed 7 [stack3] held-out PR apo 0.3870, sibling-averaged 0.3951  epochs [9, 12, 15, 14]  [25.2m]
+  seed 0 [stack3_aug] held-out PR apo 0.3882, sibling-averaged 0.3975  epochs [15, 10, 18, 11]  [28.7m]
+  seed 1 [stack3_aug] held-out PR apo 0.3822, sibling-averaged 0.3910  epochs [13, 21, 16, 17]  [32.7m]
+  seed 2 [stack3_aug] held-out PR apo 0.4027, sibling-averaged 0.4154  epochs [12, 12, 15, 10]  [35.8m]
+  seed 3 [stack3_aug] held-out PR apo 0.3869, sibling-averaged 0.3939  epochs [11, 9, 14, 11]  [38.7m]
+  seed 4 [stack3_aug] held-out PR apo 0.3714, sibling-averaged 0.4062  epochs [13, 13, 10, 17]  [42.1m]
+  seed 5 [stack3_aug] held-out PR apo 0.4004, sibling-averaged 0.4117  epochs [10, 11, 14, 11]  [45.1m]
+  seed 6 [stack3_aug] held-out PR apo 0.3996, sibling-averaged 0.4075  epochs [19, 12, 11, 10]  [48.4m]
+  seed 7 [stack3_aug] held-out PR apo 0.4165, sibling-averaged 0.4243  epochs [11, 14, 13, 12]  [51.5m]
+done
