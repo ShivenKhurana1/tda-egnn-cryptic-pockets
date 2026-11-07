@@ -581,7 +581,13 @@ exposure geometry:
   cryptic-pocket/benchmark/ are regenerated from the Phase 321c run): test ROC 0.913, PR 0.489, MCC 0.497, per-protein AUC 0.877 and AP
   0.532; strictly cryptic per-protein AUC 0.657, P@20 0.244. Apo-only inference stays reported alongside (0.908 / 0.483 / 0.492) for
   proteins with no sibling. Phase 290 had probed the same channel as a logistic stacker over structure-spread features and found +0.004
-  per-protein AUC; running the model itself on each sibling is what makes the gain measurable. Code/results: cryptic-pocket/phase321/.
+  per-protein AUC; running the model itself on each sibling is what makes the gain measurable. 321e/321f (consistency re-scoring, not a
+  hypothesis test; written before the kernels ran): the same sibling fetch (321e, CPU; accession from the benchmark table, the CryptoBank
+  manifest or RCSB's mapping of the apo chain; own apo and holo entries excluded; release before 2024-05-08, or for a prospective chain before
+  its first post-cutoff holo) for the 34 PocketMiner, 99 cryptic-site-benchmark and 48 prospective chains, then one Phase 310-protocol run
+  (321f, GPU, seeds 0-7) predicting apo and per-sibling probabilities on the test set and all three external sets. Every external number is
+  then reported sibling-averaged, with the apo-only value from the same run alongside; analyze311.py and analyze313.py are unchanged and run
+  on both arms. Code/results: cryptic-pocket/phase321/.
 
 ## Not in this repository
 
