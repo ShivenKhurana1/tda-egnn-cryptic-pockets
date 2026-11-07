@@ -1,7 +1,9 @@
 """Generate the paper's figures from already-cached results. No new training or Kaggle compute --
-purely re-plotting data this project already produced (phase240/241 geometry control, phase266c headline
-predictions, phase276 crypticity labels, phase282 calibration, phase285 decomposition)."""
-import json
+purely re-plotting data this project already produced (phase240/241 geometry control, the headline model's
+test predictions, phase276 crypticity labels, phase282 calibration, phase285 decomposition).
+Headline predictions: the final model with sibling-averaged inference (Phase 321c run converted by phase321/sibavg_preds.py).
+usage: python3 gen_figures.py <headline test preds .pt>  (a file with a top-level "stack3" key or a bare {"seeds": ...})"""
+import json, sys
 import numpy as np
 import pandas as pd
 import torch
@@ -66,7 +68,7 @@ def fig_geometry_control():
 # Figure 2: Calibration reliability diagram (raw vs isotonic), headline model
 # ---------------------------------------------------------------------------
 def fig_calibration():
-    P = torch.load("/tmp/p266c_fresh/phase266_full_preds.pt", map_location="cpu", weights_only=False)
+    P = torch.load(sys.argv[1], map_location="cpu", weights_only=False); P = P.get("stack3", P)
     seeds = sorted(P["seeds"])
 
     def ensemble(split):
