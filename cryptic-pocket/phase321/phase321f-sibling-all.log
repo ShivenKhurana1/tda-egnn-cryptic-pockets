@@ -1,0 +1,49 @@
+  Installing build dependencies ... [?25l[?25hdone
+  Getting requirements to build wheel ... [?25l[?25hdone
+  Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+  Building wheel for biopython (pyproject.toml) ... [?25l[?25hdone
+GPU: Tesla T4 (probe PASS)
+device cuda | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182
+pool geometry stats loaded; pretrain n_train 7004
+node dim 2638 = 2587 + 34 + 17; splits {'train': 700, 'val': 60, 'test': 182}
+fetched 942/942 structures
+all 942 chains reproduce the stored main labels exactly
+positives main 13,246 -> official 16,450 (+24.2%); chains changed 441
+  train 700 chains: positives 9,803 -> 12,095
+  val   60 chains: positives 846 -> 1,220
+  test  182 chains: positives 2,597 -> 3,135
+POS_WEIGHT 20.728 -> 16.496
+  fold 0: 181 chains, 54,241 residues, 3,113 positives
+  fold 1: 193 chains, 61,761 residues, 3,510 positives
+  fold 2: 191 chains, 58,010 residues, 3,395 positives
+  fold 3: 195 chains, 58,804 residues, 3,297 positives
+external pocketminer: 34/34 chains re-attached with an exact sequence match; failures []
+external csb_cryptic: 99/99 chains re-attached with an exact sequence match; failures []
+prospective: 48/48 chains re-attached with an exact sequence match; failures []
+frozen 650M embeddings for 1123 chains [8.7m]
+ProtT5 embeddings for 1123 chains [9.9m]
+foldseek avx2
+PDB write failed (chain gets '#' tokens): 6two AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7av9 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7bn2 BBB PDBIOException
+PDB write failed (chain gets '#' tokens): 7oap EEE PDBIOException
+PDB write failed (chain gets '#' tokens): 7p75 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7qni AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7r00 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 8bp9 BBB PDBIOException
+PDB write failed (chain gets '#' tokens): pro041_7pzy AQ PDBIOException
+3Di: 1114/1123 chains exact, residues without structure token 2094/335215
+SaProt embeddings [1.2m]
+test: 182 chains, with >= 1 sibling 126, siblings 504
+pocketminer: 34 chains, with >= 1 sibling 16, siblings 42
+csb_cryptic: 99 chains, with >= 1 sibling 56, siblings 142
+prospective: 48 chains, with >= 1 sibling 41, siblings 205
+  [stack3] seed 0: val PR 0.4683 (9 ep)  [1.3m]
+  [stack3] seed 1: val PR 0.4725 (12 ep)  [2.7m]
+  [stack3] seed 2: val PR 0.4693 (17 ep)  [4.4m]
+  [stack3] seed 3: val PR 0.4951 (10 ep)  [5.7m]
+  [stack3] seed 4: val PR 0.4582 (10 ep)  [6.9m]
+  [stack3] seed 5: val PR 0.4722 (10 ep)  [8.2m]
+  [stack3] seed 6: val PR 0.4824 (10 ep)  [9.5m]
+  [stack3] seed 7: val PR 0.4771 (9 ep)  [10.7m]
+done

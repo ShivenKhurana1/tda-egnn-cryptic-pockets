@@ -419,7 +419,11 @@ exposure geometry:
   exact sequence match, so the language-model branches could embed them; never used for training or early stopping. 8-model ensemble,
   pooled ROC (earlier model Phase 266c in brackets): PocketMiner all 0.943 (0.942), 6 homology-clean 0.969 (0.937); cryptic-site
   benchmark all 0.864 (0.857), 16 homology-clean 0.790 (0.781), per-protein 0.753; CryptoBench strictly cryptic 0.749. Per-seed means:
-  PocketMiner 0.926 / 0.947, benchmark 0.848 / 0.773. Same false-positive check as Phase 294 on the final model: 73.0% of top-20
+  PocketMiner 0.926 / 0.947, benchmark 0.848 / 0.773. UPDATED (Phase 321f, deployed sibling-averaged inference; apo-only from the same run
+  in brackets): PocketMiner all 0.951 (0.945), 6 homology-clean 0.969 (0.966); benchmark all 0.871 (0.864), 16 homology-clean 0.792
+  (0.792), per-protein 0.853 (0.848); CryptoBench strictly cryptic 0.759 (0.751). Per-seed means: PocketMiner 0.935 / 0.947, benchmark
+  0.853 / 0.773. The homology-clean numbers barely move because only 16 of 34 PocketMiner and 55 of 98 benchmark chains have a ligand-free
+  sibling in the PDB, and the clean subsets are the rarer proteins. Same false-positive check as Phase 294 on the final model: 73.0% of top-20
   residues have binding evidence (45.9% labelled, 9.4% known non-cryptic binders, 17.8% ligand elsewhere in the PDB). Code/results:
   cryptic-pocket/phase311/, phase294/pdb_wide_fp.py (now takes the predictions file as an argument).
 * Phase 312 (holo-structure oracle: the ceiling for any conformation-sampling approach). Phase 310 training, seeds 0-7; at test time
@@ -448,7 +452,13 @@ exposure geometry:
   residues known from older ligands changes nothing (0.663). CryptoBench-clean 12: 0.642 vs P2Rank 0.623. The 26 excluded proteins score
   0.698 vs P2Rank 0.704, so the newer pool structures did not inflate anything. POST HOC: CryptoBank's exclusion list removed no rows and
   8 of the 22 sites are defined only by additives or buffers (PEG, PGE, MES, imidazole); on the 14 drug-like-ligand sites the model scores
-  0.666 vs P2Rank 0.646 (+0.019), so most of the margin over P2Rank comes from the additive sites. Code/results: cryptic-pocket/phase313/.
+  0.666 vs P2Rank 0.646 (+0.019), so most of the margin over P2Rank comes from the additive sites. UPDATED (Phase 321f, deployed
+  sibling-averaged inference, 41 of 48 chains covered; apo-only from the same run in brackets): per-protein AUC on the 22: 0.656 (0.655),
+  95% CI 0.566-0.736; P2Rank 0.605, difference +0.051 (CI -0.050 to +0.151, 15/22), still not established. Top-10 hit 45% (41%);
+  known-residue masking 0.663; CryptoBench-clean 12: 0.648 (0.641) vs P2Rank 0.623; the 26 excluded 0.701 (0.694) vs 0.704; drug-like 14:
+  0.666 vs 0.646; additive-only 8: 0.637 vs 0.532. Sibling averaging changes the prospective headline by less than 0.001: the prospective
+  proteins' PDB siblings are mostly near-identical crystal forms (median CA RMSD 0.7 A), so there is little structure spread to average
+  over. Code/results: cryptic-pocket/phase313/, phase321/p321f_prospective_*.json.
 * Phase 314 (evolutionary conservation from multiple sequence alignments). 314a: MMseqs2 (sensitivity 7.5, e < 1e-3, up to 2,000
   hits) of all 990 chains against UniRef50 (38.8M sequences); per residue, 27 features from Henikoff-weighted alignments: 20 amino-acid
   frequencies, entropy, Jensen-Shannon conservation (Capra-Singh, gap-penalised), its +-3 window, gap fraction, log coverage, wild-type
@@ -590,7 +600,12 @@ exposure geometry:
   on both arms. 321e RESULT: 180 external chains (the benchmark lists one apo chain twice, so 98 unique), 1,737 candidate entries, 388 siblings
   kept after the leak guard (695 rejected for a ligand at the site, 472 for mapping); covered chains: PocketMiner 16/34, cryptic-site benchmark
   55/98, prospective 41/48. Apo recompute check: dihedrals, coordinates and edge sets identical, topology z max diff 0.019 (the external sets
-  were featurised on a different image; Phase 321a's in-distribution check was 1e-6). 321d (built; siblings as TRAINING augmentation): Phase 306 CV instrument, control arm stack3 and arm stack3_aug in which, every
+  were featurised on a different image; Phase 321a's in-distribution check was 1e-6). 321f RESULT: the run reproduces Phase 321c on test
+  exactly (sibling-averaged 0.913 / 0.489, apo 0.908 / 0.483, strictly cryptic 0.759). External sets, sibling-averaged (apo-only in
+  brackets), pooled ROC: PocketMiner 0.951 (0.945), clean 0.969 (0.966); cryptic-site benchmark 0.871 (0.864), clean 0.792 (0.792),
+  per-protein 0.853 (0.848). Prospective 22: per-protein AUC 0.656 (0.655). Every external and prospective number in the Phase 311 and 313
+  entries, the ISEF figures and the guide now comes from this run (phase321/p321f_external_*.json, p321f_prospective_*.json). 321d (built;
+  siblings as TRAINING augmentation): Phase 306 CV instrument, control arm stack3 and arm stack3_aug in which, every
   epoch, each training chain with a sibling is presented with probability 0.5 with a random sibling's structure inputs (Phase 312 substitution;
   sequence inputs and labels unchanged); early stopping and prediction unchanged, both arms predicted apo-only and sibling-averaged.
   PRE-REGISTERED PRIMARY (analyze321d.py): pooled PR of the 8-seed ensemble over all 760 CV chains, stack3_aug_sib vs stack3_sib (both with
