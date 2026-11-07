@@ -587,7 +587,10 @@ exposure geometry:
   its first post-cutoff holo) for the 34 PocketMiner, 99 cryptic-site-benchmark and 48 prospective chains, then one Phase 310-protocol run
   (321f, GPU, seeds 0-7) predicting apo and per-sibling probabilities on the test set and all three external sets. Every external number is
   then reported sibling-averaged, with the apo-only value from the same run alongside; analyze311.py and analyze313.py are unchanged and run
-  on both arms. 321d (built; siblings as TRAINING augmentation): Phase 306 CV instrument, control arm stack3 and arm stack3_aug in which, every
+  on both arms. 321e RESULT: 180 external chains (the benchmark lists one apo chain twice, so 98 unique), 1,737 candidate entries, 388 siblings
+  kept after the leak guard (695 rejected for a ligand at the site, 472 for mapping); covered chains: PocketMiner 16/34, cryptic-site benchmark
+  55/98, prospective 41/48. Apo recompute check: dihedrals, coordinates and edge sets identical, topology z max diff 0.019 (the external sets
+  were featurised on a different image; Phase 321a's in-distribution check was 1e-6). 321d (built; siblings as TRAINING augmentation): Phase 306 CV instrument, control arm stack3 and arm stack3_aug in which, every
   epoch, each training chain with a sibling is presented with probability 0.5 with a random sibling's structure inputs (Phase 312 substitution;
   sequence inputs and labels unchanged); early stopping and prediction unchanged, both arms predicted apo-only and sibling-averaged.
   PRE-REGISTERED PRIMARY (analyze321d.py): pooled PR of the 8-seed ensemble over all 760 CV chains, stack3_aug_sib vs stack3_sib (both with
