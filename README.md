@@ -526,7 +526,7 @@ exposure geometry:
   Up-weighting the cryptic chains does not teach the model anything about them; it only trades accuracy on the pre-formed pockets for a
   marginal ranking shift. Rejected. Kernel blackpearls1/phase320-cryptic-weight-cv (76 min). Code/results: cryptic-pocket/phase320/.
 
-* Phase 321 (ligand-free sibling structures; 321a and 321b done, 321b CONFIRMED on CV; 321c running on the test set). The external benchmark's leading model uses
+* Phase 321 (ligand-free sibling structures; CONFIRMED on CV and on test; sibling-averaged inference is the new headline). The external benchmark's leading model uses
   every deposited X-ray structure of a protein; ours sees one apo chain, and Phase 312 bounded what extra conformations can add at about
   +0.05 per-protein AUC on the strictly cryptic proteins. 321a (CPU, 3.3 h): for each of the 942 CryptoBench chains, RCSB entries of the
   same UniProt (X-ray, <= 3.0 A, released before 2024-05-08, not the chain's own entry or any of its CryptoBench holo entries), one chain
@@ -560,7 +560,20 @@ exposure geometry:
   chains under Phase 310's deployment protocol (stack3, early stopping on val, seeds 0-7). PRE-REGISTERED PRIMARY: pooled PR on all 182
   test chains, sibling-averaged vs apo, paired chain bootstrap excluding zero; secondary: pooled ROC, MCC at the val-chosen threshold,
   per-protein metrics on the covered chains, the 16 strictly cryptic proteins (per-protein AUC, head-to-head P@20 and hit@20). Kernel
-  blackpearls1/phase321c-sibling-test. Code: cryptic-pocket/phase321/.
+  blackpearls1/phase321c-sibling-test (43 min). RESULT: PRIMARY, pooled PR of the 8-seed ensemble on all 182 test chains, apo 0.4826 ->
+  sibling-averaged 0.4888, +0.0063 (95% paired chain bootstrap CI +0.0008 to +0.0119), CONFIRMED. Pooled ROC 0.9083 -> 0.9128 (+0.0045,
+  CI +0.0013 to +0.0084); on the 126 covered chains pooled PR +0.0087 (CI +0.0012 to +0.0165); MCC at the val-chosen threshold 0.4925 ->
+  0.4969 (+0.0044, CI -0.0001 to +0.0095). Per-protein on all 182: AP 0.525 -> 0.532 (CI +0.003 to +0.011), AUC +0.003 and P@20 +0.004
+  (CIs touch zero), 79 proteins up / 44 down. Strictly cryptic 16 (15 covered): per-protein AUC 0.650 -> 0.657 (CI -0.018 to +0.029),
+  P@20 0.228 -> 0.244 (3 up, 0 down), hit@10 and hit@20 unchanged at 50%. The apo arm of this kernel is a re-run of Phase 310's protocol:
+  six seeds reproduce Phase 310's predictions to 1e-3, seeds 1 and 2 early-stopped at a different epoch, which moved the apo ensemble
+  from PR 0.476 to 0.483 (ROC 0.908 both); the comparison above is paired within the run, so the sibling gain is unaffected. HEADLINE
+  UPDATE: the final model is unchanged (stack3, 8 seeds) and its deployed inference now averages the prediction over the protein's
+  ligand-free X-ray siblings (phase321/sibavg_preds.py converts the predictions; the benchmark page, table and figure in
+  cryptic-pocket/benchmark/ are regenerated from the Phase 321c run): test ROC 0.913, PR 0.489, MCC 0.497, per-protein AUC 0.877 and AP
+  0.532; strictly cryptic per-protein AUC 0.657, P@20 0.244. Apo-only inference stays reported alongside (0.908 / 0.483 / 0.492) for
+  proteins with no sibling. Phase 290 had probed the same channel as a logistic stacker over structure-spread features and found +0.004
+  per-protein AUC; running the model itself on each sibling is what makes the gain measurable. Code/results: cryptic-pocket/phase321/.
 
 ## Not in this repository
 

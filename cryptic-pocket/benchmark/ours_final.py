@@ -1,7 +1,8 @@
-"""Residue-level metrics of the final model (stack3: ESM2-3B input + ESM2-650M, ProtT5 and SaProt branches, Phase 299 test run, 8 seeds)
+"""Residue-level metrics of the final model (stack3: ESM2-3B input + ESM2-650M, ProtT5 and SaProt branches, 8 seeds; Phase 321c test run
+with sibling-averaged inference, converted by phase321/sibavg_preds.py; the same run's apo-only arm gives ours_final_apo.json)
 on CryptoBench's official union-of-pockets labels, with the same protocol as pocket_level/official_labels.py: threshold tuned for MCC on
 the 60 val chains, pooled over all test residues and per-protein (macro, chains with both classes). Writes ours_final.json.
-usage: python3 ours_final.py <phase299_test_preds.pt>"""
+usage: python3 ours_final.py <stack3 test preds .pt>  (writes ours_final.json; rename for the apo arm)"""
 import json, sys
 import numpy as np, torch
 from sklearn.metrics import roc_auc_score, average_precision_score, matthews_corrcoef, f1_score
