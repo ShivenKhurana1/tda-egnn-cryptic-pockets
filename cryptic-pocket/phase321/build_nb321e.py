@@ -24,7 +24,9 @@ def rep(s, old, new):
 MAN = {m["key"]: m for m in json.load(open(HERE.parent / "phase313" / "phase313b_manifest.json"))}
 PRO = {k: dict(holos=sorted({h.split("_")[0].lower() for h in m["holos"]}), cut=m["first_post_release"]) for k, m in MAN.items()}
 ENTRIES = json.load(open(HERE.parent / "phase277" / "cryptic_entries.json"))
-CSB = {f"{e['apo'].lower()}_{e['apo_chain']}": dict(acc=e["accession"], holos=[e["holo"].lower()]) for e in ENTRIES}
+CSB = {}
+for e in ENTRIES:
+    r = CSB.setdefault(f"{e['apo'].lower()}_{e['apo_chain']}", dict(acc=e["accession"], holos=[])); r["holos"] = sorted(set(r["holos"]) | {e["holo"].lower()})
 
 cells[0]["source"] = "# Phase 321e - ligand-free sibling structures for the external sets (PocketMiner, cryptic-site benchmark, prospective), Phase 321a rules\n"
 
@@ -98,13 +100,16 @@ need0 = sorted({str(d.pdb_id).lower() for d in G})
 G2 = torch.load(locate("phase313b_prospective_graphs.pt"), map_location="cpu", weights_only=False)["dataset"]
 need0 = sorted(set(need0) | {str(d.pdb_id).lower() for d in G2})
 with ThreadPoolExecutor(16) as ex: P0 = dict(ex.map(fetch, need0))
+SEEN = {}
 for d in G:
     pid, cid = str(d.pdb_id).lower(), str(d.chain_id); k = (pid, cid); m = CSBM.get(f"{pid}_{cid}")
     try:
         p = P0[pid]; assert p is not None and m is not None
         if chain_seq_of(p, cid) != onehot_seq(d): BAD.append(("csb_cryptic", pid, "sequence mismatch")); continue
-        d.ext_set, d.pdb_id, d.apo_uid, d.apo_cid = "csb_cryptic", pid, pid, cid; APO_PATHS[pid] = p; CB.append(d)
-        UNI[k] = m["acc"]; HOLO[k] = m["holos"]; CUT[k] = CUT_DEFAULT
+        if k in SEEN:   # the benchmark lists one chain twice (two sites): one graph, labels united for the leak guard, holos united
+            SEEN[k].y = torch.maximum(SEEN[k].y, d.y); HOLO[k] = sorted(set(HOLO[k]) | set(m["holos"])); print("merged duplicate benchmark chain", k); continue
+        d.ext_set, d.pdb_id, d.apo_uid, d.apo_cid = "csb_cryptic", pid, pid, cid; APO_PATHS[pid] = p; CB.append(d); SEEN[k] = d
+        UNI[k] = m["acc"]; HOLO[k] = list(m["holos"]); CUT[k] = CUT_DEFAULT
     except Exception as e: BAD.append(("csb_cryptic", pid, type(e).__name__))
 # prospective (Phase 313b graphs; RCSB apo entries; accession, holos and the first post-cutoff holo release from the manifest)
 for d in G2:
