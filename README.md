@@ -686,6 +686,13 @@ exposure geometry:
   and prospective numbers and the ISEF material are NOT yet updated: by the Phase 321f rule every reported number must use the deployed
   inference, so the PocketMiner, CryptoBench-cryptic and prospective sets need AlphaFold models first (a 321e/321f-style pass). Until that
   pass runs, the reported numbers remain Phase 321f's.
+  322d (CPU, blackpearls1/phase322d-afdb-external, pushed 2026-11-08 00:1x) = Phase 322a's AlphaFold DB step on Phase 321e's attachment of
+  the external sets (PocketMiner 34, cryptic-site benchmark 98, prospective 48 chains). No release cutoff applies to a predicted model: it
+  carries no ligand or site annotation, and the AlphaFold DB models (trained on PDB entries released before 2021-09-30) predate every
+  prospective holo structure, so the prospective set stays prospective. 322e (GPU, blackpearls1/phase322e-afdb-all, pushed by the waiter
+  after 322d) = Phase 321f's notebook predicting apo, PDB siblings and the AlphaFold model on test, PocketMiner, benchmark and prospective
+  sets; allavg_preds.py converts it, analyze311.py / analyze313.py are unchanged. Not a hypothesis test: a re-scoring with the confirmed
+  inference, with the sibling-only and apo-only arms from the same run alongside.
 
 ## Not in this repository
 
