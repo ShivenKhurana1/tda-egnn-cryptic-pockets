@@ -645,6 +645,20 @@ exposure geometry:
   than the plain mean. Ensemble per-protein on the primary set: AUC +0.0046, AP +0.0147 (up 111 / down 50), P@20 +0.0084, all CIs above
   zero. Version 2 (robust downloads: gzip bodies decompressed, status codes logged, Retry-After backoff, 6 threads plus sequential passes,
   >= 95% completeness asserted) reruns 322a and 322b for full coverage; the verdict that counts is version 2's.
+  322a version 2 (2026-11-07, 105 min): 1,417 of 1,417 models downloaded (pass 1 at 6 threads lost 68 to HTTP 429 and 28 to 404, the
+  sequential pass recovered every one), 896 of 942 chains mapped (189 models rejected for mapping < 80%, 30 accessions have no entry); CV
+  ~720 of 760, of the 270 no-sibling CV chains 253; test 176 of 182, of its 56 no-sibling chains 53. Geometry unchanged from version 1
+  (CA RMSD median 1.33 A, site 1.74 A, > 2 A at the site for 44%; pLDDT median 95.8). 322b version 2 pushed 21:40.
+  322c (test deployment step, pre-registered here and in build_nb322c.py / analyze322c.py before any output; run only after 322b version 2
+  confirms): Phase 321c's run (Phase 310 deployment protocol, seeds 0-7, nothing about training changes) with every test chain also
+  predicted on its AlphaFold model; raw per-structure probabilities saved. PRIMARY: pooled PR on all 182 test chains, 8-seed ensemble,
+  "deployed + model" (mean over apo + PDB siblings + AlphaFold model) vs the current headline "deployed" (apo + PDB siblings, Phase 321c),
+  paired 95% chain bootstrap (2000) excluding zero. Secondary: pooled ROC, MCC at the val-chosen threshold, the 53 test chains with a model
+  but no PDB sibling (apo + model vs apo), total gain over apo-only, per-protein AUC/AP/P@20, the strictly cryptic proteins and the
+  head-to-head protocol. Decision rule: deployed + model becomes the headline inference only if PRIMARY is confirmed; if it does, the
+  external and prospective sets get AlphaFold models too (a 321e/321f-style pass) so that every reported number again uses the deployed
+  inference. Kernel blackpearls1/phase322c-afdb-test (~45 min). allavg_preds.py turns a 322c prediction file into a plain prediction file
+  whose probability is the deployed + model mean, for the benchmark and analysis scripts.
 
 ## Not in this repository
 
