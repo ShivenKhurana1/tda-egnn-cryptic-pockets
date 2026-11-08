@@ -1,0 +1,28 @@
+seeds [0, 1, 2, 3, 4, 5, 6, 7]; test chains 182, with >= 1 PDB sibling 126, with an AlphaFold model 176, model but no sibling 53
+PRIMARY pooled PR, 182 test chains: deployed 0.4888, deployed + model 0.4954, +0.0066 (95% CI +0.0032 to +0.0108) -> CONFIRMED
+pooled ROC: deployed 0.9128, + model 0.9141, +0.0013 (CI +0.0001 to +0.0024)
+pooled PR on the 176 chains with a model: deployed 0.4901, + model 0.4968, +0.0067 (CI +0.0030 to +0.0105)
+pooled PR on the 53 chains with a model but no PDB sibling: apo 0.6045, apo + model 0.6187, +0.0142 (CI +0.0061 to +0.0231)
+total over apo-only, 182 chains: apo 0.4825, deployed + model 0.4954, +0.0129 (CI +0.0068 to +0.0190)
+total pooled ROC over apo-only: 0.9083 -> 0.9141, +0.0058 (CI +0.0024 to +0.0103)
+check, Phase 321c step reproduced here (deployed vs apo): 0.4825 -> 0.4888, +0.0063
+MCC at val-chosen threshold 0.76: deployed 0.4977, + model 0.5076, +0.0100 (CI +0.0044 to +0.0151)
+MCC total over apo-only: 0.4899 -> 0.5076, +0.0178 (CI +0.0111 to +0.0247)
+  per-protein AUC model    n=176: 0.8808 -> 0.8824, +0.0016 (CI +0.0002 to +0.0032), up 96 / down 69
+  per-protein AP  model    n=176: 0.5399 -> 0.5437, +0.0038 (CI +0.0006 to +0.0068), up 100 / down 70
+  per-protein P20 model    n=176: 0.4690 -> 0.4713, +0.0023 (CI -0.0023 to +0.0065), up 27 / down 19
+  per-protein AUC all      n=182: 0.8773 -> 0.8789, +0.0015 (CI +0.0003 to +0.0031), up 96 / down 69
+  per-protein AP  all      n=182: 0.5315 -> 0.5352, +0.0036 (CI +0.0008 to +0.0066), up 100 / down 70
+  per-protein P20 all      n=182: 0.4618 -> 0.4640, +0.0022 (CI -0.0022 to +0.0069), up 27 / down 19
+strictly cryptic test proteins 16, with >= 1 sibling 15, with a model 16
+  per-protein AUC strict   n= 16: 0.6573 -> 0.6585, +0.0012 (CI -0.0037 to +0.0077), up 7 / down 7
+  per-protein AP  strict   n= 16: 0.3126 -> 0.3226, +0.0100 (CI +0.0003 to +0.0246), up 7 / down 8
+  per-protein P20 strict   n= 16: 0.2437 -> 0.2437, -0.0000 (CI -0.0094 to +0.0094), up 1 / down 1
+strict-cryptic head-to-head, main-site labels, 16 proteins
+  this work, apo               P@20 0.228  hit@10 0.50  hit@20 0.50
+  this work, deployed (321c)   P@20 0.244  hit@10 0.50  hit@20 0.50
+  this work, deployed + model  P@20 0.244  hit@10 0.50  hit@20 0.50
+  interpretable (cavity)       P@20 0.100  hit@10 0.25  hit@20 0.31
+  ESM-based                    P@20 0.134  hit@10 0.38  hit@20 0.44
+  this work (ESM-free)         P@20 0.184  hit@10 0.56  hit@20 0.69
+  P2Rank 2.5                   P@20 0.084  hit@10 0.31  hit@20 0.44

@@ -669,7 +669,23 @@ exposure geometry:
   better single input than the deposited apo chain for these chains and the gain is not only variance reduction; balanced combiner +0.0078,
   identical to the plain mean. Ensemble per-protein on the primary set: AUC +0.0037, AP +0.0128 (up 172 / down 81), P@20 +0.0111, all
   CIs above zero; on all 760 chains with the deployed combination AUC +0.0016, AP +0.0055, P@20 +0.0049, all above zero. Version 1
-  (161 chains) and version 2 agree to within 0.001 on the primary. 322c pushed 22:5x.
+  (161 chains) and version 2 agree to within 0.001 on the primary.
+  322c RESULT (2026-11-07, blackpearls1/phase322c-afdb-test, 7 min of training; cryptic-pocket/phase322/p322c_summary.json,
+  analyze322c.log): CONFIRMED on test. Coverage 176 of 182 test chains, 53 of the 56 with no PDB sibling. PRIMARY, pooled PR of the 8-seed
+  ensemble on all 182 test chains: deployed (apo + PDB siblings, the Phase 321c headline) 0.4888 -> deployed + model 0.4954, +0.0066 (95% CI
+  +0.0032 to +0.0108). Pooled ROC 0.9128 -> 0.9141 (+0.0001 to +0.0024). MCC at the val-chosen threshold 0.76: 0.4977 -> 0.5076, +0.0100
+  (+0.0044 to +0.0151). The 53 chains with a model but no PDB sibling: apo 0.6045 -> apo + model 0.6187, +0.0142 (+0.0061 to +0.0231), the
+  CV effect replicated on test. Total over apo-only (Phase 310 inference): PR 0.4825 -> 0.4954, +0.0129 (+0.0068 to +0.0190); ROC 0.9083 ->
+  0.9141; MCC 0.4899 -> 0.5076, +0.0178 (+0.0111 to +0.0247). Per-protein on all 182: AUC 0.8773 -> 0.8789 (+0.0003 to +0.0031), AP 0.5315
+  -> 0.5352 (+0.0008 to +0.0066), P@20 +0.0022 crossing zero. Strictly cryptic 16: AUC 0.657 -> 0.659 (crossing zero), AP 0.313 -> 0.323
+  (+0.0003 to +0.0246), P@20 0.244 unchanged, head-to-head unchanged (P@20 0.244, hit@20 0.50): the AlphaFold model does not move the
+  strict-cryptic subset, where the model sits as close to the apo crystal as the PDB siblings do. Within-run check: deployed vs apo here
+  +0.0063, Phase 321c's +0.0063 reproduced; 7 of 8 seeds match 321c's apo predictions to 2e-4, seed 2 drifts to 0.05 (same 17 epochs, GPU
+  nondeterminism), which is why the val threshold moved from 0.74 to 0.76. DECISION: the deployed inference becomes the mean over the apo
+  chain, its ligand-free PDB siblings and its AlphaFold DB model (test ROC 0.914 / PR 0.495 / MCC 0.508). The headline figures, the external
+  and prospective numbers and the ISEF material are NOT yet updated: by the Phase 321f rule every reported number must use the deployed
+  inference, so the PocketMiner, CryptoBench-cryptic and prospective sets need AlphaFold models first (a 321e/321f-style pass). Until that
+  pass runs, the reported numbers remain Phase 321f's.
 
 ## Not in this repository
 
