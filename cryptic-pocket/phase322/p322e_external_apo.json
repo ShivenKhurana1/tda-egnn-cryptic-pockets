@@ -1,0 +1,50 @@
+{
+ "pocketminer_all": {
+  "n_proteins": 34,
+  "n_res": 1735,
+  "n_pos": 563,
+  "roc_seed_mean": 0.9268841045350662,
+  "pr_seed_mean": 0.9023673380290221,
+  "roc_ens": 0.9449257088124929,
+  "pr_ens": 0.9274418114124822
+ },
+ "pocketminer_clean": {
+  "n_proteins": 6,
+  "n_res": 365,
+  "n_pos": 104,
+  "roc_seed_mean": 0.9420682287061597,
+  "pr_seed_mean": 0.90260754876642,
+  "roc_ens": 0.9659224874742116,
+  "pr_ens": 0.929556675584085
+ },
+ "csb_cryptic_all": {
+  "n_proteins": 98,
+  "n_res": 21666,
+  "n_pos": 1523,
+  "roc_seed_mean": 0.8453602906324181,
+  "pr_seed_mean": 0.36986516032436956,
+  "roc_ens": 0.8642427099293238,
+  "pr_ens": 0.40094063521403506,
+  "protein_roc_ens": 0.84752624247584
+ },
+ "csb_cryptic_clean": {
+  "n_proteins": 16,
+  "n_res": 3143,
+  "n_pos": 270,
+  "roc_seed_mean": 0.7723217278364337,
+  "pr_seed_mean": 0.32497556438114983,
+  "roc_ens": 0.7923115597323741,
+  "pr_ens": 0.36317705169543013,
+  "protein_roc_ens": 0.7570292757498229
+ },
+ "cryptobench_strict": {
+  "n_proteins": 16,
+  "roc_ens": 0.7509451379201261,
+  "roc_seed_mean": 0.7412138799143282,
+  "pr_ens": 0.15640798746834098
+ },
+ "cryptobench_test": {
+  "roc_ens": 0.9083015957974726,
+  "pr_ens": 0.48255977723633836
+ }
+}

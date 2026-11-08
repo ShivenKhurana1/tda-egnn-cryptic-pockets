@@ -24,13 +24,13 @@
     "model": "TDA-EGNN (this work)",
     "color": "c1",
     "role": "ours",
-    "auc": 0.657,
+    "auc": 0.658,
     "ci": [
-     0.509,
-     0.804
+     0.51,
+     0.805
     ],
     "p20": 0.244,
-    "r20": 0.364,
+    "r20": 0.366,
     "hit10": 0.5,
     "hit20": 0.5
    },
@@ -91,66 +91,66 @@
     "hit20": 0.312
    }
   ],
-  "preformed_ours": 0.944,
+  "preformed_ours": 0.945,
   "paired_vs_p2rank": {
    "p20": {
     "d": 0.159,
     "ci": [
-     0.056,
-     0.272
+     0.053,
+     0.275
     ],
-    "t": 0.014,
-    "w": 0.017
+    "t": 0.015,
+    "w": 0.021
    },
    "r20": {
-    "d": 0.236,
+    "d": 0.239,
     "ci": [
-     0.088,
-     0.398
+     0.086,
+     0.406
     ],
-    "t": 0.012,
-    "w": 0.017
+    "t": 0.014,
+    "w": 0.021
    },
    "auc": {
-    "d": 0.05,
+    "d": 0.051,
     "ci": [
-     -0.07,
+     -0.066,
      0.166
     ],
-    "t": 0.444,
-    "w": 0.528
+    "t": 0.429,
+    "w": 0.464
    }
   },
   "paired_vs_authors": {
    "p20": {
     "d": 0.059,
     "ci": [
-     -0.031,
+     -0.034,
      0.169
     ],
-    "t": 0.283,
-    "w": 0.504
+    "t": 0.284,
+    "w": 0.533
    },
    "auc": {
-    "d": 0.014,
+    "d": 0.016,
     "ci": [
-     -0.12,
-     0.142
+     -0.115,
+     0.141
     ],
-    "t": 0.838,
+    "t": 0.82,
     "w": 0.706
    }
   }
  },
  "pooled": [
   {
-   "m": "TDA-EGNN, final model, 8-seed ensemble, sibling-averaged (this work)",
+   "m": "TDA-EGNN, final model, 8-seed ensemble, structure-averaged (this work)",
    "set": "182 chains \u00b7 54,992 residues \u00b7 5.70% positive",
-   "auc": 0.913,
-   "pr": 0.489,
-   "mcc": 0.497,
+   "auc": 0.914,
+   "pr": 0.495,
+   "mcc": 0.507,
    "ours": true,
-   "note": "ESM2-3B input plus ESM2-650M, ProtT5 and SaProt branches; at prediction time the structure inputs are also run through each ligand-free X-ray sibling of the protein (Phase 321, 126 of 182 chains have one) and the probabilities averaged; CryptoBench's released union-of-pockets labels; threshold tuned on validation"
+   "note": "ESM2-3B input plus ESM2-650M, ProtT5 and SaProt branches; at prediction time the structure inputs are also run through each ligand-free X-ray sibling of the protein (Phase 321, 126 of 182 chains have one) and its AlphaFold DB model (Phase 322, 176 of 182) and the probabilities averaged; CryptoBench's released union-of-pockets labels; threshold tuned on validation"
   },
   {
    "m": "TDA-EGNN, final model, 8-seed ensemble, apo structure only (this work)",
@@ -159,16 +159,16 @@
    "pr": 0.483,
    "mcc": 0.492,
    "ours": true,
-   "note": "the same run scored on the single apo structure; the paired gain from sibling averaging is +0.006 AUPRC (95% CI +0.001 to +0.012) and +0.005 AUC (CI +0.001 to +0.008)"
+   "note": "the same run scored on the single apo structure; the paired gain from the full structure set is +0.013 AUPRC (95% CI +0.007 to +0.019) and +0.006 AUC (CI +0.002 to +0.010); the X-ray siblings alone give +0.006 AUPRC, the AlphaFold model on top of them a further +0.007 (CI +0.003 to +0.011)"
   },
   {
    "m": "TDA-EGNN, final model, single model (this work)",
    "set": "same 182 chains",
-   "auc": 0.902,
-   "pr": 0.452,
-   "mcc": 0.464,
+   "auc": 0.904,
+   "pr": 0.459,
+   "mcc": 0.47,
    "ours": true,
-   "note": "mean of the 8 single seeds, sibling-averaged, same labels"
+   "note": "mean of the 8 single seeds, structure-averaged, same labels"
   },
   {
    "m": "Seq2Pocket (bioRxiv preprint, May 2026)",
@@ -229,12 +229,12 @@
   {
    "m": "TDA-EGNN, final model (this work)",
    "set": "182 proteins",
-   "auc": 0.8773202916730318,
-   "pr": 0.531504692137979,
-   "mcc": 0.4406431867598325,
-   "f1": 0.4564756317813403,
+   "auc": 0.8789023932241424,
+   "pr": 0.5353636791290627,
+   "mcc": 0.4488134383561234,
+   "f1": 0.46407135780411785,
    "ours": true,
-   "note": "sibling-averaged; official labels; threshold tuned on validation"
+   "note": "structure-averaged; official labels; threshold tuned on validation"
   },
   {
    "m": "UniPocket (ACM-BCB 2026)",
@@ -278,10 +278,10 @@
   {
    "m": "TDA-EGNN, final model (this work)",
    "set": "same set, 34 usable proteins, pooled",
-   "auc": "0.943",
-   "pr": "0.924",
+   "auc": "0.953",
+   "pr": "0.936",
    "ours": true,
-   "note": "0.969 on the 6 proteins with no relative in training data (Phase 311)"
+   "note": "0.975 on the 6 proteins with no relative in training data (Phase 322e, structure-averaged inference)"
   },
   {
    "m": "ProMoSite",

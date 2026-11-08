@@ -415,16 +415,22 @@ exposure geometry:
   calibration differences between fold models, which pooled PR across folds penalises.
   The 8-seed stack3 stays the headline. Code/results: cryptic-pocket/phase310/.
 * Phase 311 (final model on the Phase 277 external sets; Phase 310 training, seeds 0-7; test predictions match Phase 310 to 8e-4 per
-  residue, ensemble ROC/PR identical). All 34 PocketMiner and 99 cryptic-site-benchmark chains re-attached to their structures with an
-  exact sequence match, so the language-model branches could embed them; never used for training or early stopping. 8-model ensemble,
-  pooled ROC (earlier model Phase 266c in brackets): PocketMiner all 0.943 (0.942), 6 homology-clean 0.969 (0.937); cryptic-site
-  benchmark all 0.864 (0.857), 16 homology-clean 0.790 (0.781), per-protein 0.753; CryptoBench strictly cryptic 0.749. Per-seed means:
-  PocketMiner 0.926 / 0.947, benchmark 0.848 / 0.773. UPDATED (Phase 321f, deployed sibling-averaged inference; apo-only from the same run
-  in brackets): PocketMiner all 0.951 (0.945), 6 homology-clean 0.969 (0.966); benchmark all 0.871 (0.864), 16 homology-clean 0.792
-  (0.792), per-protein 0.853 (0.848); CryptoBench strictly cryptic 0.759 (0.751). Per-seed means: PocketMiner 0.935 / 0.947, benchmark
-  0.853 / 0.773. The homology-clean numbers barely move because only 16 of 34 PocketMiner and 55 of 98 benchmark chains have a ligand-free
-  sibling in the PDB, and the clean subsets are the rarer proteins. Same false-positive check as Phase 294 on the final model: 73.0% of top-20
-  residues have binding evidence (45.9% labelled, 9.4% known non-cryptic binders, 17.8% ligand elsewhere in the PDB). Code/results:
+  residue, ensemble ROC/PR identical). All 34 PocketMiner and 99 cryptic-site-benchmark chains re-attached to their structures with
+  an exact sequence match, so the language-model branches could embed them; never used for training or early stopping. 8-model
+  ensemble, pooled ROC (earlier model Phase 266c in brackets): PocketMiner all 0.943 (0.942), 6 homology-clean 0.969 (0.937);
+  cryptic-site benchmark all 0.864 (0.857), 16 homology-clean 0.790 (0.781), per-protein 0.753; CryptoBench strictly cryptic 0.749.
+  Per-seed means: PocketMiner 0.926 / 0.947, benchmark 0.848 / 0.773. UPDATED (Phase 321f, deployed sibling-averaged inference;
+  apo-only from the same run in brackets): PocketMiner all 0.951 (0.945), 6 homology-clean 0.969 (0.966); benchmark all 0.871
+  (0.864), 16 homology-clean 0.792 (0.792), per-protein 0.853 (0.848); CryptoBench strictly cryptic 0.759 (0.751). Per-seed means:
+  PocketMiner 0.935 / 0.947, benchmark 0.853 / 0.773. The homology-clean numbers barely move because only 16 of 34 PocketMiner and 55
+  of 98 benchmark chains have a ligand-free sibling in the PDB, and the clean subsets are the rarer proteins. UPDATED AGAIN (Phase
+  322e, deployed inference = mean over the apo chain, its ligand-free PDB siblings and its AlphaFold DB model; sibling-only /
+  apo-only from the same run in brackets): PocketMiner all 0.953 (0.951 / 0.945), 6 homology-clean 0.975 (0.969 / 0.966); benchmark
+  all 0.873 (0.871 / 0.864), 16 homology-clean 0.797 (0.792 / 0.792), per-protein 0.856 (0.853 / 0.848); CryptoBench strictly cryptic
+  0.763 (0.759 / 0.751). Per-seed means: PocketMiner 0.938 / 0.957, benchmark 0.856 / 0.778. The AlphaFold model reaches the chains
+  the PDB siblings miss (PocketMiner 22 of 34 chains have one, benchmark 89 of 98), which is why the homology-clean numbers now move
+  as well (+0.005 to +0.006). Same false-positive check as Phase 294 on the final model: 73.0% of top-20 residues have binding
+  evidence (45.9% labelled, 9.4% known non-cryptic binders, 17.8% ligand elsewhere in the PDB). Code/results:
   cryptic-pocket/phase311/, phase294/pdb_wide_fp.py (now takes the predictions file as an argument).
 * Phase 312 (holo-structure oracle: the ceiling for any conformation-sampling approach). Phase 310 training, seeds 0-7; at test time
   each chain is also scored on its main holo chain, mapped onto the apo residues by sequence alignment (180/182 chains; two holo
@@ -440,25 +446,32 @@ exposure geometry:
   ceiling of +0.05 and 16 proteins, a real sampler's share would not be measurable, so conformational ensembles are not pursued.
   Code/results: cryptic-pocket/phase312/.
 * Phase 313 (prospective validation: cryptic sites discovered after CryptoBench was built). CryptoBench's newest entry was released
-  2024-05-08 (RCSB dates of all 5,003 of its entries). From CryptoBank (snapshot to 2025-08-06): apo chains released before 2024-05-08
-  whose cryptic site is labelled only by holo structures released on or after 2024-07-01, with at most 20% of the site already touching
-  any earlier ligand (288 chains, 48 clusters, one representative each). The pretraining pool turned out to contain structures newer than
-  CryptoBench, so any protein with a homolog (MMseqs2 e < 1e-3) among pool chains released after 2024-05-08 is excluded (26), leaving
-  22 prospective proteins, 12 of them with no homolog in CryptoBench. Final model (Phase 310 training, seeds 0-7; val PR per seed identical
-  to Phase 312), all 48 chains re-attached with exact sequence matches. PRE-REGISTERED PRIMARY, per-protein ROC-AUC on the 22: 0.656
-  (95% protein CI 0.562-0.738), the same as CryptoBench's strictly cryptic test proteins (0.650), so the benchmark number carries over to
-  sites found later. P2Rank 2.5.1 on the same apo structures: 0.605; difference +0.051 (CI -0.051 to +0.153, 15/22 proteins), not
-  established. Top-10 residues contain a site residue for 41% of proteins (P2Rank 27%); pooled PR 0.063 at chance 0.032. Masking
-  residues known from older ligands changes nothing (0.663). CryptoBench-clean 12: 0.642 vs P2Rank 0.623. The 26 excluded proteins score
-  0.698 vs P2Rank 0.704, so the newer pool structures did not inflate anything. POST HOC: CryptoBank's exclusion list removed no rows and
-  8 of the 22 sites are defined only by additives or buffers (PEG, PGE, MES, imidazole); on the 14 drug-like-ligand sites the model scores
-  0.666 vs P2Rank 0.646 (+0.019), so most of the margin over P2Rank comes from the additive sites. UPDATED (Phase 321f, deployed
-  sibling-averaged inference, 41 of 48 chains covered; apo-only from the same run in brackets): per-protein AUC on the 22: 0.656 (0.655),
-  95% CI 0.566-0.736; P2Rank 0.605, difference +0.051 (CI -0.050 to +0.151, 15/22), still not established. Top-10 hit 45% (41%);
-  known-residue masking 0.663; CryptoBench-clean 12: 0.648 (0.641) vs P2Rank 0.623; the 26 excluded 0.701 (0.694) vs 0.704; drug-like 14:
-  0.666 vs 0.646; additive-only 8: 0.637 vs 0.532. Sibling averaging changes the prospective headline by less than 0.001: the prospective
-  proteins' PDB siblings are mostly near-identical crystal forms (median CA RMSD 0.7 A), so there is little structure spread to average
-  over. Code/results: cryptic-pocket/phase313/, phase321/p321f_prospective_*.json.
+  2024-05-08 (RCSB dates of all 5,003 of its entries). From CryptoBank (snapshot to 2025-08-06): apo chains released before
+  2024-05-08 whose cryptic site is labelled only by holo structures released on or after 2024-07-01, with at most 20% of the site
+  already touching any earlier ligand (288 chains, 48 clusters, one representative each). The pretraining pool turned out to contain
+  structures newer than CryptoBench, so any protein with a homolog (MMseqs2 e < 1e-3) among pool chains released after 2024-05-08 is
+  excluded (26), leaving 22 prospective proteins, 12 of them with no homolog in CryptoBench. Final model (Phase 310 training, seeds
+  0-7; val PR per seed identical to Phase 312), all 48 chains re-attached with exact sequence matches. PRE-REGISTERED PRIMARY,
+  per-protein ROC-AUC on the 22: 0.656 (95% protein CI 0.562-0.738), the same as CryptoBench's strictly cryptic test proteins
+  (0.650), so the benchmark number carries over to sites found later. P2Rank 2.5.1 on the same apo structures: 0.605; difference
+  +0.051 (CI -0.051 to +0.153, 15/22 proteins), not established. Top-10 residues contain a site residue for 41% of proteins (P2Rank
+  27%); pooled PR 0.063 at chance 0.032. Masking residues known from older ligands changes nothing (0.663). CryptoBench-clean 12:
+  0.642 vs P2Rank 0.623. The 26 excluded proteins score 0.698 vs P2Rank 0.704, so the newer pool structures did not inflate anything.
+  POST HOC: CryptoBank's exclusion list removed no rows and 8 of the 22 sites are defined only by additives or buffers (PEG, PGE,
+  MES, imidazole); on the 14 drug-like-ligand sites the model scores 0.666 vs P2Rank 0.646 (+0.019), so most of the margin over
+  P2Rank comes from the additive sites. UPDATED (Phase 321f, deployed sibling-averaged inference, 41 of 48 chains covered; apo-only
+  from the same run in brackets): per-protein AUC on the 22: 0.656 (0.655), 95% CI 0.566-0.736; P2Rank 0.605, difference +0.051 (CI
+  -0.050 to +0.151, 15/22), still not established. Top-10 hit 45% (41%); known-residue masking 0.663; CryptoBench-clean 12: 0.648
+  (0.641) vs P2Rank 0.623; the 26 excluded 0.701 (0.694) vs 0.704; drug-like 14: 0.666 vs 0.646; additive-only 8: 0.637 vs 0.532.
+  Sibling averaging changes the prospective headline by less than 0.001: the prospective proteins' PDB siblings are mostly
+  near-identical crystal forms (median CA RMSD 0.7 A), so there is little structure spread to average over. UPDATED AGAIN (Phase
+  322e, deployed inference with the AlphaFold DB model added, 44 of 48 chains have a model; sibling-only / apo-only from the same run
+  in brackets): per-protein AUC on the 22: 0.656 (0.656 / 0.655), 95% CI 0.566-0.736; P2Rank 0.605, difference +0.051 (CI -0.049 to
+  +0.152, 15/22), still not established. Top-10 hit 45% (45% / 41%); known-residue masking 0.663; CryptoBench-clean 12: 0.648 (0.648
+  / 0.641) vs P2Rank 0.623; the 26 excluded 0.700 (0.701 / 0.694) vs 0.704; drug-like 14: 0.668 vs 0.646; additive-only 8: 0.635 vs
+  0.532. The AlphaFold model changes the prospective headline by less than 0.001, like the PDB siblings did: over the 155 external
+  chains with a model the median CA RMSD from the apo chain is 1.05 A, so there is again little structure spread to average over.
+  Code/results: cryptic-pocket/phase313/, phase322/p322e_prospective_*.json.
 * Phase 314 (evolutionary conservation from multiple sequence alignments). 314a: MMseqs2 (sensitivity 7.5, e < 1e-3, up to 2,000
   hits) of all 990 chains against UniRef50 (38.8M sequences); per residue, 27 features from Henikoff-weighted alignments: 20 amino-acid
   frequencies, entropy, Jensen-Shannon conservation (Capra-Singh, gap-penalised), its +-3 window, gap fraction, log coverage, wild-type
@@ -544,155 +557,181 @@ exposure geometry:
   Up-weighting the cryptic chains does not teach the model anything about them; it only trades accuracy on the pre-formed pockets for a
   marginal ranking shift. Rejected. Kernel blackpearls1/phase320-cryptic-weight-cv (76 min). Code/results: cryptic-pocket/phase320/.
 
-* Phase 321 (ligand-free sibling structures; CONFIRMED on CV and on test; sibling-averaged inference is the new headline). The external benchmark's leading model uses
-  every deposited X-ray structure of a protein; ours sees one apo chain, and Phase 312 bounded what extra conformations can add at about
-  +0.05 per-protein AUC on the strictly cryptic proteins. 321a (CPU, 3.3 h): for each of the 942 CryptoBench chains, RCSB entries of the
-  same UniProt (X-ray, <= 3.0 A, released before 2024-05-08, not the chain's own entry or any of its CryptoBench holo entries), one chain
-  per entry, mapped by global alignment with identical residues only (>= 80% of residues and of labelled pocket residues must map). Leak
-  guard: a sibling is dropped if any hetero group of >= 6 heavy atoms, in any chain, has an atom within 6 A of a residue mapped to a
-  labelled pocket residue, so no sibling shows a ligand in any site the labels know. Up to 8 per chain, picked for conformational spread.
-  Result: 616 of 942 chains have >= 1 sibling (train 449/700, val 41/60, test 126/182; 490 of the 760 CV chains, 289 of the 379
-  cryptic-enriched), 2,499 siblings in all (170 chains hit the cap of 8); 5,061 candidates rejected for a ligand at a labelled site and
-  1,691 for mapping. CA RMSD apo to sibling median 0.93 A overall and 1.21 A at the labelled site; the site moves by more than 2 A in 35%
-  of sibling pairs and in 44% of covered chains for at least one sibling, so the siblings do carry conformational variation at the pockets.
-  Structure inputs recomputed with Phase 48's code exactly as in Phase 312; the apo recompute matched the stored features to 1e-6 with
-  identical edge sets on all 942 chains. Sequence inputs stay the apo chain's. 321b (GPU, ~40 min): Phase 306 CV instrument, training
-  unchanged; at held-out prediction each covered chain is also run with its structure inputs replaced by each sibling's, and the
-  sibling-averaged probability is the mean over the apo chain and its siblings. PRE-REGISTERED PRIMARY: pooled PR of the 8-seed ensemble on
-  the 289 cryptic-enriched covered chains, sibling-averaged vs apo-only, paired 95% chain bootstrap excluding zero; GUARD: the same on all
-  490 covered chains must not have its CI entirely below zero. Secondary: all 760 chains, per-seed, per-protein AUC/AP/P@20, alternative
-  combiners (mean logit, siblings only, max; reported, not adopted), the gain split by whether the labelled site moves (> 2 A vs <= 2 A),
-  and an fp16 rounding control (the apo chain's own inputs rounded to the siblings' storage precision). Kernel
-  blackpearls1/phase321b-sibling-cv (40 min). RESULT: PRIMARY, pooled PR of the 8-seed ensemble on the 289 cryptic-enriched covered
-  chains, apo 0.1917 -> sibling-averaged 0.2018, +0.0101 (95% paired chain bootstrap CI +0.0007 to +0.0232), CONFIRMED. GUARD (490
-  covered): 0.3665 -> 0.3791, +0.0125 (CI +0.0032 to +0.0257), passes. All 760 chains +0.0094 (CI +0.0032 to +0.0188); the 201 covered
-  non-enriched chains +0.0077 (CI +0.0018 to +0.0131). Every one of the 8 seeds improves on the primary set (mean +0.0131, t p = 0.002,
-  Wilcoxon p = 0.008). The fp16 control is null (apo vs apo rounded through fp16: 0.0000, CI -0.00001 to +0.00001), so the gain is the
-  siblings' geometry, not storage precision. The alternative combiners all land in the same place (mean logit +0.0097, siblings only
-  +0.0118, max +0.0090; all CIs above zero), so the result is not an artefact of the mean. Per-protein metrics move the same way but
-  are small and mostly inside their CIs (covered chains: AUC +0.003, AP +0.005 with CI +0.001 to +0.009, P@20 +0.003); the gain is larger
-  where the labelled site moves by more than 2 A in some sibling (213 chains: P@20 +0.007, CI +0.000 to +0.014) than where it does not
-  (277 chains: P@20 +0.000), which is the direction the hypothesis predicts. Read: averaging over ligand-free sibling conformations is
-  a real but modest test-time improvement, about +0.01 pooled PR and 1 to 2 ranks per protein; it costs no training and applies to the
+* Phase 321 (ligand-free sibling structures; CONFIRMED on CV and on test; sibling-averaged inference is the new headline). The
+  external benchmark's leading model uses every deposited X-ray structure of a protein; ours sees one apo chain, and Phase 312
+  bounded what extra conformations can add at about +0.05 per-protein AUC on the strictly cryptic proteins. 321a (CPU, 3.3 h): for
+  each of the 942 CryptoBench chains, RCSB entries of the same UniProt (X-ray, <= 3.0 A, released before 2024-05-08, not the chain's
+  own entry or any of its CryptoBench holo entries), one chain per entry, mapped by global alignment with identical residues only (>=
+  80% of residues and of labelled pocket residues must map). Leak guard: a sibling is dropped if any hetero group of >= 6 heavy
+  atoms, in any chain, has an atom within 6 A of a residue mapped to a labelled pocket residue, so no sibling shows a ligand in any
+  site the labels know. Up to 8 per chain, picked for conformational spread. Result: 616 of 942 chains have >= 1 sibling (train
+  449/700, val 41/60, test 126/182; 490 of the 760 CV chains, 289 of the 379 cryptic-enriched), 2,499 siblings in all (170 chains hit
+  the cap of 8); 5,061 candidates rejected for a ligand at a labelled site and 1,691 for mapping. CA RMSD apo to sibling median 0.93
+  A overall and 1.21 A at the labelled site; the site moves by more than 2 A in 35% of sibling pairs and in 44% of covered chains for
+  at least one sibling, so the siblings do carry conformational variation at the pockets. Structure inputs recomputed with Phase 48's
+  code exactly as in Phase 312; the apo recompute matched the stored features to 1e-6 with identical edge sets on all 942 chains.
+  Sequence inputs stay the apo chain's. 321b (GPU, ~40 min): Phase 306 CV instrument, training unchanged; at held-out prediction each
+  covered chain is also run with its structure inputs replaced by each sibling's, and the sibling-averaged probability is the mean
+  over the apo chain and its siblings. PRE-REGISTERED PRIMARY: pooled PR of the 8-seed ensemble on the 289 cryptic-enriched covered
+  chains, sibling-averaged vs apo-only, paired 95% chain bootstrap excluding zero; GUARD: the same on all 490 covered chains must not
+  have its CI entirely below zero. Secondary: all 760 chains, per-seed, per-protein AUC/AP/P@20, alternative combiners (mean logit,
+  siblings only, max; reported, not adopted), the gain split by whether the labelled site moves (> 2 A vs <= 2 A), and an fp16
+  rounding control (the apo chain's own inputs rounded to the siblings' storage precision). Kernel blackpearls1/phase321b-sibling-cv
+  (40 min). RESULT: PRIMARY, pooled PR of the 8-seed ensemble on the 289 cryptic-enriched covered chains, apo 0.1917 ->
+  sibling-averaged 0.2018, +0.0101 (95% paired chain bootstrap CI +0.0007 to +0.0232), CONFIRMED. GUARD (490 covered): 0.3665 ->
+  0.3791, +0.0125 (CI +0.0032 to +0.0257), passes. All 760 chains +0.0094 (CI +0.0032 to +0.0188); the 201 covered non-enriched
+  chains +0.0077 (CI +0.0018 to +0.0131). Every one of the 8 seeds improves on the primary set (mean +0.0131, t p = 0.002, Wilcoxon p
+  = 0.008). The fp16 control is null (apo vs apo rounded through fp16: 0.0000, CI -0.00001 to +0.00001), so the gain is the siblings'
+  geometry, not storage precision. The alternative combiners all land in the same place (mean logit +0.0097, siblings only +0.0118,
+  max +0.0090; all CIs above zero), so the result is not an artefact of the mean. Per-protein metrics move the same way but are small
+  and mostly inside their CIs (covered chains: AUC +0.003, AP +0.005 with CI +0.001 to +0.009, P@20 +0.003); the gain is larger where
+  the labelled site moves by more than 2 A in some sibling (213 chains: P@20 +0.007, CI +0.000 to +0.014) than where it does not (277
+  chains: P@20 +0.000), which is the direction the hypothesis predicts. Read: averaging over ligand-free sibling conformations is a
+  real but modest test-time improvement, about +0.01 pooled PR and 1 to 2 ranks per protein; it costs no training and applies to the
   65% of chains that have a sibling. 321c (GPU, ~45 min, pushed after 321b confirmed): the same substitution on the 126 covered test
-  chains under Phase 310's deployment protocol (stack3, early stopping on val, seeds 0-7). PRE-REGISTERED PRIMARY: pooled PR on all 182
-  test chains, sibling-averaged vs apo, paired chain bootstrap excluding zero; secondary: pooled ROC, MCC at the val-chosen threshold,
-  per-protein metrics on the covered chains, the 16 strictly cryptic proteins (per-protein AUC, head-to-head P@20 and hit@20). Kernel
-  blackpearls1/phase321c-sibling-test (43 min). RESULT: PRIMARY, pooled PR of the 8-seed ensemble on all 182 test chains, apo 0.4826 ->
-  sibling-averaged 0.4888, +0.0063 (95% paired chain bootstrap CI +0.0008 to +0.0119), CONFIRMED. Pooled ROC 0.9083 -> 0.9128 (+0.0045,
-  CI +0.0013 to +0.0084); on the 126 covered chains pooled PR +0.0087 (CI +0.0012 to +0.0165); MCC at the val-chosen threshold 0.4925 ->
-  0.4969 (+0.0044, CI -0.0001 to +0.0095). Per-protein on all 182: AP 0.525 -> 0.532 (CI +0.003 to +0.011), AUC +0.003 and P@20 +0.004
-  (CIs touch zero), 79 proteins up / 44 down. Strictly cryptic 16 (15 covered): per-protein AUC 0.650 -> 0.657 (CI -0.018 to +0.029),
-  P@20 0.228 -> 0.244 (3 up, 0 down), hit@10 and hit@20 unchanged at 50%. The apo arm of this kernel is a re-run of Phase 310's protocol:
-  six seeds reproduce Phase 310's predictions to 1e-3, seeds 1 and 2 early-stopped at a different epoch, which moved the apo ensemble
-  from PR 0.476 to 0.483 (ROC 0.908 both); the comparison above is paired within the run, so the sibling gain is unaffected. HEADLINE
-  UPDATE: the final model is unchanged (stack3, 8 seeds) and its deployed inference now averages the prediction over the protein's
-  ligand-free X-ray siblings (phase321/sibavg_preds.py converts the predictions; the benchmark page, table and figure in
-  cryptic-pocket/benchmark/ are regenerated from the Phase 321c run): test ROC 0.913, PR 0.489, MCC 0.497, per-protein AUC 0.877 and AP
-  0.532; strictly cryptic per-protein AUC 0.657, P@20 0.244. Apo-only inference stays reported alongside (0.908 / 0.483 / 0.492) for
-  proteins with no sibling. Phase 290 had probed the same channel as a logistic stacker over structure-spread features and found +0.004
-  per-protein AUC; running the model itself on each sibling is what makes the gain measurable. 321e/321f (consistency re-scoring, not a
-  hypothesis test; written before the kernels ran): the same sibling fetch (321e, CPU; accession from the benchmark table, the CryptoBank
-  manifest or RCSB's mapping of the apo chain; own apo and holo entries excluded; release before 2024-05-08, or for a prospective chain before
-  its first post-cutoff holo) for the 34 PocketMiner, 99 cryptic-site-benchmark and 48 prospective chains, then one Phase 310-protocol run
-  (321f, GPU, seeds 0-7) predicting apo and per-sibling probabilities on the test set and all three external sets. Every external number is
-  then reported sibling-averaged, with the apo-only value from the same run alongside; analyze311.py and analyze313.py are unchanged and run
-  on both arms. 321e RESULT: 180 external chains (the benchmark lists one apo chain twice, so 98 unique), 1,737 candidate entries, 388 siblings
-  kept after the leak guard (695 rejected for a ligand at the site, 472 for mapping); covered chains: PocketMiner 16/34, cryptic-site benchmark
-  55/98, prospective 41/48. Apo recompute check: dihedrals, coordinates and edge sets identical, topology z max diff 0.019 (the external sets
-  were featurised on a different image; Phase 321a's in-distribution check was 1e-6). 321f RESULT: the run reproduces Phase 321c on test
-  exactly (sibling-averaged 0.913 / 0.489, apo 0.908 / 0.483, strictly cryptic 0.759). External sets, sibling-averaged (apo-only in
-  brackets), pooled ROC: PocketMiner 0.951 (0.945), clean 0.969 (0.966); cryptic-site benchmark 0.871 (0.864), clean 0.792 (0.792),
-  per-protein 0.853 (0.848). Prospective 22: per-protein AUC 0.656 (0.655). Every external and prospective number in the Phase 311 and 313
-  entries, the ISEF figures and the guide now comes from this run (phase321/p321f_external_*.json, p321f_prospective_*.json). 321d (built;
-  siblings as TRAINING augmentation): Phase 306 CV instrument, control arm stack3 and arm stack3_aug in which, every
-  epoch, each training chain with a sibling is presented with probability 0.5 with a random sibling's structure inputs (Phase 312 substitution;
-  sequence inputs and labels unchanged); early stopping and prediction unchanged, both arms predicted apo-only and sibling-averaged.
-  PRE-REGISTERED PRIMARY (analyze321d.py): pooled PR of the 8-seed ensemble over all 760 CV chains, stack3_aug_sib vs stack3_sib (both with
-  the deployed sibling-averaged inference), paired 95% chain bootstrap excluding zero; GUARD: the same on the 379 cryptic-enriched chains
-  must not have its CI entirely below zero. Secondary: apo-only comparison, the 490 covered chains, per-seed t/Wilcoxon, per-protein AUC/AP/P@20,
-  and the within-arm sibling gain against Phase 321b's +0.0094. Kernel blackpearls1/phase321d-sibling-aug-cv (~85 min). 321d RESULT: NOT
-  CONFIRMED, not adopted. Primary sibling-averaged ensemble pooled PR over 760 chains 0.4548 -> 0.4590, +0.0042 (95% CI -0.0031 to +0.0111);
-  guard (379 cryptic-enriched) +0.0064 (CI -0.0015 to +0.0149), passes. Apo-only +0.0073 (CI -0.0018 to +0.0186); covered 490 chains
-  +0.0079 sib (CI -0.0007 to +0.0155) and +0.0117 apo (CI +0.0001 to +0.0252, secondary). Per-seed +0.0071 in 4/8 seeds (t p=0.31).
-  Per-protein AUC +0.0017, AP -0.0024, P@20 -0.0011, all CIs crossing zero. The within-run sibling-inference gain replicated in both arms
-  (control +0.0097, CI +0.0036 to +0.0191; augmented +0.0065, CI +0.0036 to +0.0093), so 321b/321c stand. Reading: training on sibling
-  geometry nudges pooled PR up in the direction expected but by less than the noise floor of this instrument, and it does not stack with
-  the inference-time averaging that already captures most of the structure-spread signal. Early stopping was unaffected (median epoch 11 vs
-  12). Code/results: cryptic-pocket/phase321/ (p321d_summary.json, analyze321d.log).
-* Phase 322 (AlphaFold DB models as stand-in siblings for the chains with no ligand-free PDB sibling; pre-registered before any output).
-  Phase 321's gain is only available to the 65% of chains with a PDB sibling (490 of 760 CV, 126 of 182 test). 322a (CPU): the AlphaFold
-  DB model of every CryptoBench chain's accession (all listed entries tried, the one mapping the most residues kept), mapped and featurised
-  exactly as Phase 321a maps a PDB sibling (identical residues, >= 80% of residues and of site residues, Kabsch for unmapped, Phase 48
-  structure path); per-residue pLDDT stored. 322b (GPU): Phase 321b's run with the AlphaFold model predicted as a third structure, raw
-  per-structure probabilities saved. PRE-REGISTERED PRIMARY (analyze322.py): pooled held-out PR of the 8-seed ensemble on the CV chains
-  with NO PDB sibling but an AlphaFold model, mean over apo + model vs apo-only, paired 95% chain bootstrap excluding zero. GUARD: on all
-  CV chains with a model, deployed (apo + PDB siblings) + model vs deployed must not have its CI entirely below zero. Secondary: the
-  cryptic-enriched part of the primary set, pLDDT strata (>= 90 vs < 90 over mapped residues), site motion (> 2 A vs not), model-only
-  prediction, a balanced combiner, per-seed t/Wilcoxon, per-protein AUC/AP/P@20. Prior is lower than Phase 321's: 321b's gain was
-  concentrated where the site actually moves between structures, and a single predicted model usually sits close to one deposited state.
-  Adopted only if PRIMARY is confirmed and the GUARD passes, and then only after a Phase 321c-style deployment run on test. Kernels
-  blackpearls1/phase322a-afdb (CPU) and blackpearls1/phase322b-afdb-cv (~45 min). Code/results: cryptic-pocket/phase322/.
-  RESULT, version 1 (first pass, 2026-11-07; cryptic-pocket/phase322/v1/): CONFIRMED on the pre-registered primary and the guard, but
-  on reduced coverage. The download step lost 617 of 1,417 AlphaFold DB files to throttling of Kaggle egress and misread 23 that arrived
-  gzip-compressed, so only 560 of 942 chains got a model (CV 450 of 760; of the 270 CV chains with no PDB sibling 161; test 110 of 182, of
-  its 56 no-sibling chains 35). Models sit close to the apo crystal (CA RMSD median 1.28 A, site 1.79 A, > 2 A at the site for 44%; pLDDT
-  median 96). PRIMARY (161 chains, no PDB sibling): pooled PR 0.5562 -> 0.5769, +0.0206 (95% CI +0.0124 to +0.0283), 8/8 seeds up (per-seed
-  +0.0221, t p=1.3e-6). GUARD (450 chains with a model): deployed + model vs deployed 0.4544 -> 0.4637, +0.0093 (+0.0056 to +0.0130). All
-  760 chains: deployed 0.4551 -> 0.4604, +0.0054 (+0.0032 to +0.0075). Secondary: cryptic-enriched primary +0.0233 (+0.0103 to +0.0347,
-  n=55); site moved > 2 A +0.0267 vs still +0.0140, both positive; pLDDT >= 90 +0.0201 (n=150; < 90 only 11 chains); the model ALONE beats
-  the apo crystal on the primary set (+0.0286, +0.0120 to +0.0444), so the gain is not only averaging; balanced combiner +0.0089, no better
-  than the plain mean. Ensemble per-protein on the primary set: AUC +0.0046, AP +0.0147 (up 111 / down 50), P@20 +0.0084, all CIs above
-  zero. Version 2 (robust downloads: gzip bodies decompressed, status codes logged, Retry-After backoff, 6 threads plus sequential passes,
-  >= 95% completeness asserted) reruns 322a and 322b for full coverage; the verdict that counts is version 2's.
-  322a version 2 (2026-11-07, 105 min): 1,417 of 1,417 models downloaded (pass 1 at 6 threads lost 68 to HTTP 429 and 28 to 404, the
-  sequential pass recovered every one), 896 of 942 chains mapped (189 models rejected for mapping < 80%, 30 accessions have no entry); CV
-  ~720 of 760, of the 270 no-sibling CV chains 253; test 176 of 182, of its 56 no-sibling chains 53. Geometry unchanged from version 1
-  (CA RMSD median 1.33 A, site 1.74 A, > 2 A at the site for 44%; pLDDT median 95.8). 322b version 2 pushed 21:40.
-  322c (test deployment step, pre-registered here and in build_nb322c.py / analyze322c.py before any output; run only after 322b version 2
-  confirms): Phase 321c's run (Phase 310 deployment protocol, seeds 0-7, nothing about training changes) with every test chain also
-  predicted on its AlphaFold model; raw per-structure probabilities saved. PRIMARY: pooled PR on all 182 test chains, 8-seed ensemble,
-  "deployed + model" (mean over apo + PDB siblings + AlphaFold model) vs the current headline "deployed" (apo + PDB siblings, Phase 321c),
-  paired 95% chain bootstrap (2000) excluding zero. Secondary: pooled ROC, MCC at the val-chosen threshold, the 53 test chains with a model
+  chains under Phase 310's deployment protocol (stack3, early stopping on val, seeds 0-7). PRE-REGISTERED PRIMARY: pooled PR on all
+  182 test chains, sibling-averaged vs apo, paired chain bootstrap excluding zero; secondary: pooled ROC, MCC at the val-chosen
+  threshold, per-protein metrics on the covered chains, the 16 strictly cryptic proteins (per-protein AUC, head-to-head P@20 and
+  hit@20). Kernel blackpearls1/phase321c-sibling-test (43 min). RESULT: PRIMARY, pooled PR of the 8-seed ensemble on all 182 test
+  chains, apo 0.4826 -> sibling-averaged 0.4888, +0.0063 (95% paired chain bootstrap CI +0.0008 to +0.0119), CONFIRMED. Pooled ROC
+  0.9083 -> 0.9128 (+0.0045, CI +0.0013 to +0.0084); on the 126 covered chains pooled PR +0.0087 (CI +0.0012 to +0.0165); MCC at the
+  val-chosen threshold 0.4925 -> 0.4969 (+0.0044, CI -0.0001 to +0.0095). Per-protein on all 182: AP 0.525 -> 0.532 (CI +0.003 to
+  +0.011), AUC +0.003 and P@20 +0.004 (CIs touch zero), 79 proteins up / 44 down. Strictly cryptic 16 (15 covered): per-protein AUC
+  0.650 -> 0.657 (CI -0.018 to +0.029), P@20 0.228 -> 0.244 (3 up, 0 down), hit@10 and hit@20 unchanged at 50%. The apo arm of this
+  kernel is a re-run of Phase 310's protocol: six seeds reproduce Phase 310's predictions to 1e-3, seeds 1 and 2 early-stopped at a
+  different epoch, which moved the apo ensemble from PR 0.476 to 0.483 (ROC 0.908 both); the comparison above is paired within the
+  run, so the sibling gain is unaffected. HEADLINE UPDATE (superseded by Phase 322e, which adds the AlphaFold DB model to the
+  structure set): the final model is unchanged (stack3, 8 seeds) and its deployed inference now averages the prediction over the
+  protein's ligand-free X-ray siblings (phase321/sibavg_preds.py converts the predictions; the benchmark page, table and figure in
+  cryptic-pocket/benchmark/ are regenerated from the Phase 321c run): test ROC 0.913, PR 0.489, MCC 0.497, per-protein AUC 0.877 and
+  AP 0.532; strictly cryptic per-protein AUC 0.657, P@20 0.244. Apo-only inference stays reported alongside (0.908 / 0.483 / 0.492)
+  for proteins with no sibling. Phase 290 had probed the same channel as a logistic stacker over structure-spread features and found
+  +0.004 per-protein AUC; running the model itself on each sibling is what makes the gain measurable. 321e/321f (consistency
+  re-scoring, not a hypothesis test; written before the kernels ran): the same sibling fetch (321e, CPU; accession from the benchmark
+  table, the CryptoBank manifest or RCSB's mapping of the apo chain; own apo and holo entries excluded; release before 2024-05-08, or
+  for a prospective chain before its first post-cutoff holo) for the 34 PocketMiner, 99 cryptic-site-benchmark and 48 prospective
+  chains, then one Phase 310-protocol run (321f, GPU, seeds 0-7) predicting apo and per-sibling probabilities on the test set and all
+  three external sets. Every external number is then reported sibling-averaged, with the apo-only value from the same run alongside;
+  analyze311.py and analyze313.py are unchanged and run on both arms. 321e RESULT: 180 external chains (the benchmark lists one apo
+  chain twice, so 98 unique), 1,737 candidate entries, 388 siblings kept after the leak guard (695 rejected for a ligand at the site,
+  472 for mapping); covered chains: PocketMiner 16/34, cryptic-site benchmark 55/98, prospective 41/48. Apo recompute check:
+  dihedrals, coordinates and edge sets identical, topology z max diff 0.019 (the external sets were featurised on a different image;
+  Phase 321a's in-distribution check was 1e-6). 321f RESULT: the run reproduces Phase 321c on test exactly (sibling-averaged 0.913 /
+  0.489, apo 0.908 / 0.483, strictly cryptic 0.759). External sets, sibling-averaged (apo-only in brackets), pooled ROC: PocketMiner
+  0.951 (0.945), clean 0.969 (0.966); cryptic-site benchmark 0.871 (0.864), clean 0.792 (0.792), per-protein 0.853 (0.848).
+  Prospective 22: per-protein AUC 0.656 (0.655). Every external and prospective number in the Phase 311 and 313 entries, the ISEF
+  figures and the guide now comes from this run (phase321/p321f_external_*.json, p321f_prospective_*.json). 321d (built; siblings as
+  TRAINING augmentation): Phase 306 CV instrument, control arm stack3 and arm stack3_aug in which, every epoch, each training chain
+  with a sibling is presented with probability 0.5 with a random sibling's structure inputs (Phase 312 substitution; sequence inputs
+  and labels unchanged); early stopping and prediction unchanged, both arms predicted apo-only and sibling-averaged. PRE-REGISTERED
+  PRIMARY (analyze321d.py): pooled PR of the 8-seed ensemble over all 760 CV chains, stack3_aug_sib vs stack3_sib (both with the
+  deployed sibling-averaged inference), paired 95% chain bootstrap excluding zero; GUARD: the same on the 379 cryptic-enriched chains
+  must not have its CI entirely below zero. Secondary: apo-only comparison, the 490 covered chains, per-seed t/Wilcoxon, per-protein
+  AUC/AP/P@20, and the within-arm sibling gain against Phase 321b's +0.0094. Kernel blackpearls1/phase321d-sibling-aug-cv (~85 min).
+  321d RESULT: NOT CONFIRMED, not adopted. Primary sibling-averaged ensemble pooled PR over 760 chains 0.4548 -> 0.4590, +0.0042 (95%
+  CI -0.0031 to +0.0111); guard (379 cryptic-enriched) +0.0064 (CI -0.0015 to +0.0149), passes. Apo-only +0.0073 (CI -0.0018 to
+  +0.0186); covered 490 chains +0.0079 sib (CI -0.0007 to +0.0155) and +0.0117 apo (CI +0.0001 to +0.0252, secondary). Per-seed
+  +0.0071 in 4/8 seeds (t p=0.31). Per-protein AUC +0.0017, AP -0.0024, P@20 -0.0011, all CIs crossing zero. The within-run
+  sibling-inference gain replicated in both arms (control +0.0097, CI +0.0036 to +0.0191; augmented +0.0065, CI +0.0036 to +0.0093),
+  so 321b/321c stand. Reading: training on sibling geometry nudges pooled PR up in the direction expected but by less than the noise
+  floor of this instrument, and it does not stack with the inference-time averaging that already captures most of the
+  structure-spread signal. Early stopping was unaffected (median epoch 11 vs 12). Code/results: cryptic-pocket/phase321/
+  (p321d_summary.json, analyze321d.log).
+* Phase 322 (AlphaFold DB models as stand-in siblings for the chains with no ligand-free PDB sibling; pre-registered before any
+  output). Phase 321's gain is only available to the 65% of chains with a PDB sibling (490 of 760 CV, 126 of 182 test). 322a (CPU):
+  the AlphaFold DB model of every CryptoBench chain's accession (all listed entries tried, the one mapping the most residues kept),
+  mapped and featurised exactly as Phase 321a maps a PDB sibling (identical residues, >= 80% of residues and of site residues, Kabsch
+  for unmapped, Phase 48 structure path); per-residue pLDDT stored. 322b (GPU): Phase 321b's run with the AlphaFold model predicted
+  as a third structure, raw per-structure probabilities saved. PRE-REGISTERED PRIMARY (analyze322.py): pooled held-out PR of the
+  8-seed ensemble on the CV chains with NO PDB sibling but an AlphaFold model, mean over apo + model vs apo-only, paired 95% chain
+  bootstrap excluding zero. GUARD: on all CV chains with a model, deployed (apo + PDB siblings) + model vs deployed must not have its
+  CI entirely below zero. Secondary: the cryptic-enriched part of the primary set, pLDDT strata (>= 90 vs < 90 over mapped residues),
+  site motion (> 2 A vs not), model-only prediction, a balanced combiner, per-seed t/Wilcoxon, per-protein AUC/AP/P@20. Prior is
+  lower than Phase 321's: 321b's gain was concentrated where the site actually moves between structures, and a single predicted model
+  usually sits close to one deposited state. Adopted only if PRIMARY is confirmed and the GUARD passes, and then only after a Phase
+  321c-style deployment run on test. Kernels blackpearls1/phase322a-afdb (CPU) and blackpearls1/phase322b-afdb-cv (~45 min).
+  Code/results: cryptic-pocket/phase322/. RESULT, version 1 (first pass, 2026-11-07; cryptic-pocket/phase322/v1/): CONFIRMED on the
+  pre-registered primary and the guard, but on reduced coverage. The download step lost 617 of 1,417 AlphaFold DB files to throttling
+  of Kaggle egress and misread 23 that arrived gzip-compressed, so only 560 of 942 chains got a model (CV 450 of 760; of the 270 CV
+  chains with no PDB sibling 161; test 110 of 182, of its 56 no-sibling chains 35). Models sit close to the apo crystal (CA RMSD
+  median 1.28 A, site 1.79 A, > 2 A at the site for 44%; pLDDT median 96). PRIMARY (161 chains, no PDB sibling): pooled PR 0.5562 ->
+  0.5769, +0.0206 (95% CI +0.0124 to +0.0283), 8/8 seeds up (per-seed +0.0221, t p=1.3e-6). GUARD (450 chains with a model): deployed
+  + model vs deployed 0.4544 -> 0.4637, +0.0093 (+0.0056 to +0.0130). All 760 chains: deployed 0.4551 -> 0.4604, +0.0054 (+0.0032 to
+  +0.0075). Secondary: cryptic-enriched primary +0.0233 (+0.0103 to +0.0347, n=55); site moved > 2 A +0.0267 vs still +0.0140, both
+  positive; pLDDT >= 90 +0.0201 (n=150; < 90 only 11 chains); the model ALONE beats the apo crystal on the primary set (+0.0286,
+  +0.0120 to +0.0444), so the gain is not only averaging; balanced combiner +0.0089, no better than the plain mean. Ensemble
+  per-protein on the primary set: AUC +0.0046, AP +0.0147 (up 111 / down 50), P@20 +0.0084, all CIs above zero. Version 2 (robust
+  downloads: gzip bodies decompressed, status codes logged, Retry-After backoff, 6 threads plus sequential passes, >= 95%
+  completeness asserted) reruns 322a and 322b for full coverage; the verdict that counts is version 2's. 322a version 2 (2026-11-07,
+  105 min): 1,417 of 1,417 models downloaded (pass 1 at 6 threads lost 68 to HTTP 429 and 28 to 404, the sequential pass recovered
+  every one), 896 of 942 chains mapped (189 models rejected for mapping < 80%, 30 accessions have no entry); CV ~720 of 760, of the
+  270 no-sibling CV chains 253; test 176 of 182, of its 56 no-sibling chains 53. Geometry unchanged from version 1 (CA RMSD median
+  1.33 A, site 1.74 A, > 2 A at the site for 44%; pLDDT median 95.8). 322b version 2 pushed 21:40. 322c (test deployment step,
+  pre-registered here and in build_nb322c.py / analyze322c.py before any output; run only after 322b version 2 confirms): Phase
+  321c's run (Phase 310 deployment protocol, seeds 0-7, nothing about training changes) with every test chain also predicted on its
+  AlphaFold model; raw per-structure probabilities saved. PRIMARY: pooled PR on all 182 test chains, 8-seed ensemble, "deployed +
+  model" (mean over apo + PDB siblings + AlphaFold model) vs the current headline "deployed" (apo + PDB siblings, Phase 321c), paired
+  95% chain bootstrap (2000) excluding zero. Secondary: pooled ROC, MCC at the val-chosen threshold, the 53 test chains with a model
   but no PDB sibling (apo + model vs apo), total gain over apo-only, per-protein AUC/AP/P@20, the strictly cryptic proteins and the
   head-to-head protocol. Decision rule: deployed + model becomes the headline inference only if PRIMARY is confirmed; if it does, the
-  external and prospective sets get AlphaFold models too (a 321e/321f-style pass) so that every reported number again uses the deployed
-  inference. Kernel blackpearls1/phase322c-afdb-test (~45 min). allavg_preds.py turns a 322c prediction file into a plain prediction file
-  whose probability is the deployed + model mean, for the benchmark and analysis scripts.
-  RESULT, version 2 (2026-11-07, full coverage, the verdict that counts; cryptic-pocket/phase322/p322_summary.json, analyze322.log):
-  CONFIRMED. PRIMARY (253 CV chains with a model and no PDB sibling): pooled PR 0.5701 -> 0.5895, +0.0194 (95% CI +0.0129 to +0.0249),
-  8/8 seeds up (per-seed +0.0212, t p=4.6e-7, Wilcoxon p=0.0078). GUARD (720 chains with a model): deployed + model vs deployed 0.4587 ->
-  0.4669, +0.0082 (+0.0054 to +0.0110). All 760 CV chains: deployed 0.4552 -> 0.4630, +0.0078 (+0.0050 to +0.0103); over apo-only the
-  full structure set gives +0.0178 on the 720 covered chains. Secondary: cryptic-enriched primary +0.0184 (+0.0081 to +0.0288, n=83); site
-  moved > 2 A +0.0242 (n=124) vs still +0.0126 (n=129), both above zero, the same ordering as Phase 321b; pLDDT >= 90 +0.0201 (n=231), < 90
-  +0.0065 crossing zero (n=22); the model ALONE beats the apo crystal (+0.0241, +0.0119 to +0.0362), so the predicted structure is a
-  better single input than the deposited apo chain for these chains and the gain is not only variance reduction; balanced combiner +0.0078,
-  identical to the plain mean. Ensemble per-protein on the primary set: AUC +0.0037, AP +0.0128 (up 172 / down 81), P@20 +0.0111, all
-  CIs above zero; on all 760 chains with the deployed combination AUC +0.0016, AP +0.0055, P@20 +0.0049, all above zero. Version 1
-  (161 chains) and version 2 agree to within 0.001 on the primary.
-  322c RESULT (2026-11-07, blackpearls1/phase322c-afdb-test, 7 min of training; cryptic-pocket/phase322/p322c_summary.json,
-  analyze322c.log): CONFIRMED on test. Coverage 176 of 182 test chains, 53 of the 56 with no PDB sibling. PRIMARY, pooled PR of the 8-seed
-  ensemble on all 182 test chains: deployed (apo + PDB siblings, the Phase 321c headline) 0.4888 -> deployed + model 0.4954, +0.0066 (95% CI
-  +0.0032 to +0.0108). Pooled ROC 0.9128 -> 0.9141 (+0.0001 to +0.0024). MCC at the val-chosen threshold 0.76: 0.4977 -> 0.5076, +0.0100
-  (+0.0044 to +0.0151). The 53 chains with a model but no PDB sibling: apo 0.6045 -> apo + model 0.6187, +0.0142 (+0.0061 to +0.0231), the
-  CV effect replicated on test. Total over apo-only (Phase 310 inference): PR 0.4825 -> 0.4954, +0.0129 (+0.0068 to +0.0190); ROC 0.9083 ->
-  0.9141; MCC 0.4899 -> 0.5076, +0.0178 (+0.0111 to +0.0247). Per-protein on all 182: AUC 0.8773 -> 0.8789 (+0.0003 to +0.0031), AP 0.5315
-  -> 0.5352 (+0.0008 to +0.0066), P@20 +0.0022 crossing zero. Strictly cryptic 16: AUC 0.657 -> 0.659 (crossing zero), AP 0.313 -> 0.323
-  (+0.0003 to +0.0246), P@20 0.244 unchanged, head-to-head unchanged (P@20 0.244, hit@20 0.50): the AlphaFold model does not move the
-  strict-cryptic subset, where the model sits as close to the apo crystal as the PDB siblings do. Within-run check: deployed vs apo here
-  +0.0063, Phase 321c's +0.0063 reproduced; 7 of 8 seeds match 321c's apo predictions to 2e-4, seed 2 drifts to 0.05 (same 17 epochs, GPU
-  nondeterminism), which is why the val threshold moved from 0.74 to 0.76. DECISION: the deployed inference becomes the mean over the apo
-  chain, its ligand-free PDB siblings and its AlphaFold DB model (test ROC 0.914 / PR 0.495 / MCC 0.508). The headline figures, the external
-  and prospective numbers and the ISEF material are NOT yet updated: by the Phase 321f rule every reported number must use the deployed
-  inference, so the PocketMiner, CryptoBench-cryptic and prospective sets need AlphaFold models first (a 321e/321f-style pass). Until that
-  pass runs, the reported numbers remain Phase 321f's.
-  322d (CPU, blackpearls1/phase322d-afdb-external, pushed 2026-11-08 00:1x) = Phase 322a's AlphaFold DB step on Phase 321e's attachment of
-  the external sets (PocketMiner 34, cryptic-site benchmark 98, prospective 48 chains). No release cutoff applies to a predicted model: it
-  carries no ligand or site annotation, and the AlphaFold DB models (trained on PDB entries released before 2021-09-30) predate every
-  prospective holo structure, so the prospective set stays prospective. 322e (GPU, blackpearls1/phase322e-afdb-all, pushed by the waiter
-  after 322d) = Phase 321f's notebook predicting apo, PDB siblings and the AlphaFold model on test, PocketMiner, benchmark and prospective
-  sets; allavg_preds.py converts it, analyze311.py / analyze313.py are unchanged. Not a hypothesis test: a re-scoring with the confirmed
-  inference, with the sibling-only and apo-only arms from the same run alongside.
+  external and prospective sets get AlphaFold models too (a 321e/321f-style pass) so that every reported number again uses the
+  deployed inference. Kernel blackpearls1/phase322c-afdb-test (~45 min). allavg_preds.py turns a 322c prediction file into a plain
+  prediction file whose probability is the deployed + model mean, for the benchmark and analysis scripts. RESULT, version 2
+  (2026-11-07, full coverage, the verdict that counts; cryptic-pocket/phase322/p322_summary.json, analyze322.log): CONFIRMED. PRIMARY
+  (253 CV chains with a model and no PDB sibling): pooled PR 0.5701 -> 0.5895, +0.0194 (95% CI +0.0129 to +0.0249), 8/8 seeds up
+  (per-seed +0.0212, t p=4.6e-7, Wilcoxon p=0.0078). GUARD (720 chains with a model): deployed + model vs deployed 0.4587 -> 0.4669,
+  +0.0082 (+0.0054 to +0.0110). All 760 CV chains: deployed 0.4552 -> 0.4630, +0.0078 (+0.0050 to +0.0103); over apo-only the full
+  structure set gives +0.0178 on the 720 covered chains. Secondary: cryptic-enriched primary +0.0184 (+0.0081 to +0.0288, n=83); site
+  moved > 2 A +0.0242 (n=124) vs still +0.0126 (n=129), both above zero, the same ordering as Phase 321b; pLDDT >= 90 +0.0201
+  (n=231), < 90 +0.0065 crossing zero (n=22); the model ALONE beats the apo crystal (+0.0241, +0.0119 to +0.0362), so the predicted
+  structure is a better single input than the deposited apo chain for these chains and the gain is not only variance reduction;
+  balanced combiner +0.0078, identical to the plain mean. Ensemble per-protein on the primary set: AUC +0.0037, AP +0.0128 (up 172 /
+  down 81), P@20 +0.0111, all CIs above zero; on all 760 chains with the deployed combination AUC +0.0016, AP +0.0055, P@20 +0.0049,
+  all above zero. Version 1 (161 chains) and version 2 agree to within 0.001 on the primary. 322c RESULT (2026-11-07,
+  blackpearls1/phase322c-afdb-test, 7 min of training; cryptic-pocket/phase322/p322c_summary.json, analyze322c.log): CONFIRMED on
+  test. Coverage 176 of 182 test chains, 53 of the 56 with no PDB sibling. PRIMARY, pooled PR of the 8-seed ensemble on all 182 test
+  chains: deployed (apo + PDB siblings, the Phase 321c headline) 0.4888 -> deployed + model 0.4954, +0.0066 (95% CI +0.0032 to
+  +0.0108). Pooled ROC 0.9128 -> 0.9141 (+0.0001 to +0.0024). MCC at the val-chosen threshold 0.76: 0.4977 -> 0.5076, +0.0100
+  (+0.0044 to +0.0151). The 53 chains with a model but no PDB sibling: apo 0.6045 -> apo + model 0.6187, +0.0142 (+0.0061 to
+  +0.0231), the CV effect replicated on test. Total over apo-only (Phase 310 inference): PR 0.4825 -> 0.4954, +0.0129 (+0.0068 to
+  +0.0190); ROC 0.9083 -> 0.9141; MCC 0.4899 -> 0.5076, +0.0178 (+0.0111 to +0.0247). Per-protein on all 182: AUC 0.8773 -> 0.8789
+  (+0.0003 to +0.0031), AP 0.5315 -> 0.5352 (+0.0008 to +0.0066), P@20 +0.0022 crossing zero. Strictly cryptic 16: AUC 0.657 -> 0.659
+  (crossing zero), AP 0.313 -> 0.323 (+0.0003 to +0.0246), P@20 0.244 unchanged, head-to-head unchanged (P@20 0.244, hit@20 0.50):
+  the AlphaFold model does not move the strict-cryptic subset, where the model sits as close to the apo crystal as the PDB siblings
+  do. Within-run check: deployed vs apo here +0.0063, Phase 321c's +0.0063 reproduced; 7 of 8 seeds match 321c's apo predictions to
+  2e-4, seed 2 drifts to 0.05 (same 17 epochs, GPU nondeterminism), which is why the val threshold moved from 0.74 to 0.76. DECISION:
+  the deployed inference becomes the mean over the apo chain, its ligand-free PDB siblings and its AlphaFold DB model (test ROC 0.914
+  / PR 0.495 / MCC 0.508). By the Phase 321f rule every reported number must use the deployed inference, so the PocketMiner,
+  CryptoBench-cryptic and prospective sets needed AlphaFold models first (322d/322e below); the headline switch waited for that pass.
+  322d (CPU, blackpearls1/phase322d-afdb-external, pushed 2026-11-08 08:55) = Phase 322a's AlphaFold DB step on Phase 321e's
+  attachment of the external sets (PocketMiner 34, cryptic-site benchmark 98, prospective 48 chains). No release cutoff applies to a
+  predicted model: it carries no ligand or site annotation, and the AlphaFold DB models (trained on PDB entries released before
+  2021-09-30) predate every prospective holo structure, so the prospective set stays prospective. 322e (GPU,
+  blackpearls1/phase322e-afdb-all, pushed 2026-11-08 09:16) = Phase 321f's notebook predicting apo, PDB siblings and the AlphaFold
+  model on test, PocketMiner, benchmark and prospective sets; allavg_preds.py converts it, analyze311.py / analyze313.py are
+  unchanged. Not a hypothesis test: a re-scoring with the confirmed inference, with the sibling-only and apo-only arms from the same
+  run alongside. 322d RESULT (2026-11-08, 21 min; cryptic-pocket/phase322/phase322d_summary.json, phase322d-afdb-external.log): 177
+  accessions, 169 with a model (244 models including isoforms and fragments, all downloaded after the sequential retry pass; 12 HTTP
+  429 and 8 404 on the first pass). 155 of 180 external chains have a mapped model (no API entry for 10; 56 candidate models rejected
+  for mapping): PocketMiner 22/34 (7 of the 18 without a PDB sibling), cryptic-site benchmark 89/98 (41 of 43), prospective 44/48 (7
+  of 7). CA RMSD apo to model median 1.05 A (90th percentile 4.73), at the labelled site median 0.79 A, > 2 A for 26.5%; pLDDT median
+  95.8 over mapped residues, 95.4 at the site. Apo recompute check as in 321e (topology z max diff 0.019; dihedrals, coordinates and
+  edge sets identical). 322e RESULT (2026-11-08, blackpearls1/phase322e-afdb-all, 11 min of training;
+  cryptic-pocket/phase322/p322e_external_*.json, p322e_prospective_*.json, p322e_test_summary.json, analyze322e_test.log,
+  rescore_all.log; re-scored by phase322/rescore_all.sh): the test apo arm reproduces 322c (7 of 8 seeds to 1e-4, seed 2 drifts
+  again; val threshold 0.74) and so does the 322c result: deployed 0.4889 -> deployed + model 0.4955, +0.0066 (CI +0.0031 to
+  +0.0108); over apo-only +0.0129 (CI +0.0068 to +0.0191); MCC 0.4968 -> 0.5073. External sets, deployed + model (sibling-only /
+  apo-only from the same run in brackets), pooled ROC: PocketMiner 0.953 (0.951 / 0.945), clean 0.975 (0.969 / 0.966); cryptic-site
+  benchmark 0.873 (0.871 / 0.864), clean 0.797 (0.792 / 0.792), per-protein 0.856 (0.853 / 0.848); CryptoBench strictly cryptic 0.763
+  (0.759 / 0.751). Prospective 22: per-protein AUC 0.656 (0.656 / 0.655), unchanged to the third decimal; P2Rank 0.605. The
+  sibling-only and apo-only arms reproduce every Phase 321f number. HEADLINE UPDATE: the final model is unchanged (stack3, 8 seeds);
+  its deployed inference is the mean of the prediction over the apo chain, the protein's ligand-free X-ray siblings and its AlphaFold
+  DB model (phase322/allavg_preds.py converts a prediction file; the benchmark page, table and figures in cryptic-pocket/benchmark/
+  and cryptic-pocket/figures/ are regenerated from the Phase 322e run): test ROC 0.914, PR 0.495, MCC 0.507, per-protein AUC 0.879
+  and AP 0.535; strictly cryptic per-protein AUC 0.658 (CI 0.51-0.80), P@20 0.244; single model 0.904 / 0.459 / 0.470. Sibling-only
+  (0.913 / 0.489 / 0.497) and apo-only (0.908 / 0.483 / 0.492) inference stay reported alongside, the latter for proteins with
+  neither a sibling nor a model. Every test, external and prospective number in the Phase 311 and 313 entries, the benchmark page,
+  the ISEF figures and the guide now comes from this run.
 
 ## Not in this repository
 

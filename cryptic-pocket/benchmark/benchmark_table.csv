@@ -1,18 +1,18 @@
 tier,method,test_set,auc,auprc_or_pr,mcc,source
-"pooled residue-level, CryptoBench","TDA-EGNN, final model, 8-seed ensemble, sibling-averaged (this work)","182 chains · 54,992 residues · 5.70% positive",0.913,0.489,0.497,this work
+"pooled residue-level, CryptoBench","TDA-EGNN, final model, 8-seed ensemble, structure-averaged (this work)","182 chains · 54,992 residues · 5.70% positive",0.914,0.495,0.507,this work
 "pooled residue-level, CryptoBench","TDA-EGNN, final model, 8-seed ensemble, apo structure only (this work)",same 182 chains,0.908,0.483,0.492,this work
-"pooled residue-level, CryptoBench","TDA-EGNN, final model, single model (this work)",same 182 chains,0.902,0.452,0.464,this work
+"pooled residue-level, CryptoBench","TDA-EGNN, final model, single model (this work)",same 182 chains,0.904,0.459,0.47,this work
 "pooled residue-level, CryptoBench","Seq2Pocket (bioRxiv preprint, May 2026)","184 chains · 55,572 residues · 5.68% positive",0.894,0.475,0.46,seq2pocket
 "pooled residue-level, CryptoBench","CryptoBench model, re-evaluated by Seq2Pocket",same 184 chains,0.871,0.382,0.395,seq2pocket
 "pooled residue-level, CryptoBench","CryptoBench model, as published (CB-full)",CryptoBench full test split,0.86,0.36,0.39,cryptobench
 "pooled residue-level, CryptoBench",P2Rank on apo structures (CB-P2RANK-apo),single-chain apo subset,0.81,0.21,0.27,cryptobench
 "pooled residue-level, CryptoBench",PocketMiner (CB-PM),subset; 60 structures could not be scored,0.76,0.19,0.22,cryptobench
 "pooled residue-level, CryptoBench",P2Rank on holo structures (CB-P2RANK-holo),ligand-bound structures,0.89,0.34,0.38,cryptobench
-"per-protein macro, CryptoBench","TDA-EGNN, final model (this work)",182 proteins,0.877,0.532,0.4406431867598325,this work
+"per-protein macro, CryptoBench","TDA-EGNN, final model (this work)",182 proteins,0.879,0.535,0.4488134383561234,this work
 "per-protein macro, CryptoBench",UniPocket (ACM-BCB 2026),193 proteins,0.816,0.41,,unipocket
 "per-protein macro, CryptoBench","Algebraic Counting Field (arXiv, Oct 2026)",192 units,0.799,0.376,0.304,acf
 "per-protein macro, CryptoBench","P2Rank 2.5, same protocol as above",192 units,0.793,0.358,0.285,acf
-"strictly cryptic (16 matched proteins), per-protein AUC",TDA-EGNN (this work),16 proteins,0.657,P@20=0.244 R@20=0.364,,this work
+"strictly cryptic (16 matched proteins), per-protein AUC",TDA-EGNN (this work),16 proteins,0.658,P@20=0.244 R@20=0.366,,this work
 "strictly cryptic (16 matched proteins), per-protein AUC",Benchmark authors’ ESM-free model,16 proteins,0.643,P@20=0.184 R@20=0.295,,crypticity
 "strictly cryptic (16 matched proteins), per-protein AUC",P2Rank 2.5,16 proteins,0.608,P@20=0.084 R@20=0.127,,crypticity
 "strictly cryptic (16 matched proteins), per-protein AUC",ESM-based model (CryptoBench-style),16 proteins,0.528,P@20=0.134 R@20=0.197,,crypticity

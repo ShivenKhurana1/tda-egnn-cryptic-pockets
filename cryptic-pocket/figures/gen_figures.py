@@ -1,7 +1,7 @@
 """Generate the paper's figures from already-cached results. No new training or Kaggle compute --
 purely re-plotting data this project already produced (phase240/241 geometry control, the headline model's
 test predictions, phase276 crypticity labels, phase282 calibration, phase285 decomposition).
-Headline predictions: the final model with sibling-averaged inference (Phase 321c run converted by phase321/sibavg_preds.py).
+Headline predictions: the final model with structure-averaged inference over apo chain, PDB siblings and AlphaFold model (Phase 322e run converted by phase322/allavg_preds.py).
 usage: python3 gen_figures.py <headline test preds .pt>  (a file with a top-level "stack3" key or a bare {"seeds": ...})"""
 import json, sys
 import numpy as np

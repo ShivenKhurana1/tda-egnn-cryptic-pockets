@@ -1,9 +1,9 @@
 """Like-for-like comparison on CryptoBench's strictly cryptic test proteins, using the metric protocol of the external
 benchmark (pmfran4252-afk/cryptic-site-benchmark, CC BY 4.0): per-protein AUC over residues averaged across proteins,
 95% CI by 5,000-sample bootstrap over proteins, top-20 content (precision@20, recall@20, success@10/20). Competitor numbers are
-read straight from that repository's results/ tables (copied alongside); our model is the final model (stack3, Phase 321c test run, 8-seed ensemble, sibling-averaged inference), scored on the main-site labels the external
+read straight from that repository's results/ tables (copied alongside); our model is the final model (stack3, Phase 322e run, 8-seed ensemble, structure-averaged inference over apo chain, PDB siblings and AlphaFold model), scored on the main-site labels the external
 benchmark also uses.
-usage: python3 cryptic_head2head.py <sibling-averaged test preds .pt from phase321/sibavg_preds.py>"""
+usage: python3 cryptic_head2head.py <structure-averaged preds .pt from phase322/allavg_preds.py>"""
 import json, sys, numpy as np, torch
 from sklearn.metrics import roc_auc_score
 from scipy.stats import ttest_rel, wilcoxon

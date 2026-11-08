@@ -1,7 +1,7 @@
 """Assembles benchmark_data.json: our model's numbers computed here (cryptic_head2head.json, ours_macro_pooled.json) plus competitor numbers
 transcribed from the cited sources. Every external number carries its source; nothing is estimated."""
 import json
-h = json.load(open("cryptic_head2head.json")); m = json.load(open("ours_final.json"))   # final model (stack3, Phase 321c test run, sibling-averaged inference), official labels
+h = json.load(open("cryptic_head2head.json")); m = json.load(open("ours_final.json"))   # final model (stack3, Phase 322e run, structure-averaged inference: apo chain + ligand-free PDB siblings + AlphaFold DB model), official labels
 ma = json.load(open("ours_final_apo.json"))   # the same run scored on the apo structure only
 rows = {r["model"]: r for r in h["rows"]}
 def A(name, key, color, role):
@@ -18,9 +18,9 @@ D = dict(
    paired_vs_p2rank={k: h["paired"]["P2Rank 2.5"][v] for k, v in (("p20", "precision@20"), ("r20", "recall@20"), ("auc", "auc"))},
    paired_vs_authors={k: h["paired"]["this work (ESM-free)"][v] for k, v in (("p20", "precision@20"), ("auc", "auc"))}),
  pooled=[
-  dict(m="TDA-EGNN, final model, 8-seed ensemble, sibling-averaged (this work)", set="182 chains · 54,992 residues · 5.70% positive", auc=round(m["pooled"]["roc"], 3), pr=round(m["pooled"]["pr"], 3), mcc=round(m["pooled"]["mcc"], 3), ours=True, note="ESM2-3B input plus ESM2-650M, ProtT5 and SaProt branches; at prediction time the structure inputs are also run through each ligand-free X-ray sibling of the protein (Phase 321, 126 of 182 chains have one) and the probabilities averaged; CryptoBench's released union-of-pockets labels; threshold tuned on validation"),
-  dict(m="TDA-EGNN, final model, 8-seed ensemble, apo structure only (this work)", set="same 182 chains", auc=round(ma["pooled"]["roc"], 3), pr=round(ma["pooled"]["pr"], 3), mcc=round(ma["pooled"]["mcc"], 3), ours=True, note="the same run scored on the single apo structure; the paired gain from sibling averaging is +0.006 AUPRC (95% CI +0.001 to +0.012) and +0.005 AUC (CI +0.001 to +0.008)"),
-  dict(m="TDA-EGNN, final model, single model (this work)", set="same 182 chains", auc=round(m["mean_single"]["pooled"]["roc"], 3), pr=round(m["mean_single"]["pooled"]["pr"], 3), mcc=round(m["mean_single"]["pooled"]["mcc"], 3), ours=True, note="mean of the 8 single seeds, sibling-averaged, same labels"),
+  dict(m="TDA-EGNN, final model, 8-seed ensemble, structure-averaged (this work)", set="182 chains · 54,992 residues · 5.70% positive", auc=round(m["pooled"]["roc"], 3), pr=round(m["pooled"]["pr"], 3), mcc=round(m["pooled"]["mcc"], 3), ours=True, note="ESM2-3B input plus ESM2-650M, ProtT5 and SaProt branches; at prediction time the structure inputs are also run through each ligand-free X-ray sibling of the protein (Phase 321, 126 of 182 chains have one) and its AlphaFold DB model (Phase 322, 176 of 182) and the probabilities averaged; CryptoBench's released union-of-pockets labels; threshold tuned on validation"),
+  dict(m="TDA-EGNN, final model, 8-seed ensemble, apo structure only (this work)", set="same 182 chains", auc=round(ma["pooled"]["roc"], 3), pr=round(ma["pooled"]["pr"], 3), mcc=round(ma["pooled"]["mcc"], 3), ours=True, note="the same run scored on the single apo structure; the paired gain from the full structure set is +0.013 AUPRC (95% CI +0.007 to +0.019) and +0.006 AUC (CI +0.002 to +0.010); the X-ray siblings alone give +0.006 AUPRC, the AlphaFold model on top of them a further +0.007 (CI +0.003 to +0.011)"),
+  dict(m="TDA-EGNN, final model, single model (this work)", set="same 182 chains", auc=round(m["mean_single"]["pooled"]["roc"], 3), pr=round(m["mean_single"]["pooled"]["pr"], 3), mcc=round(m["mean_single"]["pooled"]["mcc"], 3), ours=True, note="mean of the 8 single seeds, structure-averaged, same labels"),
   dict(m="Seq2Pocket (bioRxiv preprint, May 2026)", set="184 chains · 55,572 residues · 5.68% positive", auc=.894, pr=.475, mcc=.460, note="single fine-tuned ESM2-3B model; MCC 0.473 without its smoothing step; same label definition and near-identical positive rate as ours", src="seq2pocket"),
   dict(m="CryptoBench model, re-evaluated by Seq2Pocket", set="same 184 chains", auc=.871, pr=.382, mcc=.395, note="the CryptoBench baseline as scored in Seq2Pocket’s own evaluation", src="seq2pocket"),
   dict(m="CryptoBench model, as published (CB-full)", set="CryptoBench full test split", auc=.86, pr=.36, mcc=.39, note="ESM2-3B + neural network", src="cryptobench"),
@@ -29,14 +29,14 @@ D = dict(
   dict(m="P2Rank on holo structures (CB-P2RANK-holo)", set="ligand-bound structures", auc=.89, pr=.34, mcc=.38, note="uses the bound structure, so not an apo prediction; shown for reference", src="cryptobench"),
  ],
  macro=[
-  dict(m="TDA-EGNN, final model (this work)", set="%d proteins" % m["n_macro"], auc=m["macro"]["roc"], pr=m["macro"]["pr"], mcc=m["macro"]["mcc"], f1=m["macro"]["f1"], ours=True, note="sibling-averaged; official labels; threshold tuned on validation"),
+  dict(m="TDA-EGNN, final model (this work)", set="%d proteins" % m["n_macro"], auc=m["macro"]["roc"], pr=m["macro"]["pr"], mcc=m["macro"]["mcc"], f1=m["macro"]["f1"], ours=True, note="structure-averaged; official labels; threshold tuned on validation"),
   dict(m="UniPocket (ACM-BCB 2026)", set="193 proteins", auc=.816, pr=.410, mcc=None, f1=None, note="AUC re-confirmed as macro-averaged; AUPRC as cited in the paper draft", src="unipocket"),
   dict(m="Algebraic Counting Field (arXiv, Oct 2026)", set="192 units", auc=.799, pr=.376, mcc=.304, f1=.333, note="per-unit average; accepted to PSB 2027", src="acf"),
   dict(m="P2Rank 2.5, same protocol as above", set="192 units", auc=.793, pr=.358, mcc=.285, f1=.302, note="reported in the same paper", src="acf"),
  ],
  pocketminer=[
   dict(m="PocketMiner", set="its own test set, 35 proteins", auc="0.87", pr="-", note="value as reported in its paper"),
-  dict(m="TDA-EGNN, final model (this work)", set="same set, 34 usable proteins, pooled", auc="0.943", pr="0.924", ours=True, note="0.969 on the 6 proteins with no relative in training data (Phase 311)"),
+  dict(m="TDA-EGNN, final model (this work)", set="same set, 34 usable proteins, pooled", auc="0.953", pr="0.936", ours=True, note="0.975 on the 6 proteins with no relative in training data (Phase 322e, structure-averaged inference)"),
   dict(m="ProMoSite", set="19-pair filtered subset only", auc="0.91", pr="0.84", note="different subset, so not comparable", src="promosite"),
   dict(m="AE-PocketMiner (bioRxiv, May 2026)", set="PocketMiner test set", auc="not retrieved", pr="not retrieved", note="reported to beat PocketMiner; the numbers could not be read from the preprint", src="aepm"),
  ],
