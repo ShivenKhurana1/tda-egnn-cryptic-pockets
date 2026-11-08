@@ -733,6 +733,21 @@ exposure geometry:
   neither a sibling nor a model. Every test, external and prospective number in the Phase 311 and 313 entries, the benchmark page,
   the ISEF figures and the guide now comes from this run.
 
+* Phase 323 (how to weight the structure set; pre-registered before any test number). Phase 322 showed that on the CV chains with no
+  PDB sibling the AlphaFold model ALONE beats the apo crystal (+0.024) and even beats the apo + model mean (0.5942 vs 0.5895), which
+  hints that the equal-weight mean over apo, siblings and model is not the best combiner. Selection instrument: the Phase 322b CV
+  predictions (760 chains, 8 seeds, apo + PDB siblings + AlphaFold model per chain), criterion = pooled PR of the 8-seed ensemble
+  over all 760 chains. Weight families, both on a simplex grid with step 0.05: (A) class means, p = w_a apo + w_s mean(siblings) +
+  w_m model, renormalised over the classes the chain has; (B) per structure, p = (w_a apo + w_s sum(siblings) + w_m model) / (w_a +
+  n_s w_s + w_m). The equal-weight deployed mean is family B with w = (1, 1, 1)/3. RULE: take the argmax over both families; if its
+  CV gain over the deployed mean is below 0.002 pooled PR the phase stops as FUTILE and nothing is run on test. Otherwise PRIMARY:
+  pooled PR of the 8-seed ensemble on the 182 test chains of the Phase 322e run, reweighted with the CV-chosen weights vs the
+  deployed equal mean, paired chain bootstrap (2000) with the 95% CI excluding zero. GUARD: ensemble per-protein AP on the 182 test
+  proteins must not have its CI entirely below zero. Secondary: the 53 test chains with a model and no sibling, the 16 strictly
+  cryptic proteins (AUC, P@20), pooled ROC and MCC at the val threshold, and the three external sets with the same weights (pooled
+  ROC, sibling-only / apo-only unchanged). If confirmed, the chosen weights become the deployed combiner and every reported number is
+  re-scored through phase322/rescore_all.sh; if not, the equal mean stays. Code: cryptic-pocket/phase323/explore323_cv.py
+  (selection), analyze323.py (test).
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
