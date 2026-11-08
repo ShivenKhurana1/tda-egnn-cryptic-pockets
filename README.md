@@ -12,6 +12,7 @@ binding-site residues and cryptic pockets. All training and evaluation runs on K
 | `paper.md` | Manuscript for Phases 1-162 (main pipeline + CryptoBench transfer/ensemble). **Predates the geometry control below.** |
 | `prediction_graphs/` | ROC/PR/probability plots and a real-protein prediction example, with a plain-language README. |
 | `cryptic-pocket/` | Phases 163+: TDA component ablations, hard-generalization split, experimental-site validation, localization, manuscript (`phase167_validation/phase214_FINAL_MANUSCRIPT.md`), and the controls added afterwards (Phases 225-232). |
+| `tool/` | Public prediction tool for the final model: `predict.py` CLI, Kaggle/Colab notebook, README with usage and accuracy. |
 | `out_*`, `push/` | Kaggle run outputs and kernel metadata for the early phases. |
 
 ## Status of the central claim (read before citing any topology result)

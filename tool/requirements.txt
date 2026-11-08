@@ -1,0 +1,9 @@
+torch>=2.1
+numpy
+scipy
+joblib
+biopython==1.84
+gudhi
+transformers>=4.40
+sentencepiece
+kagglehub
