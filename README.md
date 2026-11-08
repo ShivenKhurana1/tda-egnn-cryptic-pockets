@@ -767,8 +767,11 @@ exposure geometry:
   with their Phase 48 z-score mean and std, dims, the val-chosen MCC threshold, per-seed val PR and epochs) and a reference bundle of
   three test chains with every input tensor and the per-seed predictions is saved (tool_reference.pt), so a standalone featuriser can
   be checked against the training-time features. Earlier phases kept only predictions, so no fine-tuned weights existed before this
-  run. Kernel blackpearls1/phase324-tool-weights; the first push on 2026-11-08 was refused because the weekly GPU quota was used up,
-  and it is retried until the quota resets. Code: cryptic-pocket/phase324/build_nb324.py, tail_cell.py.
+  run. Kernel blackpearls1/phase324-tool-weights. The GPU push on 2026-11-08 was refused because the weekly GPU quota was used up,
+  so the run moved to CPU in three kernels: 324e1 computes the ESM2-650M and SaProt embeddings, 324e2 the ProtT5 embeddings (fp32),
+  and the training kernel loads both and is otherwise unchanged. CPU embeddings are fp32 rather than fp16 and CPU training is
+  deterministic, so the seeds differ from Phase 322e's GPU run; the predictions are re-scored against 322e.
+  Code: cryptic-pocket/phase324/build_nb324.py, tail_cell.py, build_nb324cpu.py.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
