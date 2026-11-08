@@ -633,6 +633,18 @@ exposure geometry:
   concentrated where the site actually moves between structures, and a single predicted model usually sits close to one deposited state.
   Adopted only if PRIMARY is confirmed and the GUARD passes, and then only after a Phase 321c-style deployment run on test. Kernels
   blackpearls1/phase322a-afdb (CPU) and blackpearls1/phase322b-afdb-cv (~45 min). Code/results: cryptic-pocket/phase322/.
+  RESULT, version 1 (first pass, 2026-11-07; cryptic-pocket/phase322/v1/): CONFIRMED on the pre-registered primary and the guard, but
+  on reduced coverage. The download step lost 617 of 1,417 AlphaFold DB files to throttling of Kaggle egress and misread 23 that arrived
+  gzip-compressed, so only 560 of 942 chains got a model (CV 450 of 760; of the 270 CV chains with no PDB sibling 161; test 110 of 182, of
+  its 56 no-sibling chains 35). Models sit close to the apo crystal (CA RMSD median 1.28 A, site 1.79 A, > 2 A at the site for 44%; pLDDT
+  median 96). PRIMARY (161 chains, no PDB sibling): pooled PR 0.5562 -> 0.5769, +0.0206 (95% CI +0.0124 to +0.0283), 8/8 seeds up (per-seed
+  +0.0221, t p=1.3e-6). GUARD (450 chains with a model): deployed + model vs deployed 0.4544 -> 0.4637, +0.0093 (+0.0056 to +0.0130). All
+  760 chains: deployed 0.4551 -> 0.4604, +0.0054 (+0.0032 to +0.0075). Secondary: cryptic-enriched primary +0.0233 (+0.0103 to +0.0347,
+  n=55); site moved > 2 A +0.0267 vs still +0.0140, both positive; pLDDT >= 90 +0.0201 (n=150; < 90 only 11 chains); the model ALONE beats
+  the apo crystal on the primary set (+0.0286, +0.0120 to +0.0444), so the gain is not only averaging; balanced combiner +0.0089, no better
+  than the plain mean. Ensemble per-protein on the primary set: AUC +0.0046, AP +0.0147 (up 111 / down 50), P@20 +0.0084, all CIs above
+  zero. Version 2 (robust downloads: gzip bodies decompressed, status codes logged, Retry-After backoff, 6 threads plus sequential passes,
+  >= 95% completeness asserted) reruns 322a and 322b for full coverage; the verdict that counts is version 2's.
 
 ## Not in this repository
 

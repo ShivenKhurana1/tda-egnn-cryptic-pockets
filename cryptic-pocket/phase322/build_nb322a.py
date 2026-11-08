@@ -27,16 +27,26 @@ cells[0]["source"] = "# Phase 322a - AlphaFold DB models of every CryptoBench ch
 
 cells[5]["source"] = r'''# ---- AlphaFold DB entries per UniProt accession (every listed model: isoforms and fragments are all tried later) ----
 UNIS = sorted({UNI[str(d.pdb_id).lower()] for d in CB}); t0 = time.time(); AFD = Path("/kaggle/tmp/afdb"); AFD.mkdir(parents=True, exist_ok=True)
-def get(url, tries=4):
+DLWHY = {}
+def _why(k): DLWHY[k] = DLWHY.get(k, 0) + 1
+def get(url, tries=8, base=3.0):
+    """GET with exponential backoff; honours Retry-After; a gzip-compressed body (some AlphaFold DB files arrive that way) is decompressed.
+    Returns the bytes or None; the reason of the final failure is counted in DLWHY."""
+    last = "unknown"
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (phase322a; python-urllib)"})
-            with urllib.request.urlopen(req, timeout=60) as r: return r.read()
+            with urllib.request.urlopen(req, timeout=90) as r: b = r.read()
+            if b[:2] == b"\x1f\x8b": b = gzip.decompress(b)
+            return b
         except urllib.error.HTTPError as e:
-            if e.code == 404: return None
-            time.sleep(2 * (i + 1))
-        except Exception: time.sleep(2 * (i + 1))
-    return None
+            if e.code == 404: _why("404"); return None
+            last = f"http{e.code}"; ra = e.headers.get("Retry-After") if e.headers else None
+            try: wait = max(float(ra), base * (i + 1)) if ra else base * (i + 1)
+            except ValueError: wait = base * (i + 1)
+            time.sleep(min(wait, 120))
+        except Exception as ex: last = type(ex).__name__; time.sleep(base * (i + 1))
+    _why(last); return None
 def api(acc):
     b = get(f"https://alphafold.ebi.ac.uk/api/prediction/{acc}")
     if b is None: return acc, []
@@ -51,11 +61,19 @@ def dl(e):
     p = AFD / (e["entry"] + ".pdb.gz")
     if p.exists() and p.stat().st_size > 500: return e["entry"], p
     b = get(e["url"])
-    if b and len(b) > 500: p.write_bytes(gzip.compress(b)); return e["entry"], p
-    return e["entry"], None
+    if b is None: return e["entry"], None
+    if len(b) < 500 or not (b.startswith(b"HEADER") or b"\nATOM" in b[:4000]): _why("badbody"); return e["entry"], None
+    p.write_bytes(gzip.compress(b)); return e["entry"], p
 ents = {e["entry"]: e for v in AFE.values() for e in v}
-with ThreadPoolExecutor(16) as ex: AFP = dict(ex.map(dl, ents.values()))
-print(f"models downloaded {sum(p is not None for p in AFP.values())}/{len(ents)} [{(time.time()-t0)/60:.1f}m]")
+with ThreadPoolExecutor(6) as ex: AFP = dict(ex.map(dl, ents.values()))
+print(f"models downloaded (pass 1, 6 threads) {sum(p is not None for p in AFP.values())}/{len(ents)}; failure reasons {DLWHY} [{(time.time()-t0)/60:.1f}m]", flush=True)
+for rnd in range(3):  # sequential second passes over what is still missing (the first run lost 617/1417 to throttling of Kaggle egress)
+    miss = [e for e in ents.values() if AFP.get(e["entry"]) is None]
+    if not miss: break
+    DLWHY.clear(); time.sleep(30)
+    for e in miss: AFP[e["entry"]] = dl(e)[1]; time.sleep(0.3)
+    print(f"models downloaded (pass {rnd + 2}, sequential) {sum(p is not None for p in AFP.values())}/{len(ents)}; failure reasons {DLWHY} [{(time.time()-t0)/60:.1f}m]", flush=True)
+assert sum(p is not None for p in AFP.values()) >= 0.95 * len(ents), "AlphaFold DB downloads still incomplete"
 S321 = json.load(open(locate("phase321a_summary.json")))["stats"]
 '''
 
