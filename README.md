@@ -659,6 +659,17 @@ exposure geometry:
   external and prospective sets get AlphaFold models too (a 321e/321f-style pass) so that every reported number again uses the deployed
   inference. Kernel blackpearls1/phase322c-afdb-test (~45 min). allavg_preds.py turns a 322c prediction file into a plain prediction file
   whose probability is the deployed + model mean, for the benchmark and analysis scripts.
+  RESULT, version 2 (2026-11-07, full coverage, the verdict that counts; cryptic-pocket/phase322/p322_summary.json, analyze322.log):
+  CONFIRMED. PRIMARY (253 CV chains with a model and no PDB sibling): pooled PR 0.5701 -> 0.5895, +0.0194 (95% CI +0.0129 to +0.0249),
+  8/8 seeds up (per-seed +0.0212, t p=4.6e-7, Wilcoxon p=0.0078). GUARD (720 chains with a model): deployed + model vs deployed 0.4587 ->
+  0.4669, +0.0082 (+0.0054 to +0.0110). All 760 CV chains: deployed 0.4552 -> 0.4630, +0.0078 (+0.0050 to +0.0103); over apo-only the
+  full structure set gives +0.0178 on the 720 covered chains. Secondary: cryptic-enriched primary +0.0184 (+0.0081 to +0.0288, n=83); site
+  moved > 2 A +0.0242 (n=124) vs still +0.0126 (n=129), both above zero, the same ordering as Phase 321b; pLDDT >= 90 +0.0201 (n=231), < 90
+  +0.0065 crossing zero (n=22); the model ALONE beats the apo crystal (+0.0241, +0.0119 to +0.0362), so the predicted structure is a
+  better single input than the deposited apo chain for these chains and the gain is not only variance reduction; balanced combiner +0.0078,
+  identical to the plain mean. Ensemble per-protein on the primary set: AUC +0.0037, AP +0.0128 (up 172 / down 81), P@20 +0.0111, all
+  CIs above zero; on all 760 chains with the deployed combination AUC +0.0016, AP +0.0055, P@20 +0.0049, all above zero. Version 1
+  (161 chains) and version 2 agree to within 0.001 on the primary. 322c pushed 22:5x.
 
 ## Not in this repository
 

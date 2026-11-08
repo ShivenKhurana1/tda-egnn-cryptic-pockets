@@ -1,0 +1,28 @@
+seeds [0, 1, 2, 3, 4, 5, 6, 7]; early-stopping epochs median 11
+CV 760 chains; cryptic-enriched 379; with an AlphaFold model 720; without a PDB sibling 270; primary set (model, no PDB sibling) 253, of which cryptic-enriched 83
+[PRIMARY apo + AlphaFold vs apo, chains with no PDB sibling]
+  pooled PR primary                      n=253: 0.5701 -> 0.5895, +0.0194 (95% CI +0.0129 to +0.0249)
+[GUARD deployed + AlphaFold vs deployed, all chains with a model]
+  pooled PR guard                        n=720: 0.4587 -> 0.4669, +0.0082 (95% CI +0.0054 to +0.0110)
+PRIMARY -> CONFIRMED
+[secondary]
+  pooled PR primary_enr [apo_af vs apo]  n= 83: 0.3730 -> 0.3913, +0.0184 (95% CI +0.0081 to +0.0288)
+  pooled PR all_dep_af_vs_dep [dep_af vs dep] n=760: 0.4552 -> 0.4630, +0.0078 (95% CI +0.0050 to +0.0103)
+  pooled PR afc_apo_af_vs_apo [apo_af vs apo] n=720: 0.4491 -> 0.4653, +0.0163 (95% CI +0.0095 to +0.0256)
+  pooled PR pri_plddt>=90 [apo_af vs apo] n=231: 0.5754 -> 0.5956, +0.0201 (95% CI +0.0136 to +0.0264)
+  pooled PR pri_plddt<90 [apo_af vs apo] n= 22: 0.5198 -> 0.5263, +0.0065 (95% CI -0.0099 to +0.0193)
+  pooled PR pri_site_moved>2A [apo_af vs apo] n=124: 0.6220 -> 0.6462, +0.0242 (95% CI +0.0157 to +0.0322)
+  pooled PR pri_site_still [apo_af vs apo] n=129: 0.5158 -> 0.5284, +0.0126 (95% CI +0.0039 to +0.0200)
+  pooled PR pri_af_only_vs_apo [af_only vs apo] n=253: 0.5701 -> 0.5942, +0.0241 (95% CI +0.0119 to +0.0362)
+  pooled PR afc_balanced_vs_dep [balanced vs dep] n=720: 0.4587 -> 0.4665, +0.0078 (95% CI +0.0050 to +0.0110)
+  pooled PR afc_dep_af_vs_apo [dep_af vs apo] n=720: 0.4491 -> 0.4669, +0.0178 (95% CI +0.0107 to +0.0278)
+per-seed pooled PR on the primary set: 0.5062 -> 0.5274, +0.0212 8/8  t p=4.58e-07  W p=0.00781
+  ensemble per-protein AUC primary    [apo_af vs apo] n=253: 0.9205 -> 0.9242, +0.0037 (CI +0.0018 to +0.0057), up 172 / down 77
+  ensemble per-protein AP  primary    [apo_af vs apo] n=253: 0.6063 -> 0.6190, +0.0128 (CI +0.0086 to +0.0170), up 172 / down 81
+  ensemble per-protein P20 primary    [apo_af vs apo] n=253: 0.5405 -> 0.5516, +0.0111 (CI +0.0057 to +0.0158), up 74 / down 35
+  ensemble per-protein AUC afc_dep    [dep_af vs dep] n=720: 0.8589 -> 0.8606, +0.0016 (CI +0.0009 to +0.0024), up 415 / down 279
+  ensemble per-protein AP  afc_dep    [dep_af vs dep] n=720: 0.5014 -> 0.5072, +0.0059 (CI +0.0041 to +0.0077), up 418 / down 294
+  ensemble per-protein P20 afc_dep    [dep_af vs dep] n=720: 0.4427 -> 0.4478, +0.0051 (CI +0.0029 to +0.0074), up 119 / down 69
+  ensemble per-protein AUC all_dep    [dep_af vs dep] n=760: 0.8599 -> 0.8615, +0.0016 (CI +0.0008 to +0.0023), up 415 / down 279
+  ensemble per-protein AP  all_dep    [dep_af vs dep] n=760: 0.4987 -> 0.5042, +0.0055 (CI +0.0039 to +0.0073), up 418 / down 294
+  ensemble per-protein P20 all_dep    [dep_af vs dep] n=760: 0.4388 -> 0.4437, +0.0049 (CI +0.0028 to +0.0070), up 119 / down 69
