@@ -747,7 +747,20 @@ exposure geometry:
   cryptic proteins (AUC, P@20), pooled ROC and MCC at the val threshold, and the three external sets with the same weights (pooled
   ROC, sibling-only / apo-only unchanged). If confirmed, the chosen weights become the deployed combiner and every reported number is
   re-scored through phase322/rescore_all.sh; if not, the equal mean stays. Code: cryptic-pocket/phase323/explore323_cv.py
-  (selection), analyze323.py (test).
+  (selection), analyze323.py (test). SELECTION RESULT (2026-11-08; cryptic-pocket/phase323/explore323_cv.log, p323_cv_summary.json):
+  the grid is flat near its top but every leading entry sets w_apo = 0 and leans on the model; the argmax is family B, w = (0, 0.15,
+  0.85): CV pooled PR 0.4630 -> 0.4683, +0.0053, 8/8 seeds, so the test confirmation ran. TEST RESULT (analyze323_test.log,
+  p323_test_summary.json): NOT CONFIRMED. Pooled PR on the 182 test chains 0.4955 -> 0.4998, +0.0043 (95% CI -0.0005 to +0.0095);
+  guard passes (per-protein AP +0.0021, CI -0.0017 to +0.0062) but the primary CI touches zero. Pooled ROC -0.0003, MCC -0.0001,
+  per-protein AUC unchanged; the 53 no-sibling chains +0.0071 (CI -0.0017 to +0.0161); strictly cryptic AUC 0.6585 -> 0.6577, P@20
+  0.244 -> 0.241. External sets with the same weights (p323_external_w.json, p323_prospective_w.json): PocketMiner 0.954 (0.953),
+  clean 0.977 (0.975); benchmark 0.872 (0.873), clean 0.798 (0.797), per-protein 0.855 (0.856); strictly cryptic 0.767 (0.763);
+  prospective 22: 0.656 (0.656). DECISION: the equal mean over apo, PDB siblings and AlphaFold model stays the deployed combiner;
+  nothing reported changes. Reading: the CV preference for the model over the apo crystal is real (8/8 seeds, +0.024 model-alone in
+  Phase 322) but half its size on test and within noise, and it buys nothing on ROC, MCC or the cryptic subset, so dropping the
+  deposited structure is not justified by this evidence. Structure-set weighting is closed; the Phase 322b/322e prediction files (p,
+  ps, pa per chain and seed) allow any further combiner to be tested offline, but a new combiner would need a new pre-registration
+  and a fresh test instrument since the 182 test chains have now been used once for this question.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

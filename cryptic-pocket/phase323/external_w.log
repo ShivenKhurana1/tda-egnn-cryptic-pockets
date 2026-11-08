@@ -1,0 +1,70 @@
+reweighted (w_apo 0.0, w_sib 0.15, w_model 0.85) chains per seed: {'test': 179, 'pocketminer': 23, 'csb_cryptic': 96, 'prospective': 48}
+pocketminer  [all  ]  34 proteins   1735 residues   563 pos | per-seed ROC 0.9384 PR 0.9156 | ensemble ROC 0.9535 PR 0.9373
+pocketminer  [clean]   6 proteins    365 residues   104 pos | per-seed ROC 0.9622 PR 0.9364 | ensemble ROC 0.9772 PR 0.9574
+csb_cryptic  [all  ]  98 proteins  21666 residues  1523 pos | per-seed ROC 0.8545 PR 0.3864 | ensemble ROC 0.8717 PR 0.4182 | per-protein ROC 0.8554
+csb_cryptic  [clean]  16 proteins   3143 residues   270 pos | per-seed ROC 0.7776 PR 0.3292 | ensemble ROC 0.7980 PR 0.3700 | per-protein ROC 0.7589
+CryptoBench strictly cryptic (16 proteins, main-site labels): ensemble ROC 0.7669, per-seed 0.7606
+CryptoBench test ensemble ROC 0.9138 PR 0.4998 (Phase 310 seeds 0-7: 0.9079 / 0.4762)
+max |p| difference vs Phase 310 on test: 9.55e-01
+wrote /tmp/p323_out/external_w.json
+prospective chains scored: 48 (manifest 48)
+P2Rank residue coverage: median 1.000, min 1.000
+
+prospective: 22 proteins
+  ours    per-protein AUC 0.656 (95% CI 0.565-0.734; per-seed mean 0.644), AP 0.110, top-10 hit 0.45, pooled ROC 0.697 PR 0.061 (chance 0.032)
+  P2Rank  per-protein AUC 0.605, AP 0.101, top-10 hit 0.27, pooled ROC 0.622 PR 0.044
+  ours - P2Rank per-protein AUC +0.051 (95% CI -0.047 to +0.151), ours better on 15/22
+
+prospective_knownmasked: 22 proteins
+  ours    per-protein AUC 0.663 (95% CI 0.570-0.746; per-seed mean 0.650), AP 0.106, top-10 hit 0.41, pooled ROC 0.705 PR 0.067 (chance 0.032)
+  P2Rank  per-protein AUC 0.610, AP 0.109, top-10 hit 0.36, pooled ROC 0.629 PR 0.047
+  ours - P2Rank per-protein AUC +0.053 (95% CI -0.054 to +0.154), ours better on 16/22
+
+prospective_cb_clean: 12 proteins
+  ours    per-protein AUC 0.645 (95% CI 0.513-0.758; per-seed mean 0.641), AP 0.138, top-10 hit 0.58, pooled ROC 0.727 PR 0.088 (chance 0.039)
+  P2Rank  per-protein AUC 0.623, AP 0.093, top-10 hit 0.25, pooled ROC 0.625 PR 0.054
+  ours - P2Rank per-protein AUC +0.022 (95% CI -0.106 to +0.142), ours better on 8/12
+
+prospective_cb_clean_knownmasked: 12 proteins
+  ours    per-protein AUC 0.650 (95% CI 0.519-0.760; per-seed mean 0.647), AP 0.133, top-10 hit 0.58, pooled ROC 0.733 PR 0.099 (chance 0.039)
+  P2Rank  per-protein AUC 0.634, AP 0.107, top-10 hit 0.42, pooled ROC 0.632 PR 0.057
+  ours - P2Rank per-protein AUC +0.016 (95% CI -0.118 to +0.139), ours better on 9/12
+
+pool_late_excluded: 26 proteins
+  ours    per-protein AUC 0.698 (95% CI 0.619-0.776; per-seed mean 0.685), AP 0.164, top-10 hit 0.42, pooled ROC 0.748 PR 0.079 (chance 0.032)
+  P2Rank  per-protein AUC 0.704, AP 0.175, top-10 hit 0.46, pooled ROC 0.706 PR 0.097
+  ours - P2Rank per-protein AUC -0.006 (95% CI -0.081 to +0.068), ours better on 12/26
+
+pool_late_excluded_knownmasked: 26 proteins
+  ours    per-protein AUC 0.709 (95% CI 0.629-0.785; per-seed mean 0.695), AP 0.177, top-10 hit 0.46, pooled ROC 0.759 PR 0.102 (chance 0.033)
+  P2Rank  per-protein AUC 0.718, AP 0.197, top-10 hit 0.46, pooled ROC 0.714 PR 0.109
+  ours - P2Rank per-protein AUC -0.009 (95% CI -0.086 to +0.067), ours better on 11/26
+
+per protein (prospective set):
+  3ABG_B   Q12737       533 aa, site   7 | apo 2010-08-18 holo 2025-08-06 PGE                  | ours 0.968 P2Rank 0.496
+  6VO7_A   P42336       140 aa, site  18 | apo 2021-02-03 holo 2025-06-25 A1AIR,A1ATF,A1AZD    | ours 0.892 P2Rank 0.674  [new family]
+  2J0N_B   P18013       187 aa, site   5 | apo 2006-11-02 holo 2024-08-21 DXC                  | ours 0.887 P2Rank 0.645  [new family]
+  2XAP_A   P00452       727 aa, site  21 | apo 2010-04-14 holo 2024-09-04 DTP                  | ours 0.827 P2Rank 0.706
+  5M3H_C   H6QM90       730 aa, site  15 | apo 2016-12-21 holo 2024-09-18 MGT                  | ours 0.821 P2Rank 0.568
+  1Z9W_A   P9WNC5       108 aa, site   8 | apo 2005-04-19 holo 2025-02-19 B55                  | ours 0.806 P2Rank 0.618  [new family]
+  3R6Q_A   Q9LCC6       462 aa, site   9 | apo 2011-07-13 holo 2025-01-15 PGE                  | ours 0.801 P2Rank 0.449  [new family]
+  6H2U_B   Q9UI30       117 aa, site   7 | apo 2019-07-31 holo 2025-06-11 A1CBE                | ours 0.775 P2Rank 0.961
+  6IZY_A   P14340       586 aa, site  46 | apo 2019-12-25 holo 2024-10-30 0XM,A1AJS,A1B0O      | ours 0.747 P2Rank 0.712  [new family]
+  3APM_A   Q9UM07       559 aa, site  30 | apo 2011-01-26 holo 2025-05-28 3YZ,A1BZK            | ours 0.729 P2Rank 0.673  [new family]
+  5TSA_A   A0A0H3LM39   233 aa, site   6 | apo 2017-09-20 holo 2024-11-13 MPG                  | ours 0.711 P2Rank 0.635  [new family]
+  7TGF_A   P02879       259 aa, site   4 | apo 2022-10-12 holo 2025-05-14 IMD                  | ours 0.693 P2Rank 0.347
+  7F5O_A   P17706       293 aa, site  15 | apo 2021-12-29 holo 2024-09-04 FRJ                  | ours 0.689 P2Rank 0.541
+  4O19_A   P43490       471 aa, site   5 | apo 2014-10-22 holo 2025-02-19 PEG                  | ours 0.575 P2Rank 0.815  [new family]
+  7E6J_A   Q12797       429 aa, site   3 | apo 2021-06-30 holo 2024-12-18 PEG                  | ours 0.549 P2Rank 0.908  [new family]
+  1FD9_A   Q5ZXE0       204 aa, site   6 | apo 2001-07-25 holo 2024-11-20 MES,PEG              | ours 0.544 P2Rank 0.344
+  6HPT_A   Q9H611       416 aa, site   5 | apo 2019-01-23 holo 2024-09-18 O0J                  | ours 0.539 P2Rank 0.670
+  1H4A_X   P07320       173 aa, site   6 | apo 2003-05-08 holo 2025-07-23 MNB                  | ours 0.532 P2Rank 0.479  [new family]
+  1DY6_A   P52682       267 aa, site   6 | apo 2001-01-26 holo 2025-07-02 PEG                  | ours 0.529 P2Rank 0.489
+  1JG8_A   Q9X266       342 aa, site   5 | apo 2001-07-04 holo 2025-07-23 PEG                  | ours 0.404 P2Rank 0.405  [new family]
+  4BMA_A   Q4WAR0       465 aa, site  13 | apo 2013-05-15 holo 2025-07-30 YRL                  | ours 0.298 P2Rank 0.703
+  7PZY_AQ  A0A1D8PP14    91 aa, site   7 | apo 2022-05-18 holo 2025-04-23 YMZ                  | ours 0.107 P2Rank 0.467  [new family]
+
+POST HOC split by ligand type (prospective set):
+  druglike      n=14: ours 0.669 (CI 0.544-0.774), P2Rank 0.646, diff +0.022 (CI -0.090 to +0.123), ours better on 10/14
+  additive_only n= 8: ours 0.633 (CI 0.526-0.753), P2Rank 0.532, diff +0.101 (CI -0.096 to +0.288), ours better on 5/8
+wrote /tmp/p323_out/prospective_w.json

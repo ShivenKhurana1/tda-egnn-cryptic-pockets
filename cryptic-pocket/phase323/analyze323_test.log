@@ -1,0 +1,30 @@
+weights w_apo 0.0, w_sib 0.15, w_model 0.85
+seeds [0, 1, 2, 3, 4, 5, 6, 7]; test chains 182, with >= 1 PDB sibling 126, with an AlphaFold model 176, model but no sibling 53
+PRIMARY pooled PR, 182 test chains: equal mean 0.4955, reweighted 0.4998, +0.0043 (95% CI -0.0005 to +0.0095) -> not confirmed
+pooled ROC: equal mean 0.9141, reweighted 0.9138, -0.0003 (CI -0.0026 to +0.0015)
+pooled PR on the 176 chains with a model: equal mean 0.4969, reweighted 0.5013, +0.0044 (CI -0.0005 to +0.0092)
+pooled PR on the 53 chains with a model but no PDB sibling: equal mean 0.6186, reweighted 0.6258, +0.0071 (CI -0.0017 to +0.0161)
+total over apo-only, 182 chains: apo 0.4826, reweighted 0.4998, +0.0173 (CI +0.0080 to +0.0272)
+total pooled ROC over apo-only: 0.9083 -> 0.9138, +0.0055 (CI +0.0006 to +0.0111)
+check, Phase 322e step reproduced here (equal mean vs apo): 0.4826 -> 0.4955, +0.0129
+MCC at val-chosen threshold 0.74: equal mean 0.5073, reweighted 0.5072, -0.0001 (CI -0.0055 to +0.0062)
+MCC total over apo-only: 0.4923 -> 0.5072, +0.0149 (CI +0.0063 to +0.0234)
+  per-protein AUC model    n=176: 0.8824 -> 0.8822, -0.0002 (CI -0.0029 to +0.0024), up 86 / down 83
+  per-protein AP  model    n=176: 0.5439 -> 0.5460, +0.0022 (CI -0.0020 to +0.0063), up 92 / down 81
+  per-protein P20 model    n=176: 0.4713 -> 0.4724, +0.0011 (CI -0.0040 to +0.0065), up 28 / down 29
+  per-protein AUC all      n=182: 0.8789 -> 0.8789, -0.0000 (CI -0.0027 to +0.0025), up 89 / down 83
+  per-protein AP  all      n=182: 0.5354 -> 0.5375, +0.0021 (CI -0.0017 to +0.0062), up 94 / down 82
+  per-protein P20 all      n=182: 0.4640 -> 0.4651, +0.0011 (CI -0.0041 to +0.0066), up 28 / down 29
+GUARD per-protein AP on all test proteins: CI -0.0017 to +0.0062 -> passes
+strictly cryptic test proteins 16, with >= 1 sibling 15, with a model 16
+  per-protein AUC strict   n= 16: 0.6585 -> 0.6577, -0.0008 (CI -0.0104 to +0.0112), up 8 / down 8
+  per-protein AP  strict   n= 16: 0.3225 -> 0.3265, +0.0040 (CI +0.0000 to +0.0081), up 8 / down 8
+  per-protein P20 strict   n= 16: 0.2437 -> 0.2406, -0.0031 (CI -0.0094 to +0.0000), up 0 / down 1
+strict-cryptic head-to-head, main-site labels, 16 proteins
+  this work, apo               P@20 0.228  hit@10 0.50  hit@20 0.50
+  this work, equal mean (322e) P@20 0.244  hit@10 0.50  hit@20 0.50
+  this work, reweighted        P@20 0.241  hit@10 0.50  hit@20 0.50
+  interpretable (cavity)       P@20 0.100  hit@10 0.25  hit@20 0.31
+  ESM-based                    P@20 0.134  hit@10 0.38  hit@20 0.44
+  this work (ESM-free)         P@20 0.184  hit@10 0.56  hit@20 0.69
+  P2Rank 2.5                   P@20 0.084  hit@10 0.31  hit@20 0.44
