@@ -761,6 +761,13 @@ exposure geometry:
   deposited structure is not justified by this evidence. Structure-set weighting is closed; the Phase 322b/322e prediction files (p,
   ps, pa per chain and seed) allow any further combiner to be tested offline, but a new combiner would need a new pre-registration
   and a fresh test instrument since the 182 test chains have now been used once for this question.
+* Phase 324 (weights for the public tool; not a hypothesis test). Phase 322e's notebook unchanged except that each of the 8
+  fine-tuned seeds is saved (stack3_seed{s}.pt), the inference constants are exported (tool_assets.pt: kept topology column names
+  with their Phase 48 z-score mean and std, dims, the val-chosen MCC threshold, per-seed val PR and epochs) and a reference bundle of
+  three test chains with every input tensor and the per-seed predictions is saved (tool_reference.pt), so a standalone featuriser can
+  be checked against the training-time features. Earlier phases kept only predictions, so no fine-tuned weights existed before this
+  run. Kernel blackpearls1/phase324-tool-weights; the first push on 2026-11-08 was refused because the weekly GPU quota was used up,
+  and it is retried until the quota resets. Code: cryptic-pocket/phase324/build_nb324.py, tail_cell.py.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
