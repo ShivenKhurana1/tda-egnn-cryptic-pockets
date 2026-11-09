@@ -4,8 +4,10 @@ Predicts which residues of a protein chain line a cryptic pocket: a binding site
 structure and opens when a ligand binds. It runs the final model of this project (an 8-model TDA-EGNN ensemble) on any protein chain
 of 30 to 1500 residues and returns a probability and a rank for every residue.
 
-> **Status:** the code is complete and tested end to end with stand-in weights. The trained weights are being exported (Phase 324).
-> The public Kaggle dataset `blackpearls1/cryptic-pocket-weights` and the bit-level check against training are still pending.
+> **Status:** released. Weights and code are in the public Kaggle dataset `blackpearls1/cryptic-pocket-weights`. Run from that
+> dataset, the tool reproduces the training-time features and predictions of three reference test chains (`verify_reference.py`:
+> 8-model mean within 0.004 in probability). One chain (1ALB, 131 residues, 8 structures) takes about 80 s on a Kaggle CPU once the
+> language models are downloaded.
 
 ## Quick start
 

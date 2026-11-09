@@ -776,8 +776,10 @@ exposure geometry:
   0.4955 / 0.5073 / 0.8789; PR difference 95% chain bootstrap CI -0.011 to +0.004; ensemble probability correlation 0.977). Strict
   cryptic per-protein AUC 0.681, PocketMiner 0.948, independent benchmark 0.867, prospective 0.662 (322e 0.658 / 0.953 / 0.873 /
   0.656). The CPU retrain matches the GPU run within seed noise; the published numbers stay those of Phase 322e and the tool README
-  lists both. The standalone featuriser reproduces every stored training tensor and the model outputs on the three reference chains
-  (verify_reference.py). Weights released as the public Kaggle dataset blackpearls1/cryptic-pocket-weights.
+  lists both. Run from the published dataset on a Kaggle CPU (push/324v), the tool reproduces every stored structure tensor and the
+  three frozen embeddings exactly; ESM2-3B differs by up to 0.054 (training computed it in fp16 on a GPU), and the network on the
+  tool's own features matches the stored probabilities within 0.021 per seed and 0.004 for the 8-seed mean (verify_reference.py,
+  three reference test chains). Weights released as the public Kaggle dataset blackpearls1/cryptic-pocket-weights.
   Code: cryptic-pocket/phase324/build_nb324.py, tail_cell.py, build_nb324cpu.py, compare324.py.
 ## Not in this repository
 
