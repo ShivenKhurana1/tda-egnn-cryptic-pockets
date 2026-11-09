@@ -56,13 +56,13 @@ def main():
     s = res["summary"]
     print(f"\n{name} chain {chain}: {s['n_residues']} residues averaged over {len(s['structures'])} structure(s); "
           f"{s['n_above_threshold']} residues at or above the threshold {s['threshold']:.2f}")
-    print(f"{'rank':>4}  {'residue':<10} probability")
+    print(f"{'rank':>4}  {'residue':<10} probability  calibrated")
     for r in sorted(res["rows"], key=lambda r: r["rank"])[:a.top]:
-        print(f"{r['rank']:>4}  {r['resname'] + str(r['resnum']) + r['icode']:<10} {r['probability']:.3f}")
+        print(f"{r['rank']:>4}  {r['resname'] + str(r['resnum']) + r['icode']:<10} {r['probability']:.3f}        {r['calibrated_probability']:.3f}")
     print("\ncandidate pockets (ranked by summed probability)" + ("; open = P2Rank already sees a pocket in the input structure" if a.p2rank else ""))
     for q in res["pockets"]:
         st = f"  {q['state']:6s} (P2Rank {q['p2rank_mean']:.2f})" if "state" in q else ""
-        print(f"  {q['pocket']}. score {q['score']:.2f}, {q['n_residues']} residues, mean probability {q['mean_probability']:.2f}{st}")
+        print(f"  {q['pocket']}. score {q['score']:.2f} (confidence {q['confidence']:.2f}), {q['n_residues']} residues, mean probability {q['mean_probability']:.2f}{st}")
         print("     " + " ".join(q["residues"]))
     print("\nwrote " + ", ".join(str(f) for f in files))
 

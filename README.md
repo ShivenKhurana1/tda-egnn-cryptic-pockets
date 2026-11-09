@@ -824,6 +824,22 @@ exposure geometry:
   5-fold CV sensitivity 0.69 / specificity 0.90) it calls 52% of strict hit pockets closed vs 10% of pre-formed ones. Adopted in the
   tool: candidate pockets always (crypticpocket/pockets.py, identical to the evaluation on all 1040 chains), the open/closed call
   with --p2rank (Java). Code: cryptic-pocket/phase327/records327.py, pockets327.py, openness327.py; logs p327a.log, p327b.log.
+* Phase 328 (free flexibility signal; local CPU, no training): NULL. The spread of the per-structure probabilities across the deployed
+  structure set (apo, ligand-free siblings, AlphaFold; median 3 structures) as a site signal. Among each chain's 30 most probable
+  residues the spread is lower on site residues, not higher (per-chain AUC 0.42 CV / 0.40 test other / 0.44 strict), most likely the
+  ceiling on confident residues. Residue re-scoring base + lam * spread, selected on CV (lam 0.5): +0.0008 per-protein AUC on test other
+  [-0.0001, 0.0019] and strict [-0.0006, 0.0024]. A logistic pocket re-ranker (summed, mean, max probability, size, rank, spread, and
+  optionally P2Rank) fitted on CV pockets reproduces the summed-probability order exactly on test. The structures the ensemble already
+  averages over carry no site information beyond their mean, which also lowers the expected value of flexibility inputs (step 3).
+  Code: cryptic-pocket/phase328/disagree328.py; log p328.log.
+* Phase 329 (calibrated tool outputs; local CPU, no training). Isotonic map from the deployed probability to the residue label, fitted on
+  the 760 held-out CV chains (deployed predictions, Phase 306 rule), scored on the released models' deployed test predictions: ECE
+  0.114 -> 0.0025, Brier 0.072 -> 0.038, ROC 0.9126 -> 0.9125. The comparison fit on the released models' 60 validation chains (apo
+  only, the only form saved) reaches 0.0083. Pocket confidence, isotonic P(centre within 8 A of the labelled site | summed
+  probability) on CV top-3 pockets: test ECE 0.036. Deviation recorded after the first run: both fits ended in a step to 1.0 on a
+  handful of points, so the tail is pooled to at least 1000 residues / 50 pockets (residue curve tops at 0.71, pocket at 0.60).
+  Adopted in the tool: calibrated_probability per residue and confidence per pocket (crypticpocket/calibration.json).
+  Code: cryptic-pocket/phase329/calib329.py; log p329.log; curves calibration329.json.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

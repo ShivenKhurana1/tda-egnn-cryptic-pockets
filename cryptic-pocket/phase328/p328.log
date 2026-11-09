@@ -1,0 +1,28 @@
+records 1040 | deployed mean mismatches 0 | structures per chain median 3 | single-structure chains 114
+
+Descriptive: structure spread, site vs non-site among the top-30 residues (AUC)
+  cv         mean per-chain AUC 0.424 (n=548)
+  test other mean per-chain AUC 0.399 (n=144)
+  strict     mean per-chain AUC 0.436 (n=98)
+
+328a residue level (per-protein AUC | pooled PR AUC)
+  base                   cv 0.8620 | 0.4094  test other 0.8943 | 0.4993  strict 0.8282 | 0.3703
+  max                    cv 0.8635 | 0.4056  test other 0.8948 | 0.4985  strict 0.8308 | 0.3598
+  base+0.25*std_struct   cv 0.8625 | 0.4100  test other 0.8948 | 0.5001  strict 0.8287 | 0.3696
+  base+0.5*std_struct    cv 0.8629 | 0.4099  test other 0.8951 | 0.5006  strict 0.8290 | 0.3684
+  base+1*std_struct      cv 0.8635 | 0.4037  test other 0.8952 | 0.4958  strict 0.8295 | 0.3615
+  base+2*std_struct      cv 0.8622 | 0.3581  test other 0.8932 | 0.4469  strict 0.8286 | 0.3370
+  base+0.5*std_seed      cv 0.8612 | 0.4051  test other 0.8936 | 0.4965  strict 0.8296 | 0.3760
+  base+1*std_seed        cv 0.8570 | 0.3259  test other 0.8902 | 0.4098  strict 0.8283 | 0.3479
+  SELECTED on CV: base+0.5*std_struct
+  test other base+0.5*std_struct minus base per-protein AUC +0.0008 [-0.0001, +0.0019]
+  strict     base+0.5*std_struct minus base per-protein AUC +0.0008 [-0.0006, +0.0024]
+
+328b pocket re-ranker
+  summed-probability order, CV: success@1 0.514 @3 0.699
+  A no P2Rank       5-fold CV: success@1 0.516 @3 0.699
+  A without spread  5-fold CV: success@1 0.516 @3 0.699
+  B with P2Rank     5-fold CV: success@1 0.513 @3 0.700
+  A no P2Rank       fitted on CV -> test other: @1 0.572 (base 0.572) @3 0.777 (base 0.777)  strict: @1 0.500 (base 0.500) @3 0.693 (base 0.693)
+  A without spread  fitted on CV -> test other: @1 0.572 (base 0.572) @3 0.777 (base 0.777)  strict: @1 0.500 (base 0.500) @3 0.693 (base 0.693)
+  B with P2Rank     fitted on CV -> test other: @1 0.572 (base 0.572) @3 0.777 (base 0.777)  strict: @1 0.500 (base 0.500) @3 0.693 (base 0.693)

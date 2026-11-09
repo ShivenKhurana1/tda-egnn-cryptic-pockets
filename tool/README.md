@@ -39,14 +39,16 @@ For `--pdb 1ALB --chain A` the tool writes four files to `cryptic_pocket_out/`:
 
 | File | Contents |
 |---|---|
-| `1alb_A_residues.csv` | every residue: number, insertion code, name, `probability`, `probability_input_only`, `rank`, `above_threshold`, `candidate_pocket` |
-| `1alb_A_pockets.csv` | the candidate pockets: rank, size, summed and mean probability, centre, residues, and with `--p2rank` the open/closed call |
+| `1alb_A_residues.csv` | every residue: number, insertion code, name, `probability`, `calibrated_probability`, `probability_input_only`, `rank`, `above_threshold`, `candidate_pocket` |
+| `1alb_A_pockets.csv` | the candidate pockets: rank, size, summed and mean probability, confidence, centre, residues, and with `--p2rank` the open/closed call |
 | `1alb_A_summary.json` | structures averaged over, top 20 residues, candidate pockets, predicted pocket centre, threshold |
 | `1alb_A_pocket.pdb` | the chain with probability x 100 in the B-factor column |
 
-`above_threshold` is 1 when the probability reaches the threshold of 0.74. That threshold maximised the Matthews correlation on the
-validation proteins. The raw probabilities are overconfident: the expected calibration error on test is 0.16. Read them as a ranking.
-The top-ranked residues are the useful output. In PyMOL, `spectrum b, blue_red` colours the structure by probability.
+`above_threshold` is 1 when the probability reaches the threshold of 0.75. That threshold maximised the Matthews correlation on the
+validation proteins. The raw `probability` is overconfident (expected calibration error 0.114 on test) and is best read as a
+ranking. `calibrated_probability` maps it through an isotonic curve fitted on the 760 held-out cross-validation chains (Phase 329).
+On test, the calibration error is then 0.003 and the ranking is unchanged: of residues given about 0.4, about 40% line a binding
+site. The threshold of 0.75 corresponds to a calibrated 0.28. In PyMOL, `spectrum b, blue_red` colours the structure by probability.
 
 ### Candidate pockets
 
@@ -63,6 +65,10 @@ cross-validation chains and then scored once on test (Phase 327). A pocket is a 
 | CV (760) | 0.51 | 0.70 | 0.57 | 10 residues |
 
 The model's own pockets also beat P2Rank's apo pockets re-ranked by the model (strictly cryptic: 0.69 vs 0.52 in the top 3).
+
+`confidence` is the share of cross-validation pockets with the same summed probability whose centre lay within 8 A of the labelled
+site (isotonic, Phase 329; calibration error 0.036 on test pockets). It runs from about 0.1 to 0.6. It is a lower bound: a pocket at a
+real but unlabelled binding site counts as a miss, and Phase 326 found that most confident misses are such sites.
 
 **Open or closed** (`--p2rank`, needs Java 17 or later and [P2Rank 2.5.1](https://github.com/rdk/p2rank/releases/tag/2.5.1)). P2Rank
 predicts ligand-binding pockets from a single structure, so it sees pockets that are already open. A candidate pocket is `open` when

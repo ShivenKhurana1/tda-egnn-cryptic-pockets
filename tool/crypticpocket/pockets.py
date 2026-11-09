@@ -5,7 +5,9 @@ test proteins a top-3 pocket centre lies within 8 A of the site centre for 69%, 
 
 Optional open/closed call with P2Rank (Java): a pocket is 'open' when the mean P2Rank probability of its residues in the input
 structure exceeds 0.063, i.e. a ligand-binding pocket is already visible there, and 'closed' otherwise. Threshold from the true sites
-of the labelled test chains (cross-validated sensitivity 0.69, specificity 0.90 for cryptic vs pre-formed)."""
+of the labelled test chains (cross-validated sensitivity 0.69, specificity 0.90 for cryptic vs pre-formed).
+
+Calibration (Phase 329): see calibrate()."""
 import csv
 import gzip
 import shutil
@@ -15,8 +17,18 @@ from pathlib import Path
 
 import numpy as np
 
+_CAL = __import__("json").load(open(Path(__file__).with_name("calibration.json")))
+
 K_CANDIDATES, RADIUS, MIN_SIZE = 30, 12.0, 3
 P2RANK_OPEN = 0.063
+
+
+def calibrate(values, kind):
+    """Phase 329 isotonic maps fitted on held-out CV chains (deployed predictions). kind 'residue': probability -> observed share of
+    pocket-lining residues (test ECE 0.114 -> 0.003). kind 'pocket': summed probability -> share of pockets centred within 8 A of the
+    labelled site (test ECE 0.036); a lower bound, since a pocket at an unlabelled real site counts as a miss."""
+    c = _CAL[kind]
+    return np.interp(np.asarray(values, float), c["x"], c["y"])
 
 
 def group_pockets(p, centroids, k=K_CANDIDATES, radius=RADIUS, min_size=MIN_SIZE):

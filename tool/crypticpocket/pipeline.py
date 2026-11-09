@@ -13,7 +13,7 @@ from scipy.spatial import cKDTree
 
 from . import embed, fetch
 from .model import load_seed
-from .pockets import P2RANK_OPEN, group_pockets, p2rank_probabilities
+from .pockets import P2RANK_OPEN, calibrate, group_pockets, p2rank_probabilities
 from .structure import (AA_ALPHABET, AA_TO_IDX, MAX_RES, MIN_RES, TopoScaler, chain_parse, graph_of, hetero_atoms, map_onto,
                         topo_for_chain, load_structure)
 from .weights import find_weights, load_assets
@@ -174,7 +174,8 @@ def predict(structure_path, chain, weights=None, *, pdb_id=None, uniprot=None, s
         log(f"  P2Rank on the input structure [{time.time() - t0:.0f}s]")
     pockets = []
     for k, q in enumerate(group_pockets(p_all, np.stack([a.mean(0) for a in apo["per"]]))[:n_pockets], 1):
-        d = dict(pocket=k, n_residues=len(q["idx"]), score=round(q["score"], 3), mean_probability=round(q["mean_probability"], 3),
+        d = dict(pocket=k, n_residues=len(q["idx"]), score=round(q["score"], 3), confidence=round(float(calibrate(q["score"], "pocket")), 3),
+                 mean_probability=round(q["mean_probability"], 3),
                  centre=[round(float(v), 2) for v in q["centre"]], residues=[label(i) for i in q["idx"]], idx=q["idx"].tolist())
         if P2 is not None:
             d["p2rank_mean"] = round(float(P2[q["idx"]].mean()), 3)
@@ -183,8 +184,10 @@ def predict(structure_path, chain, weights=None, *, pdb_id=None, uniprot=None, s
     which = np.zeros(n, int)
     for q in pockets:
         which[q["idx"]] = q["pocket"]
+    p_cal = calibrate(p_all, "residue")
     rows = [dict(chain=chain, resnum=apo["ids"][i]["resnum"], icode=apo["ids"][i]["icode"], resname=apo["ids"][i]["resname"], aa=seq[i],
-                 probability=round(float(p_all[i]), 4), probability_input_only=round(float(p_apo[i]), 4), rank=int(rank[i]),
+                 probability=round(float(p_all[i]), 4), calibrated_probability=round(float(p_cal[i]), 4),
+                 probability_input_only=round(float(p_apo[i]), 4), rank=int(rank[i]),
                  above_threshold=int(p_all[i] >= thr), candidate_pocket=int(which[i])) for i in range(n)]
     for q in pockets:
         del q["idx"]
@@ -207,7 +210,7 @@ def write_outputs(result, out_dir, prefix, structure_path=None):
     with open(out / f"{prefix}_residues.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
     with open(out / f"{prefix}_pockets.csv", "w", newline="") as fh:
-        cols = ["pocket", "n_residues", "score", "mean_probability", "p2rank_mean", "state", "centre_x", "centre_y", "centre_z", "residues"]
+        cols = ["pocket", "n_residues", "score", "confidence", "mean_probability", "p2rank_mean", "state", "centre_x", "centre_y", "centre_z", "residues"]
         w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore"); w.writeheader()
         for q in result["pockets"]:
             w.writerow(dict(q, centre_x=q["centre"][0], centre_y=q["centre"][1], centre_z=q["centre"][2], residues=" ".join(q["residues"])))

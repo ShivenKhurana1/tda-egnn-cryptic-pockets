@@ -1,0 +1,20 @@
+residues: CV 232816 (pos 0.057), val 19562 (pos 0.062), test 54992 (pos 0.057)
+test raw:                 ECE 0.1137  Brier 0.0716  ROC 0.9126
+test CV deployed (primary) : ECE 0.0025  Brier 0.0375  ROC 0.9125 (ties from the step function)
+test val apo-only          : ECE 0.0083  Brier 0.0384  ROC 0.9100 (ties from the step function)
+reliability on test, primary (bin: mean calibrated -> observed, n):
+  [0.00, 0.05)  0.010 -> 0.011  n=43631
+  [0.05, 0.15)  0.085 -> 0.083  n=5837
+  [0.15, 0.30)  0.227 -> 0.217  n=2162
+  [0.30, 0.50)  0.398 -> 0.414  n=1794
+  [0.50, 0.70)  0.569 -> 0.597  n=1359
+  [0.70, 1.01)  0.709 -> 0.766  n=209
+raw threshold 0.75 maps to calibrated 0.282
+
+pockets: CV 2074 (hit 0.334), test+strict 765 (hit 0.348); test ECE 0.0359
+  [0.0, 0.2)  0.146 -> 0.135  n=252
+  [0.2, 0.4)  0.274 -> 0.305  n=243
+  [0.4, 0.5)  0.455 -> 0.535  n=86
+  [0.5, 0.6)  0.566 -> 0.609  n=184
+residue tail 0.9720764 0.709 | pocket tail 18.514379501342773 0.5978260869565217
+wrote calibration329.json
