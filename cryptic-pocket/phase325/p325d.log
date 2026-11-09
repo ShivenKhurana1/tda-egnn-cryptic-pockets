@@ -1,0 +1,3 @@
+test strict 16         n= 16 | per-protein AUC 0.658 (95% CI 0.513-0.807, half-width 0.147) | deployed - apo +0.0081 (CI -0.0177 to +0.0296) | retrain 324 - 322e +0.0224 (CI +0.0010 to +0.0442)
+benchmark cryptic 98   n= 98 | per-protein AUC 0.856 (95% CI 0.822-0.886, half-width 0.032) | deployed - apo +0.0084 (CI +0.0032 to +0.0147) | retrain 324 - 322e -0.0077 (CI -0.0127 to -0.0027)
+both, 114              n=114 | per-protein AUC 0.828 (95% CI 0.791-0.865, half-width 0.037) | deployed - apo +0.0084 (CI +0.0024 to +0.0144) | retrain 324 - 322e -0.0034 (CI -0.0089 to +0.0022)

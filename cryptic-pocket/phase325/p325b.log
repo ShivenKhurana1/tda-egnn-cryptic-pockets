@@ -1,0 +1,69 @@
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+  warnings.warn(
+scored chains 929 of 942 {'cv': 749, 'test': 180}
+calibration chains 178: cryptic 16, preformed 111, unlabelled 51
+  apo score by label: {'cryptic': 'median 0.042', 'preformed': 'median 0.229', 'None': 'median 0.046'}
+  holo score by label: {'cryptic': 'median 0.084', 'preformed': 'median 0.473', 'None': 'median 0.073'}
+  AUC cryptic vs pre-formed, apo score (low = cryptic): 0.859
+CV (5-fold x20): kappa 0.140, precision 0.280, recall 0.150 -> GATE FAILS
+final thresholds: apo <= 0.0136, holo >= 0.0099; in-sample kappa 0.379, called 8 (5 cryptic, 1 pre-formed, 2 unlabelled)
+CV chains called strict-cryptic: 46 of 749 (6.1%); test rate by the benchmark 9.0%
+  distinct UniProt among them 46
+main-site labels rebuilt for 749 CV chains (0 skipped); main-site residues inside the union label: 1.000
+  strict main  dep: n= 46 per-protein AUC 0.679 (95% CI 0.613-0.745) P@20 0.132 hit@20 0.52
+  strict main  apo: n= 46 per-protein AUC 0.667 (95% CI 0.599-0.734) P@20 0.129 hit@20 0.54
+  strict union dep: n= 46 per-protein AUC 0.677 (95% CI 0.612-0.739) P@20 0.152 hit@20 0.52
+  strict union apo: n= 46 per-protein AUC 0.666 (95% CI 0.598-0.730) P@20 0.152 hit@20 0.54
+  rest   main  dep: n=703 per-protein AUC 0.876 (95% CI 0.863-0.888) P@20 0.395 hit@20 0.86
+  rest   main  apo: n=703 per-protein AUC 0.874 (95% CI 0.861-0.885) P@20 0.391 hit@20 0.86
+  rest   union dep: n=703 per-protein AUC 0.876 (95% CI 0.863-0.888) P@20 0.461 hit@20 0.86
+  rest   union apo: n=703 per-protein AUC 0.873 (95% CI 0.860-0.885) P@20 0.456 hit@20 0.86
+  all    main  dep: n=749 per-protein AUC 0.864 (95% CI 0.851-0.876) P@20 0.379 hit@20 0.84
+  all    main  apo: n=749 per-protein AUC 0.861 (95% CI 0.848-0.874) P@20 0.375 hit@20 0.84
+  all    union dep: n=749 per-protein AUC 0.863 (95% CI 0.850-0.876) P@20 0.442 hit@20 0.84
+  all    union apo: n=749 per-protein AUC 0.860 (95% CI 0.846-0.873) P@20 0.438 hit@20 0.84
+wrote p325b_summary.json

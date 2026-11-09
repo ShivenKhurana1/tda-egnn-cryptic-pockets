@@ -1,0 +1,3754 @@
+{
+ "1a4u_B": {
+  "holo_vox": 81,
+  "n_lig_atoms": 44
+ },
+ "1a8d_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 12
+ },
+ "1ad1_A": {
+  "holo_vox": 80,
+  "n_lig_atoms": 31
+ },
+ "1ak1_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 46
+ },
+ "1arl_A": {
+  "holo_vox": 37,
+  "n_lig_atoms": 4
+ },
+ "1b0i_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 12
+ },
+ "1bfn_A": {
+  "holo_vox": 28,
+  "n_lig_atoms": 11
+ },
+ "1bhs_A": {
+  "holo_vox": 68,
+  "n_lig_atoms": 49
+ },
+ "1bk2_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 8
+ },
+ "1byi_A": {
+  "holo_vox": 40,
+  "n_lig_atoms": 27
+ },
+ "1bzj_A": {
+  "holo_vox": 10,
+  "n_lig_atoms": 26
+ },
+ "1c3k_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 12
+ },
+ "1cuz_A": {
+  "holo_vox": 18,
+  "n_lig_atoms": 11
+ },
+ "1cwq_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 27
+ },
+ "1dc6_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 10
+ },
+ "1dkl_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 36
+ },
+ "1dpj_A": {
+  "holo_vox": 22,
+  "n_lig_atoms": 46
+ },
+ "1dq2_A": {
+  "holo_vox": 19,
+  "n_lig_atoms": 11
+ },
+ "1dqz_A": {
+  "holo_vox": 23,
+  "n_lig_atoms": 34
+ },
+ "1dte_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 9
+ },
+ "1e3g_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 15
+ },
+ "1e5l_B": {
+  "holo_vox": 43,
+  "n_lig_atoms": 48
+ },
+ "1e6k_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 5
+ },
+ "1ecc_B": {
+  "holo_vox": 3,
+  "n_lig_atoms": 18
+ },
+ "1efh_B": {
+  "holo_vox": 5,
+  "n_lig_atoms": 27
+ },
+ "1esw_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 11
+ },
+ "1evy_A": {
+  "holo_vox": 53,
+  "n_lig_atoms": 54
+ },
+ "1ezl_C": {
+  "holo_vox": 2,
+  "n_lig_atoms": 21
+ },
+ "1f47_B": {
+  "holo_vox": 6,
+  "n_lig_atoms": 28
+ },
+ "1f8a_B": {
+  "holo_vox": 26,
+  "n_lig_atoms": 28
+ },
+ "1fd9_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 31
+ },
+ "1fdp_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 10
+ },
+ "1ffh_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 5
+ },
+ "1fl1_B": {
+  "holo_vox": 8,
+  "n_lig_atoms": 34
+ },
+ "1fvr_A": {
+  "holo_vox": 41,
+  "n_lig_atoms": 41
+ },
+ "1fwk_C": {
+  "holo_vox": 65,
+  "n_lig_atoms": 8
+ },
+ "1g24_C": {
+  "holo_vox": 60,
+  "n_lig_atoms": 44
+ },
+ "1g59_A": {
+  "holo_vox": 37,
+  "n_lig_atoms": 31
+ },
+ "1gqn_A": {
+  "holo_vox": 101,
+  "n_lig_atoms": 11
+ },
+ "1gqz_A": {
+  "holo_vox": 145,
+  "n_lig_atoms": 14
+ },
+ "1h13_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 9
+ },
+ "1h3g_B": {
+  "holo_vox": 3,
+  "n_lig_atoms": 12
+ },
+ "1hav_A": {
+  "holo_vox": 17,
+  "n_lig_atoms": 22
+ },
+ "1hbq_A": {
+  "holo_vox": 13,
+  "n_lig_atoms": 21
+ },
+ "1hp1_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 12
+ },
+ "1ht6_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 12
+ },
+ "1i0r_B": {
+  "holo_vox": 52,
+  "n_lig_atoms": 31
+ },
+ "1i7n_A": {
+  "holo_vox": 38,
+  "n_lig_atoms": 31
+ },
+ "1iwl_A": {
+  "holo_vox": 29,
+  "n_lig_atoms": 63
+ },
+ "1j8f_C": {
+  "holo_vox": 56,
+  "n_lig_atoms": 51
+ },
+ "1jpm_A": {
+  "holo_vox": 66,
+  "n_lig_atoms": 5
+ },
+ "1k0n_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 23
+ },
+ "1k1x_B": {
+  "holo_vox": 13,
+  "n_lig_atoms": 11
+ },
+ "1k47_D": {
+  "holo_vox": 48,
+  "n_lig_atoms": 14
+ },
+ "1k4k_D": {
+  "holo_vox": 45,
+  "n_lig_atoms": 44
+ },
+ "1k7k_A": {
+  "holo_vox": 88,
+  "n_lig_atoms": 31
+ },
+ "1kg5_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 10
+ },
+ "1kn9_D": {
+  "holo_vox": 25,
+  "n_lig_atoms": 65
+ },
+ "1ks9_A": {
+  "holo_vox": 49,
+  "n_lig_atoms": 48
+ },
+ "1ksg_B": {
+  "holo_vox": 37,
+  "n_lig_atoms": 22
+ },
+ "1kx9_A": {
+  "holo_vox": 15,
+  "n_lig_atoms": 14
+ },
+ "1kxr_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 45
+ },
+ "1l0w_B": {
+  "holo_vox": 111,
+  "n_lig_atoms": 31
+ },
+ "1lbe_B": {
+  "holo_vox": 13,
+  "n_lig_atoms": 35
+ },
+ "1lju_A": {
+  "holo_vox": 21,
+  "n_lig_atoms": 13
+ },
+ "1lug_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 10
+ },
+ "1m1z_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 16
+ },
+ "1m5w_D": {
+  "holo_vox": 53,
+  "n_lig_atoms": 13
+ },
+ "1mac_B": {
+  "holo_vox": 4,
+  "n_lig_atoms": 11
+ },
+ "1mhn_A": {
+  "holo_vox": 18,
+  "n_lig_atoms": 21
+ },
+ "1ms4_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 12
+ },
+ "1muf_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 32
+ },
+ "1mwk_A": {
+  "holo_vox": 19,
+  "n_lig_atoms": 32
+ },
+ "1mwr_A": {
+  "holo_vox": 33,
+  "n_lig_atoms": 23
+ },
+ "1n05_A": {
+  "holo_vox": 35,
+  "n_lig_atoms": 27
+ },
+ "1naw_B": {
+  "error": "no atoms"
+ },
+ "1nbf_B": {
+  "holo_vox": 43,
+  "n_lig_atoms": 32
+ },
+ "1nd7_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 14
+ },
+ "1nko_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 6
+ },
+ "1nn6_A": {
+  "holo_vox": 36,
+  "n_lig_atoms": 27
+ },
+ "1nok_A": {
+  "holo_vox": 28,
+  "n_lig_atoms": 20
+ },
+ "1nul_B": {
+  "holo_vox": 14,
+  "n_lig_atoms": 11
+ },
+ "1nwh_B": {
+  "holo_vox": 38,
+  "n_lig_atoms": 48
+ },
+ "1nzo_A": {
+  "holo_vox": 25,
+  "n_lig_atoms": 13
+ },
+ "1o73_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 18
+ },
+ "1of3_B": {
+  "holo_vox": 8,
+  "n_lig_atoms": 11
+ },
+ "1oib_B": {
+  "holo_vox": 20,
+  "n_lig_atoms": 36
+ },
+ "1omx_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 39
+ },
+ "1os2_B": {
+  "holo_vox": 3,
+  "n_lig_atoms": 73
+ },
+ "1p4o_B": {
+  "holo_vox": 13,
+  "n_lig_atoms": 31
+ },
+ "1p4v_A": {
+  "holo_vox": 107,
+  "n_lig_atoms": 10
+ },
+ "1p74_A": {
+  "holo_vox": 10,
+  "n_lig_atoms": 31
+ },
+ "1p9o_A": {
+  "holo_vox": 17,
+  "n_lig_atoms": 31
+ },
+ "1pfz_C": {
+  "holo_vox": 68,
+  "n_lig_atoms": 96
+ },
+ "1pt7_A": {
+  "holo_vox": 53,
+  "n_lig_atoms": 6
+ },
+ "1pta_A": {
+  "holo_vox": 24,
+  "n_lig_atoms": 10
+ },
+ "1pu5_C": {
+  "holo_vox": 4,
+  "n_lig_atoms": 16
+ },
+ "1px5_B": {
+  "holo_vox": 25,
+  "n_lig_atoms": 31
+ },
+ "1py3_C": {
+  "holo_vox": 27,
+  "n_lig_atoms": 23
+ },
+ "1qht_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 30
+ },
+ "1qrz_C": {
+  "holo_vox": 37,
+  "n_lig_atoms": 57
+ },
+ "1r8j_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 14
+ },
+ "1rf5_D": {
+  "holo_vox": 42,
+  "n_lig_atoms": 16
+ },
+ "1rjb_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 40
+ },
+ "1rkm_A": {
+  "holo_vox": 112,
+  "n_lig_atoms": 10
+ },
+ "1rq2_B": {
+  "holo_vox": 54,
+  "n_lig_atoms": 28
+ },
+ "1rtc_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 32
+ },
+ "1rxd_C": {
+  "holo_vox": 0,
+  "n_lig_atoms": 27
+ },
+ "1s2l_C": {
+  "holo_vox": 1,
+  "n_lig_atoms": 10
+ },
+ "1s8c_C": {
+  "holo_vox": 7,
+  "n_lig_atoms": 32
+ },
+ "1se8_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 21
+ },
+ "1sh0_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 32
+ },
+ "1sjs_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 10
+ },
+ "1snd_B": {
+  "holo_vox": 18,
+  "n_lig_atoms": 25
+ },
+ "1sul_A": {
+  "holo_vox": 23,
+  "n_lig_atoms": 28
+ },
+ "1t8t_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 19
+ },
+ "1t9r_A": {
+  "holo_vox": 38,
+  "n_lig_atoms": 29
+ },
+ "1thv_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 12
+ },
+ "1tpl_B": {
+  "error": "no atoms"
+ },
+ "1tqd_A": {
+  "holo_vox": 39,
+  "n_lig_atoms": 28
+ },
+ "1tqn_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 14
+ },
+ "1u4p_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 15
+ },
+ "1uiu_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 29
+ },
+ "1uka_A": {
+  "holo_vox": 13,
+  "n_lig_atoms": 6
+ },
+ "1un1_B": {
+  "holo_vox": 2,
+  "n_lig_atoms": 9
+ },
+ "1urp_C": {
+  "holo_vox": 116,
+  "n_lig_atoms": 10
+ },
+ "1vju_B": {
+  "holo_vox": 10,
+  "n_lig_atoms": 9
+ },
+ "1vk4_A": {
+  "holo_vox": 17,
+  "n_lig_atoms": 9
+ },
+ "1vr2_A": {
+  "holo_vox": 36,
+  "n_lig_atoms": 22
+ },
+ "1vsn_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 26
+ },
+ "1wam_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 21
+ },
+ "1wjg_A": {
+  "holo_vox": 61,
+  "n_lig_atoms": 31
+ },
+ "1wxe_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 44
+ },
+ "1wyc_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 8
+ },
+ "1x0m_A": {
+  "holo_vox": 15,
+  "n_lig_atoms": 14
+ },
+ "1x2g_C": {
+  "holo_vox": 8,
+  "n_lig_atoms": 18
+ },
+ "1xgd_A": {
+  "holo_vox": 73,
+  "n_lig_atoms": 29
+ },
+ "1xhx_B": {
+  "holo_vox": 14,
+  "n_lig_atoms": 31
+ },
+ "1xjf_A": {
+  "holo_vox": 19,
+  "n_lig_atoms": 31
+ },
+ "1xqv_A": {
+  "holo_vox": 106,
+  "n_lig_atoms": 9
+ },
+ "1xqz_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 31
+ },
+ "1xt3_B": {
+  "error": "no atoms"
+ },
+ "1xtc_A": {
+  "holo_vox": 27,
+  "n_lig_atoms": 44
+ },
+ "1y6i_A": {
+  "holo_vox": 26,
+  "n_lig_atoms": 43
+ },
+ "1yhv_A": {
+  "holo_vox": 40,
+  "n_lig_atoms": 32
+ },
+ "1yl5_B": {
+  "holo_vox": 35,
+  "n_lig_atoms": 48
+ },
+ "1ys0_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 5
+ },
+ "1z7g_D": {
+  "holo_vox": 36,
+  "n_lig_atoms": 28
+ },
+ "1z90_B": {
+  "holo_vox": 54,
+  "n_lig_atoms": 72
+ },
+ "1zm0_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 32
+ },
+ "2a88_A": {
+  "holo_vox": 29,
+  "n_lig_atoms": 10
+ },
+ "2air_H": {
+  "holo_vox": 14,
+  "n_lig_atoms": 29
+ },
+ "2aka_A": {
+  "holo_vox": 46,
+  "n_lig_atoms": 42
+ },
+ "2akr_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 11
+ },
+ "2b0j_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 54
+ },
+ "2b23_B": {
+  "holo_vox": 45,
+  "n_lig_atoms": 34
+ },
+ "2b7c_A": {
+  "holo_vox": 18,
+  "n_lig_atoms": 10
+ },
+ "2bei_B": {
+  "holo_vox": 49,
+  "n_lig_atoms": 408
+ },
+ "2biv_B": {
+  "holo_vox": 26,
+  "n_lig_atoms": 11
+ },
+ "2bva_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 16
+ },
+ "2by3_A": {
+  "holo_vox": 13,
+  "n_lig_atoms": 12
+ },
+ "2c3v_A": {
+  "error": "no atoms"
+ },
+ "2c6g_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 11
+ },
+ "2cam_A": {
+  "holo_vox": 52,
+  "n_lig_atoms": 42
+ },
+ "2ci4_A": {
+  "holo_vox": 67,
+  "n_lig_atoms": 5
+ },
+ "2ckq_B": {
+  "holo_vox": 19,
+  "n_lig_atoms": 33
+ },
+ "2cl3_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 18
+ },
+ "2d05_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 11
+ },
+ "2d0t_B": {
+  "holo_vox": 1,
+  "n_lig_atoms": 17
+ },
+ "2dfp_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 30
+ },
+ "2dh4_B": {
+  "holo_vox": 15,
+  "n_lig_atoms": 14
+ },
+ "2e1c_A": {
+  "holo_vox": 31,
+  "n_lig_atoms": 10
+ },
+ "2e2o_A": {
+  "holo_vox": 18,
+  "n_lig_atoms": 27
+ },
+ "2e3k_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 42
+ },
+ "2e3m_A": {
+  "holo_vox": 53,
+  "n_lig_atoms": 27
+ },
+ "2e64_B": {
+  "holo_vox": 47,
+  "n_lig_atoms": 31
+ },
+ "2e8y_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 11
+ },
+ "2epl_X": {
+  "holo_vox": 46,
+  "n_lig_atoms": 14
+ },
+ "2exx_B": {
+  "holo_vox": 36,
+  "n_lig_atoms": 48
+ },
+ "2fem_A": {
+  "error": "no ligand"
+ },
+ "2ffy_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 13
+ },
+ "2fhz_B": {
+  "holo_vox": 52,
+  "n_lig_atoms": 20
+ },
+ "2fim_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 24
+ },
+ "2fjy_A": {
+  "holo_vox": 31,
+  "n_lig_atoms": 17
+ },
+ "2fk7_A": {
+  "holo_vox": 38,
+  "n_lig_atoms": 12
+ },
+ "2fn9_A": {
+  "holo_vox": 106,
+  "n_lig_atoms": 10
+ },
+ "2fp1_A": {
+  "holo_vox": 82,
+  "n_lig_atoms": 16
+ },
+ "2frs_B": {
+  "holo_vox": 6,
+  "n_lig_atoms": 19
+ },
+ "2fyu_D": {
+  "holo_vox": 2,
+  "n_lig_atoms": 18
+ },
+ "2g5l_A": {
+  "holo_vox": 47,
+  "n_lig_atoms": 41
+ },
+ "2gcb_A": {
+  "holo_vox": 49,
+  "n_lig_atoms": 35
+ },
+ "2gme_B": {
+  "holo_vox": 19,
+  "n_lig_atoms": 12
+ },
+ "2gzr_A": {
+  "holo_vox": 15,
+  "n_lig_atoms": 10
+ },
+ "2h6d_A": {
+  "holo_vox": 49,
+  "n_lig_atoms": 30
+ },
+ "2h7g_X": {
+  "holo_vox": 11,
+  "n_lig_atoms": 3
+ },
+ "2h7s_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 11
+ },
+ "2h98_B": {
+  "holo_vox": 45,
+  "n_lig_atoms": 10
+ },
+ "2he7_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 15
+ },
+ "2heu_C": {
+  "holo_vox": 26,
+  "n_lig_atoms": 11
+ },
+ "2hf0_A": {
+  "holo_vox": 26,
+  "n_lig_atoms": 27
+ },
+ "2hig_A": {
+  "holo_vox": 41,
+  "n_lig_atoms": 19
+ },
+ "2hq8_B": {
+  "holo_vox": 43,
+  "n_lig_atoms": 32
+ },
+ "2hyy_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 43
+ },
+ "2i1w_B": {
+  "holo_vox": 19,
+  "n_lig_atoms": 22
+ },
+ "2i3a_D": {
+  "holo_vox": 25,
+  "n_lig_atoms": 17
+ },
+ "2i3r_A": {
+  "holo_vox": 45,
+  "n_lig_atoms": 37
+ },
+ "2i6a_B": {
+  "holo_vox": 24,
+  "n_lig_atoms": 19
+ },
+ "2iyt_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 31
+ },
+ "2j5i_J": {
+  "holo_vox": 25,
+  "n_lig_atoms": 51
+ },
+ "2jdw_A": {
+  "holo_vox": 79,
+  "n_lig_atoms": 6
+ },
+ "2jfp_A": {
+  "holo_vox": 18,
+  "n_lig_atoms": 32
+ },
+ "2jfy_B": {
+  "holo_vox": 14,
+  "n_lig_atoms": 33
+ },
+ "2jgv_C": {
+  "holo_vox": 48,
+  "n_lig_atoms": 31
+ },
+ "2jlq_A": {
+  "holo_vox": 45,
+  "n_lig_atoms": 27
+ },
+ "2nvp_A": {
+  "holo_vox": 22,
+  "n_lig_atoms": 12
+ },
+ "2nxj_A": {
+  "holo_vox": 36,
+  "n_lig_atoms": 27
+ },
+ "2o8y_A": {
+  "holo_vox": 37,
+  "n_lig_atoms": 39
+ },
+ "2oa6_B": {
+  "holo_vox": 17,
+  "n_lig_atoms": 9
+ },
+ "2ofm_X": {
+  "holo_vox": 44,
+  "n_lig_atoms": 43
+ },
+ "2oqu_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 15
+ },
+ "2phz_A": {
+  "holo_vox": 36,
+  "n_lig_atoms": 48
+ },
+ "2pkf_A": {
+  "holo_vox": 64,
+  "n_lig_atoms": 20
+ },
+ "2po4_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 9
+ },
+ "2pry_A": {
+  "holo_vox": 32,
+  "n_lig_atoms": 11
+ },
+ "2psf_B": {
+  "holo_vox": 6,
+  "n_lig_atoms": 31
+ },
+ "2pwo_B": {
+  "holo_vox": 43,
+  "n_lig_atoms": 30
+ },
+ "2pwz_G": {
+  "holo_vox": 70,
+  "n_lig_atoms": 44
+ },
+ "2qbv_A": {
+  "holo_vox": 23,
+  "n_lig_atoms": 16
+ },
+ "2qg5_D": {
+  "holo_vox": 16,
+  "n_lig_atoms": 27
+ },
+ "2qsu_A": {
+  "holo_vox": 70,
+  "n_lig_atoms": 17
+ },
+ "2r57_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 12
+ },
+ "2rfj_B": {
+  "holo_vox": 18,
+  "n_lig_atoms": 39
+ },
+ "2rl7_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 15
+ },
+ "2v6m_D": {
+  "holo_vox": 68,
+  "n_lig_atoms": 44
+ },
+ "2v8j_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 12
+ },
+ "2vl2_C": {
+  "holo_vox": 11,
+  "n_lig_atoms": 9
+ },
+ "2vqz_F": {
+  "holo_vox": 4,
+  "n_lig_atoms": 24
+ },
+ "2vrk_B": {
+  "holo_vox": 51,
+  "n_lig_atoms": 9
+ },
+ "2vyr_A": {
+  "error": "no atoms"
+ },
+ "2w5h_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 38
+ },
+ "2w6r_A": {
+  "holo_vox": 121,
+  "n_lig_atoms": 37
+ },
+ "2w8n_A": {
+  "holo_vox": 24,
+  "n_lig_atoms": 7
+ },
+ "2w9t_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 48
+ },
+ "2wet_A": {
+  "holo_vox": 107,
+  "n_lig_atoms": 15
+ },
+ "2wgb_A": {
+  "holo_vox": 31,
+  "n_lig_atoms": 16
+ },
+ "2wvh_X": {
+  "holo_vox": 66,
+  "n_lig_atoms": 26
+ },
+ "2wvy_B": {
+  "holo_vox": 17,
+  "n_lig_atoms": 24
+ },
+ "2x2s_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 11
+ },
+ "2x36_D": {
+  "holo_vox": 27,
+  "n_lig_atoms": 28
+ },
+ "2x47_A": {
+  "holo_vox": 57,
+  "n_lig_atoms": 36
+ },
+ "2x87_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 32
+ },
+ "2xbp_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 13
+ },
+ "2xc1_A": {
+  "holo_vox": 10,
+  "n_lig_atoms": 11
+ },
+ "2xe6_A": {
+  "holo_vox": 50,
+  "n_lig_atoms": 27
+ },
+ "2xq0_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 6
+ },
+ "2xsa_A": {
+  "holo_vox": 37,
+  "n_lig_atoms": 15
+ },
+ "2xtp_A": {
+  "holo_vox": 36,
+  "n_lig_atoms": 28
+ },
+ "2xur_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 18
+ },
+ "2y7a_B": {
+  "holo_vox": 24,
+  "n_lig_atoms": 39
+ },
+ "2yd5_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 28
+ },
+ "2yjr_A": {
+  "holo_vox": 36,
+  "n_lig_atoms": 30
+ },
+ "2ywb_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 24
+ },
+ "2yx7_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 10
+ },
+ "2yyg_A": {
+  "holo_vox": 24,
+  "n_lig_atoms": 11
+ },
+ "2yz7_C": {
+  "holo_vox": 45,
+  "n_lig_atoms": 8
+ },
+ "2yzg_C": {
+  "holo_vox": 24,
+  "n_lig_atoms": 6
+ },
+ "2z15_B": {
+  "holo_vox": 1,
+  "n_lig_atoms": 15
+ },
+ "2z6w_B": {
+  "holo_vox": 31,
+  "n_lig_atoms": 12
+ },
+ "2zco_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 9
+ },
+ "2zf3_F": {
+  "holo_vox": 27,
+  "n_lig_atoms": 12
+ },
+ "2zgu_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 12
+ },
+ "2zj7_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 10
+ },
+ "2zsu_B": {
+  "holo_vox": 103,
+  "n_lig_atoms": 20
+ },
+ "2zvy_A": {
+  "holo_vox": 19,
+  "n_lig_atoms": 12
+ },
+ "3a06_B": {
+  "holo_vox": 12,
+  "n_lig_atoms": 27
+ },
+ "3a0x_A": {
+  "holo_vox": 37,
+  "n_lig_atoms": 27
+ },
+ "3a7g_A": {
+  "holo_vox": 29,
+  "n_lig_atoms": 29
+ },
+ "3aar_A": {
+  "holo_vox": 22,
+  "n_lig_atoms": 8
+ },
+ "3asy_A": {
+  "holo_vox": 79,
+  "n_lig_atoms": 17
+ },
+ "3b49_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 49
+ },
+ "3b7w_A": {
+  "holo_vox": 53,
+  "n_lig_atoms": 31
+ },
+ "3bif_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 31
+ },
+ "3bjp_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 11
+ },
+ "3bl7_B": {
+  "holo_vox": 44,
+  "n_lig_atoms": 52
+ },
+ "3blj_B": {
+  "holo_vox": 37,
+  "n_lig_atoms": 24
+ },
+ "3bn9_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 20
+ },
+ "3brk_X": {
+  "holo_vox": 2,
+  "n_lig_atoms": 6
+ },
+ "3bv9_B": {
+  "holo_vox": 35,
+  "n_lig_atoms": 35
+ },
+ "3cab_A": {
+  "holo_vox": 32,
+  "n_lig_atoms": 13
+ },
+ "3cbj_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 27
+ },
+ "3chf_B": {
+  "holo_vox": 3,
+  "n_lig_atoms": 20
+ },
+ "3cj1_A": {
+  "holo_vox": 19,
+  "n_lig_atoms": 29
+ },
+ "3cjj_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 14
+ },
+ "3cvm_B": {
+  "holo_vox": 12,
+  "n_lig_atoms": 21
+ },
+ "3d0r_B": {
+  "holo_vox": 45,
+  "n_lig_atoms": 38
+ },
+ "3db3_A": {
+  "holo_vox": 31,
+  "n_lig_atoms": 14
+ },
+ "3dfa_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 23
+ },
+ "3dfj_A": {
+  "holo_vox": 64,
+  "n_lig_atoms": 57
+ },
+ "3dlm_A": {
+  "holo_vox": 48,
+  "n_lig_atoms": 30
+ },
+ "3dpc_B": {
+  "holo_vox": 37,
+  "n_lig_atoms": 5
+ },
+ "3e9p_A": {
+  "holo_vox": 13,
+  "n_lig_atoms": 15
+ },
+ "3eom_D": {
+  "holo_vox": 7,
+  "n_lig_atoms": 14
+ },
+ "3f0f_B": {
+  "holo_vox": 10,
+  "n_lig_atoms": 13
+ },
+ "3f4k_A": {
+  "holo_vox": 83,
+  "n_lig_atoms": 26
+ },
+ "3f99_A": {
+  "holo_vox": 69,
+  "n_lig_atoms": 12
+ },
+ "3f9f_A": {
+  "holo_vox": 38,
+  "n_lig_atoms": 33
+ },
+ "3ffe_A": {
+  "holo_vox": 24,
+  "n_lig_atoms": 16
+ },
+ "3fix_B": {
+  "holo_vox": 37,
+  "n_lig_atoms": 51
+ },
+ "3flg_A": {
+  "holo_vox": 23,
+  "n_lig_atoms": 12
+ },
+ "3fq8_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 9
+ },
+ "3fut_A": {
+  "holo_vox": 78,
+  "n_lig_atoms": 19
+ },
+ "3fzo_A": {
+  "holo_vox": 35,
+  "n_lig_atoms": 33
+ },
+ "3g56_B": {
+  "error": "no atoms"
+ },
+ "3g8a_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 23
+ },
+ "3gar_A": {
+  "holo_vox": 40,
+  "n_lig_atoms": 35
+ },
+ "3gdg_B": {
+  "holo_vox": 56,
+  "n_lig_atoms": 48
+ },
+ "3gl0_C": {
+  "holo_vox": 31,
+  "n_lig_atoms": 13
+ },
+ "3h11_B": {
+  "error": "no atoms"
+ },
+ "3h8a_B": {
+  "holo_vox": 118,
+  "n_lig_atoms": 11
+ },
+ "3hi6_A": {
+  "holo_vox": 31,
+  "n_lig_atoms": 37
+ },
+ "3hsj_A": {
+  "holo_vox": 28,
+  "n_lig_atoms": 31
+ },
+ "3i8s_B": {
+  "holo_vox": 30,
+  "n_lig_atoms": 28
+ },
+ "3idh_A": {
+  "holo_vox": 36,
+  "n_lig_atoms": 28
+ },
+ "3iec_B": {
+  "holo_vox": 17,
+  "n_lig_atoms": 31
+ },
+ "3ih2_A": {
+  "holo_vox": 21,
+  "n_lig_atoms": 9
+ },
+ "3ikw_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 20
+ },
+ "3iun_A": {
+  "holo_vox": 24,
+  "n_lig_atoms": 17
+ },
+ "3jxs_C": {
+  "holo_vox": 0,
+  "n_lig_atoms": 9
+ },
+ "3jzg_A": {
+  "holo_vox": 70,
+  "n_lig_atoms": 36
+ },
+ "3k01_A": {
+  "holo_vox": 44,
+  "n_lig_atoms": 55
+ },
+ "3kje_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 27
+ },
+ "3l15_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 23
+ },
+ "3l28_F": {
+  "error": "no atoms"
+ },
+ "3lck_A": {
+  "holo_vox": 90,
+  "n_lig_atoms": 31
+ },
+ "3lo7_A": {
+  "holo_vox": 22,
+  "n_lig_atoms": 26
+ },
+ "3ly8_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 7
+ },
+ "3me0_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 34
+ },
+ "3mo4_A": {
+  "holo_vox": 47,
+  "n_lig_atoms": 10
+ },
+ "3mo7_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 8
+ },
+ "3mp4_D": {
+  "holo_vox": 69,
+  "n_lig_atoms": 58
+ },
+ "3mwg_B": {
+  "holo_vox": 22,
+  "n_lig_atoms": 31
+ },
+ "3mwk_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 28
+ },
+ "3n2w_B": {
+  "holo_vox": 1,
+  "n_lig_atoms": 25
+ },
+ "3n4u_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 41
+ },
+ "3naq_A": {
+  "holo_vox": 68,
+  "n_lig_atoms": 44
+ },
+ "3nax_A": {
+  "holo_vox": 15,
+  "n_lig_atoms": 19
+ },
+ "3nsh_B": {
+  "holo_vox": 24,
+  "n_lig_atoms": 8
+ },
+ "3nsu_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 16
+ },
+ "3nx1_B": {
+  "holo_vox": 13,
+  "n_lig_atoms": 14
+ },
+ "3odn_A": {
+  "holo_vox": 10,
+  "n_lig_atoms": 23
+ },
+ "3ofj_A": {
+  "holo_vox": 43,
+  "n_lig_atoms": 26
+ },
+ "3ogu_A": {
+  "holo_vox": 13,
+  "n_lig_atoms": 32
+ },
+ "3oic_D": {
+  "holo_vox": 48,
+  "n_lig_atoms": 48
+ },
+ "3oy6_U": {
+  "holo_vox": 64,
+  "n_lig_atoms": 43
+ },
+ "3p08_B": {
+  "holo_vox": 35,
+  "n_lig_atoms": 44
+ },
+ "3p6e_A": {
+  "holo_vox": 49,
+  "n_lig_atoms": 10
+ },
+ "3pbf_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 12
+ },
+ "3pgs_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 10
+ },
+ "3pid_A": {
+  "holo_vox": 15,
+  "n_lig_atoms": 21
+ },
+ "3psg_A": {
+  "holo_vox": 25,
+  "n_lig_atoms": 50
+ },
+ "3px7_A": {
+  "holo_vox": 18,
+  "n_lig_atoms": 21
+ },
+ "3q6u_A": {
+  "holo_vox": 32,
+  "n_lig_atoms": 34
+ },
+ "3qas_A": {
+  "holo_vox": 37,
+  "n_lig_atoms": 30
+ },
+ "3qr9_B": {
+  "holo_vox": 22,
+  "n_lig_atoms": 10
+ },
+ "3qwa_B": {
+  "holo_vox": 41,
+  "n_lig_atoms": 48
+ },
+ "3qwd_J": {
+  "holo_vox": 32,
+  "n_lig_atoms": 28
+ },
+ "3r5s_A": {
+  "holo_vox": 30,
+  "n_lig_atoms": 51
+ },
+ "3rbh_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 22
+ },
+ "3rj3_F": {
+  "holo_vox": 13,
+  "n_lig_atoms": 20
+ },
+ "3rmy_D": {
+  "holo_vox": 8,
+  "n_lig_atoms": 21
+ },
+ "3rwo_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 64
+ },
+ "3rwv_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 19
+ },
+ "3s6w_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 16
+ },
+ "3seb_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 20
+ },
+ "3sr3_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 23
+ },
+ "3ssx_R": {
+  "holo_vox": 37,
+  "n_lig_atoms": 15
+ },
+ "3st6_C": {
+  "holo_vox": 38,
+  "n_lig_atoms": 22
+ },
+ "3t8b_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 40
+ },
+ "3tpe_A": {
+  "holo_vox": 42,
+  "n_lig_atoms": 27
+ },
+ "3tpo_A": {
+  "holo_vox": 8,
+  "n_lig_atoms": 15
+ },
+ "3u49_A": {
+  "holo_vox": 39,
+  "n_lig_atoms": 48
+ },
+ "3u6k_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 18
+ },
+ "3ugk_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 44
+ },
+ "3umi_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 20
+ },
+ "3uyi_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 31
+ },
+ "3v55_A": {
+  "holo_vox": 73,
+  "n_lig_atoms": 29
+ },
+ "3vc7_B": {
+  "holo_vox": 49,
+  "n_lig_atoms": 48
+ },
+ "3vdm_B": {
+  "holo_vox": 9,
+  "n_lig_atoms": 12
+ },
+ "3vgm_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 27
+ },
+ "3vho_B": {
+  "holo_vox": 4,
+  "n_lig_atoms": 12
+ },
+ "3via_B": {
+  "holo_vox": 16,
+  "n_lig_atoms": 11
+ },
+ "3vjb_D": {
+  "holo_vox": 56,
+  "n_lig_atoms": 38
+ },
+ "3vjz_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 18
+ },
+ "3vsk_B": {
+  "holo_vox": 23,
+  "n_lig_atoms": 26
+ },
+ "3vu2_B": {
+  "holo_vox": 2,
+  "n_lig_atoms": 11
+ },
+ "3vw1_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 29
+ },
+ "3vzc_A": {
+  "holo_vox": 36,
+  "n_lig_atoms": 27
+ },
+ "3w59_D": {
+  "holo_vox": 23,
+  "n_lig_atoms": 46
+ },
+ "3w90_A": {
+  "holo_vox": 27,
+  "n_lig_atoms": 21
+ },
+ "3wb9_C": {
+  "holo_vox": 48,
+  "n_lig_atoms": 48
+ },
+ "3wdw_A": {
+  "holo_vox": 8,
+  "n_lig_atoms": 11
+ },
+ "3wmg_A": {
+  "holo_vox": 26,
+  "n_lig_atoms": 33
+ },
+ "3wxl_D": {
+  "holo_vox": 1,
+  "n_lig_atoms": 27
+ },
+ "3x13_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 12
+ },
+ "3zhz_B": {
+  "holo_vox": 54,
+  "n_lig_atoms": 48
+ },
+ "4a6p_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 10
+ },
+ "4aal_A": {
+  "holo_vox": 43,
+  "n_lig_atoms": 6
+ },
+ "4aem_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 12
+ },
+ "4akd_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 12
+ },
+ "4amv_B": {
+  "holo_vox": 116,
+  "n_lig_atoms": 10
+ },
+ "4bg8_A": {
+  "holo_vox": 17,
+  "n_lig_atoms": 54
+ },
+ "4brr_E": {
+  "holo_vox": 1,
+  "n_lig_atoms": 23
+ },
+ "4by5_B": {
+  "holo_vox": 5,
+  "n_lig_atoms": 24
+ },
+ "4c6b_A": {
+  "holo_vox": 104,
+  "n_lig_atoms": 11
+ },
+ "4cmw_B": {
+  "holo_vox": 9,
+  "n_lig_atoms": 30
+ },
+ "4d1n_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 25
+ },
+ "4d2o_B": {
+  "holo_vox": 13,
+  "n_lig_atoms": 17
+ },
+ "4d8l_A": {
+  "holo_vox": 91,
+  "n_lig_atoms": 14
+ },
+ "4dmz_B": {
+  "holo_vox": 25,
+  "n_lig_atoms": 46
+ },
+ "4dnc_B": {
+  "holo_vox": 37,
+  "n_lig_atoms": 24
+ },
+ "4e00_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 18
+ },
+ "4e1y_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 12
+ },
+ "4ei8_A": {
+  "holo_vox": 39,
+  "n_lig_atoms": 28
+ },
+ "4eiz_A": {
+  "holo_vox": 15,
+  "n_lig_atoms": 39
+ },
+ "4ekf_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 18
+ },
+ "4esh_A": {
+  "holo_vox": 25,
+  "n_lig_atoms": 27
+ },
+ "4f0i_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 23
+ },
+ "4f4i_B": {
+  "holo_vox": 8,
+  "n_lig_atoms": 21
+ },
+ "4f5h_B": {
+  "holo_vox": 11,
+  "n_lig_atoms": 7
+ },
+ "4f7d_B": {
+  "holo_vox": 54,
+  "n_lig_atoms": 53
+ },
+ "4fkm_B": {
+  "holo_vox": 32,
+  "n_lig_atoms": 40
+ },
+ "4gf1_B": {
+  "holo_vox": 45,
+  "n_lig_atoms": 26
+ },
+ "4gi3_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 11
+ },
+ "4goj_C": {
+  "holo_vox": 62,
+  "n_lig_atoms": 21
+ },
+ "4goy_A": {
+  "holo_vox": 35,
+  "n_lig_atoms": 29
+ },
+ "4gpi_C": {
+  "holo_vox": 39,
+  "n_lig_atoms": 32
+ },
+ "4gv9_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 11
+ },
+ "4gvr_A": {
+  "holo_vox": 102,
+  "n_lig_atoms": 53
+ },
+ "4hc4_A": {
+  "holo_vox": 211,
+  "n_lig_atoms": 28
+ },
+ "4hon_B": {
+  "holo_vox": 48,
+  "n_lig_atoms": 9
+ },
+ "4hr7_A": {
+  "holo_vox": 37,
+  "n_lig_atoms": 20
+ },
+ "4hye_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 14
+ },
+ "4hzr_A": {
+  "holo_vox": 38,
+  "n_lig_atoms": 48
+ },
+ "4i36_D": {
+  "holo_vox": 5,
+  "n_lig_atoms": 27
+ },
+ "4i8y_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 7
+ },
+ "4ian_B": {
+  "holo_vox": 69,
+  "n_lig_atoms": 41
+ },
+ "4ikv_A": {
+  "holo_vox": 22,
+  "n_lig_atoms": 12
+ },
+ "4ilg_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 14
+ },
+ "4iws_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 5
+ },
+ "4j2p_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 31
+ },
+ "4j4e_F": {
+  "holo_vox": 10,
+  "n_lig_atoms": 12
+ },
+ "4jax_F": {
+  "holo_vox": 102,
+  "n_lig_atoms": 12
+ },
+ "4jfr_C": {
+  "holo_vox": 93,
+  "n_lig_atoms": 12
+ },
+ "4jmi_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 19
+ },
+ "4jyc_C": {
+  "holo_vox": 26,
+  "n_lig_atoms": 32
+ },
+ "4k76_C": {
+  "holo_vox": 5,
+  "n_lig_atoms": 12
+ },
+ "4k86_A": {
+  "holo_vox": 52,
+  "n_lig_atoms": 27
+ },
+ "4klx_A": {
+  "holo_vox": 42,
+  "n_lig_atoms": 26
+ },
+ "4kmy_A": {
+  "holo_vox": 35,
+  "n_lig_atoms": 33
+ },
+ "4ku8_A": {
+  "holo_vox": 60,
+  "n_lig_atoms": 31
+ },
+ "4l7k_C": {
+  "holo_vox": 16,
+  "n_lig_atoms": 28
+ },
+ "4la5_A": {
+  "holo_vox": 62,
+  "n_lig_atoms": 19
+ },
+ "4lg4_D": {
+  "holo_vox": 29,
+  "n_lig_atoms": 28
+ },
+ "4ljp_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 21
+ },
+ "4m23_B": {
+  "holo_vox": 46,
+  "n_lig_atoms": 10
+ },
+ "4m66_A": {
+  "holo_vox": 56,
+  "n_lig_atoms": 34
+ },
+ "4m7p_A": {
+  "holo_vox": 31,
+  "n_lig_atoms": 25
+ },
+ "4mow_A": {
+  "holo_vox": 53,
+  "n_lig_atoms": 48
+ },
+ "4mqe_A": {
+  "holo_vox": 75,
+  "n_lig_atoms": 14
+ },
+ "4mwi_A": {
+  "holo_vox": 58,
+  "n_lig_atoms": 40
+ },
+ "4mzi_A": {
+  "holo_vox": 13,
+  "n_lig_atoms": 10
+ },
+ "4n4a_A": {
+  "holo_vox": 56,
+  "n_lig_atoms": 27
+ },
+ "4n5g_B": {
+  "holo_vox": 40,
+  "n_lig_atoms": 30
+ },
+ "4n8j_A": {
+  "holo_vox": 70,
+  "n_lig_atoms": 48
+ },
+ "4nai_A": {
+  "holo_vox": 60,
+  "n_lig_atoms": 18
+ },
+ "4nb3_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 26
+ },
+ "4nfc_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 21
+ },
+ "4ni8_D": {
+  "holo_vox": 2,
+  "n_lig_atoms": 12
+ },
+ "4nog_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 12
+ },
+ "4nqt_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 12
+ },
+ "4nqv_F": {
+  "holo_vox": 1,
+  "n_lig_atoms": 20
+ },
+ "4nzv_B": {
+  "error": "no atoms"
+ },
+ "4o7d_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 18
+ },
+ "4ok2_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 13
+ },
+ "4omg_A": {
+  "holo_vox": 25,
+  "n_lig_atoms": 14
+ },
+ "4oqo_B": {
+  "holo_vox": 8,
+  "n_lig_atoms": 11
+ },
+ "4os8_B": {
+  "holo_vox": 2,
+  "n_lig_atoms": 25
+ },
+ "4oyz_A": {
+  "holo_vox": 8,
+  "n_lig_atoms": 28
+ },
+ "4p2f_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 42
+ },
+ "4pfs_B": {
+  "holo_vox": 21,
+  "n_lig_atoms": 27
+ },
+ "4pnt_D": {
+  "holo_vox": 52,
+  "n_lig_atoms": 25
+ },
+ "4pu0_B": {
+  "holo_vox": 1,
+  "n_lig_atoms": 31
+ },
+ "4pun_A": {
+  "holo_vox": 10,
+  "n_lig_atoms": 7
+ },
+ "4pvr_A": {
+  "holo_vox": 43,
+  "n_lig_atoms": 5
+ },
+ "4pwn_A": {
+  "holo_vox": 32,
+  "n_lig_atoms": 33
+ },
+ "4qas_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 20
+ },
+ "4qc1_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 12
+ },
+ "4qfk_A": {
+  "holo_vox": 52,
+  "n_lig_atoms": 4
+ },
+ "4qvk_B": {
+  "holo_vox": 82,
+  "n_lig_atoms": 27
+ },
+ "4r0x_A": {
+  "holo_vox": 26,
+  "n_lig_atoms": 55
+ },
+ "4r1m_C": {
+  "holo_vox": 45,
+  "n_lig_atoms": 23
+ },
+ "4r40_D": {
+  "holo_vox": 5,
+  "n_lig_atoms": 9
+ },
+ "4r7t_C": {
+  "holo_vox": 49,
+  "n_lig_atoms": 16
+ },
+ "4rf5_A": {
+  "holo_vox": 13,
+  "n_lig_atoms": 7
+ },
+ "4rie_B": {
+  "holo_vox": 40,
+  "n_lig_atoms": 25
+ },
+ "4rjz_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 12
+ },
+ "4rks_A": {
+  "holo_vox": 24,
+  "n_lig_atoms": 27
+ },
+ "4rpi_D": {
+  "holo_vox": 0,
+  "n_lig_atoms": 32
+ },
+ "4rvs_A": {
+  "holo_vox": 62,
+  "n_lig_atoms": 48
+ },
+ "4rvt_B": {
+  "holo_vox": 68,
+  "n_lig_atoms": 33
+ },
+ "4tqr_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 23
+ },
+ "4trm_E": {
+  "holo_vox": 22,
+  "n_lig_atoms": 27
+ },
+ "4tsn_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 11
+ },
+ "4ttp_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 31
+ },
+ "4twi_A": {
+  "holo_vox": 41,
+  "n_lig_atoms": 36
+ },
+ "4tyv_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 275
+ },
+ "4u0m_B": {
+  "holo_vox": 10,
+  "n_lig_atoms": 42
+ },
+ "4uc8_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 8
+ },
+ "4ud4_B": {
+  "holo_vox": 27,
+  "n_lig_atoms": 29
+ },
+ "4uum_A": {
+  "holo_vox": 57,
+  "n_lig_atoms": 44
+ },
+ "4wbh_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 18
+ },
+ "4wjx_A": {
+  "holo_vox": 65,
+  "n_lig_atoms": 27
+ },
+ "4x1o_A": {
+  "holo_vox": 53,
+  "n_lig_atoms": 27
+ },
+ "4xbx_B": {
+  "holo_vox": 37,
+  "n_lig_atoms": 8
+ },
+ "4xg2_A": {
+  "holo_vox": 56,
+  "n_lig_atoms": 34
+ },
+ "4xmq_B": {
+  "holo_vox": 60,
+  "n_lig_atoms": 8
+ },
+ "4xrg_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 9
+ },
+ "4xv1_B": {
+  "holo_vox": 69,
+  "n_lig_atoms": 34
+ },
+ "4xzp_A": {
+  "holo_vox": 17,
+  "n_lig_atoms": 11
+ },
+ "4ydr_A": {
+  "holo_vox": 51,
+  "n_lig_atoms": 48
+ },
+ "4yeg_A": {
+  "holo_vox": 19,
+  "n_lig_atoms": 25
+ },
+ "4z49_A": {
+  "holo_vox": 33,
+  "n_lig_atoms": 35
+ },
+ "4z4l_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 11
+ },
+ "4z7c_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 31
+ },
+ "4zcs_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 7
+ },
+ "4zm7_A": {
+  "holo_vox": 8,
+  "n_lig_atoms": 11
+ },
+ "4zoe_B": {
+  "holo_vox": 78,
+  "n_lig_atoms": 10
+ },
+ "5a03_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 12
+ },
+ "5acv_B": {
+  "holo_vox": 2,
+  "n_lig_atoms": 14
+ },
+ "5ae0_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 23
+ },
+ "5ajo_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 21
+ },
+ "5ar2_B": {
+  "holo_vox": 55,
+  "n_lig_atoms": 34
+ },
+ "5azq_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 8
+ },
+ "5b0e_B": {
+  "holo_vox": 23,
+  "n_lig_atoms": 16
+ },
+ "5bca_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 11
+ },
+ "5c74_A": {
+  "holo_vox": 89,
+  "n_lig_atoms": 54
+ },
+ "5caa_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 27
+ },
+ "5cae_B": {
+  "holo_vox": 25,
+  "n_lig_atoms": 32
+ },
+ "5caz_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 12
+ },
+ "5ck1_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 12
+ },
+ "5csq_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 19
+ },
+ "5ct4_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 10
+ },
+ "5cxg_D": {
+  "holo_vox": 13,
+  "n_lig_atoms": 33
+ },
+ "5cxy_B": {
+  "holo_vox": 2,
+  "n_lig_atoms": 11
+ },
+ "5d27_A": {
+  "holo_vox": 29,
+  "n_lig_atoms": 28
+ },
+ "5dcw_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 12
+ },
+ "5ddt_B": {
+  "holo_vox": 47,
+  "n_lig_atoms": 29
+ },
+ "5dov_B": {
+  "holo_vox": 46,
+  "n_lig_atoms": 48
+ },
+ "5duo_C": {
+  "holo_vox": 58,
+  "n_lig_atoms": 43
+ },
+ "5dv9_A": {
+  "holo_vox": 75,
+  "n_lig_atoms": 40
+ },
+ "5dzp_B": {
+  "holo_vox": 9,
+  "n_lig_atoms": 26
+ },
+ "5e0v_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 23
+ },
+ "5ed0_C": {
+  "holo_vox": 6,
+  "n_lig_atoms": 15
+ },
+ "5ell_B": {
+  "holo_vox": 99,
+  "n_lig_atoms": 10
+ },
+ "5eo7_A": {
+  "error": "no atoms"
+ },
+ "5ey7_B": {
+  "holo_vox": 24,
+  "n_lig_atoms": 27
+ },
+ "5f12_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 23
+ },
+ "5f2m_D": {
+  "holo_vox": 4,
+  "n_lig_atoms": 10
+ },
+ "5f3k_B": {
+  "holo_vox": 30,
+  "n_lig_atoms": 31
+ },
+ "5f46_A": {
+  "holo_vox": 15,
+  "n_lig_atoms": 48
+ },
+ "5f5j_A": {
+  "holo_vox": 87,
+  "n_lig_atoms": 14
+ },
+ "5f7q_C": {
+  "holo_vox": 36,
+  "n_lig_atoms": 11
+ },
+ "5fio_B": {
+  "holo_vox": 17,
+  "n_lig_atoms": 12
+ },
+ "5fsu_B": {
+  "holo_vox": 21,
+  "n_lig_atoms": 27
+ },
+ "5ftk_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 11
+ },
+ "5ggc_A": {
+  "holo_vox": 44,
+  "n_lig_atoms": 31
+ },
+ "5ggs_Z": {
+  "holo_vox": 4,
+  "n_lig_atoms": 10
+ },
+ "5giz_B": {
+  "holo_vox": 25,
+  "n_lig_atoms": 86
+ },
+ "5gl7_A": {
+  "holo_vox": 53,
+  "n_lig_atoms": 9
+ },
+ "5gmo_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 48
+ },
+ "5gw7_B": {
+  "holo_vox": 2,
+  "n_lig_atoms": 12
+ },
+ "5h61_B": {
+  "holo_vox": 23,
+  "n_lig_atoms": 25
+ },
+ "5h9k_A": {
+  "holo_vox": 8,
+  "n_lig_atoms": 20
+ },
+ "5hgx_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 42
+ },
+ "5hi5_B": {
+  "error": "no atoms"
+ },
+ "5hij_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 26
+ },
+ "5hke_B": {
+  "holo_vox": 2,
+  "n_lig_atoms": 33
+ },
+ "5hq8_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 9
+ },
+ "5hsm_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 11
+ },
+ "5hto_E": {
+  "holo_vox": 64,
+  "n_lig_atoms": 44
+ },
+ "5i3t_E": {
+  "holo_vox": 6,
+  "n_lig_atoms": 7
+ },
+ "5i59_A": {
+  "holo_vox": 37,
+  "n_lig_atoms": 25
+ },
+ "5i5d_D": {
+  "holo_vox": 8,
+  "n_lig_atoms": 10
+ },
+ "5ics_C": {
+  "holo_vox": 0,
+  "n_lig_atoms": 24
+ },
+ "5igh_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 52
+ },
+ "5ihb_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 20
+ },
+ "5ilk_A": {
+  "holo_vox": 17,
+  "n_lig_atoms": 30
+ },
+ "5iox_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 18
+ },
+ "5jht_A": {
+  "holo_vox": 19,
+  "n_lig_atoms": 19
+ },
+ "5k3a_A": {
+  "holo_vox": 45,
+  "n_lig_atoms": 5
+ },
+ "5k7k_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 30
+ },
+ "5kcg_B": {
+  "holo_vox": 9,
+  "n_lig_atoms": 26
+ },
+ "5kop_D": {
+  "holo_vox": 5,
+  "n_lig_atoms": 9
+ },
+ "5l02_B": {
+  "holo_vox": 4,
+  "n_lig_atoms": 27
+ },
+ "5l45_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 47
+ },
+ "5lcc_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 36
+ },
+ "5lgr_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 6
+ },
+ "5loc_A": {
+  "holo_vox": 55,
+  "n_lig_atoms": 48
+ },
+ "5lor_B": {
+  "holo_vox": 15,
+  "n_lig_atoms": 11
+ },
+ "5lqj_C": {
+  "holo_vox": 19,
+  "n_lig_atoms": 31
+ },
+ "5lso_A": {
+  "holo_vox": 35,
+  "n_lig_atoms": 14
+ },
+ "5lxh_B": {
+  "holo_vox": 18,
+  "n_lig_atoms": 8
+ },
+ "5mbt_C": {
+  "holo_vox": 7,
+  "n_lig_atoms": 27
+ },
+ "5mca_A": {
+  "holo_vox": 42,
+  "n_lig_atoms": 22
+ },
+ "5mf2_D": {
+  "holo_vox": 0,
+  "n_lig_atoms": 30
+ },
+ "5mkb_B": {
+  "holo_vox": 16,
+  "n_lig_atoms": 11
+ },
+ "5nch_B": {
+  "holo_vox": 105,
+  "n_lig_atoms": 10
+ },
+ "5nia_A": {
+  "holo_vox": 72,
+  "n_lig_atoms": 14
+ },
+ "5nin_B": {
+  "holo_vox": 28,
+  "n_lig_atoms": 40
+ },
+ "5nr9_B": {
+  "holo_vox": 23,
+  "n_lig_atoms": 25
+ },
+ "5ny2_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 5
+ },
+ "5nz1_G": {
+  "holo_vox": 30,
+  "n_lig_atoms": 50
+ },
+ "5nzm_A": {
+  "holo_vox": 69,
+  "n_lig_atoms": 36
+ },
+ "5nzx_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 17
+ },
+ "5o1m_A": {
+  "holo_vox": 35,
+  "n_lig_atoms": 6
+ },
+ "5o8b_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 10
+ },
+ "5ojx_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 43
+ },
+ "5op0_B": {
+  "holo_vox": 32,
+  "n_lig_atoms": 29
+ },
+ "5rar_B": {
+  "holo_vox": 13,
+  "n_lig_atoms": 11
+ },
+ "5sc2_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 12
+ },
+ "5t2v_A": {
+  "holo_vox": 54,
+  "n_lig_atoms": 48
+ },
+ "5t7t_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 11
+ },
+ "5tc0_B": {
+  "holo_vox": 24,
+  "n_lig_atoms": 43
+ },
+ "5th0_E": {
+  "holo_vox": 13,
+  "n_lig_atoms": 21
+ },
+ "5tqv_A": {
+  "holo_vox": 50,
+  "n_lig_atoms": 48
+ },
+ "5tvi_V": {
+  "holo_vox": 16,
+  "n_lig_atoms": 14
+ },
+ "5u95_B": {
+  "holo_vox": 61,
+  "n_lig_atoms": 31
+ },
+ "5un3_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 10
+ },
+ "5uxa_A": {
+  "holo_vox": 35,
+  "n_lig_atoms": 28
+ },
+ "5uzv_Z": {
+  "error": "no ligand"
+ },
+ "5v1y_C": {
+  "holo_vox": 2,
+  "n_lig_atoms": 6
+ },
+ "5v2k_B": {
+  "holo_vox": 26,
+  "n_lig_atoms": 9
+ },
+ "5v49_A": {
+  "holo_vox": 30,
+  "n_lig_atoms": 31
+ },
+ "5w5d_F": {
+  "holo_vox": 4,
+  "n_lig_atoms": 11
+ },
+ "5wbm_B": {
+  "holo_vox": 31,
+  "n_lig_atoms": 12
+ },
+ "5wm0_A": {
+  "holo_vox": 26,
+  "n_lig_atoms": 13
+ },
+ "5x1o_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 5
+ },
+ "5x6z_D": {
+  "holo_vox": 40,
+  "n_lig_atoms": 27
+ },
+ "5xcw_X": {
+  "holo_vox": 12,
+  "n_lig_atoms": 10
+ },
+ "5xvv_E": {
+  "holo_vox": 63,
+  "n_lig_atoms": 12
+ },
+ "5yhb_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 32
+ },
+ "5yj2_C": {
+  "holo_vox": 8,
+  "n_lig_atoms": 5
+ },
+ "5yqp_A": {
+  "holo_vox": 8,
+  "n_lig_atoms": 29
+ },
+ "5ysb_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 11
+ },
+ "5ytb_C": {
+  "holo_vox": 18,
+  "n_lig_atoms": 40
+ },
+ "5z0a_B": {
+  "holo_vox": 31,
+  "n_lig_atoms": 29
+ },
+ "5z18_C": {
+  "holo_vox": 55,
+  "n_lig_atoms": 14
+ },
+ "5z43_A": {
+  "holo_vox": 19,
+  "n_lig_atoms": 13
+ },
+ "5z67_A": {
+  "holo_vox": 33,
+  "n_lig_atoms": 31
+ },
+ "5z6c_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 11
+ },
+ "5za4_A": {
+  "holo_vox": 51,
+  "n_lig_atoms": 22
+ },
+ "5ze7_B": {
+  "holo_vox": 40,
+  "n_lig_atoms": 25
+ },
+ "5zic_B": {
+  "holo_vox": 16,
+  "n_lig_atoms": 19
+ },
+ "5zj4_D": {
+  "holo_vox": 6,
+  "n_lig_atoms": 28
+ },
+ "5zrn_B": {
+  "holo_vox": 34,
+  "n_lig_atoms": 11
+ },
+ "5zv0_A": {
+  "holo_vox": 115,
+  "n_lig_atoms": 16
+ },
+ "6a45_B": {
+  "holo_vox": 14,
+  "n_lig_atoms": 20
+ },
+ "6a98_C": {
+  "holo_vox": 27,
+  "n_lig_atoms": 15
+ },
+ "6aa3_A": {
+  "holo_vox": 44,
+  "n_lig_atoms": 32
+ },
+ "6ace_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 13
+ },
+ "6aib_A": {
+  "holo_vox": 15,
+  "n_lig_atoms": 23
+ },
+ "6aqe_B": {
+  "holo_vox": 5,
+  "n_lig_atoms": 27
+ },
+ "6bn5_B": {
+  "holo_vox": 18,
+  "n_lig_atoms": 31
+ },
+ "6bty_B": {
+  "holo_vox": 10,
+  "n_lig_atoms": 36
+ },
+ "6bzi_C": {
+  "holo_vox": 19,
+  "n_lig_atoms": 18
+ },
+ "6c4g_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 13
+ },
+ "6c4t_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 23
+ },
+ "6cfs_A": {
+  "holo_vox": 17,
+  "n_lig_atoms": 23
+ },
+ "6cjf_A": {
+  "holo_vox": 32,
+  "n_lig_atoms": 20
+ },
+ "6co1_F": {
+  "holo_vox": 26,
+  "n_lig_atoms": 24
+ },
+ "6cqe_B": {
+  "holo_vox": 52,
+  "n_lig_atoms": 31
+ },
+ "6csw_C": {
+  "holo_vox": 20,
+  "n_lig_atoms": 25
+ },
+ "6cwm_A": {
+  "holo_vox": 40,
+  "n_lig_atoms": 21
+ },
+ "6cww_B": {
+  "holo_vox": 1,
+  "n_lig_atoms": 43
+ },
+ "6cy1_A": {
+  "holo_vox": 28,
+  "n_lig_atoms": 28
+ },
+ "6czp_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 16
+ },
+ "6dau_E": {
+  "error": "no atoms"
+ },
+ "6ddl_B": {
+  "holo_vox": 18,
+  "n_lig_atoms": 30
+ },
+ "6dtr_A": {
+  "holo_vox": 54,
+  "n_lig_atoms": 12
+ },
+ "6du4_A": {
+  "holo_vox": 86,
+  "n_lig_atoms": 26
+ },
+ "6dz8_A": {
+  "holo_vox": 17,
+  "n_lig_atoms": 39
+ },
+ "6eif_B": {
+  "error": "no atoms"
+ },
+ "6eqj_A": {
+  "holo_vox": 15,
+  "n_lig_atoms": 11
+ },
+ "6esn_A": {
+  "holo_vox": 52,
+  "n_lig_atoms": 32
+ },
+ "6ezr_A": {
+  "holo_vox": 78,
+  "n_lig_atoms": 14
+ },
+ "6f4m_A": {
+  "holo_vox": 73,
+  "n_lig_atoms": 22
+ },
+ "6f52_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 10
+ },
+ "6f56_B": {
+  "holo_vox": 53,
+  "n_lig_atoms": 9
+ },
+ "6fc2_C": {
+  "holo_vox": 7,
+  "n_lig_atoms": 33
+ },
+ "6fgj_B": {
+  "holo_vox": 37,
+  "n_lig_atoms": 31
+ },
+ "6fp0_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 28
+ },
+ "6g6y_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 33
+ },
+ "6g80_B": {
+  "holo_vox": 93,
+  "n_lig_atoms": 26
+ },
+ "6g9z_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 6
+ },
+ "6gso_C": {
+  "holo_vox": 13,
+  "n_lig_atoms": 6
+ },
+ "6h1o_B": {
+  "holo_vox": 80,
+  "n_lig_atoms": 15
+ },
+ "6h6k_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 36
+ },
+ "6hei_A": {
+  "holo_vox": 39,
+  "n_lig_atoms": 30
+ },
+ "6her_A": {
+  "holo_vox": 9,
+  "n_lig_atoms": 20
+ },
+ "6hl0_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 32
+ },
+ "6hr4_A": {
+  "holo_vox": 23,
+  "n_lig_atoms": 26
+ },
+ "6hrv_A": {
+  "holo_vox": 8,
+  "n_lig_atoms": 48
+ },
+ "6i1s_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 32
+ },
+ "6i5g_B": {
+  "holo_vox": 2,
+  "n_lig_atoms": 31
+ },
+ "6ih8_C": {
+  "holo_vox": 28,
+  "n_lig_atoms": 42
+ },
+ "6inf_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 34
+ },
+ "6irx_A": {
+  "holo_vox": 3,
+  "n_lig_atoms": 29
+ },
+ "6isu_A": {
+  "holo_vox": 49,
+  "n_lig_atoms": 22
+ },
+ "6iu0_B": {
+  "holo_vox": 6,
+  "n_lig_atoms": 13
+ },
+ "6j1h_A": {
+  "holo_vox": 48,
+  "n_lig_atoms": 48
+ },
+ "6j35_B": {
+  "holo_vox": 5,
+  "n_lig_atoms": 11
+ },
+ "6jak_C": {
+  "holo_vox": 50,
+  "n_lig_atoms": 25
+ },
+ "6jhm_D": {
+  "holo_vox": 11,
+  "n_lig_atoms": 10
+ },
+ "6jnj_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 27
+ },
+ "6jp2_A": {
+  "holo_vox": 60,
+  "n_lig_atoms": 31
+ },
+ "6jq9_B": {
+  "holo_vox": 6,
+  "n_lig_atoms": 12
+ },
+ "6ksc_A": {
+  "holo_vox": 32,
+  "n_lig_atoms": 16
+ },
+ "6ksu_A": {
+  "holo_vox": 23,
+  "n_lig_atoms": 15
+ },
+ "6kx4_A": {
+  "holo_vox": 60,
+  "n_lig_atoms": 35
+ },
+ "6kyq_A": {
+  "holo_vox": 28,
+  "n_lig_atoms": 27
+ },
+ "6l1i_B": {
+  "holo_vox": 26,
+  "n_lig_atoms": 14
+ },
+ "6l61_A": {
+  "holo_vox": 18,
+  "n_lig_atoms": 58
+ },
+ "6lgy_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 25
+ },
+ "6lio_B": {
+  "holo_vox": 20,
+  "n_lig_atoms": 25
+ },
+ "6llg_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 25
+ },
+ "6ltf_A": {
+  "error": "no ligand"
+ },
+ "6m9a_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 43
+ },
+ "6mkx_A": {
+  "holo_vox": 122,
+  "n_lig_atoms": 12
+ },
+ "6n5j_B": {
+  "holo_vox": 45,
+  "n_lig_atoms": 28
+ },
+ "6nei_B": {
+  "holo_vox": 74,
+  "n_lig_atoms": 26
+ },
+ "6nfl_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 20
+ },
+ "6o4f_H": {
+  "holo_vox": 11,
+  "n_lig_atoms": 13
+ },
+ "6oah_F": {
+  "holo_vox": 40,
+  "n_lig_atoms": 17
+ },
+ "6opb_D": {
+  "holo_vox": 54,
+  "n_lig_atoms": 20
+ },
+ "6owy_A": {
+  "holo_vox": 8,
+  "n_lig_atoms": 10
+ },
+ "6p5b_C": {
+  "holo_vox": 18,
+  "n_lig_atoms": 8
+ },
+ "6pj6_U": {
+  "holo_vox": 4,
+  "n_lig_atoms": 95
+ },
+ "6pk5_A": {
+  "holo_vox": 37,
+  "n_lig_atoms": 23
+ },
+ "6plf_B": {
+  "holo_vox": 1,
+  "n_lig_atoms": 26
+ },
+ "6pnt_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 41
+ },
+ "6puv_A": {
+  "holo_vox": 10,
+  "n_lig_atoms": 16
+ },
+ "6pvg_A": {
+  "holo_vox": 37,
+  "n_lig_atoms": 33
+ },
+ "6q6j_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 7
+ },
+ "6q7q_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 9
+ },
+ "6q8z_D": {
+  "holo_vox": 30,
+  "n_lig_atoms": 16
+ },
+ "6qb5_D": {
+  "holo_vox": 0,
+  "n_lig_atoms": 18
+ },
+ "6qfl_A": {
+  "holo_vox": 71,
+  "n_lig_atoms": 46
+ },
+ "6qlb_C": {
+  "holo_vox": 6,
+  "n_lig_atoms": 32
+ },
+ "6qpe_A": {
+  "holo_vox": 40,
+  "n_lig_atoms": 17
+ },
+ "6ro0_G": {
+  "holo_vox": 34,
+  "n_lig_atoms": 45
+ },
+ "6rwd_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 20
+ },
+ "6rxd_A": {
+  "holo_vox": 69,
+  "n_lig_atoms": 72
+ },
+ "6s3p_A": {
+  "holo_vox": 43,
+  "n_lig_atoms": 27
+ },
+ "6slk_C": {
+  "holo_vox": 17,
+  "n_lig_atoms": 48
+ },
+ "6spo_A": {
+  "holo_vox": 39,
+  "n_lig_atoms": 10
+ },
+ "6sui_A": {
+  "holo_vox": 32,
+  "n_lig_atoms": 31
+ },
+ "6sz4_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 10
+ },
+ "6tbt_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 14
+ },
+ "6tn3_A": {
+  "holo_vox": 69,
+  "n_lig_atoms": 44
+ },
+ "6two_AAA": {
+  "holo_vox": 7,
+  "n_lig_atoms": 20
+ },
+ "6tx0_B": {
+  "holo_vox": 7,
+  "n_lig_atoms": 5
+ },
+ "6tyo_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 11
+ },
+ "6u9c_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 28
+ },
+ "6up2_A": {
+  "holo_vox": 33,
+  "n_lig_atoms": 27
+ },
+ "6ur2_A": {
+  "holo_vox": 19,
+  "n_lig_atoms": 31
+ },
+ "6uw3_A": {
+  "holo_vox": 41,
+  "n_lig_atoms": 26
+ },
+ "6vle_A": {
+  "holo_vox": 32,
+  "n_lig_atoms": 28
+ },
+ "6vtg_C": {
+  "holo_vox": 52,
+  "n_lig_atoms": 31
+ },
+ "6w10_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 17
+ },
+ "6w3c_C": {
+  "holo_vox": 31,
+  "n_lig_atoms": 30
+ },
+ "6x41_B": {
+  "holo_vox": 28,
+  "n_lig_atoms": 26
+ },
+ "6x84_A": {
+  "holo_vox": 84,
+  "n_lig_atoms": 10
+ },
+ "6xl4_C": {
+  "holo_vox": 37,
+  "n_lig_atoms": 38
+ },
+ "6xqx_B": {
+  "holo_vox": 39,
+  "n_lig_atoms": 36
+ },
+ "6xue_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 11
+ },
+ "6ydk_A": {
+  "holo_vox": 71,
+  "n_lig_atoms": 16
+ },
+ "6z6z_A": {
+  "holo_vox": 48,
+  "n_lig_atoms": 54
+ },
+ "6zdc_A": {
+  "holo_vox": 26,
+  "n_lig_atoms": 11
+ },
+ "7aa2_B": {
+  "holo_vox": 0,
+  "n_lig_atoms": 19
+ },
+ "7alf_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 48
+ },
+ "7aqb_B": {
+  "holo_vox": 12,
+  "n_lig_atoms": 31
+ },
+ "7aut_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 31
+ },
+ "7av9_AAA": {
+  "holo_vox": 1,
+  "n_lig_atoms": 15
+ },
+ "7b6q_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 14
+ },
+ "7bhj_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 19
+ },
+ "7bn2_BBB": {
+  "holo_vox": 13,
+  "n_lig_atoms": 28
+ },
+ "7bp1_B": {
+  "holo_vox": 17,
+  "n_lig_atoms": 11
+ },
+ "7btc_B": {
+  "holo_vox": 28,
+  "n_lig_atoms": 13
+ },
+ "7c1u_A": {
+  "holo_vox": 50,
+  "n_lig_atoms": 57
+ },
+ "7c48_A": {
+  "holo_vox": 33,
+  "n_lig_atoms": 29
+ },
+ "7c63_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 12
+ },
+ "7ceh_A": {
+  "holo_vox": 35,
+  "n_lig_atoms": 10
+ },
+ "7ciu_A": {
+  "holo_vox": 21,
+  "n_lig_atoms": 48
+ },
+ "7clu_A": {
+  "holo_vox": 86,
+  "n_lig_atoms": 26
+ },
+ "7crm_C": {
+  "holo_vox": 10,
+  "n_lig_atoms": 31
+ },
+ "7ctd_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 13
+ },
+ "7cyr_A": {
+  "holo_vox": 18,
+  "n_lig_atoms": 27
+ },
+ "7d48_A": {
+  "holo_vox": 16,
+  "n_lig_atoms": 31
+ },
+ "7de1_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 34
+ },
+ "7djn_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 24
+ },
+ "7e5q_B": {
+  "holo_vox": 5,
+  "n_lig_atoms": 15
+ },
+ "7ec1_B": {
+  "holo_vox": 21,
+  "n_lig_atoms": 25
+ },
+ "7egu_A": {
+  "holo_vox": 83,
+  "n_lig_atoms": 12
+ },
+ "7ejw_D": {
+  "holo_vox": 37,
+  "n_lig_atoms": 31
+ },
+ "7el8_A": {
+  "holo_vox": 52,
+  "n_lig_atoms": 31
+ },
+ "7ery_A": {
+  "holo_vox": 45,
+  "n_lig_atoms": 25
+ },
+ "7etx_A": {
+  "holo_vox": 69,
+  "n_lig_atoms": 23
+ },
+ "7f0o_A": {
+  "holo_vox": 28,
+  "n_lig_atoms": 22
+ },
+ "7f2m_B": {
+  "holo_vox": 2,
+  "n_lig_atoms": 38
+ },
+ "7f4y_B": {
+  "holo_vox": 8,
+  "n_lig_atoms": 28
+ },
+ "7ft3_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 15
+ },
+ "7g8e_B": {
+  "holo_vox": 1,
+  "n_lig_atoms": 15
+ },
+ "7gos_B": {
+  "holo_vox": 10,
+  "n_lig_atoms": 12
+ },
+ "7jhk_D": {
+  "holo_vox": 19,
+  "n_lig_atoms": 11
+ },
+ "7jrb_A": {
+  "holo_vox": 45,
+  "n_lig_atoms": 20
+ },
+ "7js3_D": {
+  "holo_vox": 17,
+  "n_lig_atoms": 16
+ },
+ "7k4w_A": {
+  "holo_vox": 98,
+  "n_lig_atoms": 24
+ },
+ "7kay_A": {
+  "holo_vox": 60,
+  "n_lig_atoms": 53
+ },
+ "7knd_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 23
+ },
+ "7kql_T": {
+  "holo_vox": 16,
+  "n_lig_atoms": 32
+ },
+ "7l1z_B": {
+  "holo_vox": 45,
+  "n_lig_atoms": 9
+ },
+ "7l5l_B": {
+  "holo_vox": 43,
+  "n_lig_atoms": 23
+ },
+ "7l8q_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 30
+ },
+ "7lpu_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 12
+ },
+ "7m2g_A": {
+  "holo_vox": 28,
+  "n_lig_atoms": 33
+ },
+ "7moi_B": {
+  "holo_vox": 3,
+  "n_lig_atoms": 36
+ },
+ "7n6z_A": {
+  "holo_vox": 18,
+  "n_lig_atoms": 27
+ },
+ "7nbz_B": {
+  "holo_vox": 41,
+  "n_lig_atoms": 23
+ },
+ "7nc8_D": {
+  "holo_vox": 11,
+  "n_lig_atoms": 20
+ },
+ "7ndl_B": {
+  "holo_vox": 33,
+  "n_lig_atoms": 39
+ },
+ "7nlx_A": {
+  "holo_vox": 52,
+  "n_lig_atoms": 13
+ },
+ "7nte_B": {
+  "holo_vox": 83,
+  "n_lig_atoms": 14
+ },
+ "7o1i_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 14
+ },
+ "7oap_EEE": {
+  "holo_vox": 5,
+  "n_lig_atoms": 10
+ },
+ "7opp_C": {
+  "holo_vox": 15,
+  "n_lig_atoms": 22
+ },
+ "7oue_A": {
+  "holo_vox": 69,
+  "n_lig_atoms": 20
+ },
+ "7oum_C": {
+  "holo_vox": 6,
+  "n_lig_atoms": 39
+ },
+ "7p75_AAA": {
+  "holo_vox": 69,
+  "n_lig_atoms": 12
+ },
+ "7pa0_B": {
+  "holo_vox": 5,
+  "n_lig_atoms": 11
+ },
+ "7piz_C": {
+  "holo_vox": 43,
+  "n_lig_atoms": 14
+ },
+ "7pld_B": {
+  "holo_vox": 3,
+  "n_lig_atoms": 10
+ },
+ "7poq_A": {
+  "holo_vox": 47,
+  "n_lig_atoms": 8
+ },
+ "7psj_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 13
+ },
+ "7qlu_A": {
+  "holo_vox": 12,
+  "n_lig_atoms": 15
+ },
+ "7qni_AAA": {
+  "holo_vox": 46,
+  "n_lig_atoms": 36
+ },
+ "7qoq_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 9
+ },
+ "7qzr_D": {
+  "holo_vox": 2,
+  "n_lig_atoms": 6
+ },
+ "7r00_AAA": {
+  "holo_vox": 1,
+  "n_lig_atoms": 11
+ },
+ "7r51_B": {
+  "holo_vox": 12,
+  "n_lig_atoms": 16
+ },
+ "7raw_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 11
+ },
+ "7rx7_A": {
+  "holo_vox": 59,
+  "n_lig_atoms": 27
+ },
+ "7s2n_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 27
+ },
+ "7s5g_A": {
+  "holo_vox": 7,
+  "n_lig_atoms": 46
+ },
+ "7se6_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 18
+ },
+ "7sfg_A": {
+  "holo_vox": 1,
+  "n_lig_atoms": 32
+ },
+ "7skt_B": {
+  "holo_vox": 23,
+  "n_lig_atoms": 47
+ },
+ "7so5_A": {
+  "holo_vox": 34,
+  "n_lig_atoms": 25
+ },
+ "7t4z_B": {
+  "holo_vox": 71,
+  "n_lig_atoms": 5
+ },
+ "7ujr_A": {
+  "holo_vox": 21,
+  "n_lig_atoms": 27
+ },
+ "7uvw_N": {
+  "holo_vox": 0,
+  "n_lig_atoms": 35
+ },
+ "7v8k_B": {
+  "holo_vox": 2,
+  "n_lig_atoms": 12
+ },
+ "7vda_A": {
+  "holo_vox": 67,
+  "n_lig_atoms": 48
+ },
+ "7vtz_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 13
+ },
+ "7vvv_A": {
+  "holo_vox": 40,
+  "n_lig_atoms": 27
+ },
+ "7w19_A": {
+  "holo_vox": 48,
+  "n_lig_atoms": 32
+ },
+ "7wmy_A": {
+  "holo_vox": 25,
+  "n_lig_atoms": 44
+ },
+ "7wyo_B": {
+  "holo_vox": 13,
+  "n_lig_atoms": 16
+ },
+ "7x0f_A": {
+  "holo_vox": 14,
+  "n_lig_atoms": 23
+ },
+ "7x0g_B": {
+  "holo_vox": 70,
+  "n_lig_atoms": 12
+ },
+ "7x0i_B": {
+  "holo_vox": 20,
+  "n_lig_atoms": 12
+ },
+ "7xgf_E": {
+  "holo_vox": 30,
+  "n_lig_atoms": 43
+ },
+ "7xzn_C": {
+  "holo_vox": 25,
+  "n_lig_atoms": 31
+ },
+ "7yjc_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 10
+ },
+ "7ymf_A": {
+  "holo_vox": 28,
+  "n_lig_atoms": 31
+ },
+ "7yv0_A": {
+  "holo_vox": 56,
+  "n_lig_atoms": 28
+ },
+ "7ywj_A": {
+  "holo_vox": 76,
+  "n_lig_atoms": 34
+ },
+ "7yx7_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 20
+ },
+ "7zzx_B": {
+  "holo_vox": 34,
+  "n_lig_atoms": 48
+ },
+ "8a74_A": {
+  "holo_vox": 35,
+  "n_lig_atoms": 19
+ },
+ "8abu_B": {
+  "holo_vox": 16,
+  "n_lig_atoms": 17
+ },
+ "8aeq_A": {
+  "holo_vox": 19,
+  "n_lig_atoms": 7
+ },
+ "8aqi_B": {
+  "holo_vox": 40,
+  "n_lig_atoms": 26
+ },
+ "8azb_A": {
+  "holo_vox": 40,
+  "n_lig_atoms": 27
+ },
+ "8b9p_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 10
+ },
+ "8bbc_A": {
+  "holo_vox": 0,
+  "n_lig_atoms": 8
+ },
+ "8bdi_I": {
+  "holo_vox": 1,
+  "n_lig_atoms": 5
+ },
+ "8bp9_BBB": {
+  "holo_vox": 55,
+  "n_lig_atoms": 9
+ },
+ "8bre_B": {
+  "holo_vox": 19,
+  "n_lig_atoms": 31
+ },
+ "8c3u_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 16
+ },
+ "8cfb_C": {
+  "holo_vox": 0,
+  "n_lig_atoms": 16
+ },
+ "8cn8_C": {
+  "holo_vox": 0,
+  "n_lig_atoms": 17
+ },
+ "8cql_B": {
+  "holo_vox": 6,
+  "n_lig_atoms": 12
+ },
+ "8duf_A": {
+  "holo_vox": 29,
+  "n_lig_atoms": 27
+ },
+ "8e1j_B": {
+  "holo_vox": 58,
+  "n_lig_atoms": 31
+ },
+ "8elm_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 22
+ },
+ "8evv_A": {
+  "holo_vox": 38,
+  "n_lig_atoms": 11
+ },
+ "8ezs_B": {
+  "holo_vox": 28,
+  "n_lig_atoms": 31
+ },
+ "8fmu_B": {
+  "holo_vox": 8,
+  "n_lig_atoms": 17
+ },
+ "8g25_H": {
+  "holo_vox": 2,
+  "n_lig_atoms": 10
+ },
+ "8ghc_B": {
+  "holo_vox": 24,
+  "n_lig_atoms": 30
+ },
+ "8gw3_A": {
+  "holo_vox": 20,
+  "n_lig_atoms": 33
+ },
+ "8h0n_B": {
+  "holo_vox": 59,
+  "n_lig_atoms": 26
+ },
+ "8h27_A": {
+  "holo_vox": 68,
+  "n_lig_atoms": 27
+ },
+ "8h6p_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 13
+ },
+ "8hs6_H": {
+  "holo_vox": 38,
+  "n_lig_atoms": 44
+ },
+ "8hyn_A": {
+  "holo_vox": 11,
+  "n_lig_atoms": 46
+ },
+ "8i7x_C": {
+  "holo_vox": 51,
+  "n_lig_atoms": 10
+ },
+ "8i84_B": {
+  "holo_vox": 27,
+  "n_lig_atoms": 31
+ },
+ "8ias_B": {
+  "holo_vox": 34,
+  "n_lig_atoms": 6
+ },
+ "8ixp_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 15
+ },
+ "8iy0_B": {
+  "holo_vox": 8,
+  "n_lig_atoms": 45
+ },
+ "8j11_X": {
+  "holo_vox": 0,
+  "n_lig_atoms": 10
+ },
+ "8j1k_A": {
+  "holo_vox": 51,
+  "n_lig_atoms": 18
+ },
+ "8jis_R": {
+  "holo_vox": 20,
+  "n_lig_atoms": 65
+ },
+ "8jqk_A": {
+  "holo_vox": 4,
+  "n_lig_atoms": 22
+ },
+ "8ogr_B": {
+  "holo_vox": 39,
+  "n_lig_atoms": 12
+ },
+ "8onn_E": {
+  "holo_vox": 68,
+  "n_lig_atoms": 22
+ },
+ "8oqp_C": {
+  "holo_vox": 23,
+  "n_lig_atoms": 48
+ },
+ "8pfp_A": {
+  "holo_vox": 54,
+  "n_lig_atoms": 60
+ },
+ "8pzm_A": {
+  "holo_vox": 25,
+  "n_lig_atoms": 15
+ },
+ "8r43_A": {
+  "holo_vox": 6,
+  "n_lig_atoms": 13
+ },
+ "8s32_A": {
+  "holo_vox": 66,
+  "n_lig_atoms": 31
+ },
+ "8sc0_A": {
+  "holo_vox": 5,
+  "n_lig_atoms": 11
+ },
+ "8slb_A": {
+  "holo_vox": 2,
+  "n_lig_atoms": 33
+ },
+ "8sxw_A": {
+  "holo_vox": 145,
+  "n_lig_atoms": 43
+ },
+ "8t2l_A": {
+  "holo_vox": 8,
+  "n_lig_atoms": 16
+ },
+ "8u3n_A": {
+  "holo_vox": 25,
+  "n_lig_atoms": 7
+ },
+ "8vdy_A": {
+  "holo_vox": 13,
+  "n_lig_atoms": 21
+ },
+ "8vxu_B": {
+  "holo_vox": 1,
+  "n_lig_atoms": 12
+ },
+ "8wl5_A": {
+  "holo_vox": 91,
+  "n_lig_atoms": 10
+ },
+ "9atc_A": {
+  "holo_vox": 63,
+  "n_lig_atoms": 16
+ },
+ "9bhr_B": {
+  "holo_vox": 11,
+  "n_lig_atoms": 46
+ }
+}

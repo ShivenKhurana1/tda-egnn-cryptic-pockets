@@ -781,6 +781,21 @@ exposure geometry:
   tool's own features matches the stored probabilities within 0.021 per seed and 0.004 for the 8-seed mean (verify_reference.py,
   three reference test chains). Weights released as the public Kaggle dataset blackpearls1/cryptic-pocket-weights.
   Code: cryptic-pocket/phase324/build_nb324.py, tail_cell.py, build_nb324cpu.py, compare324.py.
+* Phase 325 (a powered strictly-cryptic instrument; local CPU). Goal: extend the external benchmark's strict rule (site absent in apo,
+  present in holo) from the 16 test proteins to the 760 CV chains. P2Rank 2.5.1 was run on the apo and main holo entry of all 942
+  chains (14 min). Pre-registered gate on the 178 benchmark-labelled test chains (5-fold CV x20, thresholds refit per fold): kappa
+  >= 0.40 and precision >= 0.50. 325b (holo side = P2Rank site probability) FAILED: kappa 0.14, precision 0.28. 325c (holo side =
+  Phase 283 cavity voxels within 4 A of the ligand, the benchmark's own quantity) FAILED: kappa 0.19, precision 0.29; our holo
+  counts correlate with theirs at Spearman 0.20 and do not separate cryptic from never-a-pocket sites (AUC 0.54). The apo side
+  works (P2Rank site probability, cryptic vs pre-formed AUC 0.86) but alone cannot tell a cryptic site from one that never opens,
+  the trap the benchmark's preprint describes. No CV relabel is used. The benchmark's 2,401 labelled pairs share no protein with
+  CryptoBench, so its labels cannot be borrowed either. Descriptive only: CV chains with a low apo site score have per-protein AUC
+  0.64-0.68 vs 0.88-0.89 for the rest. 325d power: the usable strictly-cryptic instrument is the 16 test proteins plus the
+  benchmark's 98 cryptic chains (114 proteins, its own labels): per-protein AUC 0.828 (half-width 0.037, vs 0.147 on the 16).
+  Paired CIs: an inference-time change (deployed vs apo) is resolved on 114 (+0.008, CI +0.002 to +0.014); a full retrain of the
+  same recipe (324 CPU vs 322e GPU) moves the 16 by +0.022 with a CI excluding 0 and the 98 by -0.008, so bootstrap CIs over
+  proteins miss seed variance, and any change that retrains the model must beat about 0.02 on the 16 and 0.01 on the 98.
+  Code: cryptic-pocket/phase325/p2rank_sites.py, calibrate325.py, holo_voxels.py, power325.py; logs p325b.log, p325c.log, p325d.log.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

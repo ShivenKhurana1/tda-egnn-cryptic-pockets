@@ -1,0 +1,116 @@
+holo side: cavity voxels within 4 A of the ligand
+scored chains 926 of 942 {'cv': 747, 'test': 179}
+calibration chains 178: cryptic 16, preformed 111, unlabelled 51
+  apo score by label: {'cryptic': 'median 0.042', 'preformed': 'median 0.229', 'None': 'median 0.046'}
+  holo score by label: {'cryptic': 'median 11.500', 'preformed': 'median 31.000', 'None': 'median 7.000'}
+  AUC cryptic vs pre-formed, apo score (low = cryptic): 0.859
+CV (5-fold x20): kappa 0.191, precision 0.291, recall 0.231 -> GATE FAILS
+final thresholds: apo <= 0.0136, holo >= 0.0000; in-sample kappa 0.365, called 17 (7 cryptic, 1 pre-formed, 9 unlabelled)
+CV chains called strict-cryptic: 77 of 747 (10.3%); test rate by the benchmark 9.0%
+  distinct UniProt among them 77
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue ONL is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue DGL is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue DGL is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue ONL is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue AG2 is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue A6L is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/venv/lib/python3.11/site-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid
+  warnings.warn(
+main-site labels rebuilt for 747 CV chains (0 skipped); main-site residues inside the union label: 1.000
+  strict main  dep: n= 77 per-protein AUC 0.641 (95% CI 0.593-0.688) P@20 0.087 hit@20 0.42
+  strict main  apo: n= 77 per-protein AUC 0.630 (95% CI 0.582-0.679) P@20 0.086 hit@20 0.43
+  strict union dep: n= 77 per-protein AUC 0.639 (95% CI 0.590-0.686) P@20 0.100 hit@20 0.42
+  strict union apo: n= 77 per-protein AUC 0.629 (95% CI 0.579-0.680) P@20 0.099 hit@20 0.43
+  rest   main  dep: n=670 per-protein AUC 0.889 (95% CI 0.877-0.901) P@20 0.413 hit@20 0.88
+  rest   main  apo: n=670 per-protein AUC 0.887 (95% CI 0.875-0.898) P@20 0.408 hit@20 0.88
+  rest   union dep: n=670 per-protein AUC 0.889 (95% CI 0.877-0.901) P@20 0.481 hit@20 0.89
+  rest   union apo: n=670 per-protein AUC 0.886 (95% CI 0.874-0.898) P@20 0.476 hit@20 0.89
+  all    main  dep: n=747 per-protein AUC 0.864 (95% CI 0.850-0.877) P@20 0.379 hit@20 0.84
+  all    main  apo: n=747 per-protein AUC 0.861 (95% CI 0.848-0.873) P@20 0.375 hit@20 0.84
+  all    union dep: n=747 per-protein AUC 0.863 (95% CI 0.849-0.875) P@20 0.442 hit@20 0.84
+  all    union apo: n=747 per-protein AUC 0.860 (95% CI 0.846-0.873) P@20 0.437 hit@20 0.84
+wrote p325c_summary.json

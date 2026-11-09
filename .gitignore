@@ -35,3 +35,8 @@ cryptic-pocket/ensemble/cache/
 isef/
 cryptic-pocket/phase294/noncryptic-pockets.json
 cryptic-pocket/phase300/folds.json
+# Phase 325 P2Rank inputs and outputs (regenerable with phase325/p2rank_sites.py)
+cryptic-pocket/phase325/stage/
+cryptic-pocket/phase325/p2rank_out/
+cryptic-pocket/phase325/raw/
+cryptic-pocket/phase325/todo.ds
