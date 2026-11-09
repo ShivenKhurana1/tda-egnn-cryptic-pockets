@@ -1,0 +1,17 @@
+B1 true sites, labelled test chains: 16 cryptic vs 111 preformed; AUC for 'closed' (lower = more cryptic)
+  vox   0.724
+  dens  0.586
+  p2r   0.859
+
+B2 hit pockets: 99 in strict chains vs 131 in preformed test chains; AUC for 'closed'
+  vox   0.519
+  dens  0.605
+  p2r   0.795
+
+flag 'dens' closed iff <= 2.716 (full B1). B1 5-fold CV: sensitivity 0.38, specificity 0.67
+  B2: strict hits called closed 0.44, preformed hits called closed 0.24
+  B3: 124 strict decoy pockets in the top 3 (no site residue, centre > 8 A), called open 0.52
+
+flag 'p2r' closed iff <= 0.063 (full B1). B1 5-fold CV: sensitivity 0.69, specificity 0.90
+  B2: strict hits called closed 0.52, preformed hits called closed 0.10
+  B3: 124 strict decoy pockets in the top 3 (no site residue, centre > 8 A), called open 0.47
