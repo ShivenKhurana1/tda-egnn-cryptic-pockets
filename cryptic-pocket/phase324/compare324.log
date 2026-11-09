@@ -1,0 +1,6 @@
+val PR per seed  322e [0.4683, 0.4725, 0.47, 0.4951, 0.4582, 0.4722, 0.4824, 0.4771]
+val PR per seed  324  [0.4675, 0.469, 0.4916, 0.4843, 0.481, 0.4793, 0.4802, 0.4889]
+test          182 chains | ROC 0.9141 -> 0.9126 | PR 0.4955 -> 0.4918 | prob corr 0.9774 | dPR CI -0.0107 to +0.0036 | MCC@0.74 0.5073 -> 0.5005 | per-protein AUC 0.8789 -> 0.8797
+pocketminer    34 chains | ROC 0.9367 -> 0.9323 | PR 0.4944 -> 0.4799 | prob corr 0.9703
+csb_cryptic    98 chains | ROC 0.8730 -> 0.8669 | PR 0.4161 -> 0.4123 | prob corr 0.9700
+prospective    48 chains | ROC 0.7190 -> 0.7152 | PR 0.0703 -> 0.0684 | prob corr 0.9672

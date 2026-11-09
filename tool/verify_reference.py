@@ -2,7 +2,8 @@
 """Developer check of the tool against the training-time tensors saved by Phase 324 (tool_reference.pt: three CryptoBench test chains
 with every input tensor, their PDB-sibling and AlphaFold structure records and each seed's predictions).
   1. model: the stored inputs through the tool's network reproduce every seed's stored probabilities (input chain, siblings, AlphaFold).
-  2. features: the tool's featuriser on the chain downloaded fresh from RCSB reproduces the stored structure and sequence inputs.
+  2. features: the tool's featuriser on the chain downloaded fresh from RCSB reproduces the stored structure and sequence inputs, and
+     the network on the tool's own features reproduces the stored probabilities of the input chain.
   3. AlphaFold: the tool's AlphaFold DB step finds the same model and reproduces the stored record.
 usage: verify_reference.py <release_dir> <tool_reference.pt> [--no-plm] [--cache DIR]"""
 import argparse
@@ -72,11 +73,21 @@ for key, r in REF.items():
     report("geometry columns are zero", float(r["x"][:, NP + TD:].abs().max()), 0)
     if not a.no_plm:
         P = A["plms"]
-        report("ESM2-3B", float((embed.esm3b(c["seq"], P["esm3b"], dev) - r["x"][:, 27:NP]).abs().max()), 5e-2)
-        report("ESM2-650M", float((embed.esm650(c["seq"], P["esm650"], dev).float() - r["plm_emb"].float()).abs().max()), 5e-2)
-        report("ProtT5", float((embed.prott5(c["seq"], P["prott5"], dev).float() - r["plm2_emb"].float()).abs().max()), 5e-2)
+        e3b = embed.esm3b(c["seq"], P["esm3b"], dev).float()
+        e650 = embed.esm650(c["seq"], P["esm650"], dev); et5 = embed.prott5(c["seq"], P["prott5"], dev)
         tdi = embed.three_di(path, r["chain_id"], c["seq"], embed.find_foldseek(None, cache))
-        report("SaProt", float((embed.saprot("".join(x + y for x, y in zip(c["seq"], tdi)), P["saprot"], dev).float() - r["plm4_emb"].float()).abs().max()), 5e-2)
+        esap = embed.saprot("".join(x + y for x, y in zip(c["seq"], tdi)), P["saprot"], dev)
+        # training computed ESM2-3B in fp16 on a GPU; fp32 on CPU differs by rounding through 36 layers (values reach about 14)
+        report("ESM2-3B", float((e3b - r["x"][:, 27:NP]).abs().max()), 1e-1)
+        report("ESM2-650M", float((e650.float() - r["plm_emb"].float()).abs().max()), 5e-2)
+        report("ProtT5", float((et5.float() - r["plm2_emb"].float()).abs().max()), 5e-2)
+        report("SaProt", float((esap.float() - r["plm4_emb"].float()).abs().max()), 5e-2)
+        # end to end on the input chain: every feature from the tool, probabilities against the stored ones
+        x2 = r["x"].clone(); x2[:, 27:NP] = e3b
+        r2 = dict(plm_emb=e650, plm2_emb=et5, plm4_emb=esap)
+        got = np.stack([run(m, x2, pos, ei, ea, r2) for m in models]); want = np.stack([r["preds"][s]["p"] for s in range(8)])
+        report("model on tool features, per seed", float(np.abs(got - want).max()), 5e-2)
+        report("model on tool features, 8-seed mean", float(np.abs(got.mean(0) - want.mean(0)).max()), 2e-2)
     # 3. AlphaFold
     if r["alphafold"]:
         acc = fetch.uniprot_of(r["pdb_id"], r["chain_id"])

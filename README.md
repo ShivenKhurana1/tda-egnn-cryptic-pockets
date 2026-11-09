@@ -771,7 +771,14 @@ exposure geometry:
   so the run moved to CPU in three kernels: 324e1 computes the ESM2-650M and SaProt embeddings, 324e2 the ProtT5 embeddings (fp32),
   and the training kernel loads both and is otherwise unchanged. CPU embeddings are fp32 rather than fp16 and CPU training is
   deterministic, so the seeds differ from Phase 322e's GPU run; the predictions are re-scored against 322e.
-  Code: cryptic-pocket/phase324/build_nb324.py, tail_cell.py, build_nb324cpu.py.
+  Result: val PR per seed 0.468-0.492 (322e 0.458-0.495); val-chosen threshold 0.75; dropped topology column H0_mean_birth as in
+  training. Structure-averaged 8-seed ensemble on test: ROC 0.9126, PR 0.4918, MCC 0.5035, per-protein AUC 0.8797 (322e 0.9141 /
+  0.4955 / 0.5073 / 0.8789; PR difference 95% chain bootstrap CI -0.011 to +0.004; ensemble probability correlation 0.977). Strict
+  cryptic per-protein AUC 0.681, PocketMiner 0.948, independent benchmark 0.867, prospective 0.662 (322e 0.658 / 0.953 / 0.873 /
+  0.656). The CPU retrain matches the GPU run within seed noise; the published numbers stay those of Phase 322e and the tool README
+  lists both. The standalone featuriser reproduces every stored training tensor and the model outputs on the three reference chains
+  (verify_reference.py). Weights released as the public Kaggle dataset blackpearls1/cryptic-pocket-weights.
+  Code: cryptic-pocket/phase324/build_nb324.py, tail_cell.py, build_nb324cpu.py, compare324.py.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

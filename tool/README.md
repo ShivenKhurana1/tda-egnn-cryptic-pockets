@@ -76,16 +76,17 @@ The featuriser repeats the training-time code. It is checked against tensors sav
 
 ## Accuracy
 
-Final model with this structure-averaged inference:
+Final model with this structure-averaged inference. The released weights were retrained on CPU (Phase 324) and differ from the
+paper's GPU run by seed noise only:
 
-| Evaluation | Metric | Value |
-|---|---|---|
-| CryptoBench test, 182 chains | ROC-AUC / PR-AUC / MCC | 0.914 / 0.495 / 0.507 |
-| CryptoBench test | mean per-protein ROC-AUC | 0.879 |
-| 16 strictly cryptic test proteins | mean per-protein ROC-AUC | 0.658 |
-| PocketMiner test set, 34 proteins | ROC-AUC | 0.953 |
-| independent cryptic-site benchmark, 98 chains | ROC-AUC | 0.873 |
-| 22 proteins released after training | mean per-protein ROC-AUC | 0.656 |
+| Evaluation | Metric | Released weights | Paper (Phase 322e) |
+|---|---|---|---|
+| CryptoBench test, 182 chains | ROC-AUC / PR-AUC / MCC | 0.913 / 0.492 / 0.504 | 0.914 / 0.495 / 0.507 |
+| CryptoBench test | mean per-protein ROC-AUC | 0.880 | 0.879 |
+| 16 strictly cryptic test proteins | mean per-protein ROC-AUC | 0.681 | 0.658 |
+| PocketMiner test set, 34 proteins | ROC-AUC | 0.948 | 0.953 |
+| independent cryptic-site benchmark, 98 chains | ROC-AUC | 0.867 | 0.873 |
+| 22 proteins released after training | mean per-protein ROC-AUC | 0.662 | 0.656 |
 
 Truly cryptic sites, which leave no trace in the unbound structure, remain hard. Expect useful but noisy rankings there.
 

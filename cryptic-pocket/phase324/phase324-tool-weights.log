@@ -1,0 +1,57 @@
+[{"stream_name":"stderr","time":10.861400686,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.861455141,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":12.569595221,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.569630289,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.569635973,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.569640147,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.605946168,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.606216413,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.606223171,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.606249216,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":25.293393037,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":26.061166783,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":26.626752813,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":46.008764132,"data":"  Building wheel for biopython (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":108.238186162,"data":"device cpu | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182\n"}
+,{"stream_name":"stdout","time":109.937557116,"data":"pool geometry stats loaded; pretrain n_train 7004\n"}
+,{"stream_name":"stdout","time":110.741291412,"data":"node dim 2638 = 2587 + 34 + 17; splits {'train': 700, 'val': 60, 'test': 182}\n"}
+,{"stream_name":"stdout","time":131.48048326,"data":"fetched 942/942 structures\n"}
+,{"stream_name":"stdout","time":574.105450558,"data":"all 942 chains reproduce the stored main labels exactly\n"}
+,{"stream_name":"stdout","time":574.105521383,"data":"positives main 13,246 -\u003e official 16,450 (+24.2%); chains changed 441\n"}
+,{"stream_name":"stdout","time":574.105526952,"data":"  train 700 chains: positives 9,803 -\u003e 12,095\n"}
+,{"stream_name":"stdout","time":574.105530738,"data":"  val   60 chains: positives 846 -\u003e 1,220\n"}
+,{"stream_name":"stdout","time":574.105534421,"data":"  test  182 chains: positives 2,597 -\u003e 3,135\n"}
+,{"stream_name":"stdout","time":574.105538032,"data":"POS_WEIGHT 20.728 -\u003e 16.496\n"}
+,{"stream_name":"stdout","time":577.813589657,"data":"  fold 0: 181 chains, 54,241 residues, 3,113 positives\n"}
+,{"stream_name":"stdout","time":577.813636201,"data":"  fold 1: 193 chains, 61,761 residues, 3,510 positives\n"}
+,{"stream_name":"stdout","time":577.813640979,"data":"  fold 2: 191 chains, 58,010 residues, 3,395 positives\n"}
+,{"stream_name":"stdout","time":577.813644802,"data":"  fold 3: 195 chains, 58,804 residues, 3,297 positives\n"}
+,{"stream_name":"stdout","time":599.429182091,"data":"external pocketminer: 34/34 chains re-attached with an exact sequence match; failures []\n"}
+,{"stream_name":"stdout","time":655.245324608,"data":"external csb_cryptic: 99/99 chains re-attached with an exact sequence match; failures []\n"}
+,{"stream_name":"stdout","time":734.281976076,"data":"prospective: 48/48 chains re-attached with an exact sequence match; failures []\n"}
+,{"stream_name":"stdout","time":734.317186934,"data":"threads 2 | device cpu\n"}
+,{"stream_name":"stdout","time":754.773343784,"data":"loaded frozen embeddings for 1123 chains; residues without a 3Di token 2094\n"}
+,{"stream_name":"stdout","time":764.441935995,"data":"test: 182 chains, with \u003e= 1 sibling 126, siblings 504; with an AlphaFold model 176, of which without a sibling 53\n"}
+,{"stream_name":"stdout","time":764.441989618,"data":"pocketminer: 34 chains, with \u003e= 1 sibling 16, siblings 42; with an AlphaFold model 22, of which without a sibling 7\n"}
+,{"stream_name":"stdout","time":764.441994671,"data":"csb_cryptic: 99 chains, with \u003e= 1 sibling 56, siblings 142; with an AlphaFold model 89, of which without a sibling 41\n"}
+,{"stream_name":"stdout","time":764.441999003,"data":"prospective: 48 chains, with \u003e= 1 sibling 41, siblings 205; with an AlphaFold model 44, of which without a sibling 7\n"}
+,{"stream_name":"stdout","time":1589.11600183,"data":"  [stack3] seed 0: val PR 0.4675 (9 ep)  [13.7m]\n"}
+,{"stream_name":"stdout","time":2631.867135648,"data":"  [stack3] seed 1: val PR 0.4690 (11 ep)  [31.1m]\n"}
+,{"stream_name":"stdout","time":3898.078777069,"data":"  [stack3] seed 2: val PR 0.4916 (16 ep)  [52.2m]\n"}
+,{"stream_name":"stdout","time":4799.309802077,"data":"  [stack3] seed 3: val PR 0.4843 (11 ep)  [67.3m]\n"}
+,{"stream_name":"stdout","time":5929.391473361,"data":"  [stack3] seed 4: val PR 0.4810 (14 ep)  [86.1m]\n"}
+,{"stream_name":"stdout","time":6837.386824253,"data":"  [stack3] seed 5: val PR 0.4793 (11 ep)  [101.2m]\n"}
+,{"stream_name":"stdout","time":7759.073861598,"data":"  [stack3] seed 6: val PR 0.4802 (11 ep)  [116.6m]\n"}
+,{"stream_name":"stdout","time":8601.629997617,"data":"  [stack3] seed 7: val PR 0.4889 (10 ep)  [130.6m]\n"}
+,{"stream_name":"stdout","time":8602.110244265,"data":"val threshold 0.7499999999999999 | kept topology columns 34 | dropped ['H0_mean_birth']\n"}
+,{"stream_name":"stdout","time":8602.110289344,"data":"reference chains [('1arl', 'A'), ('1bk2', 'A'), ('1bzj', 'A')]\n"}
+,{"stream_name":"stdout","time":8602.110297096,"data":"done\n"}
+,{"stream_name":"stderr","time":8610.867326327,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8610.867402139,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8611.203437487,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8611.203492607,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8612.28688083,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":8612.399281233,"data":"[NbConvertApp] Writing 47738 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":8615.725433005,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8616.703299072,"data":"[NbConvertApp] Writing 503339 bytes to __results__.html\n"}
+]
