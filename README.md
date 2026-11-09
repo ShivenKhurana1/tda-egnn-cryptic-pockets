@@ -796,6 +796,20 @@ exposure geometry:
   same recipe (324 CPU vs 322e GPU) moves the 16 by +0.022 with a CI excluding 0 and the 98 by -0.008, so bootstrap CIs over
   proteins miss seed variance, and any change that retrains the model must beat about 0.02 on the 16 and 0.01 on the 98.
   Code: cryptic-pocket/phase325/p2rank_sites.py, calibrate325.py, holo_voxels.py, power325.py; logs p325b.log, p325c.log, p325d.log.
+* Phase 326 (why strictly cryptic sites are missed; descriptive, local CPU, no training). 114 strictly cryptic proteins (16 test, 98
+  benchmark set) vs 166 other test proteins and the 760 CV chains, deployed ensemble, P2Rank on every apo entry. Top-20 residues: on
+  strict proteins 40% site, 19% rim, 13% inside a P2Rank apo pocket that holds no site residue ("decoy pocket", chance 7%), 23% none.
+  Misses (no site residue in the top 20) are 14% of strict proteins, 14% of other test proteins and 17% of CV chains, and look the same
+  in every group: about half of a miss's top 20 sits in a decoy pocket (51% strict, 50% test, 53% CV), the first site residue is at
+  median rank 52-81, and only 38-40% of misses have it in the top 50. On test chains, 76% of decoy-pocket top-20 residues in misses
+  contact a ligand in another deposited structure of the same protein (chance 38%; 326b): the model mostly picks a different real
+  binding site, often an already formed one, not noise. Per-protein AUC on strict proteins rises with the site's apo P2Rank
+  probability (rho +0.31, p 0.0007), not with chain or site size; benchmark-set chains with a training homolog score 0.875 vs 0.760
+  homology-clean (p 0.006), the largest single factor. The model tracks P2Rank only loosely (within-protein Spearman 0.38-0.46) and
+  beats it everywhere (strict 0.828 vs 0.740). Exploratory cryptic mode p * (1 - P2Rank) hurts every group (strict 0.828 -> 0.792).
+  Reading: the cryptic gap is a choice between sites (several real sites per protein, one labelled) plus weak recognition on novel
+  families, not missing conformations; pocket-level output and novel-family generalisation are the levers, not suppression.
+  Code: cryptic-pocket/phase326/failure326.py, decoy_evidence326.py; logs p326.log, p326b.log; per-protein rows p326_rows.json.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

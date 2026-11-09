@@ -1,0 +1,7 @@
+test chains with the ligand-contact cache: 182
+  hit  all non-site : top-20 residues 1503, contact a ligand elsewhere 45% (chance 6%); inside another CryptoBench pocket (union label) 10%
+  hit  decoy        : top-20 residues  180, contact a ligand elsewhere 54% (chance 13%); inside another CryptoBench pocket (union label) 3%
+  hit  other        : top-20 residues  771, contact a ligand elsewhere 44% (chance 5%); inside another CryptoBench pocket (union label) 9%
+  miss all non-site : top-20 residues  620, contact a ligand elsewhere 64% (chance 16%); inside another CryptoBench pocket (union label) 3%
+  miss decoy        : top-20 residues  356, contact a ligand elsewhere 76% (chance 38%); inside another CryptoBench pocket (union label) 4%
+  miss other        : top-20 residues  244, contact a ligand elsewhere 48% (chance 11%); inside another CryptoBench pocket (union label) 1%
