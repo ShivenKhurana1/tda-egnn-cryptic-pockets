@@ -1,0 +1,15 @@
+{
+  "id": "blackpearls1/phase327v-verify-public",
+  "title": "Phase327v Verify Public",
+  "code_file": "verify327.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "blackpearls1/cryptic-pocket-weights"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
