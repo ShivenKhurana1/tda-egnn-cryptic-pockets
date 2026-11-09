@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Predict cryptic-pocket residues for one protein chain.
+"""ECLIPSE: predict cryptic-pocket residues and candidate pockets for one protein chain.
 
   python predict.py --pdb 1ALB --chain A
   python predict.py --file my_protein.pdb --chain A --uniprot P15090

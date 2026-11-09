@@ -1,4 +1,6 @@
-# Cryptic pocket prediction tool
+# ECLIPSE cryptic pocket prediction tool
+
+**ECLIPSE: Equivariant Cryptic Ligand-site Inference from Protein Structure Ensembles**
 
 Predicts which residues of a protein chain line a cryptic pocket: a binding site that is closed or absent in the unbound
 structure and opens when a ligand binds. It runs the final model of this project (an 8-model TDA-EGNN ensemble) on any protein chain

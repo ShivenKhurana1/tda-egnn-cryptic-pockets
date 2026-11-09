@@ -1,4 +1,6 @@
-# TDA-EGNN: protein binding-site and cryptic-pocket prediction
+# ECLIPSE: Equivariant Cryptic Ligand-site Inference from Protein Structure Ensembles
+
+ECLIPSE (developed under the working name TDA-EGNN) predicts binding-site residues and cryptic pockets.
 
 Persistent-homology (TDA) features fused into an E(n)-equivariant GNN with ESM2 embeddings, predicting
 binding-site residues and cryptic pockets. All training and evaluation runs on Kaggle (T4 GPU / CPU) via the
