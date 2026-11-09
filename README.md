@@ -810,6 +810,20 @@ exposure geometry:
   Reading: the cryptic gap is a choice between sites (several real sites per protein, one labelled) plus weak recognition on novel
   families, not missing conformations; pocket-level output and novel-family generalisation are the levers, not suppression.
   Code: cryptic-pocket/phase326/failure326.py, decoy_evidence326.py; logs p326.log, p326b.log; per-protein rows p326_rows.json.
+* Phase 327 (pocket-level output; local CPU, no training). Same 114 strict / 166 other test / 760 CV proteins and predictions as Phase
+  326. 327a groups the most probable residues into candidate pockets, ranked by summed probability; a pocket hits when its
+  probability-weighted centre is within 8 A of the site centre. 18 configurations of two grouping rules, selected on CV only (best
+  success@3 with mean pocket size <= 25 and site precision >= 0.8 x the top-20 list): greedy grow, 30 candidates, 12 A. Reported once:
+  success@3 0.699 CV / 0.777 test other / 0.693 strict (top pocket 0.51 / 0.57 / 0.50), 2.7 pockets of 10 residues. Paired protein
+  bootstrap vs the centre of the top-20 list: +0.133 [0.103, 0.161] CV, +0.133 [0.078, 0.193] test other, +0.061 [-0.009, 0.132]
+  strict; vs P2Rank's apo pockets re-ranked by the model +0.095 / +0.139 / +0.175 [0.070, 0.281]. Site overlap is unchanged (0.85 vs
+  0.86 strict) and precision drops slightly because more residues are shown (27 vs 20). 327b, an open/closed call per pocket: Phase 283
+  cavity voxels near the pocket fail as a standalone measure (density AUC 0.59 on the true sites of the labelled test chains, 0.61 on
+  predicted hit pockets; the raw count, 0.72 on true sites, follows pocket size and falls to 0.52 on predicted pockets). P2Rank's mean
+  apo probability works: AUC 0.86 on true sites, 0.80 on predicted hit pockets; with the threshold 0.063 (Youden on true sites,
+  5-fold CV sensitivity 0.69 / specificity 0.90) it calls 52% of strict hit pockets closed vs 10% of pre-formed ones. Adopted in the
+  tool: candidate pockets always (crypticpocket/pockets.py, identical to the evaluation on all 1040 chains), the open/closed call
+  with --p2rank (Java). Code: cryptic-pocket/phase327/records327.py, pockets327.py, openness327.py; logs p327a.log, p327b.log.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

@@ -13,6 +13,7 @@ from scipy.spatial import cKDTree
 
 from . import embed, fetch
 from .model import load_seed
+from .pockets import P2RANK_OPEN, group_pockets, p2rank_probabilities
 from .structure import (AA_ALPHABET, AA_TO_IDX, MAX_RES, MIN_RES, TopoScaler, chain_parse, graph_of, hetero_atoms, map_onto,
                         topo_for_chain, load_structure)
 from .weights import find_weights, load_assets
@@ -84,8 +85,9 @@ def find_alphafold(apo, acc, cache, log=print):
 
 
 def predict(structure_path, chain, weights=None, *, pdb_id=None, uniprot=None, siblings="ligand-free", alphafold=True,
-            device=None, cache="~/.cache/cryptic-pocket", foldseek=None, n_seeds=8, jobs=-1, log=print):
-    """Returns a dict with per-residue rows and a summary. structure_path: PDB/mmCIF file (gz or plain); chain: author chain id."""
+            device=None, cache="~/.cache/cryptic-pocket", foldseek=None, n_seeds=8, jobs=-1, n_pockets=3, p2rank=None, log=print):
+    """Returns a dict with per-residue rows, candidate pockets and a summary. structure_path: PDB/mmCIF file (gz or plain); chain:
+    author chain id; n_pockets: candidate pockets reported; p2rank: path to the P2Rank launcher for the open/closed call."""
     from joblib import Parallel, delayed
     t0 = time.time()
     cache = Path(cache).expanduser(); cache.mkdir(parents=True, exist_ok=True)
@@ -163,28 +165,54 @@ def predict(structure_path, chain, weights=None, *, pdb_id=None, uniprot=None, s
     thr = float(A["threshold"])
     order = np.argsort(-p_all, kind="stable")
     rank = np.empty(n, int); rank[order] = np.arange(1, n + 1)
+    # ---- candidate pockets (Phase 327) ----
+    label = lambda i: f"{apo['ids'][i]['resname']}{apo['ids'][i]['resnum']}{apo['ids'][i]['icode']}"
+    P2 = None
+    if p2rank:
+        P2 = p2rank_probabilities(structure_path, chain, p2rank)
+        P2 = np.array([P2.get(f"{d['resnum']}{d['icode']}", 0.0) for d in apo["ids"]])
+        log(f"  P2Rank on the input structure [{time.time() - t0:.0f}s]")
+    pockets = []
+    for k, q in enumerate(group_pockets(p_all, np.stack([a.mean(0) for a in apo["per"]]))[:n_pockets], 1):
+        d = dict(pocket=k, n_residues=len(q["idx"]), score=round(q["score"], 3), mean_probability=round(q["mean_probability"], 3),
+                 centre=[round(float(v), 2) for v in q["centre"]], residues=[label(i) for i in q["idx"]], idx=q["idx"].tolist())
+        if P2 is not None:
+            d["p2rank_mean"] = round(float(P2[q["idx"]].mean()), 3)
+            d["state"] = "open" if d["p2rank_mean"] > P2RANK_OPEN else "closed"
+        pockets.append(d)
+    which = np.zeros(n, int)
+    for q in pockets:
+        which[q["idx"]] = q["pocket"]
     rows = [dict(chain=chain, resnum=apo["ids"][i]["resnum"], icode=apo["ids"][i]["icode"], resname=apo["ids"][i]["resname"], aa=seq[i],
                  probability=round(float(p_all[i]), 4), probability_input_only=round(float(p_apo[i]), 4), rank=int(rank[i]),
-                 pocket=int(p_all[i] >= thr)) for i in range(n)]
+                 above_threshold=int(p_all[i] >= thr), candidate_pocket=int(which[i])) for i in range(n)]
+    for q in pockets:
+        del q["idx"]
     centre_xyz = (centre.mean(0) + apo["ca"].mean(0)).tolist()
     summary = dict(structure=str(structure_path), chain=chain, pdb_id=pdb_id, uniprot=uniprot, n_residues=n, threshold=thr,
-                   n_pocket=int((p_all >= thr).sum()), seeds=n_seeds, device=str(device), seconds=round(time.time() - t0, 1),
+                   n_above_threshold=int((p_all >= thr).sum()), seeds=n_seeds, device=str(device), seconds=round(time.time() - t0, 1),
                    predicted_pocket_centre=[round(v, 2) for v in centre_xyz],
                    structures=[dict(kind=s["kind"], name=s["name"], **({k: s[k] for k in ("n_map", "rmsd", "resolution", "plddt_mapped") if k in s}))
                                for s in structs],
-                   top=[f"{r['resname']}{r['resnum']}{r['icode']}" for r in sorted(rows, key=lambda r: r["rank"])[:20]])
-    return dict(rows=rows, summary=summary)
+                   top=[f"{r['resname']}{r['resnum']}{r['icode']}" for r in sorted(rows, key=lambda r: r["rank"])[:20]],
+                   pockets=pockets, p2rank_open_threshold=P2RANK_OPEN if p2rank else None)
+    return dict(rows=rows, pockets=pockets, summary=summary)
 
 
 def write_outputs(result, out_dir, prefix, structure_path=None):
-    """<prefix>_residues.csv (every residue), <prefix>_summary.json, and <prefix>_pocket.pdb: the input chain with each residue's
+    """<prefix>_residues.csv (every residue), <prefix>_pockets.csv (candidate pockets), <prefix>_summary.json, and <prefix>_pocket.pdb: the input chain with each residue's
     probability x 100 in the B-factor column (colour by B-factor in PyMOL or ChimeraX)."""
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     rows, s = result["rows"], result["summary"]
     with open(out / f"{prefix}_residues.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+    with open(out / f"{prefix}_pockets.csv", "w", newline="") as fh:
+        cols = ["pocket", "n_residues", "score", "mean_probability", "p2rank_mean", "state", "centre_x", "centre_y", "centre_z", "residues"]
+        w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore"); w.writeheader()
+        for q in result["pockets"]:
+            w.writerow(dict(q, centre_x=q["centre"][0], centre_y=q["centre"][1], centre_z=q["centre"][2], residues=" ".join(q["residues"])))
     json.dump(s, open(out / f"{prefix}_summary.json", "w"), indent=1)
-    paths = [out / f"{prefix}_residues.csv", out / f"{prefix}_summary.json"]
+    paths = [out / f"{prefix}_residues.csv", out / f"{prefix}_pockets.csv", out / f"{prefix}_summary.json"]
     if structure_path:
         from Bio.PDB import PDBIO, MMCIFIO, Select
         st = load_structure(structure_path); m0 = next(st.get_models()); ch = m0[s["chain"]]

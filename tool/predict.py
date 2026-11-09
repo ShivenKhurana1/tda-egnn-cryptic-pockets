@@ -4,8 +4,11 @@
   python predict.py --pdb 1ALB --chain A
   python predict.py --file my_protein.pdb --chain A --uniprot P15090
 
-Writes <out>/<name>_<chain>_residues.csv (probability and rank of every residue), <name>_<chain>_summary.json (the structures
-averaged over, the top 20 residues) and <name>_<chain>_pocket.pdb (probability x 100 in the B-factor column)."""
+Writes <out>/<name>_<chain>_residues.csv (probability, rank and candidate pocket of every residue), <name>_<chain>_pockets.csv (the
+candidate pockets), <name>_<chain>_summary.json (the structures averaged over, the top 20 residues, the pockets) and
+<name>_<chain>_pocket.pdb (probability x 100 in the B-factor column).
+
+  python predict.py --pdb 1ALB --chain A --p2rank /path/to/p2rank_2.5.1/prank    # also call each pocket open or closed"""
 import argparse
 import warnings
 import sys
@@ -34,6 +37,8 @@ def main():
     ap.add_argument("--cache", default="~/.cache/cryptic-pocket", help="download cache")
     ap.add_argument("--foldseek", help="path to the foldseek binary (default: PATH, else downloaded)")
     ap.add_argument("--top", type=int, default=20, help="residues to print")
+    ap.add_argument("--pockets", type=int, default=3, help="candidate pockets to report")
+    ap.add_argument("--p2rank", help="P2Rank launcher (needs Java); calls each pocket open or closed in the input structure")
     a = ap.parse_args()
 
     if a.pdb:
@@ -46,14 +51,19 @@ def main():
         name = path.name.split(".")[0]
     chain = a.chain or chain_ids(path)[0]
     res = predict(path, chain, a.weights, pdb_id=a.pdb, uniprot=a.uniprot, siblings=a.siblings, alphafold=not a.no_alphafold,
-                  device=a.device, cache=a.cache, foldseek=a.foldseek)
+                  device=a.device, cache=a.cache, foldseek=a.foldseek, n_pockets=a.pockets, p2rank=a.p2rank)
     files = write_outputs(res, a.out, f"{name}_{chain}", structure_path=path)
     s = res["summary"]
     print(f"\n{name} chain {chain}: {s['n_residues']} residues averaged over {len(s['structures'])} structure(s); "
-          f"{s['n_pocket']} residues at or above the threshold {s['threshold']:.2f}")
+          f"{s['n_above_threshold']} residues at or above the threshold {s['threshold']:.2f}")
     print(f"{'rank':>4}  {'residue':<10} probability")
     for r in sorted(res["rows"], key=lambda r: r["rank"])[:a.top]:
         print(f"{r['rank']:>4}  {r['resname'] + str(r['resnum']) + r['icode']:<10} {r['probability']:.3f}")
+    print("\ncandidate pockets (ranked by summed probability)" + ("; open = P2Rank already sees a pocket in the input structure" if a.p2rank else ""))
+    for q in res["pockets"]:
+        st = f"  {q['state']:6s} (P2Rank {q['p2rank_mean']:.2f})" if "state" in q else ""
+        print(f"  {q['pocket']}. score {q['score']:.2f}, {q['n_residues']} residues, mean probability {q['mean_probability']:.2f}{st}")
+        print("     " + " ".join(q["residues"]))
     print("\nwrote " + ", ".join(str(f) for f in files))
 
 

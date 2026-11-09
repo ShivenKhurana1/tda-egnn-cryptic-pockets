@@ -2,7 +2,7 @@
 
 Predicts which residues of a protein chain line a cryptic pocket: a binding site that is closed or absent in the unbound
 structure and opens when a ligand binds. It runs the final model of this project (an 8-model TDA-EGNN ensemble) on any protein chain
-of 30 to 1500 residues and returns a probability and a rank for every residue.
+of 30 to 1500 residues and returns a probability and a rank for every residue, plus up to three candidate pockets.
 
 > **Status:** released. Weights and code are in the public Kaggle dataset `blackpearls1/cryptic-pocket-weights`. Run from that
 > dataset, the tool reproduces the training-time features and predictions of three reference test chains (`verify_reference.py`:
@@ -35,17 +35,43 @@ then needs about 12 GB of RAM and is slow.
 
 ## Output
 
-For `--pdb 1ALB --chain A` the tool writes three files to `cryptic_pocket_out/`:
+For `--pdb 1ALB --chain A` the tool writes four files to `cryptic_pocket_out/`:
 
 | File | Contents |
 |---|---|
-| `1alb_A_residues.csv` | every residue: number, insertion code, name, `probability`, `probability_input_only`, `rank`, `pocket` |
-| `1alb_A_summary.json` | structures averaged over, top 20 residues, predicted pocket centre, threshold |
+| `1alb_A_residues.csv` | every residue: number, insertion code, name, `probability`, `probability_input_only`, `rank`, `above_threshold`, `candidate_pocket` |
+| `1alb_A_pockets.csv` | the candidate pockets: rank, size, summed and mean probability, centre, residues, and with `--p2rank` the open/closed call |
+| `1alb_A_summary.json` | structures averaged over, top 20 residues, candidate pockets, predicted pocket centre, threshold |
 | `1alb_A_pocket.pdb` | the chain with probability x 100 in the B-factor column |
 
-`pocket` is 1 when the probability reaches the threshold of 0.74. That threshold maximised the Matthews correlation on the
+`above_threshold` is 1 when the probability reaches the threshold of 0.74. That threshold maximised the Matthews correlation on the
 validation proteins. The raw probabilities are overconfident: the expected calibration error on test is 0.16. Read them as a ranking.
 The top-ranked residues are the useful output. In PyMOL, `spectrum b, blue_red` colours the structure by probability.
+
+### Candidate pockets
+
+A protein often has several real binding sites, and when the model misses the labelled cryptic site it is usually ranking a different
+real site above it (Phase 326). The tool therefore groups its 30 most probable residues into candidate pockets: the most probable
+unassigned residue claims every other candidate within 12 A, groups of fewer than 3 residues are dropped, and the pockets are ranked
+by summed probability. `candidate_pocket` in the residue table is the pocket number (0 for none). The grouping was chosen on held-out
+cross-validation chains and then scored once on test (Phase 327). A pocket is a hit when its centre lies within 8 A of the site's centre:
+
+| Proteins | Top pocket | Any of top 3 | Top-20 list centre | Mean pocket size |
+|---|---|---|---|---|
+| Strictly cryptic (114) | 0.50 | 0.69 | 0.63 | 10 residues |
+| Other test (166) | 0.57 | 0.78 | 0.65 | 10 residues |
+| CV (760) | 0.51 | 0.70 | 0.57 | 10 residues |
+
+The model's own pockets also beat P2Rank's apo pockets re-ranked by the model (strictly cryptic: 0.69 vs 0.52 in the top 3).
+
+**Open or closed** (`--p2rank`, needs Java 17 or later and [P2Rank 2.5.1](https://github.com/rdk/p2rank/releases/tag/2.5.1)). P2Rank
+predicts ligand-binding pockets from a single structure, so it sees pockets that are already open. A candidate pocket is `open` when
+its residues' mean P2Rank probability in the input structure exceeds 0.063, meaning a pocket is already visible there and is likely
+pre-formed, and `closed` otherwise, making it a cryptic candidate. On the true sites of the labelled test proteins the call separates
+cryptic from pre-formed sites with sensitivity 0.69 and specificity 0.90 (5-fold cross-validated threshold). On predicted pockets that
+hit the site, it calls 52% closed in strictly cryptic proteins and 10% in proteins whose site is pre-formed. A `closed` call is
+therefore informative, but about half of all cryptic sites already look partly open to P2Rank. A cavity measure computed without
+P2Rank did not separate the two (AUC 0.61), so the tool has no standalone open/closed call.
 
 ## Options
 
@@ -58,6 +84,8 @@ The top-ranked residues are the useful output. In PyMOL, `spectrum b, blue_red` 
 | `--uniprot ACC` | needed for a local file to find other structures; looked up automatically for `--pdb` |
 | `--weights DIR` | a local copy of the weights dataset |
 | `--device cpu` | force CPU |
+| `--pockets N` | candidate pockets to report (default 3) |
+| `--p2rank PATH` | P2Rank launcher (`p2rank_2.5.1/prank`); adds the open/closed call to each pocket |
 | `--foldseek PATH` | Foldseek binary; otherwise taken from PATH or downloaded from mmseqs.com |
 
 ## How it works
@@ -109,5 +137,6 @@ Truly cryptic sites, which leave no trace in the unbound structure, remain hard.
 | `crypticpocket/fetch.py` | RCSB, UniProt and AlphaFold DB downloads |
 | `crypticpocket/embed.py` | language models and Foldseek 3Di tokens |
 | `crypticpocket/model.py` | the network |
+| `crypticpocket/pockets.py` | candidate pockets and the P2Rank open/closed call |
 | `crypticpocket/pipeline.py` | end-to-end prediction and output files |
 | `make_release.py`, `verify_reference.py` | developer steps: build the weights release, check against training |
