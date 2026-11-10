@@ -842,6 +842,17 @@ exposure geometry:
   handful of points, so the tail is pooled to at least 1000 residues / 50 pockets (residue curve tops at 0.71, pocket at 0.60).
   Adopted in the tool: calibrated_probability per residue and confidence per pocket (crypticpocket/calibration.json).
   Code: cryptic-pocket/phase329/calib329.py; log p329.log; curves calibration329.json.
+* Phase 330a (precheck for family-aware fine-tuning; local CPU): STOPPED BEFORE TRAINING. Plan: weight each fine-tuning chain by
+  family size^-alpha in the Phase 306 CV instrument (build_nb330.py and analyze330.py written and pre-registered, not run). Families of
+  the 760 CV chains by local alignment, coverage >= 80% of both chains, greedy set cover (version 1, coverage of the shorter chain and
+  single linkage, chained 583 chains into one family and was discarded). All 760 chains are distinct UniProt accessions. At 30%
+  identity 107 families cross CryptoBench's folds, but those pairs are remote (median identity 0.32, 92% below 0.40), so the benchmark
+  separates its folds at about 40%; at 40%, 89% of chains are singletons, the largest family has 10 and 1/size weights leave an
+  effective 722 of 760 chains (517 at 30%). Nor does relatedness to the fine-tuning set predict accuracy: on the 98 benchmark cryptic
+  chains the best identity to any CV chain does not correlate with per-protein AUC (Spearman 0.02, p 0.86), and Phase 277c's "clean"
+  flag, which also counts the 7,004-chain pretraining pool, splits only 16 chains off. Fine-tuning reweighting has neither room nor a
+  mechanism here; the remaining novel-family lever is the pretraining data, which Phase 317 already enlarged without an ensemble gain.
+  Code: cryptic-pocket/phase330/families330.py, foldcheck330.py, source330.py; families330.json.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
