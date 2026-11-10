@@ -853,6 +853,18 @@ exposure geometry:
   flag, which also counts the 7,004-chain pretraining pool, splits only 16 chains off. Fine-tuning reweighting has neither room nor a
   mechanism here; the remaining novel-family lever is the pretraining data, which Phase 317 already enlarged without an ensemble gain.
   Code: cryptic-pocket/phase330/families330.py, foldcheck330.py, source330.py; families330.json.
+* Phase 331 (can pocket ranking reach 80% top-3 success on the strictly cryptic proteins? local CPU, no training): NULL. Target set
+  before any ranker result: success@3 on the 114 strict proteins, Phase 327 definition unchanged (baseline 0.693). Headroom (331a): with
+  more candidates a pocket at the site exists for 0.825 of strict proteins (K 100, any rank; CV 0.833) but the summed-probability order
+  puts it in the top 3 for 0.69, so the gap is ranking. 331b, pre-registered learned ranker over the top-10 candidate pockets (K 60 or
+  100; logistic or gradient boosting; probability features, plus burial (Phase 283 voxels, depth, neighbour count), composition, apo
+  P2Rank and the localization-head centre), 5-fold CV over the 760 CV chains, adopt bar +0.02: best CV success@3 0.708 vs 0.699, below
+  the bar; the head-centre order alone 0.692; on strict the selected ranker gives 0.684 vs 0.693. No feature carries ranking
+  information beyond the residue probabilities, consistent with Phases 267/268 (P2Rank blend adds nothing) and 328. 331c
+  (descriptive): counting a hit on any CryptoBench-labelled pocket of the chain, not only the main one, raises success@3 from 0.699 to
+  0.736 on CV and 0.500 to 0.562 on the 16 strict test proteins. Reading: 80% top-3 success on strictly cryptic sites needs better
+  residue probabilities, not better post-processing; P2Rank on the same metric scores 0.456 (its own order) and 0.518 (re-ranked by the model).
+  Code: cryptic-pocket/phase331/headroom331.py, features331.py, rerank331.py, anysite331.py; logs p331a.log, p331b.log, p331c.log.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

@@ -1,0 +1,3 @@
+  cv         chains 760: main-pocket success@3 0.699, any labelled pocket 0.736; labelled pockets per chain median 2, >1 for 53%
+  test other chains 166: main-pocket success@3 0.777, any labelled pocket 0.789; labelled pockets per chain median 1, >1 for 47%
+  strict     chains 16: main-pocket success@3 0.500, any labelled pocket 0.562; labelled pockets per chain median 1, >1 for 44%
