@@ -1,0 +1,12 @@
+(a) calibration on 128 labelled test chains: 17 cryptic, 111 pre-formed
+    our apo count:          cryptic median 258 vs pre-formed 424, AUC 0.740
+    per site atom:          cryptic median 2.62 vs pre-formed 2.91, AUC 0.610
+    threshold our apo <= 296: sensitivity 0.65, specificity 0.75, precision 0.28 at a 13% cryptic rate
+
+(b) applied to the fine-tuning chains (751 of 760 measured) and test (181)
+    fine-tuning  at or below the threshold: 0.415 (312 chains); corrected for precision 0.28: about 88 strictly cryptic
+    test         at or below the threshold: 0.398 (72 chains); corrected for precision 0.28: about 20 strictly cryptic
+
+    quartiles of our apo count, fine-tuning: [  0.  63. 405. 713.]
+    the benchmark's strict rule keeps 16 of 182 test chains (0.088), so the fine-tuning set holds roughly the same share:
+      about 67 strictly cryptic sites among 760 fine-tuning chains, against 693 pre-formed ones

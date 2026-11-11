@@ -865,6 +865,28 @@ exposure geometry:
   0.736 on CV and 0.500 to 0.562 on the 16 strict test proteins. Reading: 80% top-3 success on strictly cryptic sites needs better
   residue probabilities, not better post-processing; P2Rank on the same metric scores 0.456 (its own order) and 0.518 (re-ranked by the model).
   Code: cryptic-pocket/phase331/headroom331.py, features331.py, rerank331.py, anysite331.py; logs p331a.log, p331b.log, p331c.log.
+* Phase 332 (is the fine-tuning set too thin in cryptic sites, and does reweighting it help? 332a local CPU, 332c four Kaggle CPU
+  kernels): NULL, with a diagnosis worth keeping. 332a, supply: the model is fine-tuned on 760 CryptoBench chains labelled "binding
+  site", not "cryptic site". Calibrating the Phase 283 apo cavity detector against the benchmark's own cryptic/pre-formed labels (128
+  labelled test chains, 17 cryptic; our apo count AUC 0.740, cryptic median 258 voxels vs 424; Youden threshold 296 at sensitivity 0.65,
+  specificity 0.75, precision 0.28) puts about 88 strictly cryptic chains in the fine-tuning set, and the benchmark's strict rule itself
+  keeps 16 of 182 test chains (8.8%), which on the same share is about 67 of 760. So roughly 9% of the fine-tuning signal is the thing
+  the project reports on, which is one explanation for Phases 328, 330a and 331 all finding no room above the residue probabilities.
+  332c, pre-registered test of the obvious lever: the Phase 306/322b deployment-matched CV instrument (8 seeds, 4 CryptoBench folds,
+  inner early stopping, held-out prediction on apo plus ligand-free PDB siblings) re-run with each Phase 300 cryptic-enriched chain's
+  loss multiplied by 3 (cw3) or 10 (cw10), chain weights normalised to mean 1 over the training set. PRIMARY cryptic-enriched
+  per-protein AUC: base 0.7759, cw3 0.7790 (+0.0031, 95% CI -0.0007 to +0.0071, Holm p 0.27), cw10 0.7773 (+0.0015, Holm p 0.56).
+  Neither is confirmed, and cw10 also fails the pooled-PR guard (-0.0164, CI -0.0256 to -0.0074) and loses on the pre-formed rest (rest
+  AUC -0.0035). Pocket success@3 is unmoved (base 0.704, cw3 0.707, cw10 0.704), and per seed cw3 is +0.0011 with 6 of 8 seeds up. A
+  weak lever by construction, recorded before the run: the enriched filter is only about 0.29 precise, so W 3 moves the truly cryptic
+  share of the loss from about 0.09 to 0.12 and W 10 to about 0.14. Reading: the remaining lever is more cryptic supply, not
+  reweighting what we have, and CryptoBench has already mined the PDB (1,107 apo entries, 1,110 accessions), while Phases 280 and 309
+  show borrowed labels dilute the target. Run on CPU because the weekly GPU quota was spent, with the frozen ESM2-650M, ProtT5 and
+  SaProt embeddings loaded from the Phase 324e1/324e2 kernels and the arms kept together inside each kernel so every paired comparison
+  stays on one machine; the CPU instrument reproduces the GPU one at seed-noise level (base 0.7759 against 0.7716 on Phase 322b's first
+  four GPU seeds, success@3 0.704 against 0.699).
+  Code: cryptic-pocket/phase332/supply332.py, build_nb332.py, build_nb332cpu.py, analyze332.py; push/332c01, push/332c23, push/332c45,
+  push/332c67; log p332a.log.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
