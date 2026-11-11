@@ -2,7 +2,9 @@
 """Phase 332b analysis, written before the kernel ran (pre-registration in build_nb332.py). Deployed combination per seed = mean over apo,
 PDB siblings and AlphaFold model; ensemble = mean over the 8 seeds. Cryptic-enriched = Phase 300 filter (our apo cavity-voxel count at the
 site <= 414); unmeasured chains count as not enriched, as in training.
-usage: analyze332.py <phase332_cv_preds.pt> <p327_records.pkl> [out.json]"""
+Mechanical change after the run moved to CPU (Phase 332c, four kernels by seed; the statistical design is untouched): the first argument
+takes several comma-separated prediction files and they are merged by arm and seed, with an error on any duplicated arm/seed.
+usage: analyze332.py <preds.pt[,preds2.pt,...]> <p327_records.pkl> [out.json]"""
 import json, pickle, sys
 from pathlib import Path
 import numpy as np, torch
@@ -12,7 +14,13 @@ CP = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(CP / "phase327"))
 A = sys.argv[1:]; sys.argv = sys.argv[:1] + [A[1]]
 from pockets327 import pockets, judge  # noqa: E402
-P = torch.load(A[0], map_location="cpu", weights_only=False)["preds"]
+P = {}
+for f in A[0].split(","):
+    for a, sd in torch.load(f, map_location="cpu", weights_only=False)["preds"].items():
+        for s_, v in sd.items():
+            assert s_ not in P.get(a, {}), f"arm {a} seed {s_} appears in more than one file"
+            P.setdefault(a, {})[s_] = v
+print("merged", len(A[0].split(",")), "prediction file(s):", {a: sorted(sd) for a, sd in sorted(P.items())})
 CNT = json.load(open(CP / "phase300/crypticity_counts.json")); ENR = {k for k, v in CNT.items() if v["apo"] <= 414}
 CEN = {r["key"]: r for r in pickle.load(open(A[1], "rb")) if r["group"] == "cv"}
 ARMS = [a for a in ("base", "cw3", "cw10") if a in P]; SEEDS = sorted(set.intersection(*[set(P[a]) for a in ARMS]))
