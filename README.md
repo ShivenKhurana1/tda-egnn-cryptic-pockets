@@ -887,6 +887,33 @@ exposure geometry:
   four GPU seeds, success@3 0.704 against 0.699).
   Code: cryptic-pocket/phase332/supply332.py, build_nb332.py, build_nb332cpu.py, analyze332.py; push/332c01, push/332c23, push/332c45,
   push/332c67; log p332a.log.
+* Phase 333 stage 1 (is there enough new cryptic data to be worth mining? local CPU, read-only RCSB queries, no training):
+  STOP, on supply and on a measurement argument. Phase 332 left "more cryptic supply" as the only untried lever, and Phase 326's
+  largest single effect, benchmark chains with a training homolog scoring 0.875 against 0.760 for homology-clean ones, made family
+  coverage the thing worth buying. Pre-registered gate before the census ran: at least 100 new strictly cryptic candidate chains must
+  survive every exclusion, since below that an instrument whose retrain margin is 0.02 cannot resolve the change.
+  Supply, measured against RCSB on 2026-11-11. The PDB has grown from 170,110 to 193,220 X-ray entries at 3.0 A or better containing a
+  protein since CryptoBench's newest entry (2024-05-08), and 3,422 UniProt accessions gained an entry holding a real ligand in that
+  window (a non-polymer component that is not a crystallisation additive and weighs at least 150 Da). Of those, 1,749 also have a
+  ligand-free entry, 1,185 survive removing CryptoBench's 1,298 accessions and the 2,820 accessions of every reported evaluation set
+  (CryptoBench test, the 2,401 benchmark pairs, the 99 cryptic-site chains, the 48 prospective chains, PocketMiner), and 731 survive a
+  30% identity homology screen against both, which removes 38% (consistent with Phase 313 losing 54% the same way). At CryptoBench's own
+  8.8 to 13% strictly cryptic rate that projects 64 to 95 new strictly cryptic chains, below the gate, and the projection is optimistic
+  because it counts accessions rather than verified apo-holo chain pairings. Requiring the apo entry to predate the new holo entry, the
+  prospective-style pattern Phase 313 used, leaves 439 accessions and 39 to 57 chains.
+  The stronger objection is that the exclusion which keeps the evaluations clean also removes the mechanism that motivated the
+  expansion. Phase 326's homolog effect is a property of the evaluation protein, so adding families that are homology-clean against the
+  114 strict proteins by construction cannot improve them through family coverage; it leaves only a generic gain, which is what Phases
+  280 (1,997 correctly labelled chains, -0.0272 test PR), 309 (CryptoBank, -0.0114 mixed and -0.0179 pretrained), 317 (a larger
+  pretraining pool, null) and 332 (null) have each already failed to find. Buying family coverage and measuring it would require
+  rebuilding the headline instrument on a new split, which would discard the Phase 325 power rules the project's claims rest on.
+  Two errors in earlier passes of this census are recorded in the scripts because both changed the answer: RCSB's
+  nonpolymer_bound_components flag misses real ligands (entity 10AX_1 is flagged as binding only zinc while its entry holds sinefungin
+  at 381 Da), so apo and holo had to be reclassified from the entry's actual non-polymer composition, and rcsb_cluster_membership comes
+  back null from the GraphQL API, so the homology screen had to use the precomputed clusters-by-entity-30.txt file instead and was doing
+  nothing until it did. Stages 2 to 5 of the plan (label replication, the Phase 309 transfer diagnostic, the deployment-matched CV arms)
+  were not run.
+  Code: cryptic-pocket/phase333/census333.py, census333b.py, census333c.py; p333_census.log, census333c_result.json.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

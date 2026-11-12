@@ -1,0 +1,50 @@
+entities 105,661 over 78,855 entries
+1. true non-polymer composition per entry
+    comps 50/78,855
+    comps 5,050/78,855
+    comps 10,050/78,855
+    comps 15,050/78,855
+    comps 20,050/78,855
+    comps 25,050/78,855
+    comps 30,050/78,855
+    comps 35,050/78,855
+    comps 40,050/78,855
+    comps 45,050/78,855
+    comps 50,050/78,855
+    comps 55,050/78,855
+    comps 60,050/78,855
+    comps 65,050/78,855
+    comps 70,050/78,855
+    comps 75,050/78,855
+  cached entry_comps (78855)
+   composition for 78,855 entries [38s]
+2. apo / holo per accession from real composition
+   accessions with a real-ligand entry released after 2024-05-08: 3,422
+   accessions with a ligand-free entry (additives allowed): 4,338
+3. exclusions
+   CryptoBench+eval accessions 4,020 | their entries 5,916
+4. 30% identity clusters
+   cluster file: 1,623,569 entities in 272,566 clusters
+   contaminated clusters (any entity of a CryptoBench or evaluation entry) 3,247
+   cluster coverage of candidate accessions 100%
+5. census
+
+   === no date requirement (training data only needs a pair) ===
+   accessions with a post-cutoff real ligand                     3,422
+     ... that also have a ligand-free entry                      1,749
+     ... no date requirement (training data only needs a pair)   1,749
+     ... minus CryptoBench and evaluation accessions             1,185
+     ... minus 30% homologs of either (CANDIDATES)                 731
+   homology screen removed 454 of 1,185 (38%)
+   projected strictly cryptic at CryptoBench's 8.8-13%: 64 to 95 chains
+
+   === apo predates the new holo (prospective-style) ===
+   accessions with a post-cutoff real ligand             3,422
+     ... that also have a ligand-free entry              1,749
+     ... apo predates the new holo (prospective-style)   1,303
+     ... minus CryptoBench and evaluation accessions       772
+     ... minus 30% homologs of either (CANDIDATES)         439
+   homology screen removed 333 of 772 (43%)
+   projected strictly cryptic at CryptoBench's 8.8-13%: 39 to 57 chains
+
+done [0.7 min] -> census/census333c_result.json
