@@ -932,7 +932,7 @@ exposure geometry:
   failed. 482 of 678 pairs labelled; the strict screen separates cleanly (apo site mean probability 0.281 over all pairs against 0.021
   in the strict subset). Replication check: site size median 15 residues (IQR 12-20) against CryptoBench's own main sites at median 13
   (IQR 8-19), so the rule transferred. 65 of the 482 are strictly cryptic, 53 of them with an unambiguous ligand and 12 flagged, and
-  they are 63 non-redundant clusters at 30% identity, so nothing internal inflates the count. Expected interval at 65 proteins is
+  they are 62 non-redundant clusters at 30% identity, so nothing internal inflates the count. Expected interval at 65 proteins is
   about +-0.051, and about +-0.044 pooled with Phase 313's 22.
   Ligand curation turned out to be the hard part, and three filters were wrong before this one. A 150 Da floor plus an additive list
   admitted bis-tris, bicine, MOPS, CHES, six PEGs, a crown ether and three heavy-atom phasing agents into 14 of an earlier 84, which
