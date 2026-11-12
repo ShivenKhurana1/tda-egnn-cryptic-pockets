@@ -7,6 +7,9 @@ Screen 1 of the Phase 333 stage 3 pre-registration (prereg333.md) is applied her
 residues, and at least 3 and at least 80% of its manifest site residues are present in the parsed chain. The stage 2 labelling kept any
 residue with a non-hydrogen atom while this featurizer requires an alpha carbon, so a few site residues can be absent; the rule bounds
 that loss. Nothing here looks at a model.
+Kaggle's image is Python 3.13, where gudhi 3.10.1 and biopython 1.84 have no wheel, so the nearest versions that do are used
+(gudhi 3.11.0, biopython 1.85); Phase 333a0 checks that they reproduce the stored Phase 48 topology and dihedral columns and must pass
+before this kernel runs.
 CPU kernel: the weekly GPU quota was spent, so ESM2-3B runs on CPU in fp32 instead of fp16 on a T4. The stored features are rounded to
 fp16 and widened again, matching how Phase 48 stored fp16 activations, and the notebook re-embeds five CryptoBench chains and prints the
 difference against the fp16 GPU columns held in the Phase 48 blob, so the size of the deviation is measured rather than assumed.
@@ -43,7 +46,7 @@ Same node format as every graph in this project, Phase 48's featurizer verbatim,
 No model is involved in this notebook. Screen 1 of prereg333.md is applied here.
 ''')
 md("## Cell 1 - Install")
-code("!pip install -q torch-geometric==2.6.1 gudhi==3.10.1 biopython==1.84 transformers==4.46.3")
+code("!pip install -q torch-geometric==2.6.1 gudhi==3.11.0 biopython==1.85 transformers==4.46.3")
 md("## Cell 2 - The frozen 65-chain manifest, and the apo structures from RCSB")
 code("ENTRIES_JSON = %s" % repr(json.dumps(ENTRIES)))
 code(r'''
