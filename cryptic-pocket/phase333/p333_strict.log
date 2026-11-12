@@ -1,0 +1,83 @@
+labelled pairs 482 | open/closed threshold p2r 0.06255
+apo structures 477 staged, 69 to run through P2Rank
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  P2Rank done
+scored 482 pairs (0 without a usable P2Rank match)
+
+   STRICTLY CRYPTIC (apo site mean p2rank < 0.06255): 70 of 482 (14.5%)
+
+   site size, CryptoBench main sites (n=942): median 13, IQR 8-19
+   site size, new mined pairs  (n=482): median 15, IQR 12-20
+   apo site mean p2rank: all pairs median 0.2813; strict subset median 0.0210
+   chain length median 286 | holo release dates 2024-05-15 to 2026-11-11
+
+-> census/strict333b.json and census/strict333b_strict.json

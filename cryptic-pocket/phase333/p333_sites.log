@@ -1,0 +1,9 @@
+candidates 731 | entities 18214 | entries 9754
+  cached soi_flags (9754)
+pairs with a kept ligand on the holo side: 678
+structures 1231 available 1231
+
+labelled 482 of 678
+skips: [('site too small', 87), ('no usable holo chain', 26), ('apo chain too short', 25), ('site did not transfer', 8), ('identity 0.35', 5), ('identity 0.34', 5), ('identity 0.30', 4), ('identity 0.25', 4)]
+site size median 15 IQR 12-20 | ambiguous ligand 30
+-> census/sites333b.json

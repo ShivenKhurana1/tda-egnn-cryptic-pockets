@@ -914,6 +914,37 @@ exposure geometry:
   nothing until it did. Stages 2 to 5 of the plan (label replication, the Phase 309 transfer diagnostic, the deployment-matched CV arms)
   were not run.
   Code: cryptic-pocket/phase333/census333.py, census333b.py, census333c.py; p333_census.log, census333c_result.json.
+* Phase 333 stage 2 (the same 731 accessions as a prospective TEST set; local CPU, no training): 65 strictly cryptic proteins
+  mined, against the 22 of Phase 313. Stage 1 killed these accessions as training data because they are homology-clean against the
+  evaluations by construction, which is exactly the property an evaluation set needs: the model has never seen them, and every holo
+  entry here was released after CryptoBench's cutoff, between 2024-05-15 and 2026-10-28. The target is Phase 313's claim, that the
+  benchmark number carries over to sites discovered after the model was built, which currently rests on 22 proteins with a 95%
+  interval of +-0.088.
+  Site rule recovered, not assumed (333-2a). The contact cutoff was fitted against CryptoBench's own published holo_pocket_selection
+  over 295 of its entries with the structures already on disk: 4.5 A heavy atom reproduces their selection exactly for 88% of entries
+  (mean Jaccard 0.982, median 0 residues missed and 0 extra), against 55% at 4.4 A and 56% at 4.6 A. This closes the failure that sank
+  Phase 309, where a borrowed site definition diluted the target; here the definition is measured rather than imported.
+  Pipeline. One apo and one post-cutoff holo entry per accession at the best resolution available (731 pairs, median 1.90 and 1.97 A),
+  ligand contacts computed on the holo chain and transferred to the apo chain by global BLOSUM62 alignment requiring at least 90%
+  identity, then the apo side of the strict rule, which is the side Phase 325 validated (P2Rank per-residue probability averaged over
+  the site residues, cryptic against pre-formed AUC 0.86) with Phase 327b's threshold 0.06255 unchanged. The holo condition is met by
+  construction because a real ligand is bound at the site, which is why mining works where the Phase 325 relabel of existing chains
+  failed. 482 of 678 pairs labelled; the strict screen separates cleanly (apo site mean probability 0.281 over all pairs against 0.021
+  in the strict subset). Replication check: site size median 15 residues (IQR 12-20) against CryptoBench's own main sites at median 13
+  (IQR 8-19), so the rule transferred. 65 of the 482 are strictly cryptic, 53 of them with an unambiguous ligand and 12 flagged, and
+  they are 63 non-redundant clusters at 30% identity, so nothing internal inflates the count. Expected interval at 65 proteins is
+  about +-0.051, and about +-0.044 pooled with Phase 313's 22.
+  Ligand curation turned out to be the hard part, and three filters were wrong before this one. A 150 Da floor plus an additive list
+  admitted bis-tris, bicine, MOPS, CHES, six PEGs, a crown ether and three heavy-atom phasing agents into 14 of an earlier 84, which
+  would have planted fake cryptic sites at surface additive positions. RCSB's SUBJECT_OF_INVESTIGATION flag cannot arbitrate on its own
+  (it misses a real GDP in 9D8B and flags bicine in 9G0J), and neither can component metadata: matching "ION" or "ATOM" inside a
+  component name also matches S-ADENOSYLMETHIONINE and carotene-dione, and filtering on RCSB's component type discards GDP, UDP and ADP,
+  which are typed "RNA linking" while being genuine free ligands. The surviving rule is an enumerated additive and phasing list plus a
+  150 to 1200 Da window, with free amino acids, bare monosaccharides, lipids and halogenated fragments kept but flagged. The floor also
+  discards some genuine small substrates, 2-oxoglutarate and glutamate among them, which is a deliberate trade for a clean instrument.
+  Not yet done: featurising these chains and running the deployed ensemble on them, which is the actual measurement.
+  Code: cryptic-pocket/phase333/calib_site_rule.py, pairs333.py, sites333.py, sites333b.py, strict333.py, finalize333.py;
+  final333.json, final333_strict.json; logs p333_sites.log, p333_strict.log.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
