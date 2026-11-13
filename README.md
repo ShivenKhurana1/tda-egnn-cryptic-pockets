@@ -942,9 +942,34 @@ exposure geometry:
   which are typed "RNA linking" while being genuine free ligands. The surviving rule is an enumerated additive and phasing list plus a
   150 to 1200 Da window, with free amino acids, bare monosaccharides, lipids and halogenated fragments kept but flagged. The floor also
   discards some genuine small substrates, 2-oxoglutarate and glutamate among them, which is a deliberate trade for a clean instrument.
-  Not yet done: featurising these chains and running the deployed ensemble on them, which is the actual measurement.
   Code: cryptic-pocket/phase333/calib_site_rule.py, pairs333.py, sites333.py, sites333b.py, strict333.py, finalize333.py;
   final333.json, final333_strict.json; logs p333_sites.log, p333_strict.log.
+  Stage 3 measured them. Pre-registered first in cryptic-pocket/phase333/prereg333.md: the frozen 65, two prediction-independent
+  screens, P2Rank 2.5.1 extracted from the stage 2 runs as the comparator, and a power note saying that at the Phase 313 effect size
+  the run would not be powered to exclude zero. Screen 1 kept 65 of 65. Screen 2, Phase 313b's pool_late rule, excluded 37 chains with
+  a pretraining-pool homolog released after CryptoBench, leaving a primary set of 28, not 65, which was recorded in the
+  pre-registration before any prediction existed. Pipeline: 333a featurises the 65 apo chains (CPU, ESM2-3B in fp32, fidelity against
+  the training fp16 features max 0.055, mean 0.0011, correlation 0.99998); 333b audits homology; 333c1 and 333c2 attach 111 ligand-free
+  siblings for 26 chains under Phase 321a rules with a per-chain release cutoff at the chain's own holo, and AlphaFold DB models for 59
+  of 65 at site pLDDT median 95, under Phase 322a rules; 333d runs the deployed inference with the released weights and the released
+  package's own code, so 4 chains fall back to apo alone and 61 get the structure average.
+  Primary: per-protein AUC 0.742 (95% CI 0.643 to 0.832) against P2Rank's 0.640, paired difference +0.103 (95% CI +0.051 to +0.151),
+  better on 24 of 28. The interval excludes zero, so by the pre-registered rule the beat-P2Rank claim is confirmed prospectively; the
+  realised difference is about twice the Phase 313 effect size the power note was written against. All 65: 0.758 (0.698 to 0.815),
+  difference +0.145. Pooled with Phase 313's 22: 50 proteins, 0.704 (0.638 to 0.770), difference +0.080 (+0.026 to +0.130). The
+  headline guard triggered, unambiguous-ligand 53 at 0.789 against ambiguous 12 at 0.619, a gap of 0.170; the guard and the primary
+  rule name different sets, both are reported, and their 22-protein intersection at 0.798 is labelled POST HOC.
+  Two findings that cut against the project's own numbers. Pocket success@3 at 8 A is 0.500 on the primary 28 and 0.569 on all 65
+  against 0.693 on the strict-114 benchmark, so ranking a cryptic site into the top three pockets transfers distinctly worse than
+  ranking its residues does, and the 0.693 is optimistic for prospective use. Phase 313's 0.656 was pessimistic rather than optimistic:
+  the same protocol on a larger, freshly mined prospective set gives 0.742 strictly prospective and 0.758 overall.
+  Three incidental confirmations: Kaggle's image is now Python 3.13, and gudhi 3.11.0 with biopython 1.85 reproduce the stored Phase 48
+  topology and dihedral columns exactly (333a0), which 333c1 and 333c2 then confirmed again on their own code paths; and keeping each
+  frozen language model loaded instead of reloading it per chain reproduces the released embedding functions exactly.
+  Code: cryptic-pocket/phase333/build_nb333a.py, build_nb333a0.py, build_nb333b.py, build_nb333c.py, build_nb333d.py, p2rank333.py,
+  seq333.py, analyze333.py; prereg333.md, phase333_summary.json, phase333a_manifest.json, phase333b_homology.json,
+  phase333a0_recompute.json, phase333c_summary.json, phase333c_af_summary.json; logs p333a_featurize.log, p333b_homology.log,
+  p333c1_siblings.log, p333c2_afdb.log, p333d_inference.log, p333_analysis.log.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
