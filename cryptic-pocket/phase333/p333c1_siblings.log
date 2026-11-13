@@ -1,0 +1,132 @@
+[{"stream_name":"stderr","time":7.115335415,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.11541186,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.179429293,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.179488911,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.179498828,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.179503569,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.911518518,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.911586444,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.911593897,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.911598756,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":54.329364488,"data":"Phase 333a manifest: 65 prospective chains, holo release 2024-05-15 to 2026-10-28\n"}
+,{"stream_name":"stdout","time":57.37524033,"data":"apo entries fetched 64/64\n"}
+,{"stream_name":"stdout","time":91.329202968,"data":"external chains 65 ({'prospective': 65}); failures []\n"}
+,{"stream_name":"stdout","time":91.329237784,"data":"kept topology columns 34; pre-topology columns 2587\n"}
+,{"stream_name":"stdout","time":185.182206704,"data":"65 accessions searched [94s]: 44 with \u003e= 1 entity, ['A0A0H2Z2I3', 'A0A1B1Y5Q3', 'A0A1C5HQ65', 'A0A1E7NJR0', 'A0A1L9TCT0'] failed; entities median 3, at cap 6\n"}
+,{"stream_name":"stdout","time":187.149242332,"data":"entities 526, with a chain id 526 [96s]\n"}
+,{"stream_name":"stdout","time":187.14928513,"data":"candidate entries per chain: median 2, 0 for 26 chains, \u003e= 8 for 17, total entries 478\n"}
+,{"stream_name":"stdout","time":204.550932655,"data":"structures fetched 542/478 [0.3m]\n"}
+,{"stream_name":"stderr","time":210.876359256,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":210.876404337,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":211.08163483,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":211.081672274,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":211.081678481,"data":"\n"}
+,{"stream_name":"stderr","time":211.08464803,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":211.084670601,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":211.807154585,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue A1EFT is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":211.807189978,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":212.010007614,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue A1EFT is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":212.010061335,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":212.010066832,"data":"\n"}
+,{"stream_name":"stderr","time":212.013654348,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue A1EFT is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":212.013683328,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":212.4366815,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":212.43671814,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":212.641344338,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":212.641399098,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":212.641404642,"data":"\n"}
+,{"stream_name":"stderr","time":212.641408943,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":212.641413565,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":212.768783031,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":212.768816233,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":212.972186929,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":212.972239455,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":212.972245035,"data":"\n"}
+,{"stream_name":"stderr","time":212.973715709,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":212.973729369,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":214.735956552,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":214.736010384,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":214.939005427,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":214.939045227,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":214.939050293,"data":"\n"}
+,{"stream_name":"stderr","time":214.941626725,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":214.941642443,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":216.299023026,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":216.299063266,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":216.504554565,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":216.504593939,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":216.504617019,"data":"\n"}
+,{"stream_name":"stderr","time":216.507675385,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":216.507701896,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":217.650629727,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":217.650665043,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":217.861320732,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":217.86134878,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":217.861353717,"data":"\n"}
+,{"stream_name":"stderr","time":217.861357937,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":217.861362866,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":218.66272264,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":218.662757199,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":218.865600499,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":218.865635308,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":218.865640384,"data":"\n"}
+,{"stream_name":"stderr","time":218.865644529,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":218.86564912,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":236.314244887,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SEC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":236.314287694,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":236.517434562,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SEC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":236.517485071,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":236.517492296,"data":"\n"}
+,{"stream_name":"stderr","time":236.517496614,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SEC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":236.517501394,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":253.943690627,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":253.943755387,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":254.152205737,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":254.152234675,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":254.152261433,"data":"\n"}
+,{"stream_name":"stderr","time":254.152267325,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":254.152273383,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":268.579705879,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue S0R is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":268.579776081,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":268.782612273,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue S0R is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":268.782650339,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":268.7826555,"data":"\n"}
+,{"stream_name":"stderr","time":268.782659446,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue S0R is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":268.782663976,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":305.368860768,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":305.368926222,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":305.578697806,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":305.57872519,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":305.57873142,"data":"\n"}
+,{"stream_name":"stderr","time":305.578736723,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":305.578742504,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":323.150520361,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":323.150595315,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":323.353356801,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":323.353393428,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":323.353399779,"data":"\n"}
+,{"stream_name":"stderr","time":323.356637189,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":323.356662068,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":332.176069725,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":332.176111559,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":332.381428267,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":332.381485143,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":332.38149321,"data":"\n"}
+,{"stream_name":"stderr","time":332.381498765,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":332.381504773,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1660.866168191,"data":"chains processed 65/65 (failures []) [24.3m]\n"}
+,{"stream_name":"stdout","time":1660.866480942,"data":"siblings per chain: 0 for 39, 1-3 for 14, 4-7 for 4, 8 for 8; total 111; rejected candidates {'liganded site': 286, 'mapping': 16}\n"}
+,{"stream_name":"stdout","time":1660.866507513,"data":"  prospective: 65 chains, with \u003e= 1 sibling 26\n"}
+,{"stream_name":"stdout","time":1660.866513266,"data":"CA RMSD apo -\u003e sibling: median 0.76 A (90th pct 2.50); at the labelled site median 0.51 A, \u003e 2 A for 13.5%\n"}
+,{"stream_name":"stdout","time":1835.527800237,"data":"topology for 176 structures [2.9m]\n"}
+,{"stream_name":"stdout","time":1835.822115913,"data":"apo recompute vs stored features over 65 chains: max |topology z| diff 0.00e+00, max |dihedral| diff 0.00e+00, max |pos| diff 0.00e+00, identical edge sets 65/65\n"}
+,{"stream_name":"stdout","time":1835.822155342,"data":"saved phase333c_siblings.pt, phase333c_summary.json\n"}
+,{"stream_name":"stderr","time":1842.026599802,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1842.026642504,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1842.240523617,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1842.240562242,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1843.186479024,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1843.288682311,"data":"[NbConvertApp] Writing 35889 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1846.530932058,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1847.395562658,"data":"[NbConvertApp] Writing 446114 bytes to __results__.html\n"}
+]

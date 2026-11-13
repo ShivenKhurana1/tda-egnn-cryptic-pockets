@@ -1,0 +1,1464 @@
+{
+ "n_chains": 65,
+ "n_with_sibling": 26,
+ "n_siblings": 111,
+ "rejected": {
+  "liganded site": 286,
+  "mapping": 16
+ },
+ "recompute_check": {
+  "topo": 0.0,
+  "dih": 0.0,
+  "pos": 0.0,
+  "edges_equal": 65
+ },
+ "failures": [],
+ "attach_failures": [],
+ "sets": {
+  "9u7u_A": "prospective",
+  "9ba6_A": "prospective",
+  "9pnj_A": "prospective",
+  "9kbc_A": "prospective",
+  "9v9b_A": "prospective",
+  "9m2z_A": "prospective",
+  "8v98_B": "prospective",
+  "8xgx_A": "prospective",
+  "8cm0_A": "prospective",
+  "38xx_A": "prospective",
+  "9fm8_A": "prospective",
+  "9zk4_A": "prospective",
+  "9q5e_A": "prospective",
+  "9zfn_A": "prospective",
+  "39pc_A": "prospective",
+  "5mdr_A": "prospective",
+  "9kds_A": "prospective",
+  "2qfa_A": "prospective",
+  "9jd1_C": "prospective",
+  "9jzy_A": "prospective",
+  "7eod_A": "prospective",
+  "3q91_A": "prospective",
+  "2rh2_A": "prospective",
+  "1fl7_A": "prospective",
+  "1fl7_B": "prospective",
+  "1t8k_A": "prospective",
+  "7uav_A": "prospective",
+  "9o16_A": "prospective",
+  "9o8v_A": "prospective",
+  "5vkj_A": "prospective",
+  "3qr7_A": "prospective",
+  "4v0p_A": "prospective",
+  "7ucc_F": "prospective",
+  "9gls_AAA": "prospective",
+  "8gdw_AAA": "prospective",
+  "9ayn_A": "prospective",
+  "5e0s_A": "prospective",
+  "5b3j_C": "prospective",
+  "9jqs_A": "prospective",
+  "2fst_X": "prospective",
+  "5uuk_A": "prospective",
+  "9ct1_B": "prospective",
+  "1yf9_A": "prospective",
+  "4v8i_BF": "prospective",
+  "9lrg_AA": "prospective",
+  "3mgr_C": "prospective",
+  "5vz4_B": "prospective",
+  "9iom_A": "prospective",
+  "9qmd_A": "prospective",
+  "9muk_A": "prospective",
+  "8t7k_A": "prospective",
+  "6e5x_A": "prospective",
+  "9ib6_A": "prospective",
+  "6cd9_A": "prospective",
+  "9ybr_A": "prospective",
+  "9zjm_A": "prospective",
+  "9psj_A": "prospective",
+  "9dxv_A": "prospective",
+  "9ils_A": "prospective",
+  "3zjb_A": "prospective",
+  "7w0q_A": "prospective",
+  "7kqq_A": "prospective",
+  "5v2n_A": "prospective",
+  "7el6_A": "prospective",
+  "6nsv_A": "prospective"
+ },
+ "stats": {
+  "1fl7_A": {
+   "n_cand": 5,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 5
+   },
+   "sibs": []
+  },
+  "1fl7_B": {
+   "n_cand": 3,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 3
+   },
+   "sibs": []
+  },
+  "1t8k_A": {
+   "n_cand": 33,
+   "n_sib": 1,
+   "rejected": {
+    "liganded site": 31,
+    "mapping": 1
+   },
+   "sibs": [
+    {
+     "sib": "1l0h_A",
+     "res": 2.0,
+     "n_map": 76,
+     "n_site_map": 3,
+     "rmsd_all": 0.5020320623024006,
+     "rmsd_site": 0.771102800680111
+    }
+   ]
+  },
+  "1yf9_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "2fst_X": {
+   "n_cand": 39,
+   "n_sib": 7,
+   "rejected": {
+    "liganded site": 31,
+    "mapping": 1
+   },
+   "sibs": [
+    {
+     "sib": "3oef_X",
+     "res": 1.6,
+     "n_map": 318,
+     "n_site_map": 17,
+     "rmsd_all": 1.2497819436998252,
+     "rmsd_site": 0.7968205168696928
+    },
+    {
+     "sib": "2fsl_X",
+     "res": 1.7,
+     "n_map": 323,
+     "n_site_map": 17,
+     "rmsd_all": 0.45216770229099346,
+     "rmsd_site": 0.4029771493972681
+    },
+    {
+     "sib": "2fso_X",
+     "res": 1.83,
+     "n_map": 322,
+     "n_site_map": 17,
+     "rmsd_all": 0.42255396443207754,
+     "rmsd_site": 0.1797542181255389
+    },
+    {
+     "sib": "2npq_A",
+     "res": 1.8,
+     "n_map": 322,
+     "n_site_map": 17,
+     "rmsd_all": 0.6062915741921121,
+     "rmsd_site": 0.33135558524262265
+    },
+    {
+     "sib": "6qyx_A",
+     "res": 1.66,
+     "n_map": 322,
+     "n_site_map": 16,
+     "rmsd_all": 0.7046937865438017,
+     "rmsd_site": 0.555409846377858
+    },
+    {
+     "sib": "5n68_A",
+     "res": 1.85,
+     "n_map": 320,
+     "n_site_map": 17,
+     "rmsd_all": 1.054607890939708,
+     "rmsd_site": 0.7418890955235574
+    },
+    {
+     "sib": "4geo_A",
+     "res": 1.66,
+     "n_map": 315,
+     "n_site_map": 17,
+     "rmsd_all": 1.1590893136962828,
+     "rmsd_site": 0.26819244677587206
+    }
+   ]
+  },
+  "2qfa_A": {
+   "n_cand": 24,
+   "n_sib": 8,
+   "rejected": {
+    "liganded site": 2
+   },
+   "sibs": [
+    {
+     "sib": "6yif_A",
+     "res": 1.81,
+     "n_map": 130,
+     "n_site_map": 12,
+     "rmsd_all": 0.763328537820946,
+     "rmsd_site": 0.8268074569176939
+    },
+    {
+     "sib": "7lbk_A",
+     "res": 2.7,
+     "n_map": 136,
+     "n_site_map": 12,
+     "rmsd_all": 1.2069737305282944,
+     "rmsd_site": 0.8654271193498508
+    },
+    {
+     "sib": "7lbq_A",
+     "res": 2.69,
+     "n_map": 134,
+     "n_site_map": 12,
+     "rmsd_all": 2.0298159490292327,
+     "rmsd_site": 1.450719675449355
+    },
+    {
+     "sib": "3uef_A",
+     "res": 2.45,
+     "n_map": 136,
+     "n_site_map": 12,
+     "rmsd_all": 1.2753435134585553,
+     "rmsd_site": 1.1725539246959218
+    },
+    {
+     "sib": "7lbo_A",
+     "res": 2.5,
+     "n_map": 137,
+     "n_site_map": 12,
+     "rmsd_all": 1.2326552932831119,
+     "rmsd_site": 0.8510996423388334
+    },
+    {
+     "sib": "3uih_A",
+     "res": 2.4,
+     "n_map": 136,
+     "n_site_map": 12,
+     "rmsd_all": 1.1213861833586467,
+     "rmsd_site": 0.9934555417199443
+    },
+    {
+     "sib": "4a0n_A",
+     "res": 2.743,
+     "n_map": 131,
+     "n_site_map": 12,
+     "rmsd_all": 1.7155793535314832,
+     "rmsd_site": 1.3804161268385629
+    },
+    {
+     "sib": "6yih_A",
+     "res": 2.55,
+     "n_map": 134,
+     "n_site_map": 12,
+     "rmsd_all": 0.664654840360302,
+     "rmsd_site": 0.7655838721007061
+    }
+   ]
+  },
+  "2rh2_A": {
+   "n_cand": 9,
+   "n_sib": 3,
+   "rejected": {
+    "mapping": 1,
+    "liganded site": 5
+   },
+   "sibs": [
+    {
+     "sib": "2gqv_A",
+     "res": 1.1,
+     "n_map": 57,
+     "n_site_map": 3,
+     "rmsd_all": 0.07334620435108624,
+     "rmsd_site": 0.05148210674213025
+    },
+    {
+     "sib": "3sfm_A",
+     "res": 1.4,
+     "n_map": 57,
+     "n_site_map": 3,
+     "rmsd_all": 0.0829433068434806,
+     "rmsd_site": 0.08474368578155744
+    },
+    {
+     "sib": "1vie_A",
+     "res": 1.7,
+     "n_map": 57,
+     "n_site_map": 3,
+     "rmsd_all": 0.437067292968541,
+     "rmsd_site": 0.13832793481231132
+    }
+   ]
+  },
+  "38xx_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "39pc_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "3mgr_C": {
+   "n_cand": 10,
+   "n_sib": 8,
+   "rejected": {
+    "mapping": 1
+   },
+   "sibs": [
+    {
+     "sib": "4kha_B",
+     "res": 2.35,
+     "n_map": 88,
+     "n_site_map": 6,
+     "rmsd_all": 1.229656761241832,
+     "rmsd_site": 0.23933380146751473
+    },
+    {
+     "sib": "6yn1_A",
+     "res": 2.35,
+     "n_map": 103,
+     "n_site_map": 6,
+     "rmsd_all": 0.6731231335208698,
+     "rmsd_site": 0.4081510730151341
+    },
+    {
+     "sib": "3mgp_C",
+     "res": 2.44,
+     "n_map": 104,
+     "n_site_map": 6,
+     "rmsd_all": 0.16913412319708657,
+     "rmsd_site": 0.12657380288077122
+    },
+    {
+     "sib": "3lel_C",
+     "res": 2.95,
+     "n_map": 104,
+     "n_site_map": 6,
+     "rmsd_all": 0.29090413239108703,
+     "rmsd_site": 0.17279940066859809
+    },
+    {
+     "sib": "3mvd_C",
+     "res": 2.9,
+     "n_map": 104,
+     "n_site_map": 6,
+     "rmsd_all": 0.38372828889952115,
+     "rmsd_site": 0.2889979648372689
+    },
+    {
+     "sib": "3lz0_C",
+     "res": 2.5,
+     "n_map": 103,
+     "n_site_map": 6,
+     "rmsd_all": 0.3646093387686355,
+     "rmsd_site": 0.3360822823779423
+    },
+    {
+     "sib": "3mgq_C",
+     "res": 2.65,
+     "n_map": 104,
+     "n_site_map": 6,
+     "rmsd_all": 0.41258654783234167,
+     "rmsd_site": 0.1921743913836693
+    },
+    {
+     "sib": "4kgc_C",
+     "res": 2.69,
+     "n_map": 104,
+     "n_site_map": 6,
+     "rmsd_all": 0.4102163771300725,
+     "rmsd_site": 0.18496470292981615
+    }
+   ]
+  },
+  "3q91_A": {
+   "n_cand": 2,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 2
+   },
+   "sibs": []
+  },
+  "3qr7_A": {
+   "n_cand": 2,
+   "n_sib": 1,
+   "rejected": {
+    "mapping": 1
+   },
+   "sibs": [
+    {
+     "sib": "3aqj_A",
+     "res": 1.27,
+     "n_map": 115,
+     "n_site_map": 12,
+     "rmsd_all": 1.161606040837027,
+     "rmsd_site": 1.426153676197698
+    }
+   ]
+  },
+  "3zjb_A": {
+   "n_cand": 3,
+   "n_sib": 3,
+   "rejected": {},
+   "sibs": [
+    {
+     "sib": "4k8u_A",
+     "res": 2.302,
+     "n_map": 166,
+     "n_site_map": 11,
+     "rmsd_all": 1.0843593595956573,
+     "rmsd_site": 0.6511806121618979
+    },
+    {
+     "sib": "5yc1_A",
+     "res": 2.506,
+     "n_map": 157,
+     "n_site_map": 10,
+     "rmsd_all": 0.6387724312908957,
+     "rmsd_site": 0.6964570151898212
+    },
+    {
+     "sib": "4m4e_A",
+     "res": 2.6,
+     "n_map": 158,
+     "n_site_map": 11,
+     "rmsd_all": 0.9144414124924107,
+     "rmsd_site": 1.1565634222439274
+    }
+   ]
+  },
+  "4v0p_A": {
+   "n_cand": 2,
+   "n_sib": 0,
+   "rejected": {
+    "mapping": 2
+   },
+   "sibs": []
+  },
+  "4v8i_BF": {
+   "n_cand": 40,
+   "n_sib": 8,
+   "rejected": {
+    "liganded site": 14
+   },
+   "sibs": [
+    {
+     "sib": "8cvl_1F",
+     "res": 2.3,
+     "n_map": 202,
+     "n_site_map": 3,
+     "rmsd_all": 0.3511993315431193,
+     "rmsd_site": 0.42610421623127437
+    },
+    {
+     "sib": "5j8b_F",
+     "res": 2.6,
+     "n_map": 202,
+     "n_site_map": 3,
+     "rmsd_all": 0.3786974009164872,
+     "rmsd_site": 0.3834261413146523
+    },
+    {
+     "sib": "8cvj_1F",
+     "res": 2.4,
+     "n_map": 202,
+     "n_site_map": 3,
+     "rmsd_all": 0.40533742712761694,
+     "rmsd_site": 0.43540698099538244
+    },
+    {
+     "sib": "6xhv_1F",
+     "res": 2.4,
+     "n_map": 202,
+     "n_site_map": 3,
+     "rmsd_all": 0.42865254725065643,
+     "rmsd_site": 0.3420989669922567
+    },
+    {
+     "sib": "7u2j_1F",
+     "res": 2.55,
+     "n_map": 202,
+     "n_site_map": 3,
+     "rmsd_all": 0.30523391163556485,
+     "rmsd_site": 0.24418977257327834
+    },
+    {
+     "sib": "5wit_1F",
+     "res": 2.6,
+     "n_map": 202,
+     "n_site_map": 3,
+     "rmsd_all": 0.32572002260030064,
+     "rmsd_site": 0.3012651784827713
+    },
+    {
+     "sib": "7rq9_1F",
+     "res": 2.6,
+     "n_map": 202,
+     "n_site_map": 3,
+     "rmsd_all": 0.4199307045126997,
+     "rmsd_site": 0.4960999233747654
+    },
+    {
+     "sib": "4y4p_1F",
+     "res": 2.5,
+     "n_map": 202,
+     "n_site_map": 3,
+     "rmsd_all": 0.3525188692270175,
+     "rmsd_site": 0.3708948394642271
+    }
+   ]
+  },
+  "5b3j_C": {
+   "n_cand": 10,
+   "n_sib": 1,
+   "rejected": {
+    "liganded site": 9
+   },
+   "sibs": [
+    {
+     "sib": "3jpw_A",
+     "res": 2.803,
+     "n_map": 334,
+     "n_site_map": 14,
+     "rmsd_all": 3.0562868710953763,
+     "rmsd_site": 3.5253172159216626
+    }
+   ]
+  },
+  "5e0s_A": {
+   "n_cand": 1,
+   "n_sib": 1,
+   "rejected": {},
+   "sibs": [
+    {
+     "sib": "6iw7_A",
+     "res": 2.69212103413,
+     "n_map": 195,
+     "n_site_map": 13,
+     "rmsd_all": 3.270941851744616,
+     "rmsd_site": 0.41209978296095995
+    }
+   ]
+  },
+  "5mdr_A": {
+   "n_cand": 6,
+   "n_sib": 6,
+   "rejected": {},
+   "sibs": [
+    {
+     "sib": "5mdo_A",
+     "res": 1.95,
+     "n_map": 341,
+     "n_site_map": 3,
+     "rmsd_all": 0.11042363877360173,
+     "rmsd_site": 0.07085839884781563
+    },
+    {
+     "sib": "5mds_A",
+     "res": 2.6,
+     "n_map": 341,
+     "n_site_map": 3,
+     "rmsd_all": 0.24612216358414324,
+     "rmsd_site": 0.20364401761929501
+    },
+    {
+     "sib": "7eqr_A",
+     "res": 2.75003171354,
+     "n_map": 331,
+     "n_site_map": 3,
+     "rmsd_all": 0.2852095688532338,
+     "rmsd_site": 0.3902665366094215
+    },
+    {
+     "sib": "7eqm_A",
+     "res": 2.50002374963,
+     "n_map": 331,
+     "n_site_map": 3,
+     "rmsd_all": 0.23121961199335545,
+     "rmsd_site": 0.24227022579557234
+    },
+    {
+     "sib": "5mdq_A",
+     "res": 2.5,
+     "n_map": 341,
+     "n_site_map": 3,
+     "rmsd_all": 2.5975239891446815,
+     "rmsd_site": 0.7374567061959324
+    },
+    {
+     "sib": "7x5q_A",
+     "res": 2.7,
+     "n_map": 331,
+     "n_site_map": 3,
+     "rmsd_all": 0.2723749004955501,
+     "rmsd_site": 0.44414678395029555
+    }
+   ]
+  },
+  "5uuk_A": {
+   "n_cand": 18,
+   "n_sib": 8,
+   "rejected": {
+    "liganded site": 6
+   },
+   "sibs": [
+    {
+     "sib": "5uul_A",
+     "res": 1.33,
+     "n_map": 152,
+     "n_site_map": 16,
+     "rmsd_all": 0.4081498881828835,
+     "rmsd_site": 0.23029382897428724
+    },
+    {
+     "sib": "2vm6_A",
+     "res": 2.2,
+     "n_map": 143,
+     "n_site_map": 16,
+     "rmsd_all": 1.749670444372991,
+     "rmsd_site": 0.483164350398147
+    },
+    {
+     "sib": "3mqp_A",
+     "res": 2.24,
+     "n_map": 150,
+     "n_site_map": 16,
+     "rmsd_all": 0.7374621262268504,
+     "rmsd_site": 0.5586694348113066
+    },
+    {
+     "sib": "5whi_A",
+     "res": 1.69,
+     "n_map": 144,
+     "n_site_map": 16,
+     "rmsd_all": 0.8622647117137214,
+     "rmsd_site": 1.0910535963598547
+    },
+    {
+     "sib": "3i1h_A",
+     "res": 2.2,
+     "n_map": 141,
+     "n_site_map": 16,
+     "rmsd_all": 0.7636198195409183,
+     "rmsd_site": 0.4001274283986851
+    },
+    {
+     "sib": "5uup_A",
+     "res": 1.726,
+     "n_map": 152,
+     "n_site_map": 16,
+     "rmsd_all": 0.3417747479362545,
+     "rmsd_site": 0.3029270607265941
+    },
+    {
+     "sib": "4zeq_A",
+     "res": 1.8,
+     "n_map": 149,
+     "n_site_map": 16,
+     "rmsd_all": 0.4327151917151546,
+     "rmsd_site": 0.3724379036303611
+    },
+    {
+     "sib": "6vo4_A",
+     "res": 1.74,
+     "n_map": 136,
+     "n_site_map": 15,
+     "rmsd_all": 0.8105405105232055,
+     "rmsd_site": 0.9885615132708727
+    }
+   ]
+  },
+  "5v2n_A": {
+   "n_cand": 12,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 12
+   },
+   "sibs": []
+  },
+  "5vkj_A": {
+   "n_cand": 2,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 1,
+    "mapping": 1
+   },
+   "sibs": []
+  },
+  "5vz4_B": {
+   "n_cand": 1,
+   "n_sib": 1,
+   "rejected": {},
+   "sibs": [
+    {
+     "sib": "6wmw_B",
+     "res": 2.91,
+     "n_map": 190,
+     "n_site_map": 3,
+     "rmsd_all": 0.8551425619015993,
+     "rmsd_site": 0.8214175433445224
+    }
+   ]
+  },
+  "6cd9_A": {
+   "n_cand": 20,
+   "n_sib": 7,
+   "rejected": {
+    "liganded site": 13
+   },
+   "sibs": [
+    {
+     "sib": "6cd8_A",
+     "res": 1.6,
+     "n_map": 166,
+     "n_site_map": 20,
+     "rmsd_all": 1.1618228432033135,
+     "rmsd_site": 0.4636037982847664
+    },
+    {
+     "sib": "6wzx_A",
+     "res": 1.75,
+     "n_map": 165,
+     "n_site_map": 20,
+     "rmsd_all": 1.0051848075765673,
+     "rmsd_site": 0.5493583778698622
+    },
+    {
+     "sib": "6cdc_A",
+     "res": 1.75,
+     "n_map": 163,
+     "n_site_map": 20,
+     "rmsd_all": 0.9166399022490936,
+     "rmsd_site": 0.64554747035709
+    },
+    {
+     "sib": "6wzz_A",
+     "res": 1.6,
+     "n_map": 162,
+     "n_site_map": 20,
+     "rmsd_all": 0.7579457009514121,
+     "rmsd_site": 0.8558183120625421
+    },
+    {
+     "sib": "6cct_A",
+     "res": 2.4,
+     "n_map": 163,
+     "n_site_map": 18,
+     "rmsd_all": 1.522591101124986,
+     "rmsd_site": 0.7426486018450468
+    },
+    {
+     "sib": "6ccu_A",
+     "res": 1.75,
+     "n_map": 164,
+     "n_site_map": 20,
+     "rmsd_all": 1.5193373133265282,
+     "rmsd_site": 2.060909340865626
+    },
+    {
+     "sib": "6cdg_A",
+     "res": 1.6,
+     "n_map": 164,
+     "n_site_map": 20,
+     "rmsd_all": 0.7662150423989983,
+     "rmsd_site": 0.869692843569453
+    }
+   ]
+  },
+  "6e5x_A": {
+   "n_cand": 3,
+   "n_sib": 3,
+   "rejected": {},
+   "sibs": [
+    {
+     "sib": "5vap_A",
+     "res": 1.85,
+     "n_map": 111,
+     "n_site_map": 9,
+     "rmsd_all": 0.4301189041307471,
+     "rmsd_site": 0.3949274124912802
+    },
+    {
+     "sib": "5vao_A",
+     "res": 2.56,
+     "n_map": 127,
+     "n_site_map": 9,
+     "rmsd_all": 0.6514710622719404,
+     "rmsd_site": 0.5984535171592206
+    },
+    {
+     "sib": "2i8b_A",
+     "res": 2.0,
+     "n_map": 125,
+     "n_site_map": 9,
+     "rmsd_all": 3.5569096020350943,
+     "rmsd_site": 2.586931281192257
+    }
+   ]
+  },
+  "6nsv_A": {
+   "n_cand": 14,
+   "n_sib": 6,
+   "rejected": {
+    "liganded site": 8
+   },
+   "sibs": [
+    {
+     "sib": "8gck_A",
+     "res": 1.36823537069,
+     "n_map": 126,
+     "n_site_map": 12,
+     "rmsd_all": 0.49080324387374125,
+     "rmsd_site": 0.4593575576852474
+    },
+    {
+     "sib": "4kbq_A",
+     "res": 2.91,
+     "n_map": 127,
+     "n_site_map": 12,
+     "rmsd_all": 0.4464210263860174,
+     "rmsd_site": 0.31496284775810096
+    },
+    {
+     "sib": "9dya_A",
+     "res": 1.89,
+     "n_map": 128,
+     "n_site_map": 12,
+     "rmsd_all": 0.6133368611991311,
+     "rmsd_site": 0.4470354085200535
+    },
+    {
+     "sib": "8suv_A",
+     "res": 1.63,
+     "n_map": 128,
+     "n_site_map": 12,
+     "rmsd_all": 0.4487538465567681,
+     "rmsd_site": 0.40986816605406023
+    },
+    {
+     "sib": "6efk_A",
+     "res": 1.5,
+     "n_map": 128,
+     "n_site_map": 12,
+     "rmsd_all": 0.437185056105807,
+     "rmsd_site": 0.34068399155822165
+    },
+    {
+     "sib": "8fyu_A",
+     "res": 1.84839139202,
+     "n_map": 126,
+     "n_site_map": 12,
+     "rmsd_all": 0.45416128482790125,
+     "rmsd_site": 0.3799189704908466
+    }
+   ]
+  },
+  "7el6_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "7eod_A": {
+   "n_cand": 3,
+   "n_sib": 2,
+   "rejected": {
+    "mapping": 1
+   },
+   "sibs": [
+    {
+     "sib": "7d8s_A",
+     "res": 2.28,
+     "n_map": 68,
+     "n_site_map": 5,
+     "rmsd_all": 3.955701639078644,
+     "rmsd_site": 2.5951742710193892
+    },
+    {
+     "sib": "7d8r_A",
+     "res": 3.0,
+     "n_map": 65,
+     "n_site_map": 5,
+     "rmsd_all": 3.2019868392134994,
+     "rmsd_site": 2.5498012774898537
+    }
+   ]
+  },
+  "7kqq_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "7uav_A": {
+   "n_cand": 4,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 4
+   },
+   "sibs": []
+  },
+  "7ucc_F": {
+   "n_cand": 9,
+   "n_sib": 8,
+   "rejected": {
+    "mapping": 1
+   },
+   "sibs": [
+    {
+     "sib": "5vpe_A",
+     "res": 2.053,
+     "n_map": 64,
+     "n_site_map": 4,
+     "rmsd_all": 3.0485254089653586,
+     "rmsd_site": 4.265578130380518
+    },
+    {
+     "sib": "5vpb_A",
+     "res": 2.691,
+     "n_map": 57,
+     "n_site_map": 4,
+     "rmsd_all": 4.825346039982743,
+     "rmsd_site": 5.767440186318072
+    },
+    {
+     "sib": "5vpa_A",
+     "res": 2.83,
+     "n_map": 54,
+     "n_site_map": 4,
+     "rmsd_all": 4.065938124716437,
+     "rmsd_site": 4.7207416548405625
+    },
+    {
+     "sib": "5vpf_A",
+     "res": 2.694,
+     "n_map": 64,
+     "n_site_map": 4,
+     "rmsd_all": 2.498431509739042,
+     "rmsd_site": 3.5774961991028658
+    },
+    {
+     "sib": "6uci_A",
+     "res": 2.09,
+     "n_map": 56,
+     "n_site_map": 4,
+     "rmsd_all": 2.3801606836900158,
+     "rmsd_site": 3.0462337909313253
+    },
+    {
+     "sib": "5vpc_A",
+     "res": 2.498,
+     "n_map": 55,
+     "n_site_map": 4,
+     "rmsd_all": 4.168520314138526,
+     "rmsd_site": 5.068640245749382
+    },
+    {
+     "sib": "6ucl_A",
+     "res": 2.207,
+     "n_map": 60,
+     "n_site_map": 4,
+     "rmsd_all": 1.7769488715307755,
+     "rmsd_site": 2.3568152421916038
+    },
+    {
+     "sib": "5vpd_A",
+     "res": 2.79,
+     "n_map": 54,
+     "n_site_map": 4,
+     "rmsd_all": 4.096922510920222,
+     "rmsd_site": 4.840011933099591
+    }
+   ]
+  },
+  "7w0q_A": {
+   "n_cand": 18,
+   "n_sib": 8,
+   "rejected": {
+    "liganded site": 5
+   },
+   "sibs": [
+    {
+     "sib": "7x70_A",
+     "res": 1.25,
+     "n_map": 170,
+     "n_site_map": 17,
+     "rmsd_all": 0.6316231656111551,
+     "rmsd_site": 0.32409979055196314
+    },
+    {
+     "sib": "7ow2_A",
+     "res": 2.17,
+     "n_map": 170,
+     "n_site_map": 17,
+     "rmsd_all": 0.41024350056981795,
+     "rmsd_site": 0.24983945359956497
+    },
+    {
+     "sib": "7x6z_A",
+     "res": 1.43,
+     "n_map": 170,
+     "n_site_map": 17,
+     "rmsd_all": 0.6465942839375508,
+     "rmsd_site": 0.29476018076359384
+    },
+    {
+     "sib": "7ovx_A",
+     "res": 1.7,
+     "n_map": 162,
+     "n_site_map": 16,
+     "rmsd_all": 0.45598778774718923,
+     "rmsd_site": 0.24705278460332772
+    },
+    {
+     "sib": "7w0t_B",
+     "res": 1.57,
+     "n_map": 169,
+     "n_site_map": 17,
+     "rmsd_all": 0.5500820131811381,
+     "rmsd_site": 0.334945852019932
+    },
+    {
+     "sib": "7y3a_A",
+     "res": 1.7,
+     "n_map": 169,
+     "n_site_map": 17,
+     "rmsd_all": 0.6463020923157001,
+     "rmsd_site": 0.33543600784522565
+    },
+    {
+     "sib": "8a5l_A",
+     "res": 1.622,
+     "n_map": 170,
+     "n_site_map": 17,
+     "rmsd_all": 0.4929180317274139,
+     "rmsd_site": 0.2766857701578583
+    },
+    {
+     "sib": "8a5m_A",
+     "res": 2.918,
+     "n_map": 170,
+     "n_site_map": 17,
+     "rmsd_all": 0.44664911348420194,
+     "rmsd_site": 0.33503190169813785
+    }
+   ]
+  },
+  "8cm0_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "8gdw_AAA": {
+   "n_cand": 3,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 3
+   },
+   "sibs": []
+  },
+  "8t7k_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "8v98_B": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "8xgx_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9ayn_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9ba6_A": {
+   "n_cand": 1,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 1
+   },
+   "sibs": []
+  },
+  "9ct1_B": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9dxv_A": {
+   "n_cand": 5,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 5
+   },
+   "sibs": []
+  },
+  "9fm8_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9gls_AAA": {
+   "n_cand": 38,
+   "n_sib": 8,
+   "rejected": {
+    "mapping": 2,
+    "liganded site": 6
+   },
+   "sibs": [
+    {
+     "sib": "2esk_A",
+     "res": 1.36,
+     "n_map": 147,
+     "n_site_map": 8,
+     "rmsd_all": 0.5404901453962626,
+     "rmsd_site": 0.3568874404996819
+    },
+    {
+     "sib": "5d0m_A",
+     "res": 1.913,
+     "n_map": 142,
+     "n_site_map": 8,
+     "rmsd_all": 0.809862491232974,
+     "rmsd_site": 0.8418059180700208
+    },
+    {
+     "sib": "6sqs_B",
+     "res": 1.83,
+     "n_map": 144,
+     "n_site_map": 8,
+     "rmsd_all": 0.7173275907310313,
+     "rmsd_site": 1.0813610948820964
+    },
+    {
+     "sib": "7ai1_BBB",
+     "res": 2.07,
+     "n_map": 144,
+     "n_site_map": 8,
+     "rmsd_all": 0.7176938245619753,
+     "rmsd_site": 1.0680221928889668
+    },
+    {
+     "sib": "5vzw_A",
+     "res": 2.278,
+     "n_map": 144,
+     "n_site_map": 8,
+     "rmsd_all": 0.8545043585311201,
+     "rmsd_site": 1.0414845593926463
+    },
+    {
+     "sib": "6sqr_B",
+     "res": 2.18,
+     "n_map": 144,
+     "n_site_map": 8,
+     "rmsd_all": 0.7855578701358406,
+     "rmsd_site": 1.1758781475357856
+    },
+    {
+     "sib": "3zni_C",
+     "res": 2.21,
+     "n_map": 144,
+     "n_site_map": 8,
+     "rmsd_all": 0.8622253475525349,
+     "rmsd_site": 1.082165264887815
+    },
+    {
+     "sib": "9ozx_B",
+     "res": 2.4,
+     "n_map": 146,
+     "n_site_map": 8,
+     "rmsd_all": 0.6354979312348403,
+     "rmsd_site": 0.5077398941074509
+    }
+   ]
+  },
+  "9ib6_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9ils_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9iom_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9jd1_C": {
+   "n_cand": 7,
+   "n_sib": 1,
+   "rejected": {
+    "mapping": 4,
+    "liganded site": 2
+   },
+   "sibs": [
+    {
+     "sib": "8hd8_A",
+     "res": 2.4,
+     "n_map": 126,
+     "n_site_map": 4,
+     "rmsd_all": 0.8091209864306723,
+     "rmsd_site": 1.311758169208145
+    }
+   ]
+  },
+  "9jqs_A": {
+   "n_cand": 4,
+   "n_sib": 1,
+   "rejected": {
+    "liganded site": 3
+   },
+   "sibs": [
+    {
+     "sib": "9jzf_A",
+     "res": 2.446,
+     "n_map": 324,
+     "n_site_map": 12,
+     "rmsd_all": 0.9193572645846341,
+     "rmsd_site": 0.2970853594178341
+    }
+   ]
+  },
+  "9jzy_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9kbc_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9kds_A": {
+   "n_cand": 40,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 40
+   },
+   "sibs": []
+  },
+  "9lrg_AA": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9m2z_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9muk_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9o16_A": {
+   "n_cand": 39,
+   "n_sib": 8,
+   "rejected": {
+    "liganded site": 27
+   },
+   "sibs": [
+    {
+     "sib": "5vau_A",
+     "res": 1.754,
+     "n_map": 138,
+     "n_site_map": 20,
+     "rmsd_all": 1.381883899443839,
+     "rmsd_site": 1.864365880726085
+    },
+    {
+     "sib": "5fcg_A",
+     "res": 2.1,
+     "n_map": 134,
+     "n_site_map": 20,
+     "rmsd_all": 1.5593300600476838,
+     "rmsd_site": 2.283143843421488
+    },
+    {
+     "sib": "6iwb_B",
+     "res": 2.5,
+     "n_map": 136,
+     "n_site_map": 20,
+     "rmsd_all": 1.543270074394012,
+     "rmsd_site": 2.179301341787445
+    },
+    {
+     "sib": "5vay_A",
+     "res": 1.804,
+     "n_map": 138,
+     "n_site_map": 20,
+     "rmsd_all": 1.4081710184645853,
+     "rmsd_site": 1.8719605864459445
+    },
+    {
+     "sib": "2xa0_A",
+     "res": 2.7,
+     "n_map": 136,
+     "n_site_map": 20,
+     "rmsd_all": 1.1285239145891568,
+     "rmsd_site": 1.8663190871454185
+    },
+    {
+     "sib": "8iql_A",
+     "res": 2.9577,
+     "n_map": 136,
+     "n_site_map": 20,
+     "rmsd_all": 0.5413497086608758,
+     "rmsd_site": 0.39325907715947717
+    },
+    {
+     "sib": "5vax_A",
+     "res": 2.0,
+     "n_map": 138,
+     "n_site_map": 21,
+     "rmsd_all": 1.0605048262627537,
+     "rmsd_site": 1.8265580070213323
+    },
+    {
+     "sib": "6qg8_A",
+     "res": 1.9,
+     "n_map": 122,
+     "n_site_map": 20,
+     "rmsd_all": 0.7626456045174643,
+     "rmsd_site": 0.3226728410326835
+    }
+   ]
+  },
+  "9o8v_A": {
+   "n_cand": 39,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 39
+   },
+   "sibs": []
+  },
+  "9pnj_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9psj_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9q5e_A": {
+   "n_cand": 5,
+   "n_sib": 1,
+   "rejected": {
+    "liganded site": 4
+   },
+   "sibs": [
+    {
+     "sib": "6efc_A",
+     "res": 1.4,
+     "n_map": 203,
+     "n_site_map": 13,
+     "rmsd_all": 1.073780963097837,
+     "rmsd_site": 1.5966324487595231
+    }
+   ]
+  },
+  "9qmd_A": {
+   "n_cand": 3,
+   "n_sib": 1,
+   "rejected": {
+    "liganded site": 2
+   },
+   "sibs": [
+    {
+     "sib": "5cvr_A",
+     "res": 2.6,
+     "n_map": 206,
+     "n_site_map": 6,
+     "rmsd_all": 0.9182129767061065,
+     "rmsd_site": 1.93105078473063
+    }
+   ]
+  },
+  "9u7u_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9v9b_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9ybr_A": {
+   "n_cand": 2,
+   "n_sib": 0,
+   "rejected": {
+    "liganded site": 2
+   },
+   "sibs": []
+  },
+  "9zfn_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  },
+  "9zjm_A": {
+   "n_cand": 2,
+   "n_sib": 1,
+   "rejected": {
+    "liganded site": 1
+   },
+   "sibs": [
+    {
+     "sib": "9ydh_A",
+     "res": 1.83,
+     "n_map": 289,
+     "n_site_map": 12,
+     "rmsd_all": 1.157997277277992,
+     "rmsd_site": 0.41481356176706247
+    }
+   ]
+  },
+  "9zk4_A": {
+   "n_cand": 0,
+   "n_sib": 0,
+   "rejected": {},
+   "sibs": []
+  }
+ }
+}
