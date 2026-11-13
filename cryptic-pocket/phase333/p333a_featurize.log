@@ -1,0 +1,131 @@
+[{"stream_name":"stderr","time":10.687885064,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.687986485,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":12.457506103,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.457546025,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.457552866,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.45755779,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.457966128,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.458116809,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.458121375,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.45812441,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":42.16377894,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":42.163824951,"data":"litellm 1.93.2 requires tokenizers\u003c1.0,\u003e=0.21.0, but you have tokenizers 0.20.3 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":42.163832164,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":42.163837724,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":42.163843049,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":42.163848835,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":49.450433178,"data":"\u001b[0mprospective chains: 65 in 64 apo entries\n"}
+,{"stream_name":"stdout","time":49.450482015,"data":"holo release dates 2024-05-15 .. 2026-10-28 (CryptoBench's newest entry: 2024-05-08)\n"}
+,{"stream_name":"stdout","time":49.450488889,"data":"unambiguous ligand 53, flagged 12\n"}
+,{"stream_name":"stdout","time":52.076396776,"data":"fetched 64/64 apo structures\n"}
+,{"stream_name":"stdout","time":89.468760005,"data":"usable chains: 65/65; failures: 0\n"}
+,{"stream_name":"stdout","time":89.468816268,"data":"chains with a partially transferred site: 0 []\n"}
+,{"stream_name":"stdout","time":89.468829151,"data":"residues 13,049 | cryptic-site residues 735 (5.63%)\n"}
+,{"stream_name":"stdout","time":89.468834888,"data":"PRE-REGISTERED PIPELINE GUARD: 65 of 65 chains survive screen 1 (PASS)\n"}
+,{"stream_name":"stderr","time":89.539639923,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":89.539691642,"data":"\n"}
+,{"stream_name":"stderr","time":89.539698249,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":145.03165843,"data":"[Parallel(n_jobs=4)]: Done  42 tasks      | elapsed:   55.3s\n"}
+,{"stream_name":"stderr","time":145.031703504,"data":"\n"}
+,{"stream_name":"stderr","time":145.034579789,"data":"[Parallel(n_jobs=4)]: Done  42 tasks      | elapsed:   55.3s\n"}
+,{"stream_name":"stderr","time":171.083503711,"data":"[Parallel(n_jobs=4)]: Done  65 out of  65 | elapsed:  1.4min finished\n"}
+,{"stream_name":"stderr","time":171.083577375,"data":"\n"}
+,{"stream_name":"stderr","time":171.08358544,"data":"[Parallel(n_jobs=4)]: Done  65 out of  65 | elapsed:  1.4min finished\n"}
+,{"stream_name":"stdout","time":171.084223816,"data":"topology computed for 65 chains in 1.4 min\n"}
+,{"stream_name":"stdout","time":269.862714705,"data":"reusing training-time topology stats: 34 columns, N_PRE=2587; ESM fidelity reference chains [254, 264, 284, 224, 297]\n"}
+,{"stream_name":"stderr","time":270.097229378,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":270.097275623,"data":"\n"}
+,{"stream_name":"stderr","time":270.097283995,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":274.72093445,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":274.720979216,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":274.92456116,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":274.924617975,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":274.924625144,"data":"\n"}
+,{"stream_name":"stderr","time":274.927551397,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":274.927584311,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":275.166763652,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue A1EFT is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":275.166803568,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":275.369997422,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue A1EFT is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":275.370070328,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":275.370079231,"data":"\n"}
+,{"stream_name":"stderr","time":275.372520306,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue A1EFT is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":275.372555698,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":275.911195691,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":275.911238402,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":276.115672437,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":276.115715633,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":276.115721829,"data":"\n"}
+,{"stream_name":"stderr","time":276.115749076,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":276.115756899,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":277.72265344,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":277.722712406,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":277.926063847,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":277.926103404,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":277.926108698,"data":"\n"}
+,{"stream_name":"stderr","time":277.926112803,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":277.92611847,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":279.712008863,"data":"[Parallel(n_jobs=4)]: Done  42 tasks      | elapsed:    9.6s\n"}
+,{"stream_name":"stderr","time":279.712059506,"data":"\n"}
+,{"stream_name":"stderr","time":279.71206591,"data":"[Parallel(n_jobs=4)]: Done  42 tasks      | elapsed:    9.6s\n"}
+,{"stream_name":"stderr","time":281.327828955,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":281.327890524,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":281.53077096,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":281.530810463,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":281.530815408,"data":"\n"}
+,{"stream_name":"stderr","time":281.530819202,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":281.53082371,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":298.359617463,"data":"\n"}
+,{"stream_name":"stdout","time":298.359689672,"data":"dihedrals recovered for 65/65 chains in 0.5 min\n"}
+,{"stream_name":"stderr","time":298.36093052,"data":"[Parallel(n_jobs=4)]: Done  65 out of  65 | elapsed:   28.5s finished\n"}
+,{"stream_name":"stderr","time":298.360964303,"data":"\n"}
+,{"stream_name":"stderr","time":298.360969634,"data":"[Parallel(n_jobs=4)]: Done  65 out of  65 | elapsed:   28.5s finished\n"}
+,{"stream_name":"stderr","time":305.944111449,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":305.944160726,"data":"I0000 00:00:1794529417.026585      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":306.146902115,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":306.146948919,"data":"I0000 00:00:1794529417.026585      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":306.146954952,"data":"\n"}
+,{"stream_name":"stderr","time":306.146958471,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":306.146962061,"data":"I0000 00:00:1794529417.026585      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":323.175680043,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":323.175722046,"data":"I0000 00:00:1794529436.418424      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":323.378678852,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":323.378721921,"data":"I0000 00:00:1794529436.418424      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":323.378728157,"data":"\n"}
+,{"stream_name":"stderr","time":323.378733179,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":323.378737667,"data":"I0000 00:00:1794529436.418424      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":329.787460184,"data":"WARNING:torchao.kernel.intmm:Warning: Detected no triton, on systems without Triton certain kernels will not work\n"}
+,{"stream_name":"stderr","time":329.787503778,"data":"\n"}
+,{"stream_name":"stderr","time":329.787509344,"data":"WARNING:torchao.kernel.intmm:Warning: Detected no triton, on systems without Triton certain kernels will not work\n"}
+,{"stream_name":"stdout","time":405.581948389,"data":"low_cpu_mem_usage unavailable: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.\n"}
+,{"stream_name":"stderr","time":406.926123146,"data":"Some weights of EsmModel were not initialized from the model checkpoint at facebook/esm2_t36_3B_UR50D and are newly initialized: ['esm.pooler.dense.bias', 'esm.pooler.dense.weight']\n"}
+,{"stream_name":"stderr","time":406.926169059,"data":"You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.\n"}
+,{"stream_name":"stderr","time":406.926175585,"data":"\n"}
+,{"stream_name":"stderr","time":406.926180687,"data":"Some weights of EsmModel were not initialized from the model checkpoint at facebook/esm2_t36_3B_UR50D and are newly initialized: ['esm.pooler.dense.bias', 'esm.pooler.dense.weight']\n"}
+,{"stream_name":"stderr","time":406.926186935,"data":"You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.\n"}
+,{"stream_name":"stdout","time":407.147116247,"data":"facebook/esm2_t36_3B_UR50D: hidden 2560, device cpu, dtype torch.float32\n"}
+,{"stream_name":"stdout","time":437.849171626,"data":"  0/65  [0.5m]\n"}
+,{"stream_name":"stdout","time":599.397007891,"data":"  20/65  [3.2m]\n"}
+,{"stream_name":"stdout","time":819.153552723,"data":"  40/65  [6.9m]\n"}
+,{"stream_name":"stdout","time":1176.571983328,"data":"  60/65  [12.8m]\n"}
+,{"stream_name":"stdout","time":1282.636949146,"data":"\n"}
+,{"stream_name":"stdout","time":1282.636990825,"data":"ESM2 embeddings for 65 chains / 13,049 residues in 14.6 min (67.10 ms/residue)\n"}
+,{"stream_name":"stdout","time":1360.594393655,"data":"ESM2-3B fidelity against the Phase 48 fp16 GPU features, 5 CryptoBench chains:\n"}
+,{"stream_name":"stdout","time":1360.594436811,"data":"   254 aa | max abs diff 0.0273 | mean abs diff 0.00086 | feature scale 0.1342 (0.64% of scale) | correlation 0.999990\n"}
+,{"stream_name":"stdout","time":1360.594444213,"data":"   264 aa | max abs diff 0.0312 | mean abs diff 0.00075 | feature scale 0.1223 (0.61% of scale) | correlation 0.999993\n"}
+,{"stream_name":"stdout","time":1360.594463517,"data":"   284 aa | max abs diff 0.0312 | mean abs diff 0.00100 | feature scale 0.1360 (0.73% of scale) | correlation 0.999987\n"}
+,{"stream_name":"stdout","time":1360.594468212,"data":"   224 aa | max abs diff 0.0234 | mean abs diff 0.00067 | feature scale 0.1277 (0.53% of scale) | correlation 0.999995\n"}
+,{"stream_name":"stdout","time":1360.594472731,"data":"   297 aa | max abs diff 0.0547 | mean abs diff 0.00109 | feature scale 0.1706 (0.64% of scale) | correlation 0.999979\n"}
+,{"stream_name":"stdout","time":1360.594477351,"data":"worst chain: max 0.0547, mean 0.00109, lowest correlation 0.999979\n"}
+,{"stream_name":"stdout","time":1361.324948825,"data":"built 65 graphs (0 dropped: [])\n"}
+,{"stream_name":"stdout","time":1361.325053281,"data":"residues 13049 | positives 735 (5.63%)\n"}
+,{"stream_name":"stdout","time":1361.325072347,"data":"site size: median 12, min 3, max 27\n"}
+,{"stream_name":"stdout","time":1361.492127557,"data":"saved -\u003e phase333a_prospective_graphs.pt, phase333a_manifest.json\n"}
+,{"stream_name":"stderr","time":1368.39762885,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1368.397673973,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1368.727672338,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1368.727706428,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1369.834922981,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1369.971715202,"data":"[NbConvertApp] Writing 183382 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1373.61988657,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1374.638063571,"data":"[NbConvertApp] Writing 534521 bytes to __results__.html\n"}
+]
