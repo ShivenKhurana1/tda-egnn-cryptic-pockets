@@ -1,0 +1,95 @@
+[{"stream_name":"stderr","time":9.704378754,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.704438956,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.268800354,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.268836384,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.268843039,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.268848058,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.204787072,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.204827011,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.204833073,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.204837935,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":25.389253194,"data":"queries 65 chains, 13,049 residues; holo dates 2024-05-15 .. 2026-10-28\n"}
+,{"stream_name":"stdout","time":66.196042111,"data":"CryptoBench chains 942 ({'train': 700, 'val': 60, 'test': 182})\n"}
+,{"stream_name":"stdout","time":119.105308215,"data":"pretraining pool chains with a sequence: 7004 of 7004 clean centres after the Phase 266a exclusions (174 dropped)\n"}
+,{"stream_name":"stdout","time":126.322425398,"data":"easy-search vs pool: 53/65 queries with a hit, 149 hits [3s]\n"}
+,{"stream_name":"stdout","time":129.203515944,"data":"easy-search vs cb: 14/65 queries with a hit, 98 hits [3s]\n"}
+,{"stream_name":"stdout","time":129.360512197,"data":"pool entries hit 122; released on or after 2024-05-08: 38\n"}
+,{"stream_name":"stdout","time":129.360572464,"data":"pool_late 37, pool_any 53, cb_any 14 of 65\n"}
+,{"stream_name":"stdout","time":151.81081233,"data":"30% identity leak test [22s]: 46/65 of the 65 share a cluster with the pretraining pool or the CryptoBench train split\n"}
+,{"stream_name":"stdout","time":151.810864879,"data":"  for comparison, Phase 277c measured this on the earlier external sets, and Phase 326 measured per-protein scores of 0.875 with a training homolog against 0.760 without\n"}
+,{"stream_name":"stdout","time":151.838577131,"data":"PRE-REGISTERED SCREEN 2: primary set = 28 of 65 chains (37 excluded for a post-2024-05-08 pretraining-pool homolog)\n"}
+,{"stream_name":"stdout","time":151.838618013,"data":"  1FL7_A    P01215      holo 2026-03-11 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838625681,"data":"  1FL7_B    P01225      holo 2026-03-11 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.83862994,"data":"  1T8K_A    P0A6A8      holo 2025-09-10 | pool   3 hits (best ident 0.44) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838634081,"data":"  1YF9_A    Q4Q5L3      holo 2026-09-23 | pool   4 hits (best ident 0.34) LATE | cb   1 hits (best 0.39 train) | leak30 0  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838651206,"data":"  2FST_X    Q16539      holo 2025-01-01 | pool  16 hits (best ident 0.30) LATE | cb  36 hits (best 0.37 train) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838654819,"data":"  2QFA_A    O15392      holo 2026-04-15 | pool   2 hits (best ident 1.00)      | cb   0 hits (best 0.00 None ) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838658014,"data":"  2RH2_A    P00383      holo 2025-02-19 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838661101,"data":"  38XX_A    A0ABN0CZ30  holo 2026-10-07 | pool   1 hits (best ident 0.60)      | cb   0 hits (best 0.00 None ) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838665838,"data":"  39PC_A    J3KAP5      holo 2026-10-28 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838670663,"data":"  3MGR_C    Q6AZJ8      holo 2026-07-22 | pool   1 hits (best ident 0.98)      | cb   0 hits (best 0.00 None ) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838675803,"data":"  3Q91_A    O95848      holo 2025-11-19 | pool   2 hits (best ident 0.80) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838680518,"data":"  3QR7_A    P31340      holo 2024-08-07 | pool   2 hits (best ident 1.00)      | cb   0 hits (best 0.00 None ) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838685184,"data":"  3ZJB_A    Q9BUZ4      holo 2025-10-22 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838689786,"data":"  4V0P_A    P43357      holo 2024-09-18 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838694392,"data":"  4V8I_BF   Q5SHN9      holo 2024-08-07 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838701084,"data":"  5B3J_C    Q00960      holo 2026-07-22 | pool   1 hits (best ident 0.92)      | cb   0 hits (best 0.00 None ) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838706226,"data":"  5E0S_A    P9WPC3      holo 2026-09-23 | pool   0 hits (best ident 0.00)      | cb   2 hits (best 0.50 train) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838710803,"data":"  5MDR_A    L0RVU0      holo 2024-07-03 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838715906,"data":"  5UUK_A    Q16548      holo 2024-12-18 | pool   3 hits (best ident 1.00) LATE | cb   1 hits (best 0.33 test ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838720796,"data":"  5V2N_A    Q9NQR1      holo 2025-07-30 | pool   4 hits (best ident 0.97)      | cb   1 hits (best 0.42 train) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838725693,"data":"  5VKJ_A    P20273      holo 2025-12-10 | pool   4 hits (best ident 1.00)      | cb   2 hits (best 0.32 train) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838730576,"data":"  5VZ4_B    Q6UXV0      holo 2025-10-22 | pool   2 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838735444,"data":"  6CD9_A    Q8IVV7      holo 2026-03-18 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838740496,"data":"  6E5X_A    Q77DJ5      holo 2025-04-23 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838743804,"data":"  6NSV_A    Q9UNE7      holo 2025-08-27 | pool   4 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838751326,"data":"  7EL6_A    Q9UK73      holo 2025-11-26 | pool   5 hits (best ident 0.43) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838754712,"data":"  7EOD_A    O75030      holo 2025-11-05 | pool   1 hits (best ident 0.96) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838757906,"data":"  7KQQ_A    Q9H6Y2      holo 2025-12-10 | pool   6 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838761149,"data":"  7UAV_A    P0DW58      holo 2024-08-21 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.83876471600001,"data":"  7UCC_F    P53539      holo 2026-01-07 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838767898,"data":"  7W0Q_A    Q9C029      holo 2025-01-15 | pool   2 hits (best ident 0.40) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838772763,"data":"  8CM0_A    A0ABC9II69  holo 2025-12-24 | pool   1 hits (best ident 0.94) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838777987,"data":"  8GDW_AAA  P73129      holo 2024-12-25 | pool   2 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838782936,"data":"  8T7K_A    Q73MJ7      holo 2024-06-26 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.83878737,"data":"  8V98_B    A0A1V0QSQ1  holo 2026-02-25 | pool   1 hits (best ident 0.65) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838802456,"data":"  8XGX_A    A0A5D0ENI3  holo 2024-12-11 | pool   2 hits (best ident 0.98) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838807716,"data":"  9AYN_A    P9WPC1      holo 2024-12-11 | pool   2 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838812696,"data":"  9BA6_A    A0A0X1KYD0  holo 2025-09-03 | pool   1 hits (best ident 0.29)      | cb   1 hits (best 0.40 test ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838817072,"data":"  9CT1_B    Q41448      holo 2025-05-14 | pool   1 hits (best ident 0.34) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838821157,"data":"  9DXV_A    Q96SZ5      holo 2025-09-10 | pool   2 hits (best ident 0.94) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838825339,"data":"  9FM8_A    A0ACD7IZS4  holo 2024-12-25 | pool   4 hits (best ident 0.33) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838830033,"data":"  9GLS_AAA  P62837      holo 2026-10-28 | pool   4 hits (best ident 0.99) LATE | cb   1 hits (best 0.47 train) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838834703,"data":"  9IB6_A    Q7MZP1      holo 2025-10-29 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838839302,"data":"  9ILS_A    Q99Q62      holo 2025-03-05 | pool   1 hits (best ident 0.33)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838848957,"data":"  9IOM_A    Q6XGD4      holo 2025-05-21 | pool   2 hits (best ident 0.97) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838853817,"data":"  9JD1_C    O15393      holo 2024-06-26 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838858413,"data":"  9JQS_A    Q0INZ4      holo 2026-04-15 | pool   9 hits (best ident 0.35) LATE | cb   2 hits (best 0.25 train) | leak30 0  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838863047,"data":"  9JZY_A    O58054      holo 2025-10-15 | pool   3 hits (best ident 0.35) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838867702,"data":"  9KBC_A    A0A1C5HQ65  holo 2025-07-30 | pool   3 hits (best ident 0.38) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838872129,"data":"  9KDS_A    O14965      holo 2026-07-22 | pool  20 hits (best ident 0.33) LATE | cb  45 hits (best 0.36 train) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838876906,"data":"  9LRG_AA   Q5SL51      holo 2025-07-23 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838881309,"data":"  9M2Z_A    A0A1L9TCT0  holo 2025-04-09 | pool   1 hits (best ident 0.50)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838885973,"data":"  9MUK_A    Q72GY4      holo 2025-04-23 | pool   1 hits (best ident 0.29)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838890318,"data":"  9O16_A    P10415      holo 2024-05-15 | pool   4 hits (best ident 0.39) LATE | cb   1 hits (best 0.60 test ) | leak30 0  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838894892,"data":"  9O8V_A    P16113      holo 2025-06-04 | pool   1 hits (best ident 0.96)      | cb   0 hits (best 0.00 None ) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838899214,"data":"  9PNJ_A    A0A1B1Y5Q3  holo 2025-11-05 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838904176,"data":"  9PSJ_A    Q96GM5      holo 2026-08-05 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838909414,"data":"  9Q5E_A    A8AWU7      holo 2024-05-15 | pool   1 hits (best ident 0.53)      | cb   0 hits (best 0.00 None ) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838914627,"data":"  9QMD_A    Q70ET4      holo 2026-04-08 | pool   3 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.83891998000001,"data":"  9U7U_A    A0A0H2Z2I3  holo 2026-02-11 | pool   1 hits (best ident 0.99) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838924834,"data":"  9V9B_A    A0A1E7NJR0  holo 2026-05-06 | pool   4 hits (best ident 0.35)      | cb   1 hits (best 0.35 train) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838929448,"data":"  9YBR_A    Q8NFD5      holo 2026-08-05 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.83893436,"data":"  9ZFN_A    B2Y6C9      holo 2026-02-25 | pool   1 hits (best ident 0.30)      | cb   0 hits (best 0.00 None ) | leak30 0\n"}
+,{"stream_name":"stdout","time":151.838938907,"data":"  9ZJM_A    Q8U070      holo 2026-10-28 | pool   1 hits (best ident 0.26)      | cb   3 hits (best 0.34 train) | leak30 1\n"}
+,{"stream_name":"stdout","time":151.838949066,"data":"  9ZK4_A    A2EZR3      holo 2025-12-17 | pool   2 hits (best ident 1.00) LATE | cb   1 hits (best 0.28 train) | leak30 1  [EXCLUDED FROM PRIMARY]\n"}
+,{"stream_name":"stdout","time":151.838954106,"data":"saved -\u003e phase333b_homology.json\n"}
+,{"stream_name":"stderr","time":158.356575696,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":158.356616561,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":158.663457608,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":158.663505304,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":159.727943701,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":159.842659094,"data":"[NbConvertApp] Writing 56017 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":163.494015487,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":164.310522153,"data":"[NbConvertApp] Writing 369776 bytes to __results__.html\n"}
+]

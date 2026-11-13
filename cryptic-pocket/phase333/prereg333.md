@@ -100,3 +100,23 @@ Anything computed after the first prediction file is read is labelled POST HOC, 
 3. `build_nb333c.py`: ligand-free PDB siblings (Phase 321a rules) and AlphaFold DB models (Phase 322a rules).
 4. `build_nb333d.py`: deployed inference, seeds 0 to 7.
 5. `analyze333.py`: the endpoints above.
+
+## Screen results, recorded before any prediction existed
+
+Both screens are prediction-independent, so these numbers are recorded here as they came in rather than after the fact.
+
+Screen 1 (local dry run, then the featurize kernel): 65 of 65 chains parse, fall in the length window and transfer their site labels, with
+no partial transfer. The pipeline guard of 59 passes.
+
+Screen 2 (`phase333b_homology.json`, MMseqs2 against 7004 pool chains and 942 CryptoBench chains): 37 of the 65 have a `pool_late`
+homology hit and are excluded. **The pre-registered primary set is therefore 28 chains, not 65.** Of those 28, six have a CryptoBench
+homolog at all, and 12 fall in a 30% identity cluster with the pool or the CryptoBench train split. Across all 65, 46 do.
+
+What this costs. The primary endpoint's expected half-width moves from the +/- 0.049 anticipated at n = 65 to about +/- 0.074 at n = 28,
+against +/- 0.084 for Phase 313's 22 chains. On the pre-registered primary set this run is therefore only marginally more precise than
+Phase 313, and pooling the two gives 50 chains and about +/- 0.055. The comparison against P2Rank stays underpowered by the margin
+already stated above. The all-65 figure remains a secondary, reported with the pool_late count attached, because 37 of those chains have
+a pretraining-pool homolog released after CryptoBench and cannot be called prospective with respect to training data.
+
+The primary set is frozen as the 28 keys listed under `primary` in `phase333b_homology.json`. No screen, rule or endpoint is revised
+from here on; anything added later is labelled POST HOC.

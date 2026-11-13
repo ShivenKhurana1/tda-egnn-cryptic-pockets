@@ -1,0 +1,75 @@
+{
+ "verdict": "PASS",
+ "rows": [
+  {
+   "key": "1a4u_B",
+   "n": 254,
+   "secs": 4.3,
+   "dih_max": 0.0,
+   "dih_mean": 0.0,
+   "topo_max": 0.0,
+   "topo_mean": 0.0,
+   "topo_scale": 0.7036424875259399,
+   "topo_corr": 1.0
+  },
+  {
+   "key": "1ad1_A",
+   "n": 264,
+   "secs": 4.1,
+   "dih_max": 0.0,
+   "dih_mean": 0.0,
+   "topo_max": 0.0,
+   "topo_mean": 0.0,
+   "topo_scale": 0.7115959525108337,
+   "topo_corr": 1.0
+  },
+  {
+   "key": "1bhs_A",
+   "n": 284,
+   "secs": 4.1,
+   "dih_max": 0.0,
+   "dih_mean": 0.0,
+   "topo_max": 0.0,
+   "topo_mean": 0.0,
+   "topo_scale": 0.728268563747406,
+   "topo_corr": 0.9999999999999998
+  },
+  {
+   "key": "1byi_A",
+   "n": 224,
+   "secs": 3.7,
+   "dih_max": 0.0,
+   "dih_mean": 0.0,
+   "topo_max": 0.0,
+   "topo_mean": 0.0,
+   "topo_scale": 0.7579574584960938,
+   "topo_corr": 1.0
+  },
+  {
+   "key": "1bzj_A",
+   "n": 297,
+   "secs": 4.8,
+   "dih_max": 0.0,
+   "dih_mean": 0.0,
+   "topo_max": 0.0,
+   "topo_mean": 0.0,
+   "topo_scale": 0.6719343662261963,
+   "topo_corr": 1.0
+  }
+ ],
+ "skipped": [],
+ "dih_tol": 0.002,
+ "topo_tol": 0.02,
+ "versions": {
+  "python": "3.13.18",
+  "gudhi": "3.11.0",
+  "biopython": "1.85",
+  "transformers": "4.46.3",
+  "torch": "2.11.0+cpu"
+ },
+ "phase48_versions": {
+  "gudhi": "3.10.1",
+  "biopython": "1.84",
+  "transformers": "4.46.3"
+ }
+}

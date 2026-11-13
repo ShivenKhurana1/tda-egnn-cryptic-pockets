@@ -57,6 +57,9 @@ def locate(f):
 ''')
 md("## Cell 2 - Five CryptoBench chains and their stored feature columns")
 code(r'''
+AA3_TO_1 = {"ALA":"A","ARG":"R","ASN":"N","ASP":"D","CYS":"C","GLN":"Q","GLU":"E","GLY":"G",
+            "HIS":"H","ILE":"I","LEU":"L","LYS":"K","MET":"M","PHE":"F","PRO":"P","SER":"S",
+            "THR":"T","TRP":"W","TYR":"Y","VAL":"V","MSE":"M"}   # Phase 48 cell 8 defines this; the spliced featurizers read it
 blob = torch.load(locate("phase48_cryptobench_graphs_esm3b.pt"), map_location="cpu", weights_only=False)
 tr_names, tr_mu, tr_sd = blob["topo_names"], blob["topo_mean"], blob["topo_std"]
 N_PRE = int(blob["n_pre_topo"]); AAB = blob["aa_alphabet"]
