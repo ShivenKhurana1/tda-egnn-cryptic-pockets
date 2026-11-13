@@ -1,0 +1,637 @@
+{
+ "sets": {
+  "primary_pool_late_clean": 28,
+  "all65": 65,
+  "pool_late_excluded": 37,
+  "primary_cb_clean": 22,
+  "primary_leak30_clean": 16,
+  "unambiguous_ligand": 53,
+  "ambiguous_ligand": 12
+ },
+ "prereg": "cryptic-pocket/phase333/prereg333.md",
+ "primary_pool_late_clean": {
+  "n": 28,
+  "auc": 0.7423536040251681,
+  "auc_ci": [
+   0.6430478138093065,
+   0.8320365404090866
+  ],
+  "auc_seed_mean": 0.7368651879525239,
+  "ap": 0.3807333749573087,
+  "hit10": 0.6428571428571429,
+  "pooled_roc": 0.8518078271630962,
+  "pooled_pr": 0.4333667304017829,
+  "chance_pr": 0.05941801707614567,
+  "p2rank_auc": 0.6396278042840292,
+  "p2rank_ap": 0.17073431013882925,
+  "p2rank_hit10": 0.5,
+  "p2rank_pooled_roc": 0.6735635224950264,
+  "p2rank_pooled_pr": 0.09024757941987,
+  "diff_auc": 0.10272579974113895,
+  "diff_ci": [
+   0.05100397156249409,
+   0.1509743217981428
+  ],
+  "wins": 24
+ },
+ "all65": {
+  "n": 65,
+  "auc": 0.757969713912604,
+  "auc_ci": [
+   0.6981472147417188,
+   0.8153787908452291
+  ],
+  "auc_seed_mean": 0.7468546960688955,
+  "ap": 0.37891277228055936,
+  "hit10": 0.6,
+  "pooled_roc": 0.8257377532789956,
+  "pooled_pr": 0.386636151883751,
+  "chance_pr": 0.05632615526093954,
+  "p2rank_auc": 0.6133296438017887,
+  "p2rank_ap": 0.13633296934827588,
+  "p2rank_hit10": 0.4153846153846154,
+  "p2rank_pooled_roc": 0.6501313697478341,
+  "p2rank_pooled_pr": 0.08003931173845928,
+  "diff_auc": 0.14464007011081526,
+  "diff_ci": [
+   0.09282763025742745,
+   0.19541715906103055
+  ],
+  "wins": 54
+ },
+ "pool_late_excluded": {
+  "n": 37,
+  "auc": 0.7697873105841769,
+  "auc_ci": [
+   0.6957600317253814,
+   0.8400883442916532
+  ],
+  "auc_seed_mean": 0.7544143238326362,
+  "ap": 0.3775350189035599,
+  "hit10": 0.5675675675675675,
+  "pooled_roc": 0.8044863231878994,
+  "pooled_pr": 0.34972874620296984,
+  "chance_pr": 0.05389876880984952,
+  "p2rank_auc": 0.59342833316658,
+  "p2rank_ap": 0.1102995222635328,
+  "p2rank_hit10": 0.35135135135135137,
+  "p2rank_pooled_roc": 0.6297106246678783,
+  "p2rank_pooled_pr": 0.07248947194540961,
+  "diff_auc": 0.17635897741759735,
+  "diff_ci": [
+   0.09217204850114212,
+   0.25716776834697735
+  ],
+  "wins": 30
+ },
+ "primary_cb_clean": {
+  "n": 22,
+  "auc": 0.7070489395723581,
+  "auc_ci": [
+   0.593682156513404,
+   0.8150043026344624
+  ],
+  "auc_seed_mean": 0.7013853446147784,
+  "ap": 0.31362489656023196,
+  "hit10": 0.5909090909090909,
+  "pooled_roc": 0.8393060414721065,
+  "pooled_pr": 0.41184369192655934,
+  "chance_pr": 0.058676937018577256,
+  "p2rank_auc": 0.6182760155218788,
+  "p2rank_ap": 0.1619855734189625,
+  "p2rank_hit10": 0.5454545454545454,
+  "p2rank_pooled_roc": 0.6585255704389279,
+  "p2rank_pooled_pr": 0.0851562399028921,
+  "diff_auc": 0.08877292405047921,
+  "diff_ci": [
+   0.030788236609557543,
+   0.1405687652491435
+  ],
+  "wins": 19
+ },
+ "primary_leak30_clean": {
+  "n": 16,
+  "auc": 0.7525670559491879,
+  "auc_ci": [
+   0.6099641434448911,
+   0.8735786461125136
+  ],
+  "auc_seed_mean": 0.7461080052674052,
+  "ap": 0.41476264027649606,
+  "hit10": 0.625,
+  "pooled_roc": 0.8931978730010868,
+  "pooled_pr": 0.5657545034680415,
+  "chance_pr": 0.06547208821502412,
+  "p2rank_auc": 0.6210775703387914,
+  "p2rank_ap": 0.1622559833892278,
+  "p2rank_hit10": 0.5,
+  "p2rank_pooled_roc": 0.6670373389225276,
+  "p2rank_pooled_pr": 0.09561735778456873,
+  "diff_auc": 0.13148948561039658,
+  "diff_ci": [
+   0.08158977847470487,
+   0.18616549876013286
+  ],
+  "wins": 15
+ },
+ "unambiguous_ligand": {
+  "n": 53,
+  "auc": 0.7893216943047244,
+  "auc_ci": [
+   0.7314061774178424,
+   0.8422093478862227
+  ],
+  "auc_seed_mean": 0.7733988060840504,
+  "ap": 0.41158772660590864,
+  "hit10": 0.6415094339622641,
+  "pooled_roc": 0.8381165052464299,
+  "pooled_pr": 0.4032852091397739,
+  "chance_pr": 0.05749394564534936,
+  "p2rank_auc": 0.6210292383031845,
+  "p2rank_ap": 0.13892122113174118,
+  "p2rank_hit10": 0.4339622641509434,
+  "p2rank_pooled_roc": 0.6477167385134689,
+  "p2rank_pooled_pr": 0.08155130632880986,
+  "diff_auc": 0.16829245600153986,
+  "diff_ci": [
+   0.11493701915666418,
+   0.2209079195552906
+  ],
+  "wins": 46
+ },
+ "ambiguous_ligand": {
+  "n": 12,
+  "auc": 0.6194984671807386,
+  "auc_ci": [
+   0.4477272686855236,
+   0.7906086366633632
+  ],
+  "auc_seed_mean": 0.6296182101686285,
+  "ap": 0.23459839067693344,
+  "hit10": 0.4166666666666667,
+  "pooled_roc": 0.7400214415305953,
+  "pooled_pr": 0.2863177012550586,
+  "chance_pr": 0.049473684210526316,
+  "p2rank_auc": 0.5793231014206236,
+  "p2rank_ap": 0.12490152397130411,
+  "p2rank_hit10": 0.3333333333333333,
+  "p2rank_pooled_roc": 0.6699624184161542,
+  "p2rank_pooled_pr": 0.07342006938715498,
+  "diff_auc": 0.04017536576011498,
+  "diff_ci": [
+   -0.10628748346370274,
+   0.1727157578876637
+  ],
+  "wins": 8
+ },
+ "headline_guard": {
+  "gap": 0.1698232271239858,
+  "triggered": true,
+  "headline": "unambiguous_ligand"
+ },
+ "pooled_with_313": {
+  "n": 50,
+  "n_313": 22,
+  "auc": 0.7042085483806098,
+  "auc_ci": [
+   0.6376240946690931,
+   0.7702465090731783
+  ],
+  "p2rank_auc": 0.6242457251096132,
+  "diff_auc": 0.07996282327099663,
+  "diff_ci": [
+   0.025573932132534533,
+   0.1301488766521066
+  ],
+  "wins": 39,
+  "note": "Phase 313's 22 were scored with the Phase 322e GPU weights, this set with the released CPU weights"
+ },
+ "success3": {
+  "primary_pool_late_clean": {
+   "n": 28,
+   "success3": 0.5,
+   "ci": [
+    0.32142857142857145,
+    0.6785714285714286
+   ]
+  },
+  "all65": {
+   "n": 65,
+   "success3": 0.5692307692307692,
+   "ci": [
+    0.4461538461538462,
+    0.6923076923076923
+   ]
+  }
+ },
+ "rows": [
+  {
+   "key": "9BA6_A",
+   "uniprot": "A0A0X1KYD0",
+   "n": 252,
+   "site": 16,
+   "apo_release": "2024-10-30",
+   "first_holo": "2025-09-03",
+   "ligand": "GDP",
+   "ambiguous": false,
+   "cb_any": true,
+   "leak30": false,
+   "auc": 0.998146186440678,
+   "p2rank": 0.7047139830508474
+  },
+  {
+   "key": "9ILS_A",
+   "uniprot": "Q99Q62",
+   "n": 154,
+   "site": 27,
+   "apo_release": "2025-03-05",
+   "first_holo": "2025-03-05",
+   "ligand": "ACO",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.9915427238261884,
+   "p2rank": 0.7478856809565471
+  },
+  {
+   "key": "9MUK_A",
+   "uniprot": "Q72GY4",
+   "n": 260,
+   "site": 21,
+   "apo_release": "2025-04-23",
+   "first_holo": "2025-04-23",
+   "ligand": "SAH",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.9874476987447699,
+   "p2rank": 0.7917911934648336
+  },
+  {
+   "key": "9ZJM_A",
+   "uniprot": "Q8U070",
+   "n": 290,
+   "site": 12,
+   "apo_release": "2026-10-28",
+   "first_holo": "2026-10-28",
+   "ligand": "GMP",
+   "ambiguous": false,
+   "cb_any": true,
+   "leak30": true,
+   "auc": 0.9826139088729017,
+   "p2rank": 0.8400779376498801
+  },
+  {
+   "key": "9V9B_A",
+   "uniprot": "A0A1E7NJR0",
+   "n": 113,
+   "site": 12,
+   "apo_release": "2026-05-06",
+   "first_holo": "2026-05-06",
+   "ligand": "API",
+   "ambiguous": true,
+   "cb_any": true,
+   "leak30": true,
+   "auc": 0.9785478547854785,
+   "p2rank": 0.8221947194719472
+  },
+  {
+   "key": "3ZJB_A",
+   "uniprot": "Q9BUZ4",
+   "n": 172,
+   "site": 11,
+   "apo_release": "2013-12-04",
+   "first_holo": "2025-10-22",
+   "ligand": "A1CA9",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.9774138904573687,
+   "p2rank": 0.7555053642010164
+  },
+  {
+   "key": "9M2Z_A",
+   "uniprot": "A0A1L9TCT0",
+   "n": 145,
+   "site": 22,
+   "apo_release": "2025-04-09",
+   "first_holo": "2025-04-09",
+   "ligand": "A1EMO",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.9604582409460459,
+   "p2rank": 0.9050258684405026
+  },
+  {
+   "key": "9ZFN_A",
+   "uniprot": "B2Y6C9",
+   "n": 175,
+   "site": 23,
+   "apo_release": "2026-02-25",
+   "first_holo": "2026-02-25",
+   "ligand": "AG7",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.9453661327231121,
+   "p2rank": 0.7870423340961098
+  },
+  {
+   "key": "9O8V_A",
+   "uniprot": "P16113",
+   "n": 117,
+   "site": 14,
+   "apo_release": "2025-04-30",
+   "first_holo": "2025-06-04",
+   "ligand": "HC4",
+   "ambiguous": true,
+   "cb_any": false,
+   "leak30": true,
+   "auc": 0.941747572815534,
+   "p2rank": 0.8408460471567267
+  },
+  {
+   "key": "5VKJ_A",
+   "uniprot": "P20273",
+   "n": 312,
+   "site": 14,
+   "apo_release": "2017-10-04",
+   "first_holo": "2025-12-10",
+   "ligand": "A1JJN",
+   "ambiguous": false,
+   "cb_any": true,
+   "leak30": true,
+   "auc": 0.9132310642377756,
+   "p2rank": 0.5632790028763183
+  },
+  {
+   "key": "7UAV_A",
+   "uniprot": "P0DW58",
+   "n": 118,
+   "site": 14,
+   "apo_release": "2022-10-05",
+   "first_holo": "2024-08-21",
+   "ligand": "1SY",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.9038461538461539,
+   "p2rank": 0.6789148351648351
+  },
+  {
+   "key": "39PC_A",
+   "uniprot": "J3KAP5",
+   "n": 225,
+   "site": 9,
+   "apo_release": "2026-10-28",
+   "first_holo": "2026-10-28",
+   "ligand": "AMP",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.9032921810699588,
+   "p2rank": 0.8153292181069959
+  },
+  {
+   "key": "9LRG_AA",
+   "uniprot": "Q5SL51",
+   "n": 147,
+   "site": 6,
+   "apo_release": "2025-07-23",
+   "first_holo": "2025-07-23",
+   "ligand": "C5P",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.8900709219858156,
+   "p2rank": 0.5336879432624113
+  },
+  {
+   "key": "5V2N_A",
+   "uniprot": "Q9NQR1",
+   "n": 161,
+   "site": 15,
+   "apo_release": "2018-03-07",
+   "first_holo": "2025-07-30",
+   "ligand": "H81",
+   "ambiguous": false,
+   "cb_any": true,
+   "leak30": true,
+   "auc": 0.8812785388127853,
+   "p2rank": 0.7641552511415525
+  },
+  {
+   "key": "9Q5E_A",
+   "uniprot": "A8AWU7",
+   "n": 205,
+   "site": 13,
+   "apo_release": "2025-11-26",
+   "first_holo": "2024-05-15",
+   "ligand": "USR",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": true,
+   "auc": 0.8770032051282052,
+   "p2rank": 0.8407451923076923
+  },
+  {
+   "key": "38XX_A",
+   "uniprot": "A0ABN0CZ30",
+   "n": 751,
+   "site": 14,
+   "apo_release": "2026-10-07",
+   "first_holo": "2026-10-07",
+   "ligand": "COA",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": true,
+   "auc": 0.8176003101376236,
+   "p2rank": 0.6791529366156231
+  },
+  {
+   "key": "2RH2_A",
+   "uniprot": "P00383",
+   "n": 57,
+   "site": 3,
+   "apo_release": "2008-06-03",
+   "first_holo": "2025-02-19",
+   "ligand": "59P",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.7962962962962963,
+   "p2rank": 0.7037037037037037
+  },
+  {
+   "key": "5B3J_C",
+   "uniprot": "Q00960",
+   "n": 335,
+   "site": 14,
+   "apo_release": "2016-05-11",
+   "first_holo": "2026-07-22",
+   "ligand": "A1CNW",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": true,
+   "auc": 0.7167334223408991,
+   "p2rank": 0.5298175344904317
+  },
+  {
+   "key": "9PSJ_A",
+   "uniprot": "Q96GM5",
+   "n": 252,
+   "site": 15,
+   "apo_release": "2026-08-05",
+   "first_holo": "2026-08-05",
+   "ligand": "A1CK9",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.680731364275668,
+   "p2rank": 0.5779184247538678
+  },
+  {
+   "key": "5MDR_A",
+   "uniprot": "L0RVU0",
+   "n": 341,
+   "site": 3,
+   "apo_release": "2017-12-20",
+   "first_holo": "2024-07-03",
+   "ligand": "LLL",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.6301775147928993,
+   "p2rank": 0.6005917159763313
+  },
+  {
+   "key": "4V0P_A",
+   "uniprot": "P43357",
+   "n": 209,
+   "site": 8,
+   "apo_release": "2014-10-01",
+   "first_holo": "2024-09-18",
+   "ligand": "A1AL3",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.5049751243781094,
+   "p2rank": 0.5015547263681592
+  },
+  {
+   "key": "4V8I_BF",
+   "uniprot": "Q5SHN9",
+   "n": 202,
+   "site": 3,
+   "apo_release": "2014-07-09",
+   "first_holo": "2024-08-07",
+   "ligand": "ARG",
+   "ambiguous": true,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.49246231155778897,
+   "p2rank": 0.4556113902847571
+  },
+  {
+   "key": "5E0S_A",
+   "uniprot": "P9WPC3",
+   "n": 197,
+   "site": 13,
+   "apo_release": "2016-02-17",
+   "first_holo": "2026-09-23",
+   "ligand": "A1C9P",
+   "ambiguous": false,
+   "cb_any": true,
+   "leak30": true,
+   "auc": 0.4770066889632107,
+   "p2rank": 0.6130852842809364
+  },
+  {
+   "key": "3QR7_A",
+   "uniprot": "P31340",
+   "n": 115,
+   "site": 12,
+   "apo_release": "2012-02-22",
+   "first_holo": "2024-08-07",
+   "ligand": "PTY",
+   "ambiguous": true,
+   "cb_any": false,
+   "leak30": true,
+   "auc": 0.4449838187702266,
+   "p2rank": 0.5586569579288027
+  },
+  {
+   "key": "2QFA_A",
+   "uniprot": "O15392",
+   "n": 137,
+   "site": 12,
+   "apo_release": "2007-11-06",
+   "first_holo": "2026-04-15",
+   "ligand": "A1JXR",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": true,
+   "auc": 0.4266666666666667,
+   "p2rank": 0.354
+  },
+  {
+   "key": "3MGR_C",
+   "uniprot": "Q6AZJ8",
+   "n": 104,
+   "site": 6,
+   "apo_release": "2010-06-16",
+   "first_holo": "2026-07-22",
+   "ligand": "A1JKP",
+   "ambiguous": false,
+   "cb_any": false,
+   "leak30": true,
+   "auc": 0.28741496598639454,
+   "p2rank": 0.5663265306122449
+  },
+  {
+   "key": "1FL7_B",
+   "uniprot": "P01225",
+   "n": 107,
+   "site": 3,
+   "apo_release": "2001-03-14",
+   "first_holo": "2026-03-11",
+   "ligand": "NAG",
+   "ambiguous": true,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.23717948717948717,
+   "p2rank": 0.22275641025641024
+  },
+  {
+   "key": "1FL7_A",
+   "uniprot": "P01215",
+   "n": 86,
+   "site": 6,
+   "apo_release": "2001-03-14",
+   "first_holo": "2026-03-11",
+   "ligand": "NAG",
+   "ambiguous": true,
+   "cb_any": false,
+   "leak30": false,
+   "auc": 0.14166666666666666,
+   "p2rank": 0.15520833333333334
+  }
+ ],
+ "posthoc_primary_unambiguous": {
+  "n": 22,
+  "auc": 0.7976960545877055,
+  "auc_ci": [
+   0.7116143703539891,
+   0.8777960704483966
+  ],
+  "p2rank_auc": 0.6751956664327655,
+  "diff_auc": 0.12250038815494024,
+  "diff_ci": [
+   0.06118173608225134,
+   0.17899278975220873
+  ],
+  "wins": 20,
+  "note": "POST HOC: the intersection of the pre-registered primary set and the unambiguous-ligand subset, computed after the first read because the pre-registered primary rule and the headline guard point at different sets"
+ }
+}

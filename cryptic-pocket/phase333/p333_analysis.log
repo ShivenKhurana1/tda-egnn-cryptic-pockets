@@ -1,0 +1,48 @@
+chains scored 65 (manifest 65); pool_late 37
+P2Rank residue coverage: median 1.000, min 1.000
+
+primary_pool_late_clean: 28 proteins
+  ours    per-protein AUC 0.742 (95% CI 0.643-0.832; per-seed mean 0.737), AP 0.381, top-10 hit 0.64, pooled ROC 0.852 PR 0.433 (chance 0.059)
+  P2Rank  per-protein AUC 0.640, AP 0.171, top-10 hit 0.50, pooled ROC 0.674 PR 0.090
+  ours - P2Rank +0.103 (95% CI +0.051 to +0.151), ours better on 24/28
+
+all65: 65 proteins
+  ours    per-protein AUC 0.758 (95% CI 0.698-0.815; per-seed mean 0.747), AP 0.379, top-10 hit 0.60, pooled ROC 0.826 PR 0.387 (chance 0.056)
+  P2Rank  per-protein AUC 0.613, AP 0.136, top-10 hit 0.42, pooled ROC 0.650 PR 0.080
+  ours - P2Rank +0.145 (95% CI +0.093 to +0.195), ours better on 54/65
+
+pool_late_excluded: 37 proteins
+  ours    per-protein AUC 0.770 (95% CI 0.696-0.840; per-seed mean 0.754), AP 0.378, top-10 hit 0.57, pooled ROC 0.804 PR 0.350 (chance 0.054)
+  P2Rank  per-protein AUC 0.593, AP 0.110, top-10 hit 0.35, pooled ROC 0.630 PR 0.072
+  ours - P2Rank +0.176 (95% CI +0.092 to +0.257), ours better on 30/37
+
+primary_cb_clean: 22 proteins
+  ours    per-protein AUC 0.707 (95% CI 0.594-0.815; per-seed mean 0.701), AP 0.314, top-10 hit 0.59, pooled ROC 0.839 PR 0.412 (chance 0.059)
+  P2Rank  per-protein AUC 0.618, AP 0.162, top-10 hit 0.55, pooled ROC 0.659 PR 0.085
+  ours - P2Rank +0.089 (95% CI +0.031 to +0.141), ours better on 19/22
+
+primary_leak30_clean: 16 proteins
+  ours    per-protein AUC 0.753 (95% CI 0.610-0.874; per-seed mean 0.746), AP 0.415, top-10 hit 0.62, pooled ROC 0.893 PR 0.566 (chance 0.065)
+  P2Rank  per-protein AUC 0.621, AP 0.162, top-10 hit 0.50, pooled ROC 0.667 PR 0.096
+  ours - P2Rank +0.131 (95% CI +0.082 to +0.186), ours better on 15/16
+
+unambiguous_ligand: 53 proteins
+  ours    per-protein AUC 0.789 (95% CI 0.731-0.842; per-seed mean 0.773), AP 0.412, top-10 hit 0.64, pooled ROC 0.838 PR 0.403 (chance 0.057)
+  P2Rank  per-protein AUC 0.621, AP 0.139, top-10 hit 0.43, pooled ROC 0.648 PR 0.082
+  ours - P2Rank +0.168 (95% CI +0.115 to +0.221), ours better on 46/53
+
+ambiguous_ligand: 12 proteins
+  ours    per-protein AUC 0.619 (95% CI 0.448-0.791; per-seed mean 0.630), AP 0.235, top-10 hit 0.42, pooled ROC 0.740 PR 0.286 (chance 0.049)
+  P2Rank  per-protein AUC 0.579, AP 0.125, top-10 hit 0.33, pooled ROC 0.670 PR 0.073
+  ours - P2Rank +0.040 (95% CI -0.106 to +0.173), ours better on 8/12
+
+headline guard: unambiguous minus ambiguous +0.170 -> headline unambiguous_ligand
+
+pooled with Phase 313 (22 + 28 = 50 proteins): AUC 0.704 (CI 0.638-0.770), P2Rank 0.624, diff +0.080 (CI +0.026 to +0.130), ours better on 39/50
+
+pocket success@3 (8 A), primary_pool_late_clean: 0.500 (CI 0.321-0.679) on 28 proteins
+
+pocket success@3 (8 A), all65: 0.569 (CI 0.446-0.692) on 65 proteins
+
+
+[exited with code 0]

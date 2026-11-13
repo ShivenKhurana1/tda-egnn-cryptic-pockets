@@ -1,0 +1,88 @@
+[{"stream_name":"stderr","time":9.682067855,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.682218301,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.089405506,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.089455802,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.089461331,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.089465288,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.962767951,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.962805979,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.962811316,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.962815219,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":39.340067147,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":39.34011947,"data":"litellm 1.93.2 requires tokenizers\u003c1.0,\u003e=0.21.0, but you have tokenizers 0.20.3 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":39.340125707,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":39.340130405,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":39.340134923,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":39.340146947,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":53.245679437,"data":"\u001b[0mbiopython 1.85 | gudhi 3.11.0 | sentencepiece 0.2.1 | transformers 4.46.3\n"}
+,{"stream_name":"stdout","time":55.755104744,"data":"weights /kaggle/input/datasets/blackpearls1/cryptic-pocket-weights | code /kaggle/input/datasets/blackpearls1/cryptic-pocket-weights/code | seeds [0, 1, 2, 3, 4, 5, 6, 7]\n"}
+,{"stream_name":"stdout","time":55.755149864,"data":"n_pre 2587, topology 34, side 51, plms {'esm3b': 'facebook/esm2_t36_3B_UR50D', 'esm650': 'facebook/esm2_t33_650M_UR50D', 'prott5': 'Rostlab/prot_t5_xl_half_uniref50-enc', 'saprot': 'westlake-repl/SaProt_650M_PDB'}\n"}
+,{"stream_name":"stdout","time":57.456097226,"data":"chains 65 | siblings 111 for 26 chains | AlphaFold models 59 for 59 chains | apo only 4\n"}
+,{"stream_name":"stdout","time":61.427870756,"data":"foldseek: /kaggle/working/cache/foldseek/bin/foldseek\n"}
+,{"stream_name":"stdout","time":208.675787329,"data":"apo chains parsed 65/65; residues without a 3Di token 598/13049 [2.5m]\n"}
+,{"stream_name":"stderr","time":214.883395899,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":214.883476366,"data":"I0000 00:00:1794533708.574217      15 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":215.091793631,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":215.091829427,"data":"I0000 00:00:1794533708.574217      15 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":215.091833492,"data":"\n"}
+,{"stream_name":"stderr","time":215.091836185,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":215.091839353,"data":"I0000 00:00:1794533708.574217      15 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":230.329157838,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":230.329203152,"data":"I0000 00:00:1794533726.173939      15 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":230.532687826,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":230.532718053,"data":"I0000 00:00:1794533726.173939      15 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":230.532723061,"data":"\n"}
+,{"stream_name":"stderr","time":230.53272672,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":230.532736441,"data":"I0000 00:00:1794533726.173939      15 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":236.176729169,"data":"WARNING:torchao.kernel.intmm:Warning: Detected no triton, on systems without Triton certain kernels will not work\n"}
+,{"stream_name":"stderr","time":236.176763943,"data":"\n"}
+,{"stream_name":"stderr","time":236.176768934,"data":"WARNING:torchao.kernel.intmm:Warning: Detected no triton, on systems without Triton certain kernels will not work\n"}
+,{"stream_name":"stdout","time":320.524188462,"data":"  esm2_t33_650M_UR50D 20/65 [1.9m]\n"}
+,{"stream_name":"stdout","time":359.709082453,"data":"  esm2_t33_650M_UR50D 40/65 [2.5m]\n"}
+,{"stream_name":"stdout","time":404.63961247,"data":"  esm2_t33_650M_UR50D 60/65 [3.3m]\n"}
+,{"stream_name":"stdout","time":417.827857376,"data":"  esm2_t33_650M_UR50D 65/65 [3.5m]\n"}
+,{"stream_name":"stderr","time":418.663598513,"data":"You are using the default legacy behaviour of the \u003cclass 'transformers.models.t5.tokenization_t5.T5Tokenizer'\u003e. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565\n"}
+,{"stream_name":"stderr","time":418.66364696,"data":"\n"}
+,{"stream_name":"stderr","time":418.663653931,"data":"You are using the default legacy behaviour of the \u003cclass 'transformers.models.t5.tokenization_t5.T5Tokenizer'\u003e. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565\n"}
+,{"stream_name":"stdout","time":548.555869238,"data":"  prott5 20/65 [5.7m]\n"}
+,{"stream_name":"stdout","time":618.280045137,"data":"  prott5 40/65 [6.8m]\n"}
+,{"stream_name":"stdout","time":696.831614507,"data":"  prott5 60/65 [8.1m]\n"}
+,{"stream_name":"stdout","time":719.693872843,"data":"  prott5 65/65 [8.5m]\n"}
+,{"stream_name":"stderr","time":739.494947077,"data":"Some weights of EsmModel were not initialized from the model checkpoint at westlake-repl/SaProt_650M_PDB and are newly initialized: ['esm.contact_head.regression.bias', 'esm.contact_head.regression.weight', 'esm.embeddings.position_embeddings.weight']\n"}
+,{"stream_name":"stderr","time":739.495011125,"data":"You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.\n"}
+,{"stream_name":"stderr","time":739.49501925,"data":"\n"}
+,{"stream_name":"stderr","time":739.495024741,"data":"Some weights of EsmModel were not initialized from the model checkpoint at westlake-repl/SaProt_650M_PDB and are newly initialized: ['esm.contact_head.regression.bias', 'esm.contact_head.regression.weight', 'esm.embeddings.position_embeddings.weight']\n"}
+,{"stream_name":"stderr","time":739.49503117,"data":"You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.\n"}
+,{"stream_name":"stdout","time":797.553616322,"data":"  SaProt_650M_PDB 20/65 [9.8m]\n"}
+,{"stream_name":"stdout","time":835.470895132,"data":"  SaProt_650M_PDB 40/65 [10.4m]\n"}
+,{"stream_name":"stdout","time":883.575763829,"data":"  SaProt_650M_PDB 60/65 [11.2m]\n"}
+,{"stream_name":"stdout","time":899.587679519,"data":"  SaProt_650M_PDB 65/65 [11.5m]\n"}
+,{"stream_name":"stdout","time":899.786863855,"data":"frozen branches for 65 chains in 11.5 min\n"}
+,{"stream_name":"stderr","time":913.812132905,"data":"Some weights of EsmModel were not initialized from the model checkpoint at westlake-repl/SaProt_650M_PDB and are newly initialized: ['esm.contact_head.regression.bias', 'esm.contact_head.regression.weight', 'esm.embeddings.position_embeddings.weight']\n"}
+,{"stream_name":"stderr","time":913.812204737,"data":"You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.\n"}
+,{"stream_name":"stderr","time":913.812210686,"data":"\n"}
+,{"stream_name":"stderr","time":913.812234169,"data":"Some weights of EsmModel were not initialized from the model checkpoint at westlake-repl/SaProt_650M_PDB and are newly initialized: ['esm.contact_head.regression.bias', 'esm.contact_head.regression.weight', 'esm.embeddings.position_embeddings.weight']\n"}
+,{"stream_name":"stderr","time":913.812238079,"data":"You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.\n"}
+,{"stream_name":"stdout","time":916.690799247,"data":"  esm650: max |loop - released| 0.000e+00\n"}
+,{"stream_name":"stdout","time":916.690855937,"data":"  prott5: max |loop - released| 0.000e+00\n"}
+,{"stream_name":"stdout","time":916.690862385,"data":"  saprot: max |loop - released| 0.000e+00\n"}
+,{"stream_name":"stdout","time":916.690867512,"data":"the loop reproduces the released embedding functions exactly\n"}
+,{"stream_name":"stdout","time":922.116356128,"data":"  seed 0 done [0.1m]\n"}
+,{"stream_name":"stdout","time":927.212220027,"data":"  seed 1 done [0.2m]\n"}
+,{"stream_name":"stdout","time":932.52150979,"data":"  seed 2 done [0.3m]\n"}
+,{"stream_name":"stdout","time":937.722912047,"data":"  seed 3 done [0.3m]\n"}
+,{"stream_name":"stdout","time":943.050248443,"data":"  seed 4 done [0.4m]\n"}
+,{"stream_name":"stdout","time":948.272614596,"data":"  seed 5 done [0.5m]\n"}
+,{"stream_name":"stdout","time":953.630005728,"data":"  seed 6 done [0.6m]\n"}
+,{"stream_name":"stdout","time":958.822953107,"data":"  seed 7 done [0.7m]\n"}
+,{"stream_name":"stdout","time":958.870841846,"data":"saved phase333d_prospective_preds.pt | seeds 8, chains 65, example 9U7U_A: p (246,), ps (0, 246), pa (1, 246)\n"}
+,{"stream_name":"stdout","time":958.870882805,"data":"no metric is computed in this kernel; analyze333.py is the first read of these predictions\n"}
+,{"stream_name":"stderr","time":966.001312432,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":966.001354023,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":966.264374194,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":966.264407173,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":967.256323173,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":967.386685243,"data":"[NbConvertApp] Writing 197971 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":970.683612503,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":971.496421725,"data":"[NbConvertApp] Writing 488767 bytes to __results__.html\n"}
+]

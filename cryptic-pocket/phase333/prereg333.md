@@ -120,3 +120,28 @@ a pretraining-pool homolog released after CryptoBench and cannot be called prosp
 
 The primary set is frozen as the 28 keys listed under `primary` in `phase333b_homology.json`. No screen, rule or endpoint is revised
 from here on; anything added later is labelled POST HOC.
+
+## Result, first read 2026-11-12
+
+Primary (28 pool_late-clean proteins): per-protein ROC-AUC **0.742**, 95% CI 0.643 to 0.832, per-seed mean 0.737, AP 0.381, top-10 hit
+0.64, pooled ROC 0.852. P2Rank 2.5.1 on the same structures: 0.640. Paired difference **+0.103, 95% CI +0.051 to +0.151**, better on
+24 of 28.
+
+The comparator interval excludes zero, so by the pre-registered decision rule the beat-P2Rank claim is confirmed prospectively. The
+realised difference, +0.103, is about twice the Phase 313 effect size the power note was written against, which is why n = 28 was
+enough.
+
+All 65 (37 with a pool_late homolog): 0.758, CI 0.698 to 0.815; P2Rank 0.613; difference +0.145, CI +0.093 to +0.195, better on 54 of
+65. Pooled with Phase 313's 22: 50 proteins, 0.704, CI 0.638 to 0.770, difference +0.080, CI +0.026 to +0.130.
+
+The headline guard triggered: unambiguous-ligand 53 give 0.789 (CI 0.731 to 0.842) against ambiguous-ligand 12 at 0.619 (CI 0.448 to
+0.791), a gap of 0.170. The guard names the unambiguous 53 as the headline, while the primary rule names the pool_late-clean 28; the two
+rules point at different sets. Both are reported above. Their intersection, 22 proteins at 0.798 (CI 0.712 to 0.878, difference +0.123),
+is recorded in `phase333_summary.json` as POST HOC, because choosing it required seeing these numbers.
+
+Pocket success@3 at 8 A, the Phase 327 instrument: 0.500 (CI 0.321 to 0.679) on the primary 28 and 0.569 (CI 0.446 to 0.692) on all 65,
+against 0.693 on the strict-114 benchmark. Ranking a cryptic site into the top three pockets transfers distinctly worse than ranking its
+residues does, and the benchmark figure is optimistic for prospective use.
+
+Phase 313's 0.656 on 22 proteins was pessimistic rather than optimistic: the same protocol, on a larger and freshly mined prospective
+set, gives 0.742 on the strictly prospective subset and 0.758 overall.
