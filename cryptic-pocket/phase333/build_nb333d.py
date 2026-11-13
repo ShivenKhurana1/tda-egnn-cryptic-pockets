@@ -25,7 +25,14 @@ siblings and AlphaFold models. No training, no tuning, no metric: predictions on
 """)
 
 md("## Cell 1 - Install")
-code("!pip install -q torch-geometric==2.6.1 biopython==1.85 gudhi==3.11.0 transformers==4.46.3 sentencepiece==0.2.0")
+code(r'''# sentencepiece 0.2.1 is the first release with a Python 3.13 wheel; 0.2.0 builds from source and fails, taking the
+# whole install with it, so the ProtT5 tokeniser's dependency is installed on its own line and the imports are checked here.
+!pip install -q sentencepiece==0.2.1
+!pip install -q torch-geometric==2.6.1 biopython==1.85 gudhi==3.11.0 transformers==4.46.3
+import Bio, gudhi, sentencepiece, torch_geometric, transformers
+print("biopython", Bio.__version__, "| gudhi", gudhi.__version__, "| sentencepiece", sentencepiece.__version__,
+      "| transformers", transformers.__version__)
+''')
 
 md("## Cell 2 - Inputs: the released tool (code and weights) and the three Phase 333 data kernels")
 code(r'''
@@ -73,8 +80,8 @@ for d in G:
 md("## Cell 3 - Apo structures: residue numbers for the analysis and the 3Di tokens for SaProt")
 code(r'''
 t0 = time.time()
-AAB = ["A","R","N","D","C","Q","E","G","H","I","L","K","M","F","P","S","T","W","Y","V","X"]
-onehot_seq = lambda d: "".join(AAB[j] for j in d.x[:, :21].argmax(1).tolist())
+from crypticpocket.structure import AA_ALPHABET          # the released alphabet, which is the training one
+onehot_seq = lambda d: "".join(AA_ALPHABET[j] for j in d.x[:, :21].argmax(1).tolist())
 FS = embed.find_foldseek(None, CACHE)
 print("foldseek:", FS)
 assert FS, "Foldseek is required for the SaProt branch; the released tool warns and degrades, this kernel does not"
