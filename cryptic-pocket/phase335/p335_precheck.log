@@ -1,0 +1,32 @@
+
+cv: n 760 | hit 528 (0.695) near 108 (0.142) far 124 (0.163)
+  near set, best-overlapping top-3 pocket: site residues contained median 2 (fraction of site 0.25), pocket size median 14, radius of gyration median 7.5 A, current centre distance median 10.4 A
+  how much of the site these pockets hold: >= 3 residues 0.50, >= 25% of the site 0.52, exactly 1 residue 0.23
+  oracle_site    median 6.1 A, under 8 A 0.750 of the near set
+  oracle_best1   median 5.7 A, under 8 A 0.833 of the near set
+  oracle_greedy  median 4.8 A, under 8 A 0.907 of the near set
+  oracle_greedy uses a median of 2 of the pocket's residues
+  ORACLE success@3 would be 0.824 against 0.695, gain +0.129
+
+strict: n 114 | hit 79 (0.693) near 19 (0.167) far 16 (0.140)
+  near set, best-overlapping top-3 pocket: site residues contained median 3 (fraction of site 0.23), pocket size median 11, radius of gyration median 7.1 A, current centre distance median 11.0 A
+  how much of the site these pockets hold: >= 3 residues 0.68, >= 25% of the site 0.42, exactly 1 residue 0.16
+  oracle_site    median 8.5 A, under 8 A 0.474 of the near set
+  oracle_best1   median 6.6 A, under 8 A 0.632 of the near set
+  oracle_greedy  median 6.3 A, under 8 A 0.737 of the near set
+  oracle_greedy uses a median of 2 of the pocket's residues
+  ORACLE success@3 would be 0.816 against 0.693, gain +0.123
+
+test other: n 166 | hit 129 (0.777) near 15 (0.090) far 22 (0.133)
+  near set, best-overlapping top-3 pocket: site residues contained median 1 (fraction of site 0.20), pocket size median 11, radius of gyration median 7.2 A, current centre distance median 9.6 A
+  how much of the site these pockets hold: >= 3 residues 0.40, >= 25% of the site 0.47, exactly 1 residue 0.53
+  oracle_site    median 6.2 A, under 8 A 0.867 of the near set
+  oracle_best1   median 4.9 A, under 8 A 0.867 of the near set
+  oracle_greedy  median 4.2 A, under 8 A 0.933 of the near set
+  oracle_greedy uses a median of 2 of the pocket's residues
+  ORACLE success@3 would be 0.861 against 0.777, gain +0.084
+
+K1 oracle gain on CV +0.129 >= 0.02 : PASS
+K2 near set recovered 0.907 >= 0.5 : PASS
+GATE: proceed to tier 1
+wrote /private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/precheck335.json

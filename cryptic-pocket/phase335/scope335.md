@@ -126,3 +126,32 @@ It cannot fix label scope. Phase 331c showed that counting a hit on any CryptoBe
 success@3 from 0.699 to 0.736 and the 16 strict test proteins from 0.500 to 0.562, and Phase 326 found that misses are often the model
 selecting a different real site. Some of the residual is the benchmark's single-site labelling rather than the model, and no geometry
 rule addresses that.
+
+## Precheck result, 2026-11-14, and a correction to this scope
+
+GATE PASSES as written: K1, oracle gain on CV +0.129 against a 0.02 bar; K2, 0.907 of the CV near set recovered against a 0.5 bar.
+
+| set | n | hit | near | far | oracle success@3 |
+| --- | --- | --- | --- | --- | --- |
+| cv | 760 | 0.695 | 0.142 | 0.163 | 0.824 |
+| strict | 114 | 0.693 | 0.167 | 0.140 | 0.816 |
+| test other | 166 | 0.777 | 0.090 | 0.133 | 0.861 |
+
+Correction. This scope claimed re-centring's ceiling is overlap@3, about 0.85 on strict. That is wrong. The measured ceiling with a
+label-reading oracle is 0.816 on strict, because 0.263 of the strict near set cannot be brought under 8 A even by an oracle that picks
+the best subset of the pocket's own residues. The honest ceiling is therefore 0.816, not 0.85, and it sits 0.016 above the 0.80 goal
+rather than 0.05 above it. It is also, to within rounding, the same 0.825 that Phase 331a measured for the ranking route, so both routes
+cap in the same place.
+
+Two further readings that lower the expected value of tier 1, recorded now rather than after it runs:
+
+1. `oracle_greedy` reaches its number using a median of 2 of the pocket's residues, chosen because they are near the labelled site.
+   That is the degenerate direction this scope's own guards were written against, so the +0.129 is a loose upper bound and not a
+   forecast. The mechanism-faithful oracle is `oracle_site`, centring on the site residues the pocket actually contains, and on strict
+   it recovers only 0.474 of the near set (median 8.5 A, still outside the rule).
+2. The near-set pockets typically hold about a quarter of the site (median fraction 0.23 strict, 0.25 CV) and 0.16 of them hold exactly
+   one site residue. So a real share of the near set is a pocket grazing the site rather than a pocket centred wrongly, which is the
+   failure mode this phase cannot fix.
+
+Tier 1 remains justified by the gate, with the expectation set by `oracle_site` rather than by `oracle_greedy`: a label-free rule that
+captured half of the faithful oracle's strict headroom would land near 0.73, short of 0.80.
