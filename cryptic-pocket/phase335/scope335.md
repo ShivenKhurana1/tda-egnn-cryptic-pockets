@@ -1,0 +1,128 @@
+# Phase 335 scope: the pocket's centre and extent, not its rank
+
+A scope, not a pre-registration. Nothing here is a commitment to run. If it is approved, the grid, bars and guards below move into
+`prereg335.md` unchanged and the run order starts after that.
+
+## Why this and not another ranker
+
+Phases 331 and 334 both attacked the ordering of candidate pockets. Phase 331 froze the probabilities and learned a ranker over them
+(24 configurations, best CV success@3 0.708 against 0.699, 0.684 against 0.693 on strict). Phase 334 changed the training objective so
+the loss itself knew about pocket groups (four arms, best +0.013 against a +0.02 bar, and candidate existence at K = 100 fell in every
+arm). Two independent attempts, both null, from opposite ends of the same pipeline.
+
+Neither touched the geometry of a candidate pocket. Phase 327a fixed two rules when it was written and the 18-configuration grid varied
+neither: a pocket's reported centre is the probability-weighted mean of all its residue centroids, and a group is whatever the greedy
+grow rule claims within d = 12 A. The grid varied the method, K and d; the centre definition has never been a variable in this project.
+
+## The gap, measured
+
+Phase 327, adopted configuration (grow, K = 30, d = 12), on the 114 strict proteins:
+
+| criterion | strict |
+| --- | --- |
+| overlap@3, a top-3 pocket contains a labelled site residue | 0.85 |
+| existence@K100, a site pocket exists at any rank | 0.825 |
+| success@3, a top-3 pocket's centre is within 8 A of the site centre | 0.693 |
+
+For 85% of strict proteins the model already places a site-touching pocket in its top three and is scored wrong anyway, because that
+pocket's weighted centre sits more than 8 A from the site centre. About 16 points of the metric are being lost to where a pocket's
+centre lands, downstream of both the probabilities and the ranking.
+
+Why this matters for the 0.80 goal specifically. Re-centring does not change any pocket's summed probability, so it cannot change the
+ranking, so its ceiling is exactly overlap@3 = 0.85. That is the first identified route whose ceiling clears the target with margin.
+The ranking route's ceiling is 0.825, which leaves 0.025, and two phases have now failed to move it.
+
+## What is being hypothesised
+
+Three shapes of failure, all consistent with grow at d = 12 and a mean over every member:
+
+1. the group chains across a surface, so its mean lands between two lobes and on neither;
+2. the group has a high-probability off-site lobe that drags the mean away from the site lobe;
+3. the group is correct but large, and the site centre sits off its centroid.
+
+All three are label-free detectable from the pocket's own geometry (radius of gyration, probability profile, sub-cluster structure).
+None of them is a statement about the probabilities being wrong.
+
+## The precheck, which is a gate and can end the phase
+
+Run before any method is written, on the CV 760 (selection set) with strict shown for orientation only. Partition the proteins:
+
+- (a) already a top-3 DCC hit;
+- (b) overlap@3 but no top-3 DCC hit, the candidate recoverable set;
+- (c) no top-3 overlap at all, unreachable by anything in this phase.
+
+For every protein in (b), report for its best-overlapping top-3 pocket: the number and fraction of the site's residues it contains, its
+size and radius of gyration, its current centre-to-site distance, and the ORACLE distance, the smallest centre-to-site distance
+obtainable by re-centring on that pocket's own site residues. The oracle uses labels and is therefore an upper bound on every label-free
+rule in tier 1.
+
+KILL: if the oracle cannot bring most of (b) under 8 A, the gap is not a centring problem (it is pockets grazing the site with one or
+two rim residues) and the phase stops at the precheck and is written up as such. Phase 330a is the precedent for stopping here.
+
+## Tier 1, re-centring only, if the precheck passes
+
+Pure re-centring changes the reported centre and nothing else: identical residue sets, identical scores, identical ranking, so Phase
+327's size and precision guards hold by construction. Arms, each a centre rule for an unchanged group:
+
+- `topn`: probability-weighted mean of the group's n most probable residues, n in {3, 5, 8};
+- `medoid`: the member minimising summed distance to the others, weighted by probability;
+- `peak`: the single most probable member's centroid;
+- `subclust`: the weighted mean of the group's densest sub-cluster at a tighter radius (6 or 8 A), chosen by summed probability;
+- `head`: the localization head's predicted centre. Recorded caveat, the head predicts one centre per chain and not one per pocket, so
+  this arm is only defined for the top-ranked pocket and is reported separately rather than as a drop-in centre rule.
+
+## Tier 2, splitting and trimming, only if tier 1 falls short
+
+Splitting changes scores and therefore ranking, so it is a different experiment with a different ceiling and its own risks:
+`split` subdivides any group whose radius of gyration exceeds r into sub-clusters at a tighter d, each ranked as its own pocket;
+`trim` drops the least probable members until the radius falls below r.
+
+## Guards
+
+Phase 327's own two stay: mean top-3 pocket size <= 25 residues, pooled site precision over the top-3 pocket residues >= 0.8 x the
+top-20 residue list's precision.
+
+Phase 327's guards only bound pockets from above, and this phase's degenerate solution is small: a centre defined by three residues, or
+pockets trimmed to nothing, scores well on an 8 A centre rule while being useless to dock against. New guards, set before any result:
+
+- mean top-3 pocket size >= 6 residues (base is about 10);
+- site-residue recall within the top-3 pockets must not fall below base;
+- the reported centre must lie within 6 A of at least three of its own pocket's residue centroids, so a centre cannot float off the
+  pocket it claims to describe.
+
+A tier 1 arm that needs the first two guards has stopped being a re-centring arm and belongs in tier 2.
+
+## Instrument, bars and protocol
+
+Instrument: the Phase 327 records, 1040 chains, deployed 8-seed probabilities already fixed. Nothing is retrained and no GPU is used.
+Selection on the CV 760 only. Reported once afterwards on the 114 strict and the 166 test other, with a paired protein bootstrap
+(2000 draws) on the strict difference. The site centre, the 8 A rule and the labels are untouched: what changes is the prediction, and
+a predicted pocket is a residue set plus a centre.
+
+Bar: +0.02 CV success@3 over the adopted configuration, the same bar Phases 331b and 334 used. Headline question, separately: does
+strict success@3 reach 0.80.
+
+Free prospective check, which no earlier pocket phase could run: Phase 333's 65 prospective proteins have predictions and apo
+structures already on disk, and their success@3 is 0.50 to 0.57 against the benchmark's 0.693. Any geometry rule selected on CV gets
+reported on that set too, at no extra cost. A rule that gains on the benchmark and not prospectively is benchmark fitting and should be
+labelled as such.
+
+## Cost
+
+Local CPU only, no Kaggle GPU quota. The one real cost is that `p327_records.pkl` is not on disk and neither are the prediction files it
+is built from, so `phase322e_all_preds.pt` and `phase322b_cv_preds.pt` have to be re-downloaded from their kernel outputs (no GPU, just
+downloads) and the records rebuilt over 1040 chains. Then the precheck and the tier 1 grid are minutes to a couple of hours.
+
+## Prior
+
+Deliberately not stated as good. The honest uncertainty is the composition of set (b): if those pockets contain a real share of the
+site, re-centring recovers much of 16 points and the goal is reachable; if they graze the site with one rim residue, the oracle fails
+and the phase ends at the precheck. That is precisely why the precheck is a gate placed before any method exists, and it is cheap
+enough that a null costs almost nothing.
+
+## What this phase cannot do
+
+It cannot fix label scope. Phase 331c showed that counting a hit on any CryptoBench-labelled pocket, not only the main one, lifts CV
+success@3 from 0.699 to 0.736 and the 16 strict test proteins from 0.500 to 0.562, and Phase 326 found that misses are often the model
+selecting a different real site. Some of the residual is the benchmark's single-site labelling rather than the model, and no geometry
+rule addresses that.
