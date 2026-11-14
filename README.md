@@ -948,8 +948,8 @@ exposure geometry:
   screens, P2Rank 2.5.1 extracted from the stage 2 runs as the comparator, and a power note saying that at the Phase 313 effect size
   the run would not be powered to exclude zero. Screen 1 kept 65 of 65. Screen 2, Phase 313b's pool_late rule, excluded 37 chains with
   a pretraining-pool homolog released after CryptoBench, leaving a primary set of 28, not 65, which was recorded in the
-  pre-registration before any prediction existed. Pipeline: 333a featurises the 65 apo chains (CPU, ESM2-3B in fp32, fidelity against
-  the training fp16 features max 0.055, mean 0.0011, correlation 0.99998); 333b audits homology; 333c1 and 333c2 attach 111 ligand-free
+  pre-registration before any prediction existed. Pipeline: 333a featurises the 65 apo chains (CPU, fidelity against the stored
+  training features max 0.055, mean 0.0011, correlation 0.99998, attributed below); 333b audits homology; 333c1 and 333c2 attach 111 ligand-free
   siblings for 26 chains under Phase 321a rules with a per-chain release cutoff at the chain's own holo, and AlphaFold DB models for 59
   of 65 at site pLDDT median 95, under Phase 322a rules; 333d runs the deployed inference with the released weights and the released
   package's own code, so 4 chains fall back to apo alone and 61 get the structure average.
@@ -963,13 +963,18 @@ exposure geometry:
   against 0.693 on the strict-114 benchmark, so ranking a cryptic site into the top three pockets transfers distinctly worse than
   ranking its residues does, and the 0.693 is optimistic for prospective use. Phase 313's 0.656 was pessimistic rather than optimistic:
   the same protocol on a larger, freshly mined prospective set gives 0.742 strictly prospective and 0.758 overall.
+  A precision control settles what that 0.055 deviation is. Rerunning 333d end to end on a T4, where the frozen branches and ESM2-3B
+  run in fp16 exactly as the released tool does on a GPU, reproduces the released embedding functions at max deviation 0.000 and gives
+  primary 0.74251 against the CPU run's 0.74235, difference +0.10288 against +0.10273, the same 24 of 28 proteins, and every set moves
+  by at most 0.0002. So the 0.055 gap against the stored training features is run-to-run kernel and library drift rather than a CPU
+  precision penalty, and the published prospective numbers do not depend on the inference device.
   Three incidental confirmations: Kaggle's image is now Python 3.13, and gudhi 3.11.0 with biopython 1.85 reproduce the stored Phase 48
   topology and dihedral columns exactly (333a0), which 333c1 and 333c2 then confirmed again on their own code paths; and keeping each
   frozen language model loaded instead of reloading it per chain reproduces the released embedding functions exactly.
   Code: cryptic-pocket/phase333/build_nb333a.py, build_nb333a0.py, build_nb333b.py, build_nb333c.py, build_nb333d.py, p2rank333.py,
-  seq333.py, analyze333.py; prereg333.md, phase333_summary.json, phase333a_manifest.json, phase333b_homology.json,
+  seq333.py, analyze333.py; prereg333.md, phase333_summary.json, phase333_fp16_control.json, phase333a_manifest.json, phase333b_homology.json,
   phase333a0_recompute.json, phase333c_summary.json, phase333c_af_summary.json; logs p333a_featurize.log, p333b_homology.log,
-  p333c1_siblings.log, p333c2_afdb.log, p333d_inference.log, p333_analysis.log.
+  p333c1_siblings.log, p333c2_afdb.log, p333d_inference.log, p333d_inference_gpu.log, p333_analysis.log.
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

@@ -145,3 +145,24 @@ residues does, and the benchmark figure is optimistic for prospective use.
 
 Phase 313's 0.656 on 22 proteins was pessimistic rather than optimistic: the same protocol, on a larger and freshly mined prospective
 set, gives 0.742 on the strictly prospective subset and 0.758 overall.
+
+## fp16 precision control, run after the result was read
+
+The first 333d run computed every embedding on CPU in fp32. The released tool runs the frozen branches and ESM2-3B in fp16 when a GPU
+is present, so the whole of 333d was rerun unchanged on a T4 as a control on the inference device. It is not a second primary analysis:
+the primary number stays the CPU run's.
+
+Result: the branch loop reproduces the released embedding functions at max deviation 0.000 on GPU as well as on CPU, and the endpoints
+move by at most 0.0002.
+
+| set | CPU (published) | GPU fp16 |
+| --- | --- | --- |
+| primary, 28 | 0.74235, diff +0.10273, 24/28 | 0.74251, diff +0.10288, 24/28 |
+| all 65 | 0.75797, diff +0.14464, 54/65 | 0.75816, diff +0.14483, 54/65 |
+| unambiguous, 53 | 0.78932, diff +0.16829, 46/53 | 0.78951, diff +0.16848, 46/53 |
+
+No protein changes which side of the P2Rank comparison it falls on. This also reattributes the 0.055 max deviation of the 333a
+features against the stored training features: it is run-to-run kernel and library drift, not a CPU fp32 penalty, since the fp16 rerun
+shows the same size of gap.
+
+Artifacts: phase333_fp16_control.json, p333d_inference_gpu.log.
