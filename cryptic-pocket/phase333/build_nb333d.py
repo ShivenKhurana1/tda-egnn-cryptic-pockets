@@ -126,14 +126,16 @@ def esm_like(name, strings, slice_two):      # ESM2-650M and SaProt: embed.esm65
                 ids = tok(part, return_tensors="pt").to(DEV)
                 assert ids["input_ids"].shape[1] == (len(part) // 2 if slice_two else len(part)) + 2
                 assert tok.unk_token_id not in ids["input_ids"][0].tolist()
-                outs.append(m(**ids).last_hidden_state[0, 1:-1].float())
+                with torch.autocast("cuda", dtype=torch.float16, enabled=DEV.type == "cuda"):   # embed.py's own wrapper
+                    outs.append(m(**ids).last_hidden_state[0, 1:-1].float())
             res[k] = torch.cat(outs).half().cpu()
             if i % 20 == 0 or i == len(strings): print(f"  {name.split('/')[-1]} {i}/{len(strings)} [{(time.time()-t0)/60:.1f}m]", flush=True)
     del m; return res
 
-def t5_all(name, strings):                   # ProtT5: embed.prott5 with the model kept loaded (fp32, the CPU path)
+def t5_all(name, strings):                   # ProtT5: embed.prott5 with the model kept loaded
     tok = T5Tokenizer.from_pretrained(name, do_lower_case=False)
-    m = T5EncoderModel.from_pretrained(name, torch_dtype=torch.float32).to(DEV).eval()
+    m = T5EncoderModel.from_pretrained(name, torch_dtype=torch.float16 if DEV.type == "cuda" else torch.float32).to(DEV).eval()
+                                                   # embed.prott5 takes fp16 on a GPU and fp32 on CPU; match it or the check below fails
     res = {}
     with torch.no_grad():
         for i, (k, s_) in enumerate(strings.items(), 1):
