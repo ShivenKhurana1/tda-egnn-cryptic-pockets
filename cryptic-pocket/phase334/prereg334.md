@@ -80,3 +80,12 @@ tier 1 is null, the phase costs 12 hours in total.
 * Candidate existence at K = 100 does not move: recorded as the finding that 0.80 needs a different lever, whatever the ordering does.
 
 Anything computed after the first screen output is read is labelled POST HOC.
+
+## Measured cost, recorded after seed 1 finished and before any contrast was read
+
+The budget above is wrong. It took Phase 322b's 32 fits in 11 h as 20 min per fit, giving tier 1 about 12 h and tier 2 about 21 h.
+Seed 1 actually ran its 4 arms x 4 folds, held-out inference over apo, siblings and AlphaFold models included, in 20.3 min of training
+time, about 1.25 min per fit. Phase 322b's wall clock was evidently dominated by work that is not the fine-tuning fits.
+
+Consequence for the tier 2 decision: the full 8-seed version of this experiment costs a few GPU hours, not a second week, so the tier 1
+screen is no longer a cost gate on tier 2. The screen still decides whether tier 2 is worth running at all, on the pre-registered bars.
