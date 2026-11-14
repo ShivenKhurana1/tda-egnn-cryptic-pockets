@@ -89,3 +89,37 @@ time, about 1.25 min per fit. Phase 322b's wall clock was evidently dominated by
 
 Consequence for the tier 2 decision: the full 8-seed version of this experiment costs a few GPU hours, not a second week, so the tier 1
 screen is no longer a cost gate on tier 2. The screen still decides whether tier 2 is worth running at all, on the pre-registered bars.
+
+## Result, first read 2026-11-14
+
+Tier 1 ran as written: seed 0 with base and the four arms, seed 1 with the four arms, then a base-only seed 1 run added when the
+unbalanced seed count was noticed (base on one seed against arms on two), before any contrast was reported.
+
+Balanced screen, mean over seeds 0 and 1, deployed combination, 760 CV chains:
+
+| arm | success@3 | vs base | exists@K100 | pooled held-out PR |
+| --- | --- | --- | --- | --- |
+| base | 0.689 | | 0.828 | 0.4133 |
+| m03 | 0.702 | +0.013 | 0.814 | 0.3810 |
+| m10 | 0.694 | +0.005 | 0.821 | 0.3533 |
+| l03 | 0.686 | -0.004 | 0.827 | 0.3951 |
+| l10 | 0.689 | +0.000 | 0.820 | 0.3959 |
+
+DECISION: tier 2 is not reached and the phase is null. No arm clears the +0.02 bar. The best arm, m03 at +0.013, has a seed spread of
+its own (0.708 and 0.696) wider than its effect, and its pooled held-out PR is 0.032 below base, about twice the margin at which Phase
+332c's cw10 arm failed the guard.
+
+The mechanism check is the substantive result, and it points the other way. The term was meant to raise Phase 331a's 0.825 existence
+ceiling by making a site-containing candidate group exist more often. Candidate existence at K = 100 instead fell in all four arms,
+0.828 for base against 0.808 to 0.828 for the arms, and pooled PR fell monotonically in beta for both forms. Pushing summed group
+probability toward the site group makes site-containing groups rarer rather than commoner: the probability mass moves off the site, not
+onto it. Phase 331's reading stands, that 80% top-3 success needs better residue probabilities rather than a different objective over
+the same ones.
+
+Incidental: the margin forms train on about half the data. no_decoy fires on roughly half of all chain-epochs, because when every
+candidate group touches the labelled site there is no negative group to push down. The listwise forms use nearly all chains. This was
+not anticipated in the scope and it weakens the margin arms specifically, though it does not explain the fall in candidate existence,
+which the listwise arms show too.
+
+Artifacts: phase334_screen.json (seed 0 base only), phase334_screen_balanced.json, p334_seed0.log, p334_seed1.log,
+p334_seed1base.log, p334_screen.log.

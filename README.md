@@ -975,6 +975,29 @@ exposure geometry:
   seq333.py, analyze333.py; prereg333.md, phase333_summary.json, phase333_fp16_control.json, phase333a_manifest.json, phase333b_homology.json,
   phase333a0_recompute.json, phase333c_summary.json, phase333c_af_summary.json; logs p333a_featurize.log, p333b_homology.log,
   p333c1_siblings.log, p333c2_afdb.log, p333d_inference.log, p333d_inference_gpu.log, p333_analysis.log.
+* Phase 334 (does a pocket-level ranking term in the training loss raise top-3 success? two Kaggle T4 kernels plus a control, Phase 306
+  CV instrument): NULL, and the mechanism check points the wrong way. Motivation: Phase 331a measured the ceiling on top-3 success as
+  candidate existence, a site-containing pocket exists for 0.825 of strict proteins while summed-probability order puts it top-3 for
+  0.693, and Phase 331's 24-config ranker sweep had already failed to close that gap by post-processing. So this phase changed the
+  objective instead, adding a term over Phase 327's own candidate groups: margin (push the site-containing group's summed probability
+  above the best decoy group's by 1.0) or listwise (cross-entropy over group scores with the site-containing group as the target), at
+  beta 0.3 and 1.0, four arms against the unchanged path, same seeds and folds, nothing else touched. Pre-registered bar: +0.02
+  success@3 over base, or a fall in the no_site_group counter, to reach tier 2; prior recorded in advance as poor.
+  No arm cleared the bar. Balanced over two seeds: base 0.689, m03 0.702 (+0.013), m10 0.694, l10 0.689, l03 0.686. The best arm's own
+  seed spread, 0.708 and 0.696, is wider than its effect, and its pooled held-out PR is 0.032 below base, about twice the margin at
+  which Phase 332c's cw10 arm failed the guard. Pooled PR fell monotonically in beta for both forms, base 0.4133 against 0.3533 at the
+  worst arm.
+  The substantive result is the mechanism. Candidate existence at K = 100 fell in all four arms, 0.828 for base against 0.808 to 0.828,
+  so pushing summed group probability toward the site group makes a site-containing group rarer rather than commoner: the mass moves off
+  the site, not onto it. Phase 331's reading stands, that 80% needs better residue probabilities rather than a different objective over
+  the same ones, and the 0.825 existence ceiling is untouched. Incidental: the margin forms train on about half the data, since
+  no_decoy fires whenever every candidate group touches the labelled site, which was not anticipated in the scope; the listwise forms
+  use nearly all chains and still show the fall in existence. Also incidental, the cost model was wrong by more than an order of
+  magnitude, 1.25 min per fit measured against 20 min assumed from Phase 322b's wall clock, so the full 8-seed version would have been
+  a few GPU hours rather than a second week; the screen was not a cost gate after all.
+  Code: cryptic-pocket/phase334/build_nb334.py, succ334.py; scope334.md, prereg334.md, phase334_screen.json,
+  phase334_screen_balanced.json; logs p334_seed0.log, p334_seed1.log, p334_seed1base.log, p334_screen.log.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

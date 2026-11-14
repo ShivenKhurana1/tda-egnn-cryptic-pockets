@@ -1,0 +1,115 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+  Installing build dependencies ... [?25l[?25hdone
+  Getting requirements to build wheel ... [?25l[?25hdone
+  Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+  Building wheel for biopython (pyproject.toml) ... [?25l[?25hdone
+GPU: Tesla T4 (probe PASS)
+device cuda | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182
+pool geometry stats loaded; pretrain n_train 7004
+node dim 2638 = 2587 + 34 + 17; splits {'train': 700, 'val': 60, 'test': 182}
+fetched 942/942 structures
+all 942 chains reproduce the stored main labels exactly
+positives main 13,246 -> official 16,450 (+24.2%); chains changed 441
+  train 700 chains: positives 9,803 -> 12,095
+  val   60 chains: positives 846 -> 1,220
+  test  182 chains: positives 2,597 -> 3,135
+POS_WEIGHT 20.728 -> 16.496
+  fold 0: 181 chains, 54,241 residues, 3,113 positives
+  fold 1: 193 chains, 61,761 residues, 3,510 positives
+  fold 2: 191 chains, 58,010 residues, 3,395 positives
+  fold 3: 195 chains, 58,804 residues, 3,297 positives
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] [1mEsmModel LOAD REPORT[0m from: facebook/esm2_t33_650M_UR50D
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+[transformers] [1mEsmModel LOAD REPORT[0m from: facebook/esm2_t33_650M_UR50D
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+frozen 650M embeddings for 942 chains [6.9m]
+ProtT5 embeddings for 942 chains [8.2m]
+foldseek avx2
+PDB write failed (chain gets '#' tokens): 6two AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7av9 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7bn2 BBB PDBIOException
+PDB write failed (chain gets '#' tokens): 7oap EEE PDBIOException
+PDB write failed (chain gets '#' tokens): 7p75 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7qni AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7r00 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 8bp9 BBB PDBIOException
+3Di: 934/942 chains exact, residues without structure token 2003/287808
+[transformers] [1mEsmModel LOAD REPORT[0m from: westlake-repl/SaProt_650M_PDB
+Key                            | Status     | 
+-------------------------------+------------+-
+lm_head.decoder.weight         | UNEXPECTED | 
+lm_head.layer_norm.bias        | UNEXPECTED | 
+lm_head.dense.weight           | UNEXPECTED | 
+lm_head.layer_norm.weight      | UNEXPECTED | 
+lm_head.dense.bias             | UNEXPECTED | 
+lm_head.bias                   | UNEXPECTED | 
+contact_head.regression.bias   | MISSING    | 
+contact_head.regression.weight | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+[transformers] [1mEsmModel LOAD REPORT[0m from: westlake-repl/SaProt_650M_PDB
+Key                            | Status     | 
+-------------------------------+------------+-
+lm_head.decoder.weight         | UNEXPECTED | 
+lm_head.layer_norm.bias        | UNEXPECTED | 
+lm_head.dense.weight           | UNEXPECTED | 
+lm_head.layer_norm.weight      | UNEXPECTED | 
+lm_head.dense.bias             | UNEXPECTED | 
+lm_head.bias                   | UNEXPECTED | 
+contact_head.regression.bias   | MISSING    | 
+contact_head.regression.weight | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+SaProt embeddings [1.1m]
+CV chains with >= 1 sibling 490/760; siblings 1994
+CV chains with an AlphaFold model 720/760; of which without a PDB sibling 253
+  [base] fold 0: beta 0.0 form None | pocket term over 10 epochs {}
+  [base] fold 1: beta 0.0 form None | pocket term over 15 epochs {}
+  [base] fold 2: beta 0.0 form None | pocket term over 16 epochs {}
+  [base] fold 3: beta 0.0 form None | pocket term over 13 epochs {}
+  seed 1 [base] held-out PR apo 0.3907, sibling-averaged 0.4010, + AlphaFold 0.4123  epochs [10, 15, 16, 13]  [3.5m]
+done
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 339910 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 734052 bytes to __results__.html
