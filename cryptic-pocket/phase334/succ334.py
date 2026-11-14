@@ -9,9 +9,16 @@ from pathlib import Path
 import numpy as np, torch
 from sklearn.metrics import average_precision_score
 CP = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(CP.parent / "tool")); sys.path.insert(0, str(CP / "phase327"))
+sys.path.insert(0, str(CP.parent / "tool"))
 from crypticpocket.structure import chain_parse            # noqa: E402
-from pockets327 import pockets, judge                      # noqa: E402
+# pockets327.py is a script: importing it would run its two top-level lines, which read a records pickle from sys.argv[1].
+# Execute the source with exactly those two lines dropped, so the grouping and the hit rule stay the Phase 327 code verbatim.
+_src = (CP / "phase327/pockets327.py").read_text().splitlines()
+_keep = [l for l in _src if not l.startswith("R = pickle.load(") and not l.startswith("G = {g:")]
+assert len(_src) - len(_keep) == 2, len(_src) - len(_keep)
+_ns = {}
+exec(compile("\n".join(_keep), "pockets327.py", "exec"), _ns)    # noqa: S102
+pockets, judge = _ns["pockets"], _ns["judge"]
 warnings.filterwarnings("ignore")
 
 OUT = sys.argv[1]; FILES = sys.argv[2:]

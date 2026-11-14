@@ -1,0 +1,22 @@
+base  seed 0: n  760 success@3 0.688 @1 0.480 exists@K100 0.837 pooled PR 0.4142
+m03   seed 0: n  760 success@3 0.708 @1 0.491 exists@K100 0.817 pooled PR 0.3748
+m10   seed 0: n  760 success@3 0.683 @1 0.492 exists@K100 0.821 pooled PR 0.3549
+l03   seed 0: n  760 success@3 0.691 @1 0.489 exists@K100 0.826 pooled PR 0.4069
+l10   seed 0: n  760 success@3 0.686 @1 0.459 exists@K100 0.808 pooled PR 0.3787
+m03   seed 1: n  760 success@3 0.696 @1 0.508 exists@K100 0.811 pooled PR 0.3871
+m10   seed 1: n  760 success@3 0.705 @1 0.484 exists@K100 0.821 pooled PR 0.3517
+l03   seed 1: n  760 success@3 0.680 @1 0.482 exists@K100 0.828 pooled PR 0.3833
+l10   seed 1: n  760 success@3 0.693 @1 0.493 exists@K100 0.832 pooled PR 0.4130
+
+mean over seeds (the screen's ranking statistic):
+  base  seeds [0]: success@3 0.688 (+0.000 vs base), exists@K100 0.837, pooled PR 0.4142
+  l03   seeds [0, 1]: success@3 0.686 (-0.003 vs base), exists@K100 0.827, pooled PR 0.3951
+  l10   seeds [0, 1]: success@3 0.689 (+0.001 vs base), exists@K100 0.820, pooled PR 0.3959
+  m03   seeds [0, 1]: success@3 0.702 (+0.014 vs base), exists@K100 0.814, pooled PR 0.3810
+  m10   seeds [0, 1]: success@3 0.694 (+0.006 vs base), exists@K100 0.821, pooled PR 0.3533
+
+Phase 332c stored baselines on this instrument: success@3 0.704, cryptic-enriched per-protein AUC 0.7759
+screen bar (prereg334.md): an arm needs +0.02 success@3 over base, or a fall in no_site_group, to reach tier 2
+wrote /private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/out334s0/screen334.json
+
+[exited with code 0]
