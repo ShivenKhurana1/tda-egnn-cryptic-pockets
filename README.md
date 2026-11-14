@@ -998,6 +998,35 @@ exposure geometry:
   Code: cryptic-pocket/phase334/build_nb334.py, succ334.py; scope334.md, prereg334.md, phase334_screen.json,
   phase334_screen_balanced.json; logs p334_seed0.log, p334_seed1.log, p334_seed1base.log, p334_screen.log.
 
+* Phase 335 (is the metric being lost to where a pocket's centre lands? local CPU, no training, no GPU): NULL, and the geometry route
+  closes. Motivation: Phases 331 and 334 both attacked the ordering of candidate pockets and both came back null, while Phase 327 fixed
+  two rules at the start that its 18-configuration grid never varied, the greedy grow group and a pocket's centre as the
+  probability-weighted mean of all its residue centroids. On the 114 strict proteins a top-3 pocket contains a labelled site residue for
+  0.86 but scores a hit for only 0.693, so about 16 points sit between touching the site and centring on it.
+  Precheck (the pre-registered gate, kill criteria fixed before it ran): partition by whether a top-3 pocket hits, merely overlaps, or
+  misses entirely, giving CV 0.695 / 0.142 / 0.163 and strict 0.693 / 0.167 / 0.140, then bound the overlap set with oracles that read
+  the labels. Both criteria passed, oracle gain on CV +0.129 against a 0.02 bar and 0.907 of the near set recovered against 0.5, but the
+  numbers corrected the scope's own claim: the achievable ceiling is 0.816 on strict, not the overlap figure of 0.86, since 0.263 of the
+  strict near set stays outside 8 A even for an oracle picking the best subset of the pocket's own residues. That ceiling is the same
+  0.825 Phase 331a measured for the ranking route, so both routes cap in the same place. Recorded before tier 1 ran: the
+  mechanism-faithful oracle (centre on the site residues the pocket actually holds) recovers only 0.474 of the strict near set, so a
+  rule capturing half of its headroom would land near 0.73.
+  Tier 1, seven label-free centre rules over unchanged groups, scores and ranking (so overlap@3, pocket size, site precision and site
+  recall are identical in every arm, asserted not assumed): not one improves on base. CV success@3 0.695 base against 0.686 top8, 0.679
+  top5, 0.658 top3, 0.622 medoid and sub8, 0.609 peak, 0.574 sub6. Reported once for the record, strict 0.667 against 0.693 (paired
+  -0.026 [-0.061, +0.000]) and the Phase 333 prospective 65 at 0.585 against 0.569 (+0.015 [+0.000, +0.046], the only positive sign and
+  opposite in direction to CV and strict, so noise).
+  Reading: the Phase 327 centre is already the best label-free centre in this family, and concentrating it on the most probable residues
+  degrades it monotonically as the subset shrinks. The oracle's +0.129 is unrealizable because it chose a median of 2 residues per
+  pocket using the labels; without them the probabilities do not say which part of a pocket the site centre lies under. Tier 2 was not
+  run: sub6 and sub8 are its splitting mechanism already tested, at -0.121 and -0.072. The overlap-to-DCC gap is real but is not a
+  centring artefact, since those pockets hold about a quarter of the site and the model cannot tell which quarter.
+  Also recorded: the tier 1 centre-support guard was pre-registered at 0.95 without first measuring base, which scores 0.823, so it
+  disqualified the shipped Phase 327 rule as well as every arm and is void. It does not affect the verdict, no arm reaching the bar at
+  any threshold.
+  Code: cryptic-pocket/phase335/precheck335.py, recentre335.py; scope335.md, prereg335.md, phase335_precheck.json,
+  phase335_tier1.json; logs p335_precheck.log, p335_tier1.log.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

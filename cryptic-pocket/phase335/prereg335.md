@@ -51,3 +51,42 @@ gains on the benchmark and not prospectively is benchmark fitting and is to be l
 
 From the precheck's faithful oracle: a rule capturing half of `oracle_site`'s strict headroom lands near 0.73. Tier 1 is expected to
 improve on 0.693 and not to reach 0.80.
+
+## Result, first read 2026-11-14: NULL
+
+Identity check PASS, so every arm is a genuine re-centring arm: overlap@3, mean pocket size, site precision and site recall are
+identical across all eight.
+
+CV 760, success@3 against base 0.695:
+
+| arm | CV success@3 | vs base | CV success@1 | centre support |
+| --- | --- | --- | --- | --- |
+| base | 0.695 | | 0.522 | 0.823 |
+| top8 | 0.686 | -0.009 | 0.525 | 0.830 |
+| top5 | 0.679 | -0.016 | 0.517 | 0.831 |
+| top3 | 0.658 | -0.037 | 0.466 | 0.829 |
+| medoid | 0.622 | -0.072 | 0.436 | 0.741 |
+| sub8 | 0.622 | -0.072 | 0.418 | 0.854 |
+| peak | 0.609 | -0.086 | 0.395 | 0.596 |
+| sub6 | 0.574 | -0.121 | 0.380 | 0.780 |
+
+Not one arm improves on base. The best, top8, is 0.009 below it, against a +0.02 bar. Reported once anyway for the record: strict
+0.667 against base 0.693, paired -0.026 [-0.061, +0.000]; test other 0.777 against 0.777, paired +0.000; CV -0.009 [-0.020, +0.001].
+Prospective on Phase 333's 65: 0.585 against base 0.569, paired +0.015 [+0.000, +0.046], which is the only positive sign anywhere and
+points the opposite way to CV and strict, so it is noise and not an adoption case.
+
+DEFECT IN THIS PRE-REGISTRATION, recorded rather than repaired. The centre-support guard was set at 0.95 without first measuring base,
+which scores 0.823, so the guard disqualified the shipped Phase 327 rule along with every arm. The guard is void. It does not affect
+the verdict, because no arm reaches the bar at any threshold and the arm ordering is independent of it.
+
+READING. The Phase 327 centre, the probability-weighted mean over every member of the group, is already the best label-free centre in
+this family, and concentrating it on the most probable residues makes it worse monotonically (top8, top5, top3) as the subset shrinks.
+The precheck's +0.129 oracle gain is therefore unrealizable: it was obtained by choosing a median of 2 residues per pocket using the
+labels, and without the labels the probabilities do not identify which part of a pocket the site centre sits under.
+
+TIER 2 SHOULD NOT RUN. Its mechanism is already tested here. `sub6` and `sub8` are exactly "split the group and report the best
+sub-cluster's centre", and they are the second-worst and joint-fourth-worst arms at -0.121 and -0.072. Splitting changes the ranking as
+well, which can only add variance to a mechanism that is already losing ground on the centre alone.
+
+The geometry route is closed, in the same way the ranking route was closed by Phases 331 and 334. The 16 point overlap-to-DCC gap is
+real but is not a centring artefact: those pockets hold about a quarter of the site, and the model cannot tell which quarter.

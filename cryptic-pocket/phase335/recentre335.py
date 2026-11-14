@@ -94,9 +94,17 @@ for a in ARMS:
     print(f"{a:7s} {c['s3']:7.3f} {c['s3'] - R['cv']['base']['s3']:+8.3f} {c['s1']:7.3f} {c['support']:8.3f}  {'ok' if ok else 'DISQUALIFIED'}")
 
 elig = [a for a in ARMS if a != "base" and R["cv"][a]["support"] >= SUPPORT_FRAC]
-sel = max(elig, key=lambda a: R["cv"][a]["s3"]) if elig else None
-gain = R["cv"][sel]["s3"] - R["cv"]["base"]["s3"] if sel else 0.0
-print(f"\nSELECTED on CV: {sel} (+{gain:.3f}); adopt bar +0.02 -> {'MET' if gain >= 0.02 else 'NOT MET'}")
+# The pre-registered 0.95 support threshold was set without first measuring base, which scores 0.823, so it disqualifies the shipped
+# Phase 327 rule as well as every arm. That is a defect in prereg335.md, recorded rather than silently repaired. The selection outcome
+# does not depend on it: no arm reaches the +0.02 bar at any threshold, so the best-scoring arm is reported here for the record and
+# labelled guard-failed.
+GUARD_VOID = not elig
+sel = max(elig or [a for a in ARMS if a != "base"], key=lambda a: R["cv"][a]["s3"])
+gain = R["cv"][sel]["s3"] - R["cv"]["base"]["s3"]
+print(f"\nbase centre support {R['cv']['base']['support']:.3f}, below the pre-registered {SUPPORT_FRAC} threshold: the guard is void, "
+      f"not the arms (see the note in this script)")
+print(f"BEST on CV: {sel} ({gain:+.3f}); adopt bar +0.02 -> {'MET' if gain >= 0.02 else 'NOT MET'}"
+      f"{'  [guard void, reported for the record]' if GUARD_VOID else ''}")
 
 print("\nreported once, selected rule against base:")
 for g in ("strict", "test other", "cv"):
@@ -106,7 +114,7 @@ for g in ("strict", "test other", "cv"):
           f"   s@1 {b['s1']:.3f} -> {s['s1']:.3f}")
 print(f"\nheadline: strict success@3 {R['strict'][sel]['s3']:.3f} against the 0.80 goal and the 0.816 oracle ceiling")
 OUT["cv_arms"] = {a: {k: v for k, v in R["cv"][a].items() if k != "hits"} for a in ARMS}
-OUT["selected"] = sel; OUT["cv_gain"] = gain; OUT["bar_met"] = bool(gain >= 0.02)
+OUT["selected"] = sel; OUT["guard_void"] = bool(GUARD_VOID); OUT["cv_gain"] = gain; OUT["bar_met"] = bool(gain >= 0.02)
 OUT["reported"] = {g: {a: {k: v for k, v in R[g][a].items() if k != "hits"} for a in ("base", sel)} for g in R}
 
 if "--pro333" in OPT:
