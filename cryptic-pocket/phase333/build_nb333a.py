@@ -17,7 +17,8 @@ Output phase333a_prospective_graphs.pt and phase333a_manifest.json.
 usage: build_nb333a.py <output_root>"""
 import json, sys
 from pathlib import Path
-ROOT_OUT = Path(sys.argv[1]).resolve(); SLUG = "333a"
+GPU = "--gpu" in sys.argv                                  # a separate kernel: the CPU run and its published numbers stay as they are
+ROOT_OUT = Path([a for a in sys.argv[1:] if not a.startswith("--")][0]).resolve(); SLUG = "333agpu" if GPU else "333a"
 HERE = Path(__file__).resolve().parent
 CP = HERE.parent
 cand = [p for p in CP.parent.rglob("phase48_cryptobench_ingestion_esm3b.ipynb")]
@@ -278,10 +279,12 @@ nb = {"cells": C, "metadata": {"kernelspec": {"display_name": "Python 3", "langu
       "language_info": {"name": "python", "version": "3.11"}}, "nbformat": 4, "nbformat_minor": 5}
 d = ROOT_OUT / SLUG; d.mkdir(parents=True, exist_ok=True)
 o = d / "phase333a_prospective_featurize.ipynb"; o.write_text(json.dumps(nb, indent=1) + "\n")
-(d / "kernel-metadata.json").write_text(json.dumps({
-    "id": "blackpearls1/phase333a-prospective-featurize", "title": "Phase333a Prospective Featurize",
-    "code_file": o.name, "language": "python", "kernel_type": "notebook", "is_private": True,
-    "enable_gpu": False, "enable_tpu": False, "enable_internet": True,
-    "dataset_sources": [], "competition_sources": [],
-    "kernel_sources": ["blackpearls1/tda-egnn-phase48-cryptobench-esm3b"]}, indent=2) + "\n")
+meta = {"id": "blackpearls1/phase333a-prospective-featurize" + ("-gpu" if GPU else ""),
+        "title": "Phase333a Prospective Featurize" + (" Gpu" if GPU else ""),
+        "code_file": o.name, "language": "python", "kernel_type": "notebook", "is_private": True,
+        "enable_gpu": GPU, "enable_tpu": False, "enable_internet": True,
+        "dataset_sources": [], "competition_sources": [],
+        "kernel_sources": ["blackpearls1/tda-egnn-phase48-cryptobench-esm3b"]}
+if GPU: meta["machine_shape"] = "NvidiaTeslaT4"      # the ESM2-3B cell already takes the fp16 path when a GPU is present
+(d / "kernel-metadata.json").write_text(json.dumps(meta, indent=2) + "\n")
 print("wrote", o)

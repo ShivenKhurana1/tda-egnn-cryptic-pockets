@@ -13,7 +13,8 @@ Output phase333d_prospective_preds.pt, in Phase 322e's record layout ("p" apo, "
 phase322/allavg_preds.py converts it and analyze333.py scores it. usage: build_nb333d.py <output_root>"""
 import json, sys
 from pathlib import Path
-ROOT_OUT = Path(sys.argv[1]).resolve(); SLUG = "333d"
+GPU = "--gpu" in sys.argv                                  # a separate kernel: the CPU run and its published numbers stay as they are
+ROOT_OUT = Path([a for a in sys.argv[1:] if not a.startswith("--")][0]).resolve(); SLUG = "333dgpu" if GPU else "333d"
 cells = []
 md = lambda s: cells.append(dict(cell_type="markdown", metadata={}, source=s))
 code = lambda s: cells.append(dict(cell_type="code", metadata={}, execution_count=None, outputs=[], source=s))
@@ -107,7 +108,8 @@ recomputed through the released functions themselves and the two are required to
 own result rather than trusted.
 """)
 code(r'''
-t0 = time.time(); DEV = torch.device("cpu"); P = A["plms"]
+t0 = time.time(); DEV = torch.device("cuda" if torch.cuda.is_available() else "cpu"); P = A["plms"]
+print("device", DEV, "| the frozen branches and ESM2-3B run in fp16 on a GPU and fp32 on CPU, as the released tool does")
 from transformers import AutoTokenizer, EsmModel, T5EncoderModel, T5Tokenizer
 SEQ = {d.cb_key: APO[d.cb_key]["seq"] for d in G}
 SA = {d.cb_key: "".join(a + b for a, b in zip(APO[d.cb_key]["seq"], APO[d.cb_key]["tdi"])) for d in G}
@@ -177,14 +179,15 @@ for s in SEEDS:
     with torch.no_grad():
         for d in G:
             e1, e2, e4 = EMB[d.cb_key]
-            lg, _ = m(d.x, d.pos, d.edge_index, d.edge_attr, e1, e2, e4)
-            p = torch.sigmoid(lg).numpy().astype(np.float32)
+            e1, e2, e4 = e1.to(DEV), e2.to(DEV), e4.to(DEV)
+            lg, _ = m(d.x.to(DEV), d.pos.to(DEV), d.edge_index.to(DEV), d.edge_attr.to(DEV), e1, e2, e4)
+            p = torch.sigmoid(lg).cpu().numpy().astype(np.float32)
             def others(recs):
                 ps = []
                 for r in recs:
                     x, pos, ei, ea = with_structure(d, r)
-                    l2, _ = m(x, pos, ei, ea, e1, e2, e4)
-                    ps.append(torch.sigmoid(l2).numpy())
+                    l2, _ = m(x.to(DEV), pos.to(DEV), ei.to(DEV), ea.to(DEV), e1, e2, e4)
+                    ps.append(torch.sigmoid(l2).cpu().numpy())
                 return np.stack(ps).astype(np.float16) if ps else np.zeros((0, d.num_nodes), np.float16)
             out[s][d.cb_key] = dict(p=p, y=d.y.numpy().astype(np.int8), resnums=APO[d.cb_key]["resnums"],
                                     ps=others(SIB.get(sib_key(d), [])), pa=others(AF.get(sib_key(d), [])))
@@ -204,9 +207,11 @@ nb = dict(cells=cells, metadata=dict(kernelspec=dict(display_name="Python 3", la
                                      language_info=dict(name="python")), nbformat=4, nbformat_minor=5)
 d = ROOT_OUT / SLUG; d.mkdir(parents=True, exist_ok=True)
 o = d / "phase333d_inference.ipynb"; o.write_text(json.dumps(nb, indent=1) + "\n")
-meta = dict(id="blackpearls1/phase333d-prospective-inference", title="Phase333d Prospective Inference", code_file=o.name,
-            language="python", kernel_type="notebook", is_private=True, enable_gpu=False, enable_internet=True,
+meta = dict(id="blackpearls1/phase333d-prospective-inference" + ("-gpu" if GPU else ""),
+            title="Phase333d Prospective Inference" + (" Gpu" if GPU else ""), code_file=o.name,
+            language="python", kernel_type="notebook", is_private=True, enable_gpu=GPU, enable_internet=True,
             dataset_sources=["blackpearls1/cryptic-pocket-weights"], competition_sources=[],
-            kernel_sources=["blackpearls1/phase333a-prospective-featurize", "blackpearls1/phase333c1-prospective-siblings",
-                            "blackpearls1/phase333c2-prospective-afdb"])
+            kernel_sources=["blackpearls1/phase333a-prospective-featurize" + ("-gpu" if GPU else ""),
+                            "blackpearls1/phase333c1-prospective-siblings", "blackpearls1/phase333c2-prospective-afdb"])
+if GPU: meta["machine_shape"] = "NvidiaTeslaT4"
 (d / "kernel-metadata.json").write_text(json.dumps(meta, indent=2) + "\n"); print("wrote", o)
