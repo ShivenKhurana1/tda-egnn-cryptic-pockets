@@ -75,17 +75,20 @@ assert len(EXP_PRIMARY) >= 180, len(EXP_PRIMARY)
 
 # A PyG batch mixing CryptoBench chains with mined chains needs one key set. Keys stack3 actually reads are required on both
 # sides and never dropped; everything else that only one side carries, or that belongs to an arm stack3 does not use, goes.
-ESSENTIAL = {"x", "pos", "edge_index", "edge_attr", "y", "true_center", "plm_emb", "plm2_emb", "plm4_emb",
+# Only CV and the mined chains ever enter a batch here, and only they are aligned: `fold` is set on CV chains alone, so the
+# held-out test and val chains would not match and do not need to.
+ESSENTIAL = {"x", "pos", "edge_index", "edge_attr", "y", "true_center", "num_nodes", "plm_emb", "plm2_emb", "plm4_emb",
              "fold", "pdb_id", "chain_id"}
-kc, ke = set(dataset[0].to_dict()), set(EXP_ALL[0].to_dict())
+BATCHED = list(CV) + EXP_ALL
+kc, ke = set(CV[0].to_dict()), set(EXP_ALL[0].to_dict())
 assert ESSENTIAL <= kc and ESSENTIAL <= ke, (ESSENTIAL - kc, ESSENTIAL - ke)
 UNUSED = {"plm3_emb", "plm5_emb", "h3di", "hmask", "hot", "a3di", "y_main", "sa_seq", "hsa_seq"}
 DROP = ((kc ^ ke) | (UNUSED & (kc | ke))) - ESSENTIAL
 print("dropping", sorted(DROP))
-for d in list(dataset) + EXP_ALL:
+for d in BATCHED:
     for a in DROP:
         if a in d: delattr(d, a)
-ks = {tuple(sorted(d.to_dict())) for d in list(dataset) + EXP_ALL}
+ks = {tuple(sorted(d.to_dict())) for d in BATCHED}
 assert len(ks) == 1, [sorted(set(a) ^ set(next(iter(ks)))) for a in ks]
 print("one key set across CryptoBench and mined chains:", sorted(next(iter(ks))))
 for nm, pool in (("CV 760", CV), ("mined primary", EXP_PRIMARY), ("mined all", EXP_ALL)):
@@ -98,10 +101,17 @@ cells.insert(find("Cell 8 - Arms"), {"cell_type": "markdown", "metadata": {},
 cells.insert(find("Cell 7b - Phase 336") + 1,
              {"cell_type": "code", "execution_count": None, "metadata": {}, "outputs": [], "source": EXTRA_CELL.strip("\n")})
 
+# biopython 1.84 has no wheel on Kaggle's Python 3.13 image (Phase 333a hit this); 1.85 does. sentencepiece stays unpinned
+# and is only installed if the image lacks it, because pinning it aborted the Phase 336c2 install line.
+i = find("pip install -q torch-geometric")
+cells[i]["source"] = rep(src(i), "!pip install -q torch-geometric==2.6.1 biopython==1.84 sentencepiece",
+                         '!pip install -q torch-geometric==2.6.1 biopython==1.85\n'
+                         '!python -c "import sentencepiece" 2>/dev/null || pip install -q sentencepiece')
+
 i = find("KEEP_SIDE = list(range(TOPO_DIM))")
 t = src(i)
 t = rep(t, "for d in dataset: d.x[:, N_PRE:] = d.x[:, N_PRE:] * m_",
-        "for d in list(dataset) + EXP_ALL: d.x[:, N_PRE:] = d.x[:, N_PRE:] * m_")
+        "for d in BATCHED: d.x[:, N_PRE:] = d.x[:, N_PRE:] * m_")
 # prereg336.md: base and expand only. expand_all (all 493 mined chains) runs later and only if expand moves.
 t = rep(t, 'ARMS = [("stack3", S3, {}, "pretrain266_full_seed{seed}.pt")]',
         'ARMS = [("base", S3, {}, "pretrain266_full_seed{seed}.pt", []),\n'

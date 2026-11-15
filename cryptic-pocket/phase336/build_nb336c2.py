@@ -55,7 +55,8 @@ The three stack3 side branches, computed with the Phase 306 blocks unchanged. Ap
 chains are not in Phase 306's ingestion blob. No model of this project is loaded and nothing is trained here.
 ''')
 md("## Cell 1 - Install")
-code("!pip install -q torch-geometric==2.6.1 biopython==1.85 transformers==4.46.3 sentencepiece==0.2.0")
+code("!pip install -q torch-geometric==2.6.1 biopython==1.85 transformers==4.46.3\n"
+     '!python -c "import sentencepiece" 2>/dev/null || pip install -q sentencepiece')
 md("## Cell 2 - The Phase 336c graphs, and the apo structures they were built from")
 code(r'''
 import gzip, json, os, time, urllib.request
