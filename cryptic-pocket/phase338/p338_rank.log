@@ -1,0 +1,25 @@
+baseline (Phase 327 K30 summed order) CV success@3 0.695; adopt bar 0.715
+  baseline guard: size 10.1 precision 0.330, floor 0.8 x top-20 0.304 -> passes
+  pool existence on CV 0.879, strict 0.930
+
+CV selection (5-fold, folds by chain, seed 0):
+  features P logistic CV success@1 0.530 @3 0.696 (+0.001) size  21.2 precision 0.240 guard out
+  features P gbm      CV success@1 0.517 @3 0.684 (-0.011) size  21.2 precision 0.238 guard out
+  features A logistic CV success@1 0.518 @3 0.691 (-0.004) size  21.1 precision 0.239 guard out
+  features A gbm      CV success@1 0.505 @3 0.682 (-0.013) size  21.2 precision 0.239 guard out
+  features B logistic CV success@1 0.516 @3 0.689 (-0.005) size  21.1 precision 0.240 guard out
+  features B gbm      CV success@1 0.507 @3 0.684 (-0.011) size  21.2 precision 0.239 guard out
+  features C logistic CV success@1 0.524 @3 0.691 (-0.004) size  21.0 precision 0.240 guard out
+  features C gbm      CV success@1 0.511 @3 0.684 (-0.011) size  21.1 precision 0.239 guard out
+
+best CV 0.696; tie-break pick ('P', 'logistic'); arms meeting bar and guard: none
+NOT ADOPTED (below the bar or failing the guard) ('P', 'logistic'); reported once on the held-out groups:
+  test other success@1: scorer 0.566 vs baseline 0.572, -0.006 [-0.060, +0.048]
+  test other success@3: scorer 0.777 vs baseline 0.777, +0.000 [-0.030, +0.030]
+             guard: size 21.7 precision 0.263 floor 0.347
+  strict     success@1: scorer 0.500 vs baseline 0.500, +0.000 [-0.035, +0.035]
+  strict     success@3: scorer 0.675 vs baseline 0.693, -0.018 [-0.079, +0.044]
+             guard: size 18.9 precision 0.239 floor 0.316
+  project goal 0.80 on strict: not reached, 0.675
+KILL CRITERION (prereg338.md): no configuration clears the bar with the guard. Selection is irreducible with these inputs, the union pool's existence is not convertible by a trained scorer either, and the correct next action is to write up.
+wrote cryptic-pocket/phase338/phase338_result.json

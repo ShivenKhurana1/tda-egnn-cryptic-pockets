@@ -1094,6 +1094,31 @@ exposure geometry:
   Code: cryptic-pocket/phase337/exists337.py, rank337.py; scope337.md, prereg337.md, phase337_stage1.json, phase337_stage1b.json;
   logs p337_stage1.log, p337_stage1b.log.
 
+* Phase 338 (can a trained scorer convert the union pool? local CPU, no training of the per-residue model, no GPU): NULL, and with it
+  the selection route closes and the project has no open route left. Motivation: Phase 337 raised candidate existence on the strict 114
+  from 0.825 to 0.930 by adding P2Rank's own apo pockets, and showed that no label-free rule converts any of it, which left exactly one
+  question. Phase 331b had trained a pocket ranker and failed, but over a grown-only pool holding the site 0.825 of the time, so its
+  failure said nothing about ranking a pool that holds the site 0.930 of the time. This phase changes that one variable: Phase 331's
+  feature code is imported rather than copied, its grid, instrument, bar, tie-break and guard are reused unchanged, and two columns are
+  added because the pool is now heterogeneous and Phase 331's was not, the source of each candidate and P2Rank's own pocket index.
+  Premise verified rather than assumed: the feature run asserts pool existence and measured 0.930 strict and 0.879 CV over 14,300
+  candidate pockets on 1040 chains, identical to Phase 337 stage 1.
+  Result, eight configurations (feature sets P, A, B, C by logistic and gradient boosting, 5-fold CV over the 760 CV chains): not one
+  clears the +0.02 bar and the whole grid sits within 0.014 of the baseline's 0.695, best +0.001 for probability features with logistic
+  regression. Every arm fails the precision half of Phase 327's guard, which the baseline passes at 0.330 against its 0.304 floor.
+  Reported once on the held-out groups, test other 0.777 against 0.777 (+0.000 [-0.030, +0.030]) and strict 0.675 against 0.693
+  (-0.018 [-0.079, +0.044]), with success@1 on strict unchanged at 0.500.
+  Reading: the 0.105 of extra existence is unconvertible. Adding P2Rank's probability columns and the pool-source columns changes
+  nothing, so the candidates P2Rank contributes are not separable from decoys by any signal available here, fitted or not, and the
+  decision rule is not the limitation either since a fitted scorer with the labels to learn from does no better than summed probability.
+  Phase 337 stage 2 was not run, correctly, since it buys existence and existence is not the scarce quantity. The full accounting is
+  now: ranking (331), objective (334), geometry (335), supply (336), candidate generation (337) and trained selection (338) are all
+  closed, the measured ceiling of 0.930 existence stands beside a realised 0.693, and nothing in the project's input signals tells the
+  site apart from the decoys that surround it. What the project has, and what the write-up rests on, is a confirmed and externally
+  validated detector: prospective per-protein AUC 0.742 against P2Rank's 0.640 on 65 strictly cryptic proteins with the interval
+  excluding zero, a second prospective set at 0.656, and a released public tool.
+  Code: cryptic-pocket/phase338/features338.py, rank338.py; scope338.md, prereg338.md, phase338_result.json; log p338_rank.log.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
