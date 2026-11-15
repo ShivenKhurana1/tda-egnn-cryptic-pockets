@@ -1,0 +1,22 @@
+
+strict (114 chains)
+  grown30   existence 0.702 | success@3 0.693 | pool   3.0 pockets
+  grown100  existence 0.825 | success@3 0.693 | pool   8.5 pockets
+  p2rank    existence 0.553 | success@3 0.456 | pool   4.2 pockets
+  union     existence 0.930 | success@3 0.693 | pool  12.7 pockets
+  union minus grown100 existence +0.105 [+0.053, +0.158]
+  grown100 misses 20, of which P2Rank covers 12 (0.600)
+  pool growth 1.49x
+
+cv (760 chains)
+  grown30   existence 0.712 | success@3 0.695 | pool   3.0 pockets
+  grown100  existence 0.828 | success@3 0.704 | pool   8.3 pockets
+  p2rank    existence 0.629 | success@3 0.520 | pool   5.8 pockets
+  union     existence 0.883 | success@3 0.704 | pool  14.2 pockets
+  union minus grown100 existence +0.055 [+0.041, +0.072]
+  grown100 misses 131, of which P2Rank covers 42 (0.321)
+  pool growth 1.70x
+
+strict conversion existence -> top-3 is 0.840, so 0.80 needs existence 0.952
+GATE (prereg337.md) stage 2 runs only if strict union existence >= 0.875: 0.930 PASS
+wrote cryptic-pocket/phase337/phase337_stage1.json

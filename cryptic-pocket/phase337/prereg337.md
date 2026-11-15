@@ -112,3 +112,25 @@ If no arm clears +0.02 on CV, the realizable part of the +0.105 is zero by every
 (it buys more of a term that cannot be converted), and the remaining option is a trained scorer over the union pool, which is
 Phase 331's method over a pool that now contains the answer 0.930 of the time rather than 0.825. That would be a GPU phase and
 is not authorised by this scope.
+
+## Stage 1b result
+
+```
+base   cv success@3 0.695 size 10.1 precision 0.330 (guard needs <= 25 and >= 0.304) passes
+  psum    success@3 0.687 (-0.008) @1 0.518 size  22.3 precision 0.228 guard out
+  pmean   success@3 0.682 (-0.013) @1 0.482 size  18.4 precision 0.255 guard out
+  ptop5   success@3 0.684 (-0.011) @1 0.504 size  21.1 precision 0.242 guard out
+  pmax    success@3 0.674 (-0.021) @1 0.472 size  20.7 precision 0.241 guard out
+  p2mean  success@3 0.526 (-0.169) @1 0.313 size  16.1 precision 0.210 guard out
+  mix     success@3 0.650 (-0.045) @1 0.487 size  20.7 precision 0.228 guard out
+  pprod   success@3 0.612 (-0.083) @1 0.429 size  18.2 precision 0.233 guard out
+arms clearing the bar with the guard: none
+```
+
+Not one of the seven beats the reference, and every one fails the precision half of the guard that the reference passes, because
+the added P2Rank pockets are larger and dilute the top-3 residue list. The three arms carrying information the model does not
+have (`p2mean`, `mix`, `pprod`) are the three worst, so the independent signal is not merely unhelpful, it is actively worse
+than the model's own probabilities at saying which candidate is the site.
+
+The kill criterion fired. Stage 2 was not run, correctly: it buys more of the term that stage 1b just showed cannot be
+converted. What remains is a trained scorer over the union pool, which is a GPU phase and is not authorised by this scope.

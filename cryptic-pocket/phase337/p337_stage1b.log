@@ -1,0 +1,15 @@
+reference, the shipped Phase 327 configuration: cv 0.695, strict 0.693
+base   cv success@3 0.695 size 10.1 precision 0.330 (guard needs <= 25 and >= 0.304) passes
+
+CV selection (the instrument; bar is +0.020 over 0.695):
+  psum    success@3 0.687 (-0.008) @1 0.518 size  22.3 precision 0.228 guard out 
+  pmean   success@3 0.682 (-0.013) @1 0.482 size  18.4 precision 0.255 guard out 
+  ptop5   success@3 0.684 (-0.011) @1 0.504 size  21.1 precision 0.242 guard out 
+  pmax    success@3 0.674 (-0.021) @1 0.472 size  20.7 precision 0.241 guard out 
+  p2mean  success@3 0.526 (-0.169) @1 0.313 size  16.1 precision 0.210 guard out 
+  mix     success@3 0.650 (-0.045) @1 0.487 size  20.7 precision 0.228 guard out 
+  pprod   success@3 0.612 (-0.083) @1 0.429 size  18.2 precision 0.233 guard out 
+
+arms clearing the bar with the guard: none
+KILL CRITERION (prereg337.md): no label-free rule converts the union pool, stage 2 is not run, and what remains is a trained scorer over the union pool, which is a GPU phase this scope does not authorise.
+wrote cryptic-pocket/phase337/phase337_stage1b.json

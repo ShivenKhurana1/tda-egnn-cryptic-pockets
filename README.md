@@ -1062,6 +1062,38 @@ exposure geometry:
   final336_strict.json, final336_primary.json, phase336d_result.json; logs p336_census.log, p336_sites.log, p336_strict.log,
   p336_final.log, p336_supply.log, p336_analyze.log.
 
+* Phase 337 (is the candidate-existence ceiling real? local CPU, no training, no GPU): the ceiling is NOT real, and that corrects the
+  reading of five earlier phases, but no label-free rule realises any of the headroom. Motivation: Phases 331, 334, 335 and 336 are all
+  null and all cap near 0.82 candidate existence, which looked like a ceiling. The common structure is that every one of them changes
+  how candidates are selected while the pool itself is grown from the model's own per-residue probabilities, so existence and the
+  probability map are the same object and nothing downstream can reach a site the probabilities never propose. The target decomposes as
+  existence times conversion, 0.825 x 0.840 = 0.693 on strict, so reaching 0.80 needs existence 0.952 at the current conversion.
+  Stage 1, pools from the records already on disk (the Phase 327 grouping and hit rule imported, not copied): adding P2Rank 2.5.1's own
+  apo pockets to the grown pool raises strict existence from 0.825 to 0.930, paired +0.105 [+0.053, +0.158], and on CV from 0.828 to
+  0.883, +0.055 [+0.041, +0.072]. P2Rank covers 12 of the 20 strict chains the grown pool misses entirely, 0.600, for a pool 1.49x
+  larger. That is notable because strict crypticity is defined by low apo P2Rank probability at the site, so apo P2Rank is the member of
+  the generator family this set is selected against, and it still recovers most of the misses. Existence is detectable; 0.825 was a
+  property of probability-derived pools, not a property of the problem.
+  The diagnosis that reordered the phase, recorded as an amendment before anything else ran: grown30 converts existence 0.702 into
+  success@3 0.693, a conversion of 0.99, while grown100 converts 0.825 into the same 0.693, a conversion of 0.84. An extra 0.123 of
+  existence had already bought nothing, so existence had stopped being the binding term and realisability had become it. Stage 2 (the
+  same detector on the siblings and the AlphaFold model) buys more existence, which is no longer the scarce term, so the cheap
+  label-free form of stage 3 was run first instead.
+  Stage 1b, seven label-free rules over the merged union pool, selected on CV and with Phase 327's guard measured on base first (base
+  passes at size 10.1 and precision 0.330 against a 0.304 floor): not one beats the reference 0.695. psum 0.687, ptop5 0.684, pmean
+  0.682, pmax 0.674, mix 0.650, pprod 0.612, p2mean 0.526, and every arm fails the precision half of the guard because the added P2Rank
+  pockets are larger and dilute the top-3 residue list. The three arms carrying information the model does not have (p2mean, mix, pprod)
+  are the three worst, so the independent signal is worse than the model's own probabilities at saying which candidate is the site.
+  The kill criterion fired and stage 2 was not run, since it buys the term that cannot be converted.
+  Reading, and it reframes every null since Phase 331: the pocket-level failure is not detection, it is selection. The site is among the
+  candidates 0.930 of the time on strict and the model picks it into the top 3 only 0.693 of the time, so the 0.237 that separates them
+  is entirely a scoring failure, and six phases of nulls are all the same null seen from different sides. What is left with a real
+  mechanism is one unrun experiment, a trained scorer over the union pool, which is Phase 331's method over a pool that holds the answer
+  0.930 of the time rather than 0.825; Phase 331 failed over the smaller pool, so the prior is poor, and it needs GPU this scope does
+  not authorise.
+  Code: cryptic-pocket/phase337/exists337.py, rank337.py; scope337.md, prereg337.md, phase337_stage1.json, phase337_stage1b.json;
+  logs p337_stage1.log, p337_stage1b.log.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
