@@ -79,6 +79,10 @@ cells[i]["source"] = t
 i = find("Cell 2 - The frozen")
 cells[i]["source"] = f"## Cell 2 - The {N}-chain mined manifest, and the apo structures from RCSB"
 
+i = find("prospective chains: {len(entries)}")
+cells[i]["source"] = rep(src(i), 'print(f"prospective chains: {len(entries)}',
+                         'print(f"mined cryptic chains: {len(entries)}')
+
 d = ROOT_OUT / SLUG
 d.mkdir(parents=True, exist_ok=True)
 o = d / "phase336c_featurize.ipynb"
