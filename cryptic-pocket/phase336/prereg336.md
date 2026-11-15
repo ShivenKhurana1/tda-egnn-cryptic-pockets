@@ -62,3 +62,31 @@ accident and should be treated as such.
 
 The pool grows 28% in `expand`, so fits take longer than the measured 1.25 min; the kernel keeps Phase 306's budget guard and
 saves incrementally, and the GPU quota is not to be circumvented.
+
+## Result, appended after the run
+
+`base` and `expand`, 8 seeds x 4 folds each, kernel `blackpearls1/phase336d-expanded-cv`, 58 GPU minutes in one session.
+Analysis by `analyze336.py`, written and committed before the kernel was pushed.
+
+```
+  base        cryptic-enriched AUC 0.7748 | rest 0.9473 | pooled PR 0.4618 | success@3 0.695 | exists@K100 0.836
+  expand      cryptic-enriched AUC 0.7766 | rest 0.9481 | pooled PR 0.4656 | success@3 0.686 | exists@K100 0.817
+
+expand vs base: PRIMARY cryptic-enriched AUC +0.0018 [-0.0029, +0.0067] p 0.4880 Holm 0.4880 -> not confirmed
+                GUARD pooled PR +0.0038 [-0.0039, +0.0133] passes
+  AP           +0.0082 [+0.0019, +0.0146]
+  rest AUC     +0.0008 [-0.0006, +0.0023]
+  success@3    -0.0092 [-0.0329, +0.0132]
+  exists@K100  -0.0184 [-0.0408, +0.0026]
+  per-seed primary +0.0031, 6/8 up, t p 0.326, W p 0.461
+  ADOPT BAR success@3 0.686 vs base 0.695 = -0.009 against +0.02: NOT MET
+  WATCHED exists@K100 0.817 vs base 0.836 = -0.018
+  DECISION: not adopted
+```
+
+`expand_all` was not run, because the prereg makes it conditional on `expand` moving the primary endpoint and it did not. The
+deployment run (strict-114, test sets, prospective sets) was not run either, because it is conditional on the adopt bar.
+
+The expectation recorded in advance was that a real supply effect would show as candidate existence at K=100 rising above
+0.833. It fell to 0.817, with an interval that includes zero, so the fall itself is not established, but the mechanism the
+hypothesis predicted is absent and the direction is the wrong one.

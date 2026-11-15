@@ -1027,6 +1027,41 @@ exposure geometry:
   Code: cryptic-pocket/phase335/precheck335.py, recentre335.py; scope335.md, prereg335.md, phase335_precheck.json,
   phase335_tier1.json; logs p335_precheck.log, p335_tier1.log.
 
+* Phase 336 (does more strictly cryptic training supply raise the metric? local CPU mining plus three Kaggle T4 kernels): NULL at this
+  dose, and the supply route closes with the other three. Motivation: Phases 331, 334 and 335 closed ranking, objective and geometry,
+  each capping near 0.82 candidate existence, which left only the training supply, and Phase 332 had measured that just 9% of the
+  fine-tuning chains are strictly cryptic. The blocker was never the PDB. Phase 333 stage 1 found little new data only because it
+  required the holo entry to be released after 2024-05-08, a condition the prospective framing needed and training does not.
+  Mining (local, read-only RCSB, the Phase 333 stage 2 labeller imported rather than copied, so the 4.5 A rule, the ligand curation
+  lists and the site transfer are the same code): the pre-2024 PDB yields 3,719 candidate accessions against the 1,136 Gate A needed,
+  of which 3,668 were supply Phase 333 never counted. Labelling and the Phase 327b crypticity screen give 493 verified strictly
+  cryptic non-redundant chains, 7.6x the 65 Phase 333 found, with site size median 14 IQR 10-18 against CryptoBench's 13 IQR 8-19, so
+  the recovered rule transferred. All 731 Phase 333 accessions and all their 30% homologs were excluded at the census, which is what
+  keeps the Phase 333 prospective 65 a valid test set.
+  Label quality, found before training and acted on: NAG alone is 100 of the 493, a glycosylation site that passes the crypticity
+  screen for the wrong reason, because it sits on the surface and so scores low on apo P2Rank. A pre-registered primary supply of 213
+  chains (unambiguous ligand, at least 8 site residues) was fixed before the GPU run, with the full 493 as a secondary arm.
+  Arm: the 213 chains enter the training half of every fold, the held-out set stays exactly the 760 CryptoBench CV chains in their own
+  folds, and prediction is the deployed combination (apo + Phase 321a PDB siblings + Phase 322a AlphaFold model). The pool grows 760 to
+  973 and the strictly cryptic share of it grows about 9% to about 29%.
+  Result, 8 seeds x 4 folds per arm: primary cryptic-enriched per-protein AUC +0.0018 [-0.0029, +0.0067] p 0.488, 0.7766 against 0.7748,
+  not confirmed. Pocket success@3 0.686 against 0.695, so -0.009 against the +0.02 bar, NOT MET. The Phase 332c guard passes, pooled PR
+  +0.0038 [-0.0039, +0.0133], and pooled AP is the one positive with an interval clear of zero, +0.0082 [+0.0019, +0.0146]. Candidate
+  existence at K=100 fell, 0.817 against 0.836, -0.018 [-0.041, +0.003].
+  Reading: tripling the cryptic share of the training pool with verified strictly cryptic chains moves the endpoint by two thousandths.
+  The prereg recorded in advance that a real supply effect would show as existence at K=100 rising above 0.833; it fell instead, so the
+  predicted mechanism is absent. The small AP gain says the extra data does sharpen pooled residue probabilities slightly, and the flat
+  per-protein AUC with a fallen existence says that sharpening does not reach the per-protein discrimination the pocket metric reads.
+  At the measured per-chain effect size the supply needed to clear +0.02 is implausible, and the three previously closed routes plus
+  this one all cap in the same place, so what is left is not more of anything already tried: the apo representation itself does not
+  carry where the pocket will open.
+  The secondary 493-chain arm and the deployment run were both left unrun because the prereg made them conditional on the primary
+  moving and the bar being met.
+  Code: cryptic-pocket/phase336/census336.py, prep336.py, sites336.py, finalize336.py, supply336.py, build_nb336c.py,
+  build_nb336c2.py, build_nb336d.py, analyze336.py; scope336.md, prereg336.md, census336_result.json, final336.json,
+  final336_strict.json, final336_primary.json, phase336d_result.json; logs p336_census.log, p336_sites.log, p336_strict.log,
+  p336_final.log, p336_supply.log, p336_analyze.log.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

@@ -1,0 +1,15 @@
+merged 1 prediction file(s): {'base': [0, 1, 2, 3, 4, 5, 6, 7], 'expand': [0, 1, 2, 3, 4, 5, 6, 7]}
+arms ['base', 'expand'] | seeds [0, 1, 2, 3, 4, 5, 6, 7] | chains 760
+held-out cryptic-enriched 379, rest 381
+  base        cryptic-enriched AUC 0.7748 | rest 0.9473 | pooled PR 0.4618 | success@3 0.695 | exists@K100 0.836
+  expand      cryptic-enriched AUC 0.7766 | rest 0.9481 | pooled PR 0.4656 | success@3 0.686 | exists@K100 0.817
+
+expand vs base: PRIMARY cryptic-enriched AUC +0.0018 [-0.0029, +0.0067] p 0.4880 Holm 0.4880 -> not confirmed; GUARD pooled PR +0.0038 [-0.0039, +0.0133] passes
+  AP           +0.0082 [+0.0019, +0.0146]
+  rest AUC     +0.0008 [-0.0006, +0.0023]
+  success@3    -0.0092 [-0.0329, +0.0132]
+  exists@K100  -0.0184 [-0.0408, +0.0026]
+  per-seed primary +0.0031, 6/8 up, t p 0.326, W p 0.461
+  ADOPT BAR success@3 0.686 vs base 0.695 = -0.009 against +0.02: NOT MET
+  WATCHED exists@K100 0.817 vs base 0.836 = -0.018
+  DECISION: not adopted
