@@ -1,0 +1,10 @@
+labelled pairs 2707 | open/closed threshold p2r 0.06255
+apo structures 2670 staged, 2670 to run through P2Rank
+  P2Rank done
+scored 2707 pairs (0 without a usable P2Rank match)
+   STRICTLY CRYPTIC (apo site mean p2rank < 0.06255): 534 of 2707 (19.7%)
+   site size, CryptoBench main sites (n=942): median 13, IQR 8-19
+   site size, new mined pairs  (n=2707): median 14, IQR 10-18
+   apo site mean p2rank: all pairs median 0.2619; strict subset median 0.0246
+   chain length median 295 | holo release dates 1992-01-15T00:00:00Z to 2026-11-11T00:00:00Z
+-> /private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/census/strict336.json and /private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/census/strict336_strict.json

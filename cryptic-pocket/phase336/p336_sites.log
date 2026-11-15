@@ -1,0 +1,33 @@
+candidates 3,719 | entities 20,951 | entries 18,387
+  soi 50/18,387
+  soi 5,050/18,387
+  soi 10,050/18,387
+  soi 15,050/18,387
+  cached soi_flags336 (18,387)
+accessions with an apo entity 3,678 | with a kept-ligand holo entity 3,719 | pairs 3,678
+structures 6,995 available 6,993 [1.6 GB]
+  labelled 0/3,678
+  labelled 200/3,678
+  labelled 400/3,678
+  labelled 600/3,678
+  labelled 800/3,678
+  labelled 1,000/3,678
+  labelled 1,200/3,678
+  labelled 1,400/3,678
+  labelled 1,600/3,678
+  labelled 1,800/3,678
+  labelled 2,000/3,678
+  labelled 2,200/3,678
+  labelled 2,400/3,678
+  labelled 2,600/3,678
+  labelled 2,800/3,678
+  labelled 3,000/3,678
+  labelled 3,200/3,678
+  labelled 3,400/3,678
+  labelled 3,600/3,678
+
+labelled 2,707 of 3,678
+skips: [('site too small', 435), ('no usable holo chain', 191), ('apo chain too short', 73), ('site did not transfer', 61), ('identity 0.25', 18), ('identity 0.27', 18), ('identity 0.24', 14), ('identity 0.29', 13)]
+site size median 14 IQR 10-18 | ambiguous ligand 365
+holo release dates 1992-01-15T00:00:00Z to 2026-11-11T00:00:00Z
+-> /private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/census/sites336.json

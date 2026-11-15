@@ -1,0 +1,19 @@
+curation lists from finalize333.py: 52 phasing, 61 ambiguous, window 150.0-1200.0 Da
+ligands 1,105 | metadata for 1,105
+scored pairs in  2,707
+dropped          34
+   weight below floor                 21
+   weight above window                7
+   phasing agent or lone heavy ion    6
+kept pairs       2,673
+STRICTLY CRYPTIC 525  (unambiguous ligand 361)
+
+non-redundancy at 30% identity
+   525 strict chains in 493 clusters plus 0 unclustered -> 493 non-redundant
+   apo resolution median 1.95 A | chain length median 206 | site size median 8
+   apo site mean p2rank median 0.0246
+   holo release dates 1993-10-31T00:00:00Z to 2026-11-11T00:00:00Z
+   distinct ligands 242 | flagged ligands 152
+
+GATE B (at least 100 verified non-redundant strictly cryptic chains): PASS at 493
+-> /private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/census/final336.json and /private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/census/final336_strict.json

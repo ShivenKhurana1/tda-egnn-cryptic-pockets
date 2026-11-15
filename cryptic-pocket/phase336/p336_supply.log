@@ -1,0 +1,23 @@
+verified strictly cryptic, non-redundant   493
+  minus flagged ligands                    341
+  minus sites under 8 residues (PRIMARY)      213
+
+PRIMARY: 213 chains
+  site size      median 14 IQR 10-17
+  ligand weight  median 426 Da
+  apo resolution median 2.00 A
+  chain length   median 223
+  apo site mean P2Rank median 0.0388
+  distinct ligands 141, commonest COA 9, ADP 8, GDP 8, GSH 7, AMP 6
+  holo release dates 1993-10-31 to 2024-03-27
+
+SECONDARY (all strict): 493 chains
+  site size      median 8 IQR 5-13
+  ligand weight  median 293 Da
+  apo resolution median 1.95 A
+  chain length   median 206
+  apo site mean P2Rank median 0.0246
+  distinct ligands 242, commonest NAG 100, GSH 11, COA 9, ADP 9, MAN 8
+  holo release dates 1993-10-31 to 2026-11-11
+
+-> /tmp/x336/final336_primary.json

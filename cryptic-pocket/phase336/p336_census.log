@@ -1,0 +1,76 @@
+1. every X-ray <= 3.0 A protein entry, by release-date window
+    1970-01-01..1998-07-02: 5,796
+    1998-07-02..2002-01-23: 7,028
+    2002-01-23..2003-11-04: 5,000
+    2003-11-04..2005-08-16: 7,335
+    2005-08-16..2006-07-07: 4,204
+    2006-07-07..2007-05-28: 4,897
+    2007-05-28..2008-04-17: 5,268
+    2008-04-17..2009-03-09: 4,970
+    2009-03-09..2010-01-28: 5,727
+    2010-01-28..2010-12-20: 5,973
+    2010-12-20..2011-11-10: 6,044
+    2011-11-10..2012-10-01: 6,526
+    2012-10-01..2013-08-22: 7,050
+    2013-08-22..2014-07-13: 7,093
+    2014-07-13..2015-06-03: 6,795
+    2015-06-03..2016-04-24: 7,577
+    2016-04-24..2017-03-15: 7,725
+    2017-03-15..2018-02-03: 8,346
+    2018-02-03..2018-12-25: 8,285
+    2018-12-25..2019-11-16: 7,990
+    2019-11-16..2020-10-06: 8,774
+    2020-10-06..2021-08-27: 8,483
+    2021-08-27..2022-07-18: 7,282
+    2022-07-18..2023-06-09: 7,860
+    2023-06-09..2024-04-29: 7,960
+    2024-04-29..2025-03-21: 7,844
+    2025-03-21..2026-02-09: 8,349
+    2026-02-09..2027-01-01: 7,268
+   entries 193,449 [13s]
+2. per entry: release date, real-ligand composition, entity accessions
+   3,869 shards, 3,869 to fetch
+    shard 0/3,869
+    shard 200/3,869
+    shard 400/3,869
+    shard 600/3,869
+    shard 800/3,869
+    shard 1,000/3,869
+    shard 1,200/3,869
+    shard 1,400/3,869
+    shard 1,600/3,869
+    shard 1,800/3,869
+    shard 2,000/3,869
+    shard 2,200/3,869
+    shard 2,400/3,869
+    shard 2,600/3,869
+    shard 2,800/3,869
+    shard 3,000/3,869
+    shard 3,200/3,869
+    shard 3,400/3,869
+    shard 3,600/3,869
+    shard 3,800/3,869
+   detail for 193,449 entries [144s]
+3. apo / holo per accession
+   accessions with a real-ligand entry 21,936
+   accessions with a ligand-free entry 38,452
+   accessions seen at all 50,435
+4. protected accessions
+   CryptoBench 1,298 | evaluations and Phase 333 3,551 | union 4,751
+5. 30% identity clusters
+   cluster file: 1,623,569 entities in 272,566 clusters
+   protected entities 101,348 -> contaminated clusters 5,963
+   cluster coverage of paired accessions 100%
+6. census
+   accessions with a real-ligand entry                            21,936
+     ... that also have a ligand-free entry                        9,953
+     ... minus CryptoBench, evaluation and Phase 333 accessions    6,430
+     ... minus 30% homologs of any of them (CANDIDATES)            3,719
+   homology screen removed 2,711 of 6,430 (42%), Phase 333 saw 38%
+   projected strictly cryptic at CryptoBench's 8.8-13%: 327 to 483 chains
+   at the Phase 333 realised yield of 9.0% of candidate accessions: 335 chains
+   of the candidates, 51 have their first real ligand after 2024-05-08 and 3,668 are pre-cutoff supply Phase 333 never counted
+
+   GATE A (1,136 accessions needed for 100 chains at the 8.8% floor): PASS
+
+done [2.5 min] -> /private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/census/census336_result.json
