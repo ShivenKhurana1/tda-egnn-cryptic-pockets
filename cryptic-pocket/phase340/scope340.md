@@ -104,3 +104,43 @@ for itself.
 Provenance note: `p327_records.pkl` was removed in the storage cleanup and is rebuilt from the Phase 322b and 322e kernel outputs
 by `phase327/records327.py`, the same recovery route Phase 339 used, with the staged apo structures and P2Rank output that the
 cleanup deliberately kept.
+
+## Powered result, and the decision
+
+`powered340.py`, 940 of the 942 chains scored (2 skipped for a missing ligand copy), the same measurement and the same gate.
+
+```
+all        940 chains, interfacial 15 (1.6%)
+  top-3 success  interfacial 0.333 [0.133, 0.600] | rest 0.711 [0.683, 0.741] | difference -0.378 [-0.600, -0.121]
+  per-protein AUC interfacial 0.726 | rest 0.866 | difference -0.140 [-0.253, -0.032]
+cv         759 chains, interfacial 12 (1.6%): top-3 difference -0.367 [-0.621, -0.093], AUC -0.127 [-0.253, -0.012]
+test other 165 chains, interfacial  3 (1.8%): top-3 difference -0.451 [-0.827, +0.198]
+strict      16 chains, interfacial  0
+GATE: at least 100 interfacial False (15); deficit at least 0.15 with interval below zero True -> stage 2 DOES NOT RUN
+maximum gain if the deficit were closed entirely: share 0.016 x deficit 0.378 = +0.006 on the full set
+```
+
+The two halves of the gate swapped places, and the result is more interesting than either outcome would have been alone.
+
+**The deficit is real.** With fifteen interfacial chains instead of twelve, the interval no longer includes zero: a site that is at
+least a quarter on another chain is found in the top 3 for 0.333 of chains against 0.711 for the rest, and its per-protein AUC is
+0.140 lower, both intervals excluding zero and both agreeing in sign and size with the prospective measurement (-0.289 and -0.044
+there). This is the first confirmed mechanism behind the project's misses. Every earlier phase found that selection among
+candidates is what fails; this one names a reason the candidates are wrong in the first place, and it is a reason the model cannot
+do anything about, because the missing part of the pocket is not in its input.
+
+**It cannot move the number.** Only 1.6% of the labelled set is interfacial, and none of the 16 strict CryptoBench test chains is.
+Closing the deficit entirely would gain 0.006 on the instrument. The pre-registered count threshold fails, the derived arithmetic
+agrees with it, and stage 2 does not run. Building assembly-aware inference would be building for a case the benchmark contains
+almost none of.
+
+**The benchmark is the thing that is unrepresentative, not the measurement.** The prospective set, built from the PDB by this
+project's own rule with no curation of what the ligand may touch, is 18.5% interfacial. CryptoBench is 1.6%. The difference is
++0.169 with a 95% interval of +0.078 to +0.266, Fisher p = 1.6e-08. Whether CryptoBench filters such sites deliberately or
+excludes them by construction is not something this measurement can say. What it does say is that the labelled set differs from
+the PDB on exactly the axis where the model is weakest, that the strict instrument is blind to it, and that a user pointing the
+released tool at a real target meets interfacial sites about one time in five and loses about 0.38 of top-3 success when they do.
+
+The honest summary is that this is a confirmed limitation rather than an available improvement. It is documented in the tool's
+README, where it reaches the people it affects, and it is not fixed, because no instrument this project owns could show that a
+fix worked.

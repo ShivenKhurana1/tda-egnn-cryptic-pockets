@@ -1149,6 +1149,32 @@ exposure geometry:
   Code: cryptic-pocket/phase339/case339.py, context339.py, confidence339.py; scope339.md, case_studies.md, phase339_cases.json,
   phase339_context.json, phase339_confidence.json; figures cryptic-pocket/figures/fig_case_studies.png, fig_case_hero.png.
 
+* Phase 340 (is the single-chain input a real weakness? local CPU, no model run): the deficit is CONFIRMED and the fix is still
+  not worth building, which is a different answer from the six nulls before it. Motivation from Phase 339: radiprodil binds in the
+  cleft between two NMDA receptor subunits, and 10 of its 25 contact residues are on a chain the model never sees. Every closed
+  route since Phase 331 re-selected candidates derived from one chain's probabilities; this is the only lead that adds information
+  instead. Stage 1 on the 65 prospective chains: 12 are interfacial by the pre-registered rule (at least a quarter of the ligand's
+  contacts on another chain), top-3 success 0.333 against 0.623, difference -0.289 [-0.577, +0.017]. The gate failed on the
+  interval, so stage 1b asked whether the fix could even apply: only 8 of the 12 have the partner chain near the site in the apo
+  entry the tool is given, 7 of those are current misses, and an apo-side proxy for interfaciality was shown not to work (it flags
+  24 chains and catches 8 of the 12, because a neighbouring chain in a crystal is usually a crystal contact). The measurement was
+  therefore repeated on the project's own instrument with the gate carried over unchanged and its magnitude half derived rather
+  than picked.
+  Powered result, 940 labelled chains with CryptoBench's own main-site ligand: interfacial sites are found in the top 3 for 0.333
+  against 0.711 for the rest, difference -0.378 [-0.600, -0.121], per-protein AUC 0.726 against 0.866, -0.140 [-0.253, -0.032],
+  both intervals excluding zero and both agreeing with the prospective sign and size. That is the first confirmed mechanism behind
+  the project's misses, and it is one the model cannot fix from its input.
+  It still cannot move the number: only 15 of 940 chains are interfacial (1.6%) and none of the 16 strict CryptoBench test chains
+  is, so closing the deficit entirely would gain 0.006. The pre-registered count threshold fails and stage 2 does not run.
+  The finding that matters is about the benchmark rather than the model. A set built straight from the PDB by this project's own
+  site rule is 18.5% interfacial against CryptoBench's 1.6% (difference +0.169 [+0.078, +0.266], Fisher p 1.6e-08), so the labelled
+  set differs from the PDB on exactly the axis where the model is weakest and the strict instrument is blind to it. A user pointing
+  the tool at a real target meets an interfacial site about one time in five and loses about 0.38 of top-3 success when they do.
+  Recorded as a documented limitation in the tool's README rather than fixed, because no instrument this project owns could show
+  that a fix worked.
+  Code: cryptic-pocket/phase340/interface340.py, apoassembly340.py, powered340.py; scope340.md, phase340_interface.json,
+  phase340_apo.json, phase340_powered.json; logs p340_stage1.log, p340_powered.log.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

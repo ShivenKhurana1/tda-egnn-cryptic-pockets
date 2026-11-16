@@ -87,6 +87,19 @@ hit the site, it calls 52% closed in strictly cryptic proteins and 10% in protei
 therefore informative, but about half of all cryptic sites already look partly open to P2Rank. A cavity measure computed without
 P2Rank did not separate the two (AUC 0.61), so the tool has no standalone open/closed call.
 
+### A known weak point: sites between two chains
+
+The model scores one chain. When a pocket is formed partly by a neighbouring chain, the missing half is not in its input, and it
+shows. On the labelled chains whose site has at least a quarter of its ligand contacts on another chain, a top-3 candidate pocket
+finds the site for 0.33 of them against 0.71 for the rest, and per-protein AUC falls from 0.87 to 0.73 (Phase 340; both intervals
+exclude zero). The prospective set behaves the same way, 0.33 against 0.62.
+
+This matters more in practice than the benchmark suggests. Only 1.6% of the labelled set has such a site, and none of the 16
+strict test chains does, but 18.5% of a set built straight from the PDB by the same site rule does (difference +0.169, interval
++0.078 to +0.266). If your target binds its ligand in a cleft between subunits, treat the output as weak evidence: run each chain
+of the assembly separately, look at where the high-probability residues sit relative to the interface, and do not expect the
+candidate pockets to span it, since the grouping cannot place a pocket on residues it never saw.
+
 ## Options
 
 | Option | Effect |

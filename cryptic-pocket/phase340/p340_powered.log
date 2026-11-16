@@ -1,0 +1,28 @@
+942 chains with a CryptoBench main-site record, of 1040 records
+downloading 942 holo entries
+  100/942 scored
+  200/942 scored
+  300/942 scored
+  400/942 scored
+  500/942 scored
+  600/942 scored
+  700/942 scored
+  800/942 scored
+  900/942 scored
+scored 940, skipped 2
+
+all: 940 chains, interfacial 15 (1.6%)
+  top-3 success  interfacial 0.333 CI 0.133-0.600 | rest 0.711 CI 0.683-0.741 | difference -0.378 CI -0.600 to -0.121
+  per-protein AUC interfacial 0.726 | rest 0.866 | difference -0.140 CI -0.253 to -0.032
+
+cv: 759 chains, interfacial 12 (1.6%)
+  top-3 success  interfacial 0.333 CI 0.083-0.583 | rest 0.700 CI 0.667-0.732 | difference -0.367 CI -0.621 to -0.093
+  per-protein AUC interfacial 0.737 | rest 0.864 | difference -0.127 CI -0.253 to -0.012
+
+test other: 165 chains, interfacial 3 (1.8%)
+  top-3 success  interfacial 0.333 CI 0.000-1.000 | rest 0.784 CI 0.716-0.846 | difference -0.451 CI -0.827 to +0.198
+  per-protein AUC interfacial 0.683 | rest 0.898 | difference -0.215 CI -0.507 to +0.020
+
+GATE: at least 100 interfacial False (15); deficit at least 0.15 with interval below zero True  -> stage 2 DOES NOT RUN
+maximum gain if the deficit were closed entirely: share 0.016 x deficit 0.378 = +0.0060 on the full set
+wrote phase340_powered.json
