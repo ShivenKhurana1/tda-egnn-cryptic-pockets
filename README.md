@@ -1119,12 +1119,14 @@ exposure geometry:
   excluding zero, a second prospective set at 0.656, and a released public tool.
   Code: cryptic-pocket/phase338/features338.py, rank338.py; scope338.md, prereg338.md, phase338_result.json; log p338_rank.log.
 
-* Phase 339 (case studies on the prospective set, local CPU, no model run): seven of the 65 prospective proteins examined one at a
+* Phase 339 (case studies on the prospective set, local CPU, no model run): nine of the 65 prospective proteins examined one at a
   time, to show what a single prediction looks like now that every route to a higher number is closed. Selection rule fixed in
   scope339.md before any per-residue prediction was looked at, with the facts already seen listed there: the three largest margins
   over P2Rank among chains with no detectable homolog anywhere in training, the largest margin among chains whose holo entry title
-  names the compound, its runner-up, the largest negative margin and the lowest model AUC. The rule, run mechanically, returns
-  9LRG_AA, 7UAV_A, 3ZJB_A, 5B3J_C, 9ZFN_A, 3MGR_C and 1FL7_A. Nothing here is evidence and no project number depends on it.
+  names the compound, its runner-up, the largest negative margin and the lowest model AUC, plus a breadth rule added later and
+  written into the same file before its chains were named (the highest model AUC in the set, and the largest margin on a human
+  protein). Run mechanically the rules return 9LRG_AA, 7UAV_A, 3ZJB_A, 5B3J_C, 9ZFN_A, 9BA6_A, 5VKJ_A, 3MGR_C and 1FL7_A.
+  Nothing here is evidence and no project number depends on it.
   Provenance: the Phase 333d predictions were not on disk, having been a Kaggle kernel output removed in the storage cleanup. They
   were recovered from the kernel's stored output and reproduce every Phase 333 headline number exactly, which is the check recorded
   before any case was written.
@@ -1132,7 +1134,10 @@ exposure geometry:
   years, no homolog in any training pool): AUC 0.977 against P2Rank's 0.756, 10 of the 11 fragment-site residues in the model's top
   20, site ranks 1 to 21 of 172, top candidate pocket 3.2 A from the site centre at calibrated confidence 0.53. The Tulane virus
   protease with rupintrivir is the second (0.945 against 0.787, both top pockets hit), and Tad1 with cGAMP and KhpB/EloR with RNA are
-  the other clean wins.
+  the other clean wins. The breadth rule adds the two sharpest practical cases: Vibrio cholerae NFeoB, where all 16 GDP-site
+  residues are in the model's top 20 of 252 and the leading pocket is 1.5 A out (AUC 0.998 against 0.705), and human CD22, where a
+  designed sialoside site is found 8.2 years after the apo structure (0.913 against 0.563), reported with the flag that an
+  identical sequence sits in the unlabelled pretraining pool.
   The misses are reported with the structural reason, taken from the holo structures rather than asserted: radiprodil binds in the
   cleft between two NMDA receptor subunits and 10 of its 25 contact residues are on a chain the model never sees, RAPTA-C is an
   organometallic adduct on a flat histone surface whose chain is 97.6% identical to one in the pretraining pool, and the FSH case is
