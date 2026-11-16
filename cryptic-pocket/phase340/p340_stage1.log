@@ -1,0 +1,74 @@
+1FL7_A    ext 0.00 ( 0 of  6 on no other chain)  AUC 0.142  hit@3 False
+1FL7_B    ext 0.00 ( 0 of  3 on no other chain)  AUC 0.237  hit@3 False
+1T8K_A    ext 0.86 (19 of 22 on ['A'])  AUC 0.941  hit@3 True
+1YF9_A    ext 0.00 ( 0 of 13 on no other chain)  AUC 0.404  hit@3 False
+2FST_X    ext 0.00 ( 0 of 17 on no other chain)  AUC 0.976  hit@3 True
+2QFA_A    ext 0.08 ( 1 of 13 on ['C'])  AUC 0.427  hit@3 False
+2RH2_A    ext 0.00 ( 0 of  3 on no other chain)  AUC 0.796  hit@3 True
+38XX_A    ext 0.00 ( 0 of 14 on no other chain)  AUC 0.818  hit@3 False
+39PC_A    ext 0.00 ( 0 of  9 on no other chain)  AUC 0.903  hit@3 False
+3MGR_C    ext 0.14 ( 1 of  7 on ['H'])  AUC 0.287  hit@3 False
+3Q91_A    ext 0.46 ( 6 of 13 on ['A'])  AUC 0.958  hit@3 True
+3QR7_A    ext 0.61 (19 of 31 on ['D', 'F'])  AUC 0.445  hit@3 False
+3ZJB_A    ext 0.00 ( 0 of 11 on no other chain)  AUC 0.977  hit@3 True
+4V0P_A    ext 0.00 ( 0 of  8 on no other chain)  AUC 0.505  hit@3 False
+4V8I_BF   ext 0.07 ( 1 of 15 on ['1P'])  AUC 0.492  hit@3 False
+5B3J_C    ext 0.40 (10 of 25 on ['A'])  AUC 0.717  hit@3 False
+5E0S_A    ext 0.35 ( 7 of 20 on ['A'])  AUC 0.477  hit@3 False
+5MDR_A    ext 0.50 ( 3 of  6 on ['A', 'B'])  AUC 0.630  hit@3 False
+5UUK_A    ext 0.00 ( 0 of 16 on no other chain)  AUC 0.857  hit@3 True
+5V2N_A    ext 0.06 ( 1 of 16 on ['B'])  AUC 0.881  hit@3 True
+5VKJ_A    ext 0.00 ( 0 of 14 on no other chain)  AUC 0.913  hit@3 True
+5VZ4_B    ext 0.75 ( 9 of 12 on ['B', 'D'])  AUC 0.775  hit@3 False
+6CD9_A    ext 0.00 ( 0 of 20 on no other chain)  AUC 0.924  hit@3 True
+6E5X_A    ext 0.00 ( 0 of  9 on no other chain)  AUC 0.556  hit@3 True
+6NSV_A    ext 0.00 ( 0 of 12 on no other chain)  AUC 0.922  hit@3 True
+7EL6_A    ext 0.09 ( 1 of 11 on ['A'])  AUC 0.959  hit@3 True
+7EOD_A    ext 0.50 ( 6 of 12 on ['B'])  AUC 0.615  hit@3 False
+7KQQ_A    ext 0.00 ( 0 of 16 on no other chain)  AUC 0.923  hit@3 True
+7UAV_A    ext 0.32 ( 8 of 25 on ['H'])  AUC 0.904  hit@3 True
+7UCC_F    ext 0.00 ( 0 of  4 on no other chain)  AUC 0.725  hit@3 True
+7W0Q_A    ext 0.00 ( 0 of 17 on no other chain)  AUC 0.988  hit@3 True
+8CM0_A    ext 0.80 (16 of 20 on ['C'])  AUC 0.475  hit@3 False
+8GDW_AAA  ext 0.00 ( 0 of 12 on no other chain)  AUC 0.996  hit@3 True
+8T7K_A    ext 0.00 ( 0 of 14 on no other chain)  AUC 0.895  hit@3 True
+8V98_B    ext 0.00 ( 0 of  8 on no other chain)  AUC 0.557  hit@3 False
+8XGX_A    ext 0.00 ( 0 of 16 on no other chain)  AUC 0.981  hit@3 True
+9AYN_A    ext 0.00 ( 0 of 13 on no other chain)  AUC 0.962  hit@3 True
+9BA6_A    ext 0.00 ( 0 of 16 on no other chain)  AUC 0.998  hit@3 True
+9CT1_B    ext 0.00 ( 0 of  9 on no other chain)  AUC 0.301  hit@3 False
+9DXV_A    ext 0.00 ( 0 of 13 on no other chain)  AUC 0.990  hit@3 True
+9FM8_A    ext 0.00 ( 0 of 14 on no other chain)  AUC 0.973  hit@3 True
+9GLS_AAA  ext 0.00 ( 0 of  9 on no other chain)  AUC 0.807  hit@3 True
+9IB6_A    ext 0.44 ( 4 of  9 on ['B'])  AUC 0.915  hit@3 True
+9ILS_A    ext 0.00 ( 0 of 27 on no other chain)  AUC 0.992  hit@3 True
+9IOM_A    ext 0.00 ( 0 of 21 on no other chain)  AUC 0.499  hit@3 False
+9JD1_C    ext 0.00 ( 0 of  4 on no other chain)  AUC 0.705  hit@3 True
+9JQS_A    ext 0.37 ( 7 of 19 on ['A'])  AUC 0.810  hit@3 False
+9JZY_A    ext 0.00 ( 0 of  6 on no other chain)  AUC 0.747  hit@3 False
+9KBC_A    ext 0.00 ( 0 of 23 on no other chain)  AUC 0.975  hit@3 True
+9KDS_A    ext 0.00 ( 0 of 16 on no other chain)  AUC 0.995  hit@3 True
+9LRG_AA   ext 0.00 ( 0 of  6 on no other chain)  AUC 0.890  hit@3 True
+9M2Z_A    ext 0.00 ( 0 of 22 on no other chain)  AUC 0.960  hit@3 True
+9MUK_A    ext 0.00 ( 0 of 21 on no other chain)  AUC 0.987  hit@3 True
+9O16_A    ext 0.00 ( 0 of 21 on no other chain)  AUC 0.726  hit@3 False
+9O8V_A    ext 0.00 ( 0 of 14 on no other chain)  AUC 0.942  hit@3 True
+9PNJ_A    ext 0.00 ( 0 of 11 on no other chain)  AUC 0.419  hit@3 False
+9PSJ_A    ext 0.00 ( 0 of 15 on no other chain)  AUC 0.681  hit@3 False
+9Q5E_A    ext 0.00 ( 0 of 13 on no other chain)  AUC 0.877  hit@3 False
+9QMD_A    ext 0.00 ( 0 of 14 on no other chain)  AUC 0.944  hit@3 True
+9U7U_A    ext 0.00 ( 0 of  8 on no other chain)  AUC 0.281  hit@3 False
+9V9B_A    ext 0.00 ( 0 of 12 on no other chain)  AUC 0.979  hit@3 True
+9YBR_A    ext 0.00 ( 0 of 13 on no other chain)  AUC 0.576  hit@3 False
+9ZFN_A    ext 0.00 ( 0 of 23 on no other chain)  AUC 0.945  hit@3 True
+9ZJM_A    ext 0.00 ( 0 of 12 on no other chain)  AUC 0.983  hit@3 True
+9ZK4_A    ext 0.00 ( 0 of  5 on no other chain)  AUC 0.428  hit@3 False
+
+65 chains; external fraction >= 0.25: 12; median external fraction 0.000
+interfacial   n 12  AUC 0.722 CI 0.614-0.825  top-3 success 0.333 CI 0.083-0.583 (n 12)
+single chain  n 53  AUC 0.766 CI 0.698-0.831  top-3 success 0.623 CI 0.491-0.755 (n 53)
+interfacial minus single chain, top-3 success: -0.289 CI -0.577 to +0.017
+interfacial minus single chain, AUC: -0.044 CI -0.172 to +0.079
+
+GATE: at least 12 interfacial True (12); deficit at least 0.15 with interval below zero False  -> stage 2 DOES NOT RUN
+wrote phase340_interface.json

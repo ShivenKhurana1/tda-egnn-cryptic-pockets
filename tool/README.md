@@ -72,6 +72,12 @@ The model's own pockets also beat P2Rank's apo pockets re-ranked by the model (s
 site (isotonic, Phase 329; calibration error 0.036 on test pockets). It runs from about 0.1 to 0.6. It is a lower bound: a pocket at a
 real but unlabelled binding site counts as a miss, and Phase 326 found that most confident misses are such sites.
 
+On the 65 prospective proteins of Phase 333, whose ligand-bound structures were released after the model's training data, the number
+separates outcomes: where the top candidate pocket reaches a confidence of 0.40 or more, a top-3 pocket hits the site for 0.69 of
+chains (42 chains), against 0.35 below that (23 chains), a difference of +0.34 with a 95% interval of +0.09 to +0.57 (Phase 339). The
+0.40 cut was chosen after seeing the result, so read it as a rule of thumb rather than a validated threshold: a low confidence is a
+reason to treat the pockets as a shortlist, not a prediction.
+
 **Open or closed** (`--p2rank`, needs Java 17 or later and [P2Rank 2.5.1](https://github.com/rdk/p2rank/releases/tag/2.5.1)). P2Rank
 predicts ligand-binding pockets from a single structure, so it sees pockets that are already open. A candidate pocket is `open` when
 its residues' mean P2Rank probability in the input structure exceeds 0.063, meaning a pocket is already visible there and is likely

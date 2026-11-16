@@ -1,0 +1,654 @@
+{
+ "near": 6.0,
+ "rows": [
+  {
+   "key": "1FL7_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.142,
+   "apo_protein_chains": 4,
+   "partner_residues_near_site": 1,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "1FL7_B",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.237,
+   "apo_protein_chains": 4,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "1T8K_A",
+   "external_fraction": 0.864,
+   "hit3": true,
+   "auc": 0.941,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "1YF9_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.404,
+   "apo_protein_chains": 3,
+   "partner_residues_near_site": 9,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "2FST_X",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.976,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "2QFA_A",
+   "external_fraction": 0.077,
+   "hit3": false,
+   "auc": 0.427,
+   "apo_protein_chains": 3,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "2RH2_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.796,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "38XX_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.818,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 3,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "39PC_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.903,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "3MGR_C",
+   "external_fraction": 0.143,
+   "hit3": false,
+   "auc": 0.287,
+   "apo_protein_chains": 8,
+   "partner_residues_near_site": 10,
+   "partner_chains_near_site": [
+    "D"
+   ]
+  },
+  {
+   "key": "3Q91_A",
+   "external_fraction": 0.462,
+   "hit3": true,
+   "auc": 0.958,
+   "apo_protein_chains": 4,
+   "partner_residues_near_site": 1,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "3QR7_A",
+   "external_fraction": 0.613,
+   "hit3": false,
+   "auc": 0.445,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 3,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "3ZJB_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.977,
+   "apo_protein_chains": 3,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "4V0P_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.505,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "4V8I_BF",
+   "external_fraction": 0.067,
+   "hit3": false,
+   "auc": 0.492,
+   "apo_protein_chains": 100,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "5B3J_C",
+   "external_fraction": 0.4,
+   "hit3": false,
+   "auc": 0.717,
+   "apo_protein_chains": 8,
+   "partner_residues_near_site": 26,
+   "partner_chains_near_site": [
+    "A"
+   ]
+  },
+  {
+   "key": "5E0S_A",
+   "external_fraction": 0.35,
+   "hit3": false,
+   "auc": 0.477,
+   "apo_protein_chains": 28,
+   "partner_residues_near_site": 16,
+   "partner_chains_near_site": [
+    "B",
+    "G"
+   ]
+  },
+  {
+   "key": "5MDR_A",
+   "external_fraction": 0.5,
+   "hit3": false,
+   "auc": 0.63,
+   "apo_protein_chains": 6,
+   "partner_residues_near_site": 9,
+   "partner_chains_near_site": [
+    "C"
+   ]
+  },
+  {
+   "key": "5UUK_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.857,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 15,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "5V2N_A",
+   "external_fraction": 0.062,
+   "hit3": true,
+   "auc": 0.881,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "5VKJ_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.913,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "5VZ4_B",
+   "external_fraction": 0.75,
+   "hit3": false,
+   "auc": 0.775,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 7,
+   "partner_chains_near_site": [
+    "A"
+   ]
+  },
+  {
+   "key": "6CD9_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.924,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 4,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "6E5X_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.556,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 7,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "6NSV_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.922,
+   "apo_protein_chains": 4,
+   "partner_residues_near_site": 6,
+   "partner_chains_near_site": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "key": "7EL6_A",
+   "external_fraction": 0.091,
+   "hit3": true,
+   "auc": 0.959,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "7EOD_A",
+   "external_fraction": 0.5,
+   "hit3": false,
+   "auc": 0.615,
+   "apo_protein_chains": 4,
+   "partner_residues_near_site": 11,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "7KQQ_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.923,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "7UAV_A",
+   "external_fraction": 0.32,
+   "hit3": true,
+   "auc": 0.904,
+   "apo_protein_chains": 5,
+   "partner_residues_near_site": 22,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "7UCC_F",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.725,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 4,
+   "partner_chains_near_site": [
+    "J"
+   ]
+  },
+  {
+   "key": "7W0Q_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.988,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 5,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "8CM0_A",
+   "external_fraction": 0.8,
+   "hit3": false,
+   "auc": 0.475,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "8GDW_AAA",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.996,
+   "apo_protein_chains": 4,
+   "partner_residues_near_site": 4,
+   "partner_chains_near_site": [
+    "DDD"
+   ]
+  },
+  {
+   "key": "8T7K_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.895,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "8V98_B",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.557,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "8XGX_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.981,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9AYN_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.962,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9BA6_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.998,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 1,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "9CT1_B",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.301,
+   "apo_protein_chains": 4,
+   "partner_residues_near_site": 7,
+   "partner_chains_near_site": [
+    "A"
+   ]
+  },
+  {
+   "key": "9DXV_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.99,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 8,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "9FM8_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.973,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9GLS_AAA",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.807,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9IB6_A",
+   "external_fraction": 0.444,
+   "hit3": true,
+   "auc": 0.915,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9ILS_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.992,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 10,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "9IOM_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.499,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9JD1_C",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.705,
+   "apo_protein_chains": 4,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9JQS_A",
+   "external_fraction": 0.368,
+   "hit3": false,
+   "auc": 0.81,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 18,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "9JZY_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.747,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9KBC_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.975,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9KDS_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.995,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9LRG_AA",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.89,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9M2Z_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.96,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9MUK_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.987,
+   "apo_protein_chains": 4,
+   "partner_residues_near_site": 16,
+   "partner_chains_near_site": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "key": "9O16_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.726,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 18,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "9O8V_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.942,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 2,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "9PNJ_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.419,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9PSJ_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.681,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9Q5E_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.877,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9QMD_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.944,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9U7U_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.281,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9V9B_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.979,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9YBR_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.576,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9ZFN_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.945,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 4,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  },
+  {
+   "key": "9ZJM_A",
+   "external_fraction": 0.0,
+   "hit3": true,
+   "auc": 0.983,
+   "apo_protein_chains": 1,
+   "partner_residues_near_site": 0,
+   "partner_chains_near_site": []
+  },
+  {
+   "key": "9ZK4_A",
+   "external_fraction": 0.0,
+   "hit3": false,
+   "auc": 0.428,
+   "apo_protein_chains": 2,
+   "partner_residues_near_site": 1,
+   "partner_chains_near_site": [
+    "B"
+   ]
+  }
+ ],
+ "n_interfacial": 12,
+ "n_fixable": 8
+}
