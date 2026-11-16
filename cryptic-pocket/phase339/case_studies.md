@@ -1,14 +1,16 @@
-# Case studies: seven prospective predictions, in detail
+# Case studies: nine prospective predictions, in detail
 
 Phase 333 measured ECLIPSE on 65 strictly cryptic proteins whose ligand-bound structures were released after the model's training
 data. The result is a per-protein ROC-AUC of 0.742 against P2Rank's 0.640 on the 28 primary chains, a difference of +0.103 with a
 95% interval of +0.051 to +0.151, better on 24 of 28. That is the evidence. This file is not evidence: it is seven of those
 proteins looked at one at a time, so that a reader can see what a single prediction actually looks like.
 
-The seven were chosen by a rule fixed in [`scope339.md`](scope339.md) before any per-residue prediction was examined: the three
+The nine were chosen by a rule fixed in [`scope339.md`](scope339.md) before any per-residue prediction was examined: the three
 largest margins among chains with no detectable homolog anywhere in training, the largest margin among chains whose holo entry
-title names the compound, its runner-up, the largest negative margin, and the lowest model AUC. The last two are misses, and they
-are here because a case-study section that shows only successes is an advertisement.
+title names the compound, its runner-up, the largest negative margin, and the lowest model AUC. Two more were added later under a
+breadth rule written into the same file before the chains were named: the highest model AUC in the set, and the largest margin on
+a human protein. Two of the nine are misses, and they are here because a case-study section that shows only successes is an
+advertisement.
 
 ## How to read a case
 
@@ -120,6 +122,53 @@ candidate pockets hit, at 6.2 A and 6.9 A, with the leading pocket at confidence
 is 29.8% identical, below the leak threshold, and there is nothing in CryptoBench. Of the two drug cases this is the one that
 worked, and it is worth saying plainly that the rule picked the other one first.
 
+## Breadth 1. NFeoB from Vibrio cholerae, the sharpest prediction in the set
+
+**9BA6 chain A, 252 residues. Apo deposited 2024-10-30. GDP complex 9D8B, released 2025-09-03, a gap of 0.8 years.**
+
+FeoB is the ferrous iron transporter that many bacteria depend on, and its N-terminal domain is a G protein: iron uptake is driven
+by GTP binding and hydrolysis there. In Vibrio cholerae, the organism that causes cholera, that makes it an antibacterial target
+of long standing. The later structure catches the domain with GDP bound. P2Rank scores the site at 0.020 on the apo form, so the
+nucleotide pocket is not open before the nucleotide arrives.
+
+| | ECLIPSE | P2Rank |
+|---|---|---|
+| per-protein ROC-AUC | **0.998** | 0.705 |
+| site residues in the top 20 | **16 of 16** | 1 of 16 |
+| rank of the best site residue | **1** | 20 |
+
+This is the highest AUC in the primary set and close to the ceiling of the metric: every one of the sixteen GDP-contact residues
+is in the model's top 20 of 252, fourteen of them in the first fourteen places. The leading candidate pocket, 18 residues, is 1.5 A
+from the site centre with a calibrated confidence of 0.60, and the ligand touches nothing but the labelled chain.
+
+The homology flags are mixed and are reported as they are. The nearest pretraining chain is 29.1% identical and the nearest
+labelled CryptoBench chain 39.7% over the aligned region, but neither clusters with it at 30% identity and 80% coverage, so
+`leak30` is false. G domains are a large and well-represented fold, so unlike TRAF4 this is a case where the model had relatives to
+learn the grammar from, even if it had never seen this protein or its site.
+
+## Breadth 2. Human CD22, a glycomimetic site eight years later
+
+**5VKJ chain A, 312 residues. Apo deposited 2017-10-04. Ligand complex 9ROB, released 2025-12-10, a gap of 8.2 years.**
+
+CD22 is the inhibitory co-receptor that sets the threshold for B-cell activation, which makes it a target from two directions at
+once: dampening it in lymphoma and leukaemia therapy, engaging it to suppress unwanted B-cell responses in autoimmunity. The 2025
+structure has a designed sialoside bound, 647 Da, a sugar scaffold decorated with a dichlorophenyl group of the kind used to build
+high-affinity CD22 ligands. This is the largest margin on a human protein in the primary set.
+
+| | ECLIPSE | P2Rank |
+|---|---|---|
+| per-protein ROC-AUC | **0.913** | 0.563 |
+| site residues in the top 20 | **10 of 14** | 3 of 14 |
+| rank of the best site residue | **1** | 12 |
+
+P2Rank is barely above chance at 0.563 and its best site residue is 12th; the model's first six ranks are all site residues, and
+its single candidate pocket, 24 residues, sits 3.1 A from the site centre at confidence 0.53.
+
+The caveat here is the largest of any case and belongs in the open: an identical sequence is present in the unlabelled pretraining
+pool, and `leak30` is true. The model had seen this protein's structure during pretraining, though never a site label for it, and
+never this ligand. It is included because the rule selected it and because the rule was written to find a human target, not because
+it is the cleanest test. TRAF4 is the clean human case; this one shows the method on a target a pharmacologist would recognise.
+
 ## Miss 1. RAPTA-C on the nucleosome, where there is no pocket to find
 
 **3MGR chain C, 104 residues. Apo deposited 2010-06-16. Ligand-bound 9RXU, released 2026-07-22.**
@@ -146,9 +195,9 @@ This is an instrument limitation, declared here rather than quietly dropped. The
 what makes it unbiased, and the price of a rule is that it admits cases like this one. Both predictors fail together, which is the
 signature of a label problem rather than a model problem.
 
-## What the seven cases show together
+## What the nine cases show together
 
-The wins are not near misses that were rounded up. On TRAF4 and on the Tulane protease the site residues occupy the very top of the
+Six of the nine are wins, and they are not near misses that were rounded up. On TRAF4 and on the Tulane protease the site residues occupy the very top of the
 model's ordering: on TRAF4 all eleven fall in the top 21 of 172, and on the Tulane protease nineteen of twenty-three fall in the
 top 26 of 175, with the top candidate pocket within a few angstroms of where a chemist later put a molecule. On both, P2Rank, run
 on the same unbound structure, is well behind: 0.22 of AUC on TRAF4 and 0.16 on the protease.
@@ -159,7 +208,7 @@ a specific one with an obvious direction.
 
 ### The tool says when it does not know
 
-All three misses carry a low calibrated confidence. Seven chosen cases cannot establish that, so the same question was asked of all
+All three misses carry a low calibrated confidence. Nine chosen cases cannot establish that, so the same question was asked of all
 65 prospective chains in [`confidence339.py`](confidence339.py), using only what a user has without labels:
 
 | top candidate pocket confidence | chains | top-3 pocket success |

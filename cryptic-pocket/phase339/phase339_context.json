@@ -124,6 +124,51 @@
    }
   ]
  },
+ "9BA6_A": {
+  "holo": "9D8B_B",
+  "ligand": "GDP",
+  "copies_in_entry": 4,
+  "contacts": {
+   "B:protein": 16
+  },
+  "n_chains": 1,
+  "nucleic": false,
+  "labelled_chain": "B",
+  "all_copies": [
+   {
+    "A:protein": 15
+   },
+   {
+    "B:protein": 16
+   },
+   {
+    "B:protein": 3,
+    "C:protein": 15
+   },
+   {
+    "D:protein": 15
+   }
+  ]
+ },
+ "5VKJ_A": {
+  "holo": "9ROB_B",
+  "ligand": "A1JJN",
+  "copies_in_entry": 2,
+  "contacts": {
+   "B:protein": 14
+  },
+  "n_chains": 1,
+  "nucleic": false,
+  "labelled_chain": "B",
+  "all_copies": [
+   {
+    "A:protein": 13
+   },
+   {
+    "B:protein": 14
+   }
+  ]
+ },
  "3MGR_C": {
   "holo": "9RXU_G",
   "ligand": "A1JKP",

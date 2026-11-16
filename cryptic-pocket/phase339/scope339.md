@@ -66,3 +66,15 @@ recovery is the same object the prereg scored. No GPU was used and no model was 
 
 CPU minutes. The apo structures arrive with the kernel output, the pocket grouping is the tool's own function, and the figure is
 matplotlib.
+
+## Amendment, after the first seven cases were written
+
+Two further cases were asked for. Adding cases after seeing results is exactly where cherry-picking enters, so the extra rule is
+written here before the two chains are named, and it is as mechanical as the first three:
+
+4. **Breadth.** The chain with the highest model AUC in the primary set, and the chain with the largest margin whose protein is
+   human, each skipped if an earlier rule already selected it. Organism comes from UniProt, not from the author.
+
+The second half of that rule exists because four of the first seven cases are bacterial, viral or rodent proteins, and a reader
+judging a method meant for human drug discovery is entitled to see it on a human target chosen by rule rather than by taste. Both
+chains are reported with their homology flags whatever those turn out to be, as in rule 2.

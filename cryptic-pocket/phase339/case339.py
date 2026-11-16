@@ -64,11 +64,19 @@ NAMED = {k: w for k, w in ((k, next((w for w in ("radiprodil", "rupintrivir", "A
 wins = clean[:3]
 drug = [k for k in PRIMARY if k in NAMED and k not in wins][:1]
 runner = [k for k in PRIMARY if k in NAMED and k not in wins + drug][:1]
+org = {}
+for k in PRIMARY:                                                               # organism for rule 4, from UniProt
+    with urllib.request.urlopen(f"https://rest.uniprot.org/uniprotkb/{M[k]['uniprot']}.json?fields=organism_name") as r:
+        org[k] = json.load(r).get("organism", {}).get("scientificName", "?")
+top_auc = [max(PRIMARY, key=lambda k: ROWS[k]["auc"])]
+human = [k for k in PRIMARY if org[k] == "Homo sapiens" and k not in wins + drug + runner + top_auc][:1]
+breadth = [k for k in top_auc + human if k not in wins + drug + runner]
 miss = [PRIMARY[-1]]                                                            # largest negative margin
 miss += [k for k in sorted(PRIMARY, key=lambda k: ROWS[k]["auc"]) if k not in miss][:1]   # lowest model AUC
 SEL = [("clean win", k) for k in wins] + [("named drug", k) for k in drug] + [("named drug, runner-up", k) for k in runner] \
-    + [("miss", k) for k in miss]
+    + [("breadth", k) for k in breadth] + [("miss", k) for k in miss]
 print(f"clean chains (no homolog anywhere in training): {len(clean)} of 28")
+print("rule 4 organisms:", {k: org[k] for k in top_auc + human})
 print("selected:", ", ".join(f"{k} [{tag}]" for tag, k in SEL))
 
 # ---- per-case facts ------------------------------------------------------------------------------------------------------
@@ -89,7 +97,7 @@ for tag, k in SEL:
                     distance_to_site=round(float(np.linalg.norm(z["centre"] - sc)), 1),
                     hit=bool(np.linalg.norm(z["centre"] - sc) < HIT),
                     residues=[int(rn[j]) for j in z["idx"]]) for i, z in enumerate(pk)]
-    c = dict(key=k, tag=tag, uniprot=m["uniprot"], apo=f"{f['apo']}_{f['apo_chain']}", holo=f"{f['holo']}_{f['holo_chain']}",
+    c = dict(key=k, tag=tag, uniprot=m["uniprot"], organism=org[k], apo=f"{f['apo']}_{f['apo_chain']}", holo=f"{f['holo']}_{f['holo_chain']}",
              apo_date=f["apo_date"], holo_date=f["holo_date"], apo_title=title(f["apo"]), holo_title=TITLES[k],
              gap_years=round((np.datetime64(f["holo_date"]) - np.datetime64(f["apo_date"])).astype(int) / 365.25, 1),
              named_compound=NAMED.get(k), ligand=f["ligand"], ligand_name=f["ligand_name"], ligand_mw=f["ligand_mw"],
