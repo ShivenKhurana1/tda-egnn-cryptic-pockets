@@ -1,0 +1,181 @@
+{
+ "9LRG_AA": {
+  "holo": "9LRI_A",
+  "ligand": "C5P",
+  "copies_in_entry": 1,
+  "contacts": {
+   "A:protein": 6
+  },
+  "n_chains": 1,
+  "nucleic": false,
+  "labelled_chain": "A",
+  "all_copies": [
+   {
+    "A:protein": 6
+   }
+  ]
+ },
+ "7UAV_A": {
+  "holo": "8KBH_I",
+  "ligand": "1SY",
+  "copies_in_entry": 9,
+  "contacts": {
+   "H:protein": 8,
+   "I:protein": 17
+  },
+  "n_chains": 2,
+  "nucleic": false,
+  "labelled_chain": "I",
+  "all_copies": [
+   {
+    "D:protein": 18,
+    "E:protein": 7
+   },
+   {
+    "D:protein": 8,
+    "E:protein": 17
+   },
+   {
+    "F:protein": 17,
+    "G:protein": 7
+   },
+   {
+    "F:protein": 8,
+    "G:protein": 17
+   },
+   {
+    "H:protein": 17,
+    "I:protein": 7
+   },
+   {
+    "H:protein": 8,
+    "I:protein": 17
+   },
+   {
+    "A:protein": 17,
+    "B:protein": 8
+   },
+   {
+    "A:protein": 8,
+    "B:protein": 17
+   },
+   {
+    "C:protein": 17
+   }
+  ]
+ },
+ "3ZJB_A": {
+  "holo": "9OGV_A",
+  "ligand": "A1CA9",
+  "copies_in_entry": 3,
+  "contacts": {
+   "A:protein": 11
+  },
+  "n_chains": 1,
+  "nucleic": false,
+  "labelled_chain": "A",
+  "all_copies": [
+   {
+    "A:protein": 11
+   },
+   {
+    "B:protein": 11
+   },
+   {
+    "C:protein": 11
+   }
+  ]
+ },
+ "5B3J_C": {
+  "holo": "9Q3Y_B",
+  "ligand": "A1CNW",
+  "copies_in_entry": 2,
+  "contacts": {
+   "A:protein": 10,
+   "B:protein": 15
+  },
+  "n_chains": 2,
+  "nucleic": false,
+  "labelled_chain": "B",
+  "all_copies": [
+   {
+    "A:protein": 10,
+    "B:protein": 15
+   },
+   {
+    "C:protein": 10,
+    "D:protein": 14
+   }
+  ]
+ },
+ "9ZFN_A": {
+  "holo": "9ZFQ_A",
+  "ligand": "AG7",
+  "copies_in_entry": 1,
+  "contacts": {
+   "A:protein": 23
+  },
+  "n_chains": 1,
+  "nucleic": false,
+  "labelled_chain": "A",
+  "all_copies": [
+   {
+    "A:protein": 23
+   }
+  ]
+ },
+ "3MGR_C": {
+  "holo": "9RXU_G",
+  "ligand": "A1JKP",
+  "copies_in_entry": 3,
+  "contacts": {
+   "G:protein": 6,
+   "H:protein": 1
+  },
+  "n_chains": 2,
+  "nucleic": false,
+  "labelled_chain": "G",
+  "all_copies": [
+   {
+    "E:protein": 2,
+    "F:protein": 3
+   },
+   {
+    "G:protein": 6,
+    "H:protein": 1
+   },
+   {
+    "H:protein": 3
+   }
+  ]
+ },
+ "1FL7_A": {
+  "holo": "9YXD_A",
+  "ligand": "NAG",
+  "copies_in_entry": 5,
+  "contacts": {
+   "A:protein": 6
+  },
+  "n_chains": 1,
+  "nucleic": false,
+  "labelled_chain": "A",
+  "all_copies": [
+   {
+    "A:protein": 3,
+    "B:protein": 2
+   },
+   {
+    "B:protein": 3
+   },
+   {
+    "B:protein": 3
+   },
+   {
+    "A:protein": 6
+   },
+   {
+    "A:protein": 1
+   }
+  ]
+ }
+}

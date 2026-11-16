@@ -1119,6 +1119,31 @@ exposure geometry:
   excluding zero, a second prospective set at 0.656, and a released public tool.
   Code: cryptic-pocket/phase338/features338.py, rank338.py; scope338.md, prereg338.md, phase338_result.json; log p338_rank.log.
 
+* Phase 339 (case studies on the prospective set, local CPU, no model run): seven of the 65 prospective proteins examined one at a
+  time, to show what a single prediction looks like now that every route to a higher number is closed. Selection rule fixed in
+  scope339.md before any per-residue prediction was looked at, with the facts already seen listed there: the three largest margins
+  over P2Rank among chains with no detectable homolog anywhere in training, the largest margin among chains whose holo entry title
+  names the compound, its runner-up, the largest negative margin and the lowest model AUC. The rule, run mechanically, returns
+  9LRG_AA, 7UAV_A, 3ZJB_A, 5B3J_C, 9ZFN_A, 3MGR_C and 1FL7_A. Nothing here is evidence and no project number depends on it.
+  Provenance: the Phase 333d predictions were not on disk, having been a Kaggle kernel output removed in the storage cleanup. They
+  were recovered from the kernel's stored output and reproduce every Phase 333 headline number exactly, which is the check recorded
+  before any case was written.
+  The headline case is human TRAF4 (3ZJB chain A, apo deposited 2013-12-04, fragment complex 9OGV released 2025-10-22, a gap of 11.9
+  years, no homolog in any training pool): AUC 0.977 against P2Rank's 0.756, 10 of the 11 fragment-site residues in the model's top
+  20, site ranks 1 to 21 of 172, top candidate pocket 3.2 A from the site centre at calibrated confidence 0.53. The Tulane virus
+  protease with rupintrivir is the second (0.945 against 0.787, both top pockets hit), and Tad1 with cGAMP and KhpB/EloR with RNA are
+  the other clean wins.
+  The misses are reported with the structural reason, taken from the holo structures rather than asserted: radiprodil binds in the
+  cleft between two NMDA receptor subunits and 10 of its 25 contact residues are on a chain the model never sees, RAPTA-C is an
+  organometallic adduct on a flat histone surface whose chain is 97.6% identical to one in the pretraining pool, and the FSH case is
+  a label artifact, the ligand being the first sugar of an N-linked glycan, where both predictors fall below chance together.
+  Post hoc observation, flagged as such: all three misses carry a low calibrated confidence, and on all 65 chains a top candidate
+  pocket at confidence 0.40 or above gives top-3 success 0.690 against 0.348 below it, a difference of +0.343 [+0.093, +0.568]. The
+  cut was chosen after seeing the cases and the interval does not pay for that choice. The residue-level version is +0.231 with an
+  interval including zero and is not established.
+  Code: cryptic-pocket/phase339/case339.py, context339.py, confidence339.py; scope339.md, case_studies.md, phase339_cases.json,
+  phase339_context.json, phase339_confidence.json; figures cryptic-pocket/figures/fig_case_studies.png, fig_case_hero.png.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:
