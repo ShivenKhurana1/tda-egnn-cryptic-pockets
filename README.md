@@ -1175,6 +1175,33 @@ exposure geometry:
   Code: cryptic-pocket/phase340/interface340.py, apoassembly340.py, powered340.py; scope340.md, phase340_interface.json,
   phase340_apo.json, phase340_powered.json; logs p340_stage1.log, p340_powered.log.
 
+* Phase 341 (the ligand-complementarity oracle: local CPU, no GPU, no model trained): NULL on the primary, with a real but
+  unusably weak signal underneath. Motivation: Phase 326 says the misses are the model ranking another real site above the
+  labelled one, Phase 312 says the closed conformation is not the missing variable since a perfect holo oracle leaves the misses
+  missed, and Phases 331 to 338 varied only information that is a function of the apo structure. The one thing the model has never
+  been told is what it is looking for, while the dataset records the exact ligand that created each label. This phase does not
+  build a ligand-conditioned model, it measures whether one could work, by handing a pocket scorer the true ligand. A gain would
+  be an upper bound for a model that has to guess the chemotype; a null closes the cheap form of the route.
+  Instrument unchanged from Phase 338 (the same union pools, 14,300 pockets over 1040 chains, same grid, same 5-fold CV by chain,
+  same +0.02 bar, same Phase 327 guard, same single held-out report). Added: nine interactions between pocket chemistry and ligand
+  chemistry, the ligand read from CryptoBench's own main holo entry and from phase277/cryptic_entries.json for the benchmark
+  chains, its descriptors from the RCSB chemical component SMILES through RDKit. Two controls were pre-registered: arm A
+  reproduces Phase 338's protein-only result, and arm A+LIG adds raw ligand descriptors, which are constant within a chain and so
+  must not move a within-chain ranking (measured +0.0013 and +0.0026, as required).
+  Result: the primary arm reaches CV 0.693 against a bar of 0.715, and on the held-out groups the oracle changes strict top-3 by
+  +0.000 (0.699 against 0.699 on the 113 chains whose ligand RDKit can build) and test other by +0.006 [-0.024, +0.036]. Knowing
+  the exact molecule that made the label changes nothing about which pockets are ranked first.
+  The model-free secondary explains it. Paired over chains, hit pocket against best decoy, Holm corrected: hydrophobic match
+  separates on CV (Holm 0.0037, hit pocket wins on 55.9% of chains), polar surface per ligand atom separates on CV and on strict
+  (Holm 0.016 and 0.021, winning on 64.8% of strict chains), and size fit does nothing at all (p 0.64 and 0.38). Complementarity
+  discriminates the site from its best decoy at 55 to 65% where a scorer needs about 90% to move a top-3 list that is already
+  right 70% of the time: the signal is real and an order of magnitude too small.
+  The limit of the null was fixed in advance and holds: this tested complementarity from residue-class composition and pocket
+  volume, so atomistic docking or a learned interaction representation is not ruled out, but it would start with no evidence from
+  here that the information is present at a usable strength.
+  Code: cryptic-pocket/phase341/ligands341.py, oracle341.py; prereg341.md, phase341_ligands.json, phase341_result.json; log
+  p341_oracle.log.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

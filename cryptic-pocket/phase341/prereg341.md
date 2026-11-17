@@ -74,3 +74,45 @@ composition and pocket volume does not separate the true site from the decoys. I
 learned ligand-protein interaction model would fail, and it does not rule out a ligand-conditioned model that learns its own
 interaction representation. It does mean that the cheap version of the idea is dead and that the expensive version would be
 starting without evidence.
+
+## Result
+
+`oracle341.py` on Phase 338's own pools (the same `p338_feats.pkl`, 14,300 pockets over 1040 chains). Three chains are dropped
+because RDKit cannot build their ligand (MO7 and REP are metal clusters, ICA is an obsolete component with no entry), leaving
+1037: cv 758, test other 166, strict 113. The strict baseline on those 113 is 0.699 rather than 0.693 on 114.
+
+```
+baseline (Phase 327 K30 summed order) CV success@3 0.695; adopt bar 0.715
+  A      logistic 0.690 (-0.005) | A      gbm 0.687 (-0.008)      protein-only control, reproduces Phase 338
+  A+LX   logistic 0.689 (-0.007) | A+LX   gbm 0.693 (-0.003)      PRIMARY
+  LX     logistic 0.683 (-0.012) | LX     gbm 0.687 (-0.008)      interactions alone
+  A+LIG  logistic 0.691 (-0.004) | A+LIG  gbm 0.690 (-0.005)      harness check
+  harness check: A+LIG minus A = +0.0013 logistic, +0.0026 gbm, about zero as required
+PRIMARY best ('A+LX', gbm) CV 0.693 against bar 0.715: NOT ADOPTED
+  test other @3 0.783 vs 0.777 (+0.006 [-0.024, +0.036]); @1 0.542 vs 0.572 (-0.030)
+  strict     @3 0.699 vs 0.699 (+0.000 [-0.062, +0.062]); @1 0.504 vs 0.504 (+0.000)
+```
+
+The primary is null, and on the strict set it is null to three decimal places: knowing the exact molecule that made the label
+changes nothing about which pocket is ranked first, second or third.
+
+The secondary says why, and it is more interesting than the primary. The information is there, and it is far too weak to use.
+Comparing each chain's hit pocket with its best-scoring decoy, paired over chains and Holm corrected over the nine interaction
+features:
+
+* hydrophobic match (`hyd x logP`) separates on CV: 0.151 against 0.082, p 0.00037, Holm 0.0037, and the hit pocket wins on 55.9%
+  of chains.
+* polar surface per ligand atom (`vox_atom x TPSA / heavy`) separates on both: CV Holm 0.016, strict Holm 0.021, and on the strict
+  chains the hit pocket wins on 64.8%, the largest single effect in the phase.
+* size fit, the feature most people would bet on, does nothing at all: p 0.64 on CV and 0.38 on strict. A pocket being the right
+  size for the ligand carries no information about whether it is the right pocket.
+
+So complementarity between a pocket and the true ligand discriminates the site from its best decoy at a rate of 55 to 65%, where
+a scorer needs something close to 90% to change a top-3 list that is already right 70% of the time. The signal is real and an
+order of magnitude too small.
+
+**Decision: the kill criterion fires.** The cheap form of ligand conditioning is dead. The limit stated in advance holds: this
+tested complementarity computed from residue-class composition and pocket volume, and a null here does not mean an atomistic
+interaction model or a learned ligand-protein representation would fail. It does mean that such a model would be starting with no
+evidence from this project that the information it needs is present at a usable strength, and that the one place a signal did
+survive on the strict instrument is volume and polar surface, not size matching and not charge.

@@ -1,0 +1,46 @@
+chains with ligand chemistry: 1037 of 1040  {cv 758, test other 166, strict 113}
+baseline (Phase 327 K30 summed order) CV success@3 0.695; adopt bar 0.715
+
+CV selection (5-fold, folds by chain, seed 0):
+  features A      logistic CV success@1 0.517 @3 0.690 (-0.005) size  21.2 precision 0.239 guard out
+  features A      gbm      CV success@1 0.517 @3 0.687 (-0.008) size  21.2 precision 0.238 guard out
+  features A+LX   logistic CV success@1 0.524 @3 0.689 (-0.007) size  21.1 precision 0.240 guard out
+  features A+LX   gbm      CV success@1 0.518 @3 0.693 (-0.003) size  21.3 precision 0.239 guard out
+  features LX     logistic CV success@1 0.447 @3 0.683 (-0.012) size  22.4 precision 0.213 guard out
+  features LX     gbm      CV success@1 0.464 @3 0.687 (-0.008) size  22.2 precision 0.212 guard out
+  features A+LIG  logistic CV success@1 0.516 @3 0.691 (-0.004) size  21.2 precision 0.240 guard out
+  features A+LIG  gbm      CV success@1 0.524 @3 0.690 (-0.005) size  21.2 precision 0.240 guard out
+  harness check, logistic: A+LIG minus A = +0.0013 (must be about zero; ligand descriptors are constant within a chain)
+  harness check, gbm: A+LIG minus A = +0.0026 (must be about zero; ligand descriptors are constant within a chain)
+
+PRIMARY arm best ('A+LX', 'gbm') CV 0.693 against bar 0.715: NOT ADOPTED
+reported once on the held-out groups either way:
+  test other success@1: oracle 0.542 vs baseline 0.572, -0.030 [-0.084, +0.024]
+  test other success@3: oracle 0.783 vs baseline 0.777, +0.006 [-0.024, +0.036]
+  strict     success@1: oracle 0.504 vs baseline 0.504, +0.000 [-0.044, +0.044]
+  strict     success@3: oracle 0.699 vs baseline 0.699, +0.000 [-0.062, +0.062]
+
+SECONDARY, model-free (hit pocket vs the chain's best-scoring non-hit pocket, paired over chains):
+  cv      hydlp     n  666 hit +0.151 decoy +0.082 p 0.000371 Holm 0.00371  SEPARATES
+  cv      voxtpsa   n  666 hit +17.657 decoy +16.891 p 0.00175 Holm 0.0158  SEPARATES
+  cv      packHA    n  666 hit +2.042 decoy +2.060 p 0.0612 Holm 0.489
+  cv      aroar     n  666 hit +0.208 decoy +0.216 p 0.305 Holm 1
+  cv      chgq      n  666 hit -0.003 decoy -0.006 p 0.402 Holm 1
+  cv      sizeHA    n  666 hit -0.064 decoy +0.021 p 0.429 Holm 1
+  cv      fit       n  666 hit -0.046 decoy +0.001 p 0.642 Holm 1
+  cv      depthHA   n  666 hit +1.849 decoy +1.844 p 0.664 Holm 1
+  cv      absfit    n  666 hit +0.685 decoy +0.673 p 0.679 Holm 1
+  cv      polhb     n  666 hit +0.102 decoy +0.102 p 0.886 Holm 0.886
+  strict  voxtpsa   n  105 hit +14.900 decoy +13.288 p 0.00213 Holm 0.0213  SEPARATES
+  strict  depthHA   n  105 hit +1.889 decoy +2.143 p 0.0106 Holm 0.0953
+  strict  chgq      n  105 hit -0.007 decoy +0.006 p 0.11 Holm 0.876
+  strict  packHA    n  105 hit +2.257 decoy +2.225 p 0.158 Holm 1
+  strict  polhb     n  105 hit +0.085 decoy +0.090 p 0.29 Holm 1
+  strict  hydlp     n  105 hit +0.342 decoy +0.239 p 0.316 Holm 1
+  strict  absfit    n  105 hit +0.809 decoy +0.781 p 0.331 Holm 1
+  strict  fit       n  105 hit -0.009 decoy -0.090 p 0.375 Holm 1
+  strict  aroar     n  105 hit +0.198 decoy +0.175 p 0.535 Holm 1
+  strict  sizeHA    n  105 hit +0.012 decoy +0.095 p 0.637 Holm 0.637
+
+KILL CRITERION (prereg341.md): the oracle does not clear the bar. Complementarity computed from residue-class composition and pocket volume does not separate the true site from the decoys, so the cheap form of ligand conditioning is dead; an atomistic or learned interaction model would be starting without evidence.
+wrote phase341_result.json
