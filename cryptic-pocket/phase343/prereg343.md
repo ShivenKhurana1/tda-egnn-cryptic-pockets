@@ -68,3 +68,70 @@ deployed use where the chemotype is unknown. The honest expectation is that it d
 relatives in its training data and poorly on genuinely novel cryptic sites, which would reproduce the Phase 342 pattern from a
 different direction. A clear win would overturn the project's conclusion, and that is the outcome this phase is designed to be
 able to detect.
+
+## Result
+
+`blackpearls1/phase343-cofold`, one T4 session: environment build 60 s, 20 chains in 1,995 s, median 100 s per chain. Boltz-2
+2.2.1 in its own Python 3.11 environment, MSA from the ColabFold server, one diffusion sample, ligands passed as SMILES from the
+RCSB chemical component entries because the newest codes here postdate Boltz-2's bundled dictionary.
+
+```
+chain      lig      dist  boltz  ecl@1  ecl@3  prec   rec  conf
+2RH2_A     59P       4.5   True   True   True  0.50  1.00  0.75
+1FL7_A     NAG      12.2  False  False  False  0.00  0.00  0.84
+3MGR_C     A1JKP     2.9   True  False  False  1.00  0.67  0.91
+1FL7_B     NAG      13.0  False  False  False  0.00  0.00  0.81
+9V9B_A     API       0.5   True  False   True  1.00  0.92  0.95
+3QR7_A     PTY      41.6  False  False  False  0.00  0.00  0.83
+9O8V_A     HC4       0.5   True   True   True  0.93  1.00  0.95
+7UAV_A     1SY       1.0   True  False   True  0.87  0.93  0.85
+2QFA_A     A1JXR    27.0  False  False  False  0.00  0.00  0.76
+9M2Z_A     A1EMO     1.0   True   True   True  0.95  0.95  0.92
+9LRG_AA    C5P       2.1   True  False   True  0.75  1.00  0.95
+9ILS_A     ACO       0.7   True   True   True  0.96  0.93  0.94
+5V2N_A     H81       3.0   True   True   True  0.75  1.00  0.89
+3ZJB_A     A1CA9     4.7   True   True   True  0.57  0.36  0.91
+9ZFN_A     AG7       1.3   True   True   True  0.88  0.96  0.93
+5E0S_A     A1C9P    24.5  False  False  False  0.00  0.00  0.87
+4V8I_BF    ARG      29.0  False  False  False  0.00  0.00  0.76
+9Q5E_A     USR       0.0   True  False  False  1.00  1.00  0.97
+4V0P_A     A1AL3     2.7   True  False  False  0.71  0.62  0.76
+39PC_A     AMP       7.5   True  False  False  0.37  0.78  0.95
+
+Boltz-2 hit       0.700 [0.500, 0.900]
+ECLIPSE success@1 0.350 [0.150, 0.550]    success@3 0.500
+PRIMARY Boltz-2 minus ECLIPSE@1  +0.350 [+0.150, +0.550]
+         Boltz-2 minus ECLIPSE@3  +0.200 [+0.050, +0.400]
+median residue precision 0.732, recall 0.848, Jaccard 0.584
+Boltz-2 confidence 0.903 when right, 0.811 when wrong
+```
+
+**This is the first positive result since Phase 330, and it clears its pre-registered bar.** Boltz-2's single predicted pose
+beats ECLIPSE's best pocket by +0.350 and its best three pockets by +0.200, both intervals excluding zero. The domination is
+total in the ordering sense: there is no chain where ECLIPSE's top three contain the site and Boltz-2 misses it, while there are
+four where Boltz-2 is right and ECLIPSE's top three are all wrong (3MGR RAPTA-C, 9Q5E, 4V0P, 39PC). When Boltz-2 is right it is
+usually very right: median residue precision 0.73 against the true site, recall 0.85, and on 9Q5E the predicted site centroid is
+0.0 A from the true one.
+
+Its six misses are a recognisable list. Two are the FSH glycosylation labels that Phase 339 identified as an artifact of the
+site rule, where both methods fail together. One is a lipid (PTY), one a molecular-tweezer conjugate (A1JXR), one a ribosomal
+amino acid site (ARG), and one is ADEP in the ClpP1P2 complex, which is an inter-chain site of the kind Phase 340 measured and
+which Boltz-2 cannot see either, since it was given one chain. Dropping the two glycan labels, a post hoc cut stated as such,
+Boltz-2 reaches 0.778 against ECLIPSE's 0.389 at rank 1.
+
+## What this does and does not establish
+
+It does not make ECLIPSE wrong, and the comparison is not symmetric in either direction. Boltz-2 is given the true ligand, which
+is the Phase 341 oracle advantage and is why its number is an upper bound for any use where the chemotype is unknown. ECLIPSE is
+given the apo structure, which Boltz-2 never sees. Boltz-2 has very likely seen liganded relatives of these proteins in training,
+the same contamination the Phase 342 deploy arm carried. And this is 20 short chains chosen by a length rule, paired, which is
+enough for the interval above and not enough for a general claim.
+
+What it does establish is that the thing this project could not do, pick the right pocket out of a protein's real sites, is done
+by a generative complex model that was never trained for cryptic pockets at all. Six phases of nulls said the information needed
+for selection was not present in any representation this project had. It was not present in any of them; it is present in a
+model that predicts the complex.
+
+The pre-registered decision rule fires: co-folding is the route. The next phase is to use Boltz-2 as a pocket scorer rather than
+an oracle, which means running it with probe ligands rather than the true one, over the full prospective set and then the strict
+instrument, and that costs GPU that this phase did not spend.

@@ -39,12 +39,21 @@ print(subprocess.run("nvidia-smi --query-gpu=name,memory.total --format=csv,nohe
 code("""
 # Kaggle's image is Python 3.13 and boltz requires >=3.10,<3.13, so the model runs in its own 3.11 environment
 t0 = time.time()
-sh = lambda c: subprocess.run(c, shell=True, text=True, check=True)
-sh("pip -q install uv 2>&1 | tail -1")
-sh("cd /kaggle/temp && uv venv --python 3.11 bz 2>&1 | tail -2")
-sh("cd /kaggle/temp && uv pip install -q --python bz/bin/python torch --index-url https://download.pytorch.org/whl/cu124 2>&1 | tail -2")
-sh("cd /kaggle/temp && uv pip install -q --python bz/bin/python boltz==2.2.1 2>&1 | tail -2")
+def run(c, check=True, tail=600):
+    r = subprocess.run(c, shell=True, text=True, capture_output=True)
+    print("$", c)
+    print(((r.stdout or "") + (r.stderr or ""))[-tail:].rstrip())
+    assert not check or r.returncode == 0, f"exit {r.returncode}"
+    return r
+run("pip -q install -U uv")
+run("uv --version")
+run("uv python install 3.11")
+run("uv venv --python 3.11 /kaggle/temp/bz")
+run("uv pip install --python /kaggle/temp/bz/bin/python torch --index-url https://download.pytorch.org/whl/cu124", tail=300)
+run("uv pip install --python /kaggle/temp/bz/bin/python boltz==2.2.1", tail=300)
 PY = "/kaggle/temp/bz/bin/python"
+BOLTZ = "/kaggle/temp/bz/bin/boltz"          # the console script; python -m boltz is not an entry point
+run("pip -q install biopython")             # not in the Kaggle 3.13 image
 print(subprocess.run(f"{PY} -c 'import torch; print(torch.__version__, torch.cuda.is_available())'", shell=True,
                      text=True, capture_output=True).stdout)
 print("install", time.time() - t0)
@@ -61,7 +70,7 @@ def yml(k):
 order = sorted(D, key=lambda k: D[k]["n"])
 yml(order[0])
 t0 = time.time()
-r = subprocess.run(f"{PY} -m boltz predict {IND}/{order[0]}.yaml --use_msa_server --out_dir {RES} "
+r = subprocess.run(f"{BOLTZ} predict {IND}/{order[0]}.yaml --use_msa_server --out_dir {RES} "
                    f"--diffusion_samples 1 --output_format mmcif --override", shell=True, text=True, capture_output=True)
 print(r.stdout[-1500:]); print(r.stderr[-2500:]); print("smoke test", time.time() - t0, "s")
 print(sorted(p.name for p in RES.rglob("*.cif"))[:5])
@@ -98,7 +107,7 @@ for k in order:
         print("budget reached, stopping at", len(rows)); break
     v = D[k]; yml(k)
     t0 = time.time()
-    r = subprocess.run(f"{PY} -m boltz predict {IND}/{k}.yaml --use_msa_server --out_dir {RES} "
+    r = subprocess.run(f"{BOLTZ} predict {IND}/{k}.yaml --use_msa_server --out_dir {RES} "
                        f"--diffusion_samples 1 --output_format mmcif --override", shell=True, text=True, capture_output=True)
     cifs = sorted(RES.rglob(f"*{k}*model_0.cif"))
     if r.returncode != 0 or not cifs:

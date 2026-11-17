@@ -1231,6 +1231,34 @@ exposure geometry:
   Code: cryptic-pocket/phase342/prep342.py, pools342.py, build_nb342a.py, build_nb342b.py; prereg342.md, phase342a_stats.json,
   phase342b_result.json; logs p342a_retrieval.log, p342b_convert.log.
 
+* Phase 343 (Boltz-2 co-folding against ECLIPSE on structures neither has seen; one Kaggle T4 session): **the first positive
+  result since Phase 330, and it clears its pre-registered bar.** Motivation: Phases 331 to 342 closed every route that reuses
+  this project's own information, and a co-folding model is the one tool class never tried, answering a different question with a
+  different prior, not which residues look like a site but where the molecule actually sits.
+  Design: Boltz-2 trained on the PDB before 2023-06-01 and every Phase 333 prospective holo structure was released after
+  2024-05-15, so none of these complexes is in its training data or in ECLIPSE's. Scope fixed in advance by a length rule for GPU
+  budget, the 20 shortest chains of the primary 28, with ECLIPSE scored on exactly the same 20 so the comparison is paired.
+  Boltz-2 receives the apo chain's sequence and the ligand's SMILES, never a structure or a pocket; ECLIPSE receives the apo
+  structure and no ligand. Predicted site = residues within 4.5 A of the predicted ligand, hit = that set's centroid within 8 A of
+  the true site centroid in apo coordinates, the Phase 327 criterion unchanged, with residue indices shared so no alignment is
+  involved.
+  Result, 20 of 20 chains predicted, median 100 s each: Boltz-2 hit rate 0.700 [0.500, 0.900] against ECLIPSE's success@1 0.350
+  and success@3 0.500. PRIMARY difference against success@1 +0.350 [+0.150, +0.550], against success@3 +0.200 [+0.050, +0.400],
+  both intervals excluding zero. There is no chain where ECLIPSE's top three contain the site and Boltz-2 misses, and four where
+  Boltz-2 is right and ECLIPSE's top three are all wrong. Median residue precision 0.73 and recall 0.85 against the true site;
+  Boltz-2's own confidence reads 0.903 when right and 0.811 when wrong.
+  Its six misses are the categories this project already named: the two FSH glycosylation labels that Phase 339 showed to be a
+  site-rule artifact (both methods fail together), a lipid, a molecular-tweezer conjugate, a ribosomal amino-acid site, and ADEP
+  in ClpP1P2, which is an inter-chain site of the kind Phase 340 measured and which Boltz-2 also cannot see from one chain.
+  Caveats, stated in the prereg before the run: Boltz-2 is given the true ligand, so this is an oracle in the Phase 341 sense and
+  an upper bound for unknown chemotypes; it has very likely seen liganded relatives, the Phase 342 deploy contamination; and 20
+  short chains is enough for the interval above and not for a general claim. What it establishes is that pocket selection, the
+  thing six phases of nulls could not move, is done by a generative complex model that was never trained for cryptic pockets.
+  The pre-registered rule fires and the route is open: use Boltz-2 as a scorer with probe ligands rather than the true one, over
+  the full prospective set and then the strict instrument. That costs GPU this phase did not spend.
+  Code: cryptic-pocket/phase343/prep343.py, build_nb343.py; prereg343.md, phase343_predictions.json, phase343_result.json; log
+  p343_cofold.log.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

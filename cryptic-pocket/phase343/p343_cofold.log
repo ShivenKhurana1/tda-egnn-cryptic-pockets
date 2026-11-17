@@ -1,0 +1,120 @@
+chains 20 | lengths 57 to 225
+Tesla T4, 15360 MiB
+Tesla T4, 15360 MiB
+$ pip -q install -U uv
+uv 0.13.8 (x86_64-unknown-linux-gnu)
+ Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+ + cpython-3.11.18-linux-x86_64-gnu (python3.11)
+d-cu12==10.3.5.147
+ + nvidia-cusolver-cu12==11.6.1.9
+ + nvidia-cusparse-cu12==12.3.1.170
+ + nvidia-cusparselt-cu12==0.6.2
+ + nvidia-nccl-cu12==2.21.5
+ + nvidia-nvjitlink-cu12==12.4.127
+ + nvidia-nvtx-cu12==12.4.127
+ + sympy==1.13.1
+ + torch==2.6.0+cu124
+ + triton==3.2.0
+ + typing-extensions==4.16.0
+ikit-learn==1.6.1
+ + scipy==1.13.1
+ + sentry-sdk==2.75.0
+ + setproctitle==1.3.8
+ + setuptools==84.2.1
+ + six==1.17.0
+ + smmap==5.0.3
+ + threadpoolctl==3.8.0
+ + torchmetrics==1.9.0
+ + tqdm==4.70.1
+ + types-requests==2.33.0.20261030
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + wandb==0.18.7
+ + yarl==1.25.1
+$ pip -q install biopython
+2.6.0+cu124 True
+install 68.24038648605347
+MSA server enabled: https://api.colabfold.com
+MSA server authentication: no credentials provided
+Extracting the CCD data to /root/.boltz/mols. This may take a bit of time. You may change the cache directory with the --cache flag.
+Checking input data.
+Processing 1 inputs with 1 threads.
+Generating MSA for /kaggle/temp/inputs/2RH2_A.yaml with 1 protein entities.
+Calling MSA server for target 2RH2_A with 1 sequences
+MSA server URL: https://api.colabfold.com
+MSA pairing strategy: greedy
+No authentication provided for MSA server
+Running structure prediction for 1 input.
+Predicting: |          | 0/? [00:00<?, ?it/s]
+Predicting:   0%|          | 0/1 [00:00<?, ?it/s]
+Predicting DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s]
+Predicting DataLoader 0: 100%|██████████| 1/1 [00:17<00:00,  0.06it/s]Number of failed examples: 0
+Predicting DataLoader 0: 100%|██████████| 1/1 [00:17<00:00,  0.06it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/150 [elapsed: 00:00 remaining: ?][A
+SUBMIT:   0%|          | 0/150 [elapsed: 00:00 remaining: ?][A
+PENDING:   0%|          | 0/150 [elapsed: 00:00 remaining: ?][ASleeping for 5s. Reason: PENDING
+RUNNING:   0%|          | 0/150 [elapsed: 00:05 remaining: ?][A
+RUNNING:   3%|▎         | 5/150 [elapsed: 00:05 remaining: 02:52][ASleeping for 8s. Reason: RUNNING
+COMPLETE:   3%|▎         | 5/150 [elapsed: 00:14 remaining: 02:52][A
+COMPLETE: 100%|██████████| 150/150 [elapsed: 00:14 remaining: 00:00][A
+COMPLETE: 100%|██████████| 150/150 [elapsed: 00:14 remaining: 00:00]
+100%|██████████| 1/1 [00:15<00:00, 15.16s/it]
+100%|██████████| 1/1 [00:15<00:00, 15.16s/it]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+/kaggle/temp/bz/lib/python3.11/site-packages/pytorch_lightning/trainer/connectors/logger_connector/logger_connector.py:76: Starting from v1.9.0, `tensorboardX` has been removed as a dependency of the `pytorch_lightning` package, due to potential conflicts with other packages in the ML ecosystem. For this reason, `logger=True` will use `CSVLogger` as the default logger, unless the `tensorboard` or `tensorboardX` packages are found. Please `pip install lightning[extra]` or one of them to enable TensorBoard support by default
+/kaggle/temp/bz/lib/python3.11/site-packages/pytorch_lightning/utilities/migration/utils.py:56: The loaded checkpoint was produced with Lightning v2.5.0.post0, which is newer than your current Lightning version: v2.5.0
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+smoke test 180.21345376968384 s
+['2RH2_A_model_0.cif']
+2RH2_A      57 res, 6 contact residues, 62s, conf 0.7487024664878845
+1FL7_A      86 res, 8 contact residues, 61s, conf 0.8356610536575317
+3MGR_C     104 res, 4 contact residues, 70s, conf 0.9116321802139282
+1FL7_B     107 res, 3 contact residues, 100s, conf 0.8110424280166626
+9V9B_A     113 res, 11 contact residues, 97s, conf 0.9455510377883911
+3QR7_A     115 res, 15 contact residues, 77s, conf 0.8295902609825134
+9O8V_A     117 res, 15 contact residues, 108s, conf 0.9499111175537109
+7UAV_A     118 res, 15 contact residues, 73s, conf 0.8535663485527039
+2QFA_A     137 res, 10 contact residues, 100s, conf 0.756858766078949
+9M2Z_A     145 res, 22 contact residues, 97s, conf 0.9217068552970886
+9LRG_AA    147 res, 8 contact residues, 84s, conf 0.9514598846435547
+9ILS_A     154 res, 26 contact residues, 104s, conf 0.939291775226593
+5V2N_A     161 res, 20 contact residues, 118s, conf 0.8885372281074524
+3ZJB_A     172 res, 7 contact residues, 87s, conf 0.9117709994316101
+9ZFN_A     175 res, 25 contact residues, 115s, conf 0.9276449084281921
+5E0S_A     197 res, 17 contact residues, 130s, conf 0.8706874251365662
+4V8I_BF    202 res, 2 contact residues, 134s, conf 0.7604250311851501
+9Q5E_A     205 res, 13 contact residues, 103s, conf 0.9704141616821289
+4V0P_A     209 res, 7 contact residues, 111s, conf 0.7639742493629456
+39PC_A     225 res, 19 contact residues, 166s, conf 0.9526147842407227
+done 20 chains 1994.6782791614532 s
+chain      lig      dist  boltz  ecl@1  ecl@3  prec   rec  conf
+2RH2_A     59P       4.5   True   True   True  0.50  1.00  0.75
+1FL7_A     NAG      12.2  False  False  False  0.00  0.00  0.84
+3MGR_C     A1JKP     2.9   True  False  False  1.00  0.67  0.91
+1FL7_B     NAG      13.0  False  False  False  0.00  0.00  0.81
+9V9B_A     API       0.5   True  False   True  1.00  0.92  0.95
+3QR7_A     PTY      41.6  False  False  False  0.00  0.00  0.83
+9O8V_A     HC4       0.5   True   True   True  0.93  1.00  0.95
+7UAV_A     1SY       1.0   True  False   True  0.87  0.93  0.85
+2QFA_A     A1JXR    27.0  False  False  False  0.00  0.00  0.76
+9M2Z_A     A1EMO     1.0   True   True   True  0.95  0.95  0.92
+9LRG_AA    C5P       2.1   True  False   True  0.75  1.00  0.95
+9ILS_A     ACO       0.7   True   True   True  0.96  0.93  0.94
+5V2N_A     H81       3.0   True   True   True  0.75  1.00  0.89
+3ZJB_A     A1CA9     4.7   True   True   True  0.57  0.36  0.91
+9ZFN_A     AG7       1.3   True   True   True  0.88  0.96  0.93
+5E0S_A     A1C9P    24.5  False  False  False  0.00  0.00  0.87
+4V8I_BF    ARG      29.0  False  False  False  0.00  0.00  0.76
+9Q5E_A     USR       0.0   True  False  False  1.00  1.00  0.97
+4V0P_A     A1AL3     2.7   True  False  False  0.71  0.62  0.76
+39PC_A     AMP       7.5   True  False  False  0.37  0.78  0.95
+scored 20 chains
+Boltz-2 hit        0.700 [0.500, 0.900]
+ECLIPSE success@1  0.350 [0.150, 0.550]   success@3 0.500
+PRIMARY Boltz-2 minus ECLIPSE@1: +0.350 [+0.150, +0.550]
+median residue precision 0.732, recall 0.848, Jaccard 0.584
+confidence when right 0.903, when wrong 0.811
+wrote phase343_result.json
