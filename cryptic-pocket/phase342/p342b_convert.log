@@ -1,0 +1,39 @@
+input at /kaggle/input/datasets/blackpearls1/phase342-retrieval-input retrieval at /kaggle/input/notebooks/blackpearls1/phase342a-retrieval
+['phase283', 'phase327', 'phase331', 'phase342'] ['__notebook__.ipynb', '__output__.json', '__results__.html', 'custom.css', 'phase342a_retrieval.npz', 'phase342a_stats.json']
+rebuilt pools reproduce Phase 338 exactly on all 1040 chains; strict existence 0.930; pockets 14300
+wrote /kaggle/temp/pools.pkl
+pools rebuilt 923.088538646698
+strict  chains with any aligned evidence 0.917; median residue coverage 0.998; median share of residues with a transferred site 0.259
+deploy  chains with any aligned evidence 0.983; median residue coverage 1.000; median share of residues with a transferred site 0.307
+strict  cv         n  760 model AUC 0.862 | prior alone 0.761 (n 698) | model x prior 0.863 (+0.001 [+0.000, +0.002])
+strict  test other n  166 model AUC 0.894 | prior alone 0.806 (n 151) | model x prior 0.896 (+0.002 [+0.001, +0.004])
+strict  strict     n  114 model AUC 0.828 | prior alone 0.717 (n 98) | model x prior 0.832 (+0.004 [+0.002, +0.006])
+deploy  cv         n  760 model AUC 0.862 | prior alone 0.799 (n 745) | model x prior 0.866 (+0.004 [+0.002, +0.005])
+deploy  test other n  166 model AUC 0.894 | prior alone 0.850 (n 164) | model x prior 0.901 (+0.007 [+0.004, +0.011])
+deploy  strict     n  114 model AUC 0.828 | prior alone 0.773 (n 108) | model x prior 0.837 (+0.009 [+0.005, +0.013])
+baseline CV success@3 0.695; adopt bar 0.715
+==== arm strict ====
+  A    logistic CV @1 0.518 @3 0.691 (-0.004) size  21.1 prec 0.239 guard out
+  A    gbm      CV @1 0.501 @3 0.679 (-0.016) size  21.2 prec 0.238 guard out
+  A+R  logistic CV @1 0.524 @3 0.693 (-0.001) size  21.0 prec 0.242 guard out
+  A+R  gbm      CV @1 0.511 @3 0.697 (+0.003) size  21.0 prec 0.243 guard out
+  R    logistic CV @1 0.491 @3 0.668 (-0.026) size  19.9 prec 0.241 guard out
+  R    gbm      CV @1 0.454 @3 0.651 (-0.043) size  19.1 prec 0.242 guard out
+  best A+R arm A+R|gbm: NOT ADOPTED; reported on the held-out groups either way:
+    test other @1: 0.566 vs 0.572 (-0.006 [-0.060, +0.042])
+    test other @3: 0.771 vs 0.777 (-0.006 [-0.042, +0.030])
+    strict     @1: 0.535 vs 0.500 (+0.035 [-0.009, +0.079])
+    strict     @3: 0.693 vs 0.693 (+0.000 [-0.070, +0.070])
+==== arm deploy ====
+  A    logistic CV @1 0.518 @3 0.691 (-0.004) size  21.1 prec 0.239 guard out
+  A    gbm      CV @1 0.501 @3 0.679 (-0.016) size  21.2 prec 0.238 guard out
+  A+R  logistic CV @1 0.528 @3 0.700 (+0.005) size  20.9 prec 0.243 guard out
+  A+R  gbm      CV @1 0.509 @3 0.692 (-0.003) size  20.8 prec 0.244 guard out
+  R    logistic CV @1 0.522 @3 0.692 (-0.003) size  19.8 prec 0.248 guard out
+  R    gbm      CV @1 0.462 @3 0.689 (-0.005) size  18.9 prec 0.252 guard out
+  best A+R arm A+R|logistic: NOT ADOPTED; reported on the held-out groups either way:
+    test other @1: 0.566 vs 0.572 (-0.006 [-0.060, +0.054])
+    test other @3: 0.789 vs 0.777 (+0.012 [-0.018, +0.042])
+    strict     @1: 0.544 vs 0.500 (+0.044 [-0.009, +0.105])
+    strict     @3: 0.693 vs 0.693 (+0.000 [-0.061, +0.061])
+wrote phase342b_result.json

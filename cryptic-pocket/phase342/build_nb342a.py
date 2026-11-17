@@ -29,7 +29,9 @@ import json, os, re, subprocess, sys, time, gzip
 from pathlib import Path
 import numpy as np
 W = Path("/kaggle/temp"); W.mkdir(exist_ok=True); OUT = Path("/kaggle/working")
-IN = Path("/kaggle/input/phase342-retrieval-input")
+IN = next((p.parent for p in Path("/kaggle/input").rglob("chains342.json")), None)
+assert IN is not None, f"input dataset not mounted: {[str(p) for p in Path('/kaggle/input').rglob('*')][:20]}"
+print("input at", IN)
 print(sorted(os.listdir(IN))[:5], len(os.listdir(IN / "queries")), "query structures")
 t0 = time.time()
 sh = lambda c: subprocess.run(c, shell=True, check=True, text=True)
@@ -37,6 +39,15 @@ sh("cd /kaggle/temp && wget -q https://mmseqs.com/foldseek/foldseek-linux-avx2.t
 FS = "/kaggle/temp/foldseek/bin/foldseek"
 sh(f"{FS} version")
 print("foldseek ready", time.time() - t0)
+""")
+
+code("""
+# build the query database FIRST and check it: a malformed query file would otherwise only show up as an empty result after the
+# whole PDB database has been downloaded
+sh(f"{FS} createdb {IN}/queries /kaggle/temp/qdb -v 1")
+nq = sum(1 for _ in open("/kaggle/temp/qdb.lookup"))
+print("query database entries", nq)
+assert nq == len(json.load(open(IN / "chains342.json"))), f"foldseek read {nq} of the query structures"
 """)
 
 code("""
@@ -89,6 +100,7 @@ def tkey(s):
     s = os.path.basename(s)
     for suf in (".cif.gz", ".pdb.gz", ".cif", ".pdb", ".ent"):
         if s.endswith(suf): s = s[: -len(suf)]
+    s = re.sub(r"-assembly\\d+", "", s)            # the PDB database stores assemblies: 1a2f-assembly1_A
     m = re.match(r"^([0-9a-zA-Z]{4})[_\\-]([A-Za-z0-9]+)$", s)
     return (m.group(1).lower(), m.group(2)) if m else None
 
@@ -105,6 +117,8 @@ for line in open("/kaggle/temp/hits.m8"):
     rows.setdefault(q, []).append(dict(t=t, fident=float(p[2]), evalue=float(p[4]), qstart=int(p[6]), tstart=int(p[8]),
                                        qaln=p[10], taln=p[11], tm=float(p[12])))
 print(f"queries with hits {len(rows)} of {len(M)}; unparsed target names {bad_t}")
+fid = np.array([h["fident"] for v in rows.values() for h in v])
+print(f"hits {len(fid)}; identity: below 0.30 {np.mean(fid < 0.30):.3f}, median {np.median(fid):.3f}")
 print("median hits per query", int(np.median([len(v) for v in rows.values()])) if rows else 0)
 tms = np.array([h["tm"] for v in rows.values() for h in v])
 print(f"alntmscore: nonzero {np.mean(tms > 0):.3f}, median {np.median(tms):.3f}, max {tms.max() if len(tms) else 0:.3f}")

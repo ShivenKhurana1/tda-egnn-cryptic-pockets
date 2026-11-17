@@ -1202,6 +1202,35 @@ exposure geometry:
   Code: cryptic-pocket/phase341/ligands341.py, oracle341.py; prereg341.md, phase341_ligands.json, phase341_result.json; log
   p341_oracle.log.
 
+* Phase 342 (the PDB as memory: Foldseek against the whole PDB with BioLiP binding-site transfer; two Kaggle CPU kernels, no GPU
+  quota): NULL on the primary, and the arm that was expected to win fails too, which is the most informative part. Motivation: a
+  person asked where a ligand binds looks for relatives with something already bound, and the model never does. Phase 300c tried
+  this inside CryptoBench (1,107 chains, its own cryptic labels, residue-level endpoint) and found template AUC 0.68 with no
+  template above TM 0.5 for half the test set. Three things changed here: the database is the whole PDB, the evidence is BioLiP's
+  binding sites for every liganded chain in it, and the endpoint is the Phase 327 top-3 pocket metric on the Phase 338 harness.
+  Two arms, fixed in advance: strict drops the query's own entry, anything at 30% identity or above and anything sharing its
+  UniProt accession; deploy drops only the query's entry and the holo entries that defined its label, which is what a user of the
+  tool actually gets.
+  Coverage, which was Phase 300's problem, is gone: 304,013 hits over 1040 queries, 74.7% of them below 30% identity, and even in
+  the strict arm 91.7% of chains keep a usable relative at a median best TM of 0.850. The transferred prior is a real predictor on
+  its own, 0.717 per-protein residue AUC on the strictly cryptic chains against the model's 0.828, and multiplying the two helps
+  with intervals clear of zero: strict +0.004 [+0.002, +0.006], and +0.009 [+0.005, +0.013] in the deploy arm.
+  The primary does not move. Best strict arm CV 0.697 against a bar of 0.715, best deploy arm 0.700, and on the held-out strict
+  114 both report 0.693 against the baseline's 0.693, exactly zero. Both arms raise strict success@1 by three to four points with
+  intervals including zero, recorded as a hint and nothing more. The pre-registration predicted a weak strict arm and a strong
+  deploy arm; the second half of that prediction is wrong, and it matters, because deploy is the contaminated arm where 98% of
+  chains have a relative with a ligand bound at a median TM of 0.99.
+  Reading: retrieval alone ranks pockets almost as well as the model's own probabilities (CV top-3 0.668 against 0.695) and adds
+  nothing on top of them. Three independent information sources now agree, the model's probabilities, P2Rank's apo geometry
+  (Phase 337) and the recorded binding sites of every structural relative in the PDB. Each finds binding sites; none tells the
+  labelled cryptic site from the protein's other real sites.
+  Integrity: the kernel rebuilds Phase 338's pools and asserts they reproduce the stored ones exactly on all 1040 chains before
+  any retrieval feature is added, and the query structures are written from the records themselves so an alignment position is a
+  record index. Three earlier attempts failed on a nested dataset mount, a one-column shift in the hand-written query PDB files
+  and assembly-style target names; all three are recorded in prereg342.md.
+  Code: cryptic-pocket/phase342/prep342.py, pools342.py, build_nb342a.py, build_nb342b.py; prereg342.md, phase342a_stats.json,
+  phase342b_result.json; logs p342a_retrieval.log, p342b_convert.log.
+
 ## Not in this repository
 
 Excluded for size (GitHub 100 MB limit) or because they are re-fetchable; see `.gitignore`:

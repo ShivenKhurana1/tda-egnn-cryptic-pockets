@@ -37,9 +37,10 @@ def write_pdb(path, residues):
             if at not in res:
                 continue
             x, y, z = res[at].coord
-            e = "C" if at != "N" else "N"
-            e = "O" if at == "O" else e
-            lines.append(f"ATOM  {serial:5d} {at:<4s}{name:>3s} A{i:4d}    {x:8.3f}{y:8.3f}{z:8.3f}  1.00  0.00          {e:>2s}")
+            el = at[0]
+            an = f" {at:<3s}" if len(at) < 4 else at          # PDB columns 13-16: a one or two letter atom name starts at 14
+            lines.append(f"ATOM  {serial:5d} {an}{'':1s}{name:>3s} A{i:4d}{'':1s}   "
+                         f"{x:8.3f}{y:8.3f}{z:8.3f}{1.0:6.2f}{0.0:6.2f}{'':10s}{el:>2s}")
             serial += 1
     lines.append("TER")
     lines.append("END")

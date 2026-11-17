@@ -26,7 +26,10 @@ code("""
 import json, os, pickle, shutil, subprocess, sys, time
 from pathlib import Path
 import numpy as np
-IN = Path("/kaggle/input/phase342-retrieval-input"); RET = Path("/kaggle/input/phase342a-retrieval")
+IN = next((p.parent for p in Path("/kaggle/input").rglob("chains342.json")), None)
+RET = next((p.parent for p in Path("/kaggle/input").rglob("phase342a_retrieval.npz")), None)
+assert IN is not None and RET is not None, [str(p) for p in Path("/kaggle/input").rglob("*")][:20]
+print("input at", IN, "retrieval at", RET)
 W = Path("/kaggle/temp/cp"); OUT = Path("/kaggle/working")
 shutil.copytree(IN / "code", W, dirs_exist_ok=True)
 print(sorted(os.listdir(W)), sorted(os.listdir(RET)))
