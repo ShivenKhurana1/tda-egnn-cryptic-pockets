@@ -1,0 +1,83 @@
+parts found: ['/kaggle/input/notebooks/blackpearls1/phase344a-probes/phase344_part0.json', '/kaggle/input/notebooks/blackpearls1/phase344b-probes/phase344_part1.json']
+chains with predictions 64 of 64
+scored 64 chains
+
+chain      lig      best   dist  any3  ecl@1  ecl@3  conf  probe
+1FL7_A     NAG      True    4.8  True  False  False  0.91  sulfonamide
+1FL7_B     NAG      True    7.4  True  False  False  0.87  propanol
+1T8K_A     6VG     False   11.6 False   True   True  0.97  sulfonamide
+1YF9_A     LV1     False   14.6  True  False  False  0.97  benzene
+2FST_X     A1BLA    True    4.1  True   True   True  0.94  benzene
+2QFA_A     A1JXR   False    9.7 False  False  False  0.98  sulfonamide
+2RH2_A     59P      True    3.0  True   True   True  0.94  benzene
+39PC_A     AMP     False   21.8 False  False  False  0.91  benzene
+3MGR_C     A1JKP    True    5.9  True  False  False  0.92  benzene
+3Q91_A     A1ITN   False   15.8  True   True   True  0.92  benzene
+3QR7_A     PTY     False   22.0 False  False  False  0.90  benzene
+3ZJB_A     A1CA9    True    6.3  True   True   True  0.90  sulfonamide
+4V0P_A     A1AL3    True    4.9  True  False  False  0.90  benzene
+4V8I_BF    ARG     False   16.5  True  False  False  0.81  sulfonamide
+5B3J_C     A1CNW   False   30.4 False  False  False  0.91  benzene
+5E0S_A     A1C9P   False   22.8 False  False  False  0.94  sulfonamide
+5MDR_A     LLL     False   18.4 False  False  False  0.91  sulfonamide
+5UUK_A     A1ILX    True    3.7  True  False   True  0.96  benzene
+5V2N_A     H81     False   14.2 False   True   True  0.89  propanol
+5VKJ_A     A1JJN   False   47.0 False   True   True  0.93  benzene
+5VZ4_B     29N      True    7.2  True  False  False  0.94  benzene
+6CD9_A     A1I6F    True    0.8  True   True   True  0.95  sulfonamide
+6E5X_A     A1ECX   False   10.0 False  False   True  0.95  sulfonamide
+6NSV_A     A1I6I    True    5.8  True   True   True  0.96  benzene
+7EL6_A     A1CLY   False   51.1 False   True   True  0.92  benzene
+7EOD_A     A1IS6   False   22.4 False  False  False  0.93  benzene
+7KQQ_A     A1BI5    True    5.7  True   True   True  0.95  sulfonamide
+7UAV_A     1SY     False   12.3  True  False   True  0.91  benzene
+7UCC_F     A1CAO   False   18.2 False  False   True  0.95  benzene
+7W0Q_A     A1IU9    True    3.2  True   True   True  0.95  sulfonamide
+8CM0_A     GDP      True    3.9  True  False  False  0.87  sulfonamide
+8GDW_AAA   HEM      True    5.0  True   True   True  0.93  benzene
+8T7K_A     HIS     False   14.3 False  False   True  0.94  sulfonamide
+8V98_B     P       False   37.8 False  False  False  0.90  benzene
+8XGX_A     UDP     False   19.6 False   True   True  0.94  sulfonamide
+9AYN_A     TYR      True    1.7  True   True   True  0.94  propanol
+9BA6_A     GDP     False   19.0 False   True   True  0.91  benzene
+9CT1_B     MAN     False   23.8 False  False  False  0.89  benzene
+9DXV_A     HLZ      True    0.0  True   True   True  0.97  sulfonamide
+9FM8_A     ATR     False   47.5 False   True   True  0.92  benzene
+9GLS_AAA   A1FCQ   False   14.8 False   True   True  0.91  sulfonamide
+9IB6_A     FUC     False   18.9  True  False   True  0.92  benzene
+9ILS_A     ACO     False   10.7  True   True   True  0.91  benzene
+9IOM_A     A1AEP   False   18.6 False  False  False  0.94  benzene
+9JD1_C     NAG     False   11.8 False  False   True  0.89  benzene
+9JQS_A     A1EDF   False   20.2 False  False  False  0.94  benzene
+9JZY_A     AMP      True    2.1  True  False  False  0.87  sulfonamide
+9KBC_A     NAP     False   25.5 False   True   True  0.92  benzene
+9KDS_A     ADP     False   14.8 False   True   True  0.92  benzene
+9LRG_AA    C5P      True    1.6  True  False   True  0.95  sulfonamide
+9M2Z_A     A1EMO    True    4.3  True   True   True  0.93  sulfonamide
+9MUK_A     SAH     False   32.5 False   True   True  0.90  benzene
+9O16_A     N2L     False    8.4  True  False  False  0.88  benzene
+9O8V_A     HC4      True    3.1  True   True   True  0.95  propanol
+9PNJ_A     FUL     False   20.2 False  False  False  0.90  sulfonamide
+9PSJ_A     A1CK9    True    7.0  True  False  False  0.86  benzene
+9Q5E_A     USR      True    4.5  True  False  False  0.94  propanol
+9QMD_A     SF4      True    7.0  True   True   True  0.91  benzene
+9U7U_A     A1EOD   False   46.5 False  False  False  0.83  sulfonamide
+9V9B_A     API     False   14.6  True  False   True  0.91  propanol
+9YBR_A     A1CT9    True    3.0  True  False  False  0.94  propanol
+9ZFN_A     AG7      True    5.1  True   True   True  0.89  benzene
+9ZJM_A     GMP     False   11.3 False   True   True  0.92  benzene
+9ZK4_A     PPV     False   14.8 False  False  False  0.88  benzene
+
+PRIMARY best-confidence probe vs ECLIPSE@1
+  Boltz-2 probes 0.406 [0.281, 0.531] vs ECLIPSE@1 0.438 [0.312, 0.562]
+  difference -0.031 [-0.188, +0.125]  -> includes zero
+
+SECONDARY any of three probes vs ECLIPSE@3
+  Boltz-2 probes 0.531 [0.406, 0.656] vs ECLIPSE@3 0.578 [0.453, 0.703]
+  difference -0.047 [-0.203, +0.125]  -> includes zero
+probe benzene      hit 0.266 on 64 chains
+probe sulfonamide  hit 0.365 on 63 chains
+probe propanol     hit 0.381 on 63 chains
+confidence when right 0.924, when wrong 0.915
+Phase 333 primary subset (27 chains): probes best 0.444, any 0.593, ECLIPSE@1 0.407, @3 0.519
+wrote phase344_result.json

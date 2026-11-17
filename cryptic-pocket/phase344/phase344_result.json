@@ -1,0 +1,2314 @@
+{
+ "rows": [
+  {
+   "key": "2RH2_A",
+   "n": 57,
+   "ligand": "59P",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 3.0,
+     "hit": true,
+     "conf": 0.9427653551101685,
+     "precision": 0.667,
+     "recall": 0.667
+    },
+    "sulfonamide": {
+     "distance": 1.44,
+     "hit": true,
+     "conf": 0.9269977807998657,
+     "precision": 0.75,
+     "recall": 1.0
+    },
+    "propanol": {
+     "distance": 3.0,
+     "hit": true,
+     "conf": 0.921597421169281,
+     "precision": 0.667,
+     "recall": 0.667
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 3.0,
+   "conf_best": 0.9427653551101685,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "7EOD_A",
+   "n": 70,
+   "ligand": "A1IS6",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 22.37,
+     "hit": false,
+     "conf": 0.9270197749137878,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 24.78,
+     "hit": false,
+     "conf": 0.9037763476371765,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 22.37,
+     "hit": false,
+     "conf": 0.9195725321769714,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 22.37,
+   "conf_best": 0.9270197749137878,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9AYN_A",
+   "n": 80,
+   "ligand": "TYR",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 11.88,
+     "hit": false,
+     "conf": 0.9215041995048523,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 1.87,
+     "hit": true,
+     "conf": 0.9148298501968384,
+     "precision": 0.909,
+     "recall": 0.833
+    },
+    "propanol": {
+     "distance": 1.73,
+     "hit": true,
+     "conf": 0.9445697665214539,
+     "precision": 1.0,
+     "recall": 0.75
+    }
+   },
+   "best_probe": "propanol",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 1.73,
+   "conf_best": 0.9445697665214539,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "8GDW_AAA",
+   "n": 101,
+   "ligand": "HEM",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 4.99,
+     "hit": true,
+     "conf": 0.9279500842094421,
+     "precision": 0.857,
+     "recall": 0.5
+    },
+    "sulfonamide": {
+     "distance": 15.22,
+     "hit": false,
+     "conf": 0.9176802635192871,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 0.68,
+     "hit": true,
+     "conf": 0.921930730342865,
+     "precision": 1.0,
+     "recall": 0.583
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 4.99,
+   "conf_best": 0.9279500842094421,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "1FL7_B",
+   "n": 107,
+   "ligand": "NAG",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 14.69,
+     "hit": false,
+     "conf": 0.8358495831489563,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 12.77,
+     "hit": false,
+     "conf": 0.8385297656059265,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 7.39,
+     "hit": true,
+     "conf": 0.8708099722862244,
+     "precision": 0.2,
+     "recall": 0.333
+    }
+   },
+   "best_probe": "propanol",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 7.39,
+   "conf_best": 0.8708099722862244,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9V9B_A",
+   "n": 113,
+   "ligand": "API",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 24.66,
+     "hit": false,
+     "conf": 0.8920158743858337,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 5.0,
+     "hit": true,
+     "conf": 0.8627795577049255,
+     "precision": 0.545,
+     "recall": 0.5
+    },
+    "propanol": {
+     "distance": 14.55,
+     "hit": false,
+     "conf": 0.9057779312133789,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "propanol",
+   "hit_best": false,
+   "hit_any": true,
+   "distance_best": 14.55,
+   "conf_best": 0.9057779312133789,
+   "eclipse1": false,
+   "eclipse3": true
+  },
+  {
+   "key": "3QR7_A",
+   "n": 115,
+   "ligand": "PTY",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 22.04,
+     "hit": false,
+     "conf": 0.8976225256919861,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 66.76,
+     "hit": false,
+     "conf": 0.8356248736381531,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 69.19,
+     "hit": false,
+     "conf": 0.869591236114502,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 22.04,
+   "conf_best": 0.8976225256919861,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "7UAV_A",
+   "n": 118,
+   "ligand": "1SY",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 12.32,
+     "hit": false,
+     "conf": 0.9140722155570984,
+     "precision": 0.25,
+     "recall": 0.071
+    },
+    "sulfonamide": {
+     "distance": 3.66,
+     "hit": true,
+     "conf": 0.8670194745063782,
+     "precision": 0.857,
+     "recall": 0.429
+    },
+    "propanol": {
+     "distance": 4.82,
+     "hit": true,
+     "conf": 0.8519477844238281,
+     "precision": 0.75,
+     "recall": 0.214
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": true,
+   "distance_best": 12.32,
+   "conf_best": 0.9140722155570984,
+   "eclipse1": false,
+   "eclipse3": true
+  },
+  {
+   "key": "6NSV_A",
+   "n": 128,
+   "ligand": "A1I6I",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 5.83,
+     "hit": true,
+     "conf": 0.9550094604492188,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "sulfonamide": {
+     "distance": 4.52,
+     "hit": true,
+     "conf": 0.9252282381057739,
+     "precision": 1.0,
+     "recall": 0.583
+    },
+    "propanol": {
+     "distance": 5.84,
+     "hit": true,
+     "conf": 0.948890209197998,
+     "precision": 1.0,
+     "recall": 0.333
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 5.83,
+   "conf_best": 0.9550094604492188,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9IB6_A",
+   "n": 134,
+   "ligand": "FUC",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 18.87,
+     "hit": false,
+     "conf": 0.9232900738716125,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 9.47,
+     "hit": false,
+     "conf": 0.8836585879325867,
+     "precision": 0.25,
+     "recall": 0.2
+    },
+    "propanol": {
+     "distance": 0.0,
+     "hit": true,
+     "conf": 0.9062387347221375,
+     "precision": 1.0,
+     "recall": 1.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": true,
+   "distance_best": 18.87,
+   "conf_best": 0.9232900738716125,
+   "eclipse1": false,
+   "eclipse3": true
+  },
+  {
+   "key": "2QFA_A",
+   "n": 137,
+   "ligand": "A1JXR",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 28.34,
+     "hit": false,
+     "conf": 0.9254149794578552,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 9.69,
+     "hit": false,
+     "conf": 0.9751023650169373,
+     "precision": 0.143,
+     "recall": 0.083
+    },
+    "propanol": {
+     "distance": 9.69,
+     "hit": false,
+     "conf": 0.9706344604492188,
+     "precision": 0.143,
+     "recall": 0.083
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 9.69,
+   "conf_best": 0.9751023650169373,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "3Q91_A",
+   "n": 145,
+   "ligand": "A1ITN",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 15.76,
+     "hit": false,
+     "conf": 0.9204121828079224,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 12.44,
+     "hit": false,
+     "conf": 0.8815729022026062,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 4.84,
+     "hit": true,
+     "conf": 0.854269802570343,
+     "precision": 0.5,
+     "recall": 0.333
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": true,
+   "distance_best": 15.76,
+   "conf_best": 0.9204121828079224,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9LRG_AA",
+   "n": 147,
+   "ligand": "C5P",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 27.36,
+     "hit": false,
+     "conf": 0.9345121383666992,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 1.56,
+     "hit": true,
+     "conf": 0.9497977495193481,
+     "precision": 0.857,
+     "recall": 1.0
+    },
+    "propanol": {
+     "distance": 12.65,
+     "hit": false,
+     "conf": 0.8984371423721313,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 1.56,
+   "conf_best": 0.9497977495193481,
+   "eclipse1": false,
+   "eclipse3": true
+  },
+  {
+   "key": "5UUK_A",
+   "n": 152,
+   "ligand": "A1ILX",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 3.74,
+     "hit": true,
+     "conf": 0.9569329619407654,
+     "precision": 0.857,
+     "recall": 0.375
+    },
+    "sulfonamide": {
+     "distance": 3.74,
+     "hit": true,
+     "conf": 0.9067150354385376,
+     "precision": 0.857,
+     "recall": 0.375
+    },
+    "propanol": {
+     "distance": 22.11,
+     "hit": false,
+     "conf": 0.9225897789001465,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 3.74,
+   "conf_best": 0.9569329619407654,
+   "eclipse1": false,
+   "eclipse3": true
+  },
+  {
+   "key": "8T7K_A",
+   "n": 156,
+   "ligand": "HIS",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 37.92,
+     "hit": false,
+     "conf": 0.9082823991775513,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 14.31,
+     "hit": false,
+     "conf": 0.9411930441856384,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 14.47,
+     "hit": false,
+     "conf": 0.89751797914505,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 14.31,
+   "conf_best": 0.9411930441856384,
+   "eclipse1": false,
+   "eclipse3": true
+  },
+  {
+   "key": "5V2N_A",
+   "n": 161,
+   "ligand": "H81",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 17.9,
+     "hit": false,
+     "conf": 0.8851495981216431,
+     "precision": 0.167,
+     "recall": 0.067
+    },
+    "sulfonamide": {
+     "distance": 10.99,
+     "hit": false,
+     "conf": 0.8536352515220642,
+     "precision": 0.273,
+     "recall": 0.2
+    },
+    "propanol": {
+     "distance": 14.18,
+     "hit": false,
+     "conf": 0.8882177472114563,
+     "precision": 0.286,
+     "recall": 0.133
+    }
+   },
+   "best_probe": "propanol",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 14.18,
+   "conf_best": 0.8882177472114563,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9CT1_B",
+   "n": 168,
+   "ligand": "MAN",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 23.75,
+     "hit": false,
+     "conf": 0.8930845260620117,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 23.91,
+     "hit": false,
+     "conf": 0.8630722165107727,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 25.66,
+     "hit": false,
+     "conf": 0.8704644441604614,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 23.75,
+   "conf_best": 0.8930845260620117,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "7W0Q_A",
+   "n": 173,
+   "ligand": "A1IU9",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 11.68,
+     "hit": false,
+     "conf": 0.9409520030021667,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 3.24,
+     "hit": true,
+     "conf": 0.952995240688324,
+     "precision": 1.0,
+     "recall": 0.647
+    },
+    "propanol": {
+     "distance": 5.43,
+     "hit": true,
+     "conf": 0.9461111426353455,
+     "precision": 1.0,
+     "recall": 0.412
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 3.24,
+   "conf_best": 0.952995240688324,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "5VZ4_B",
+   "n": 190,
+   "ligand": "29N",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 7.17,
+     "hit": true,
+     "conf": 0.9363094568252563,
+     "precision": 0.167,
+     "recall": 0.333
+    },
+    "sulfonamide": {
+     "distance": 28.12,
+     "hit": false,
+     "conf": 0.8684124946594238,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 28.12,
+     "hit": false,
+     "conf": 0.869327187538147,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 7.17,
+   "conf_best": 0.9363094568252563,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "4V8I_BF",
+   "n": 202,
+   "ligand": "ARG",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 22.45,
+     "hit": false,
+     "conf": 0.7898005843162537,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 16.47,
+     "hit": false,
+     "conf": 0.8119943737983704,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 7.65,
+     "hit": true,
+     "conf": 0.7952948808670044,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": true,
+   "distance_best": 16.47,
+   "conf_best": 0.8119943737983704,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "4V0P_A",
+   "n": 209,
+   "ligand": "A1AL3",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 4.87,
+     "hit": true,
+     "conf": 0.8982333540916443,
+     "precision": 0.375,
+     "recall": 0.375
+    },
+    "sulfonamide": {
+     "distance": 14.65,
+     "hit": false,
+     "conf": 0.8726183772087097,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 4.32,
+     "hit": true,
+     "conf": 0.8811979293823242,
+     "precision": 0.5,
+     "recall": 0.5
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 4.87,
+   "conf_best": 0.8982333540916443,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9QMD_A",
+   "n": 210,
+   "ligand": "SF4",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 7.02,
+     "hit": true,
+     "conf": 0.9066454172134399,
+     "precision": 0.167,
+     "recall": 0.167
+    },
+    "sulfonamide": {
+     "distance": 21.67,
+     "hit": false,
+     "conf": 0.8619565367698669,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 36.21,
+     "hit": false,
+     "conf": 0.8787114024162292,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 7.02,
+   "conf_best": 0.9066454172134399,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9DXV_A",
+   "n": 229,
+   "ligand": "HLZ",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 4.29,
+     "hit": true,
+     "conf": 0.9452773928642273,
+     "precision": 0.857,
+     "recall": 0.462
+    },
+    "sulfonamide": {
+     "distance": 0.0,
+     "hit": true,
+     "conf": 0.9667070508003235,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "propanol": {
+     "distance": 2.73,
+     "hit": true,
+     "conf": 0.9584358334541321,
+     "precision": 0.909,
+     "recall": 0.769
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 0.0,
+   "conf_best": 0.9667070508003235,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9BA6_A",
+   "n": 252,
+   "ligand": "GDP",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 19.03,
+     "hit": false,
+     "conf": 0.9051842093467712,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 20.22,
+     "hit": false,
+     "conf": 0.873529851436615,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 12.73,
+     "hit": false,
+     "conf": 0.8702001571655273,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 19.03,
+   "conf_best": 0.9051842093467712,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9KDS_A",
+   "n": 256,
+   "ligand": "ADP",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 14.77,
+     "hit": false,
+     "conf": 0.9167479872703552,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 15.78,
+     "hit": false,
+     "conf": 0.9115898013114929,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 15.36,
+     "hit": false,
+     "conf": 0.8770405650138855,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 14.77,
+   "conf_best": 0.9167479872703552,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9FM8_A",
+   "n": 286,
+   "ligand": "ATR",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 47.46,
+     "hit": false,
+     "conf": 0.9235019087791443,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 17.84,
+     "hit": false,
+     "conf": 0.918316662311554,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 17.67,
+     "hit": false,
+     "conf": 0.8833214044570923,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 47.46,
+   "conf_best": 0.9235019087791443,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9ZJM_A",
+   "n": 290,
+   "ligand": "GMP",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 11.3,
+     "hit": false,
+     "conf": 0.9228236079216003,
+     "precision": 0.143,
+     "recall": 0.083
+    },
+    "sulfonamide": {
+     "distance": 16.89,
+     "hit": false,
+     "conf": 0.8944362998008728,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 11.74,
+     "hit": false,
+     "conf": 0.8962530493736267,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 11.3,
+   "conf_best": 0.9228236079216003,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9IOM_A",
+   "n": 303,
+   "ligand": "A1AEP",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 18.56,
+     "hit": false,
+     "conf": 0.9414187669754028,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 18.02,
+     "hit": false,
+     "conf": 0.9237722754478455,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 17.21,
+     "hit": false,
+     "conf": 0.9198338389396667,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 18.56,
+   "conf_best": 0.9414187669754028,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "5VKJ_A",
+   "n": 312,
+   "ligand": "A1JJN",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 46.97,
+     "hit": false,
+     "conf": 0.9269654154777527,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 50.56,
+     "hit": false,
+     "conf": 0.9144126176834106,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 83.9,
+     "hit": false,
+     "conf": 0.8737344145774841,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 46.97,
+   "conf_best": 0.9269654154777527,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "2FST_X",
+   "n": 324,
+   "ligand": "A1BLA",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 4.14,
+     "hit": true,
+     "conf": 0.9359099268913269,
+     "precision": 1.0,
+     "recall": 0.412
+    },
+    "sulfonamide": {
+     "distance": 2.21,
+     "hit": true,
+     "conf": 0.9257144927978516,
+     "precision": 1.0,
+     "recall": 0.647
+    },
+    "propanol": {
+     "distance": 9.61,
+     "hit": false,
+     "conf": 0.9211798906326294,
+     "precision": 0.429,
+     "recall": 0.176
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 4.14,
+   "conf_best": 0.9359099268913269,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "5B3J_C",
+   "n": 335,
+   "ligand": "A1CNW",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 30.4,
+     "hit": false,
+     "conf": 0.9142837524414062,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 10.82,
+     "hit": false,
+     "conf": 0.8889271020889282,
+     "precision": 1.0,
+     "recall": 0.357
+    },
+    "propanol": {
+     "distance": 32.34,
+     "hit": false,
+     "conf": 0.8586468696594238,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 30.4,
+   "conf_best": 0.9142837524414062,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "7EL6_A",
+   "n": 348,
+   "ligand": "A1CLY",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 51.12,
+     "hit": false,
+     "conf": 0.9191697239875793,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 48.89,
+     "hit": false,
+     "conf": 0.9068756103515625,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 21.54,
+     "hit": false,
+     "conf": 0.9104968905448914,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 51.12,
+   "conf_best": 0.9191697239875793,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "7UCC_F",
+   "n": 64,
+   "ligand": "A1CAO",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 18.21,
+     "hit": false,
+     "conf": 0.9476292729377747,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 12.93,
+     "hit": false,
+     "conf": 0.9387389421463013,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 12.93,
+     "hit": false,
+     "conf": 0.9462785720825195,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 18.21,
+   "conf_best": 0.9476292729377747,
+   "eclipse1": false,
+   "eclipse3": true
+  },
+  {
+   "key": "1T8K_A",
+   "n": 77,
+   "ligand": "6VG",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 11.27,
+     "hit": false,
+     "conf": 0.9577947854995728,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 11.57,
+     "hit": false,
+     "conf": 0.9698415994644165,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 10.49,
+     "hit": false,
+     "conf": 0.9550755620002747,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 11.57,
+   "conf_best": 0.9698415994644165,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "1FL7_A",
+   "n": 86,
+   "ligand": "NAG",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 8.22,
+     "hit": false,
+     "conf": 0.9079424738883972,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 4.75,
+     "hit": true,
+     "conf": 0.9141139984130859,
+     "precision": 0.125,
+     "recall": 0.167
+    },
+    "propanol": {
+     "distance": 7.77,
+     "hit": true,
+     "conf": 0.8842399716377258,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 4.75,
+   "conf_best": 0.9141139984130859,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "3MGR_C",
+   "n": 104,
+   "ligand": "A1JKP",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 5.92,
+     "hit": true,
+     "conf": 0.9249438643455505,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 5.92,
+   "conf_best": 0.9249438643455505,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9YBR_A",
+   "n": 112,
+   "ligand": "A1CT9",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 2.95,
+     "hit": true,
+     "conf": 0.9197492599487305,
+     "precision": 1.0,
+     "recall": 0.385
+    },
+    "sulfonamide": {
+     "distance": 3.03,
+     "hit": true,
+     "conf": 0.9126410484313965,
+     "precision": 1.0,
+     "recall": 0.462
+    },
+    "propanol": {
+     "distance": 2.95,
+     "hit": true,
+     "conf": 0.9418551325798035,
+     "precision": 1.0,
+     "recall": 0.385
+    }
+   },
+   "best_probe": "propanol",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 2.95,
+   "conf_best": 0.9418551325798035,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "8CM0_A",
+   "n": 114,
+   "ligand": "GDP",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 17.52,
+     "hit": false,
+     "conf": 0.849902331829071,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 3.9,
+     "hit": true,
+     "conf": 0.8701536059379578,
+     "precision": 0.25,
+     "recall": 0.25
+    },
+    "propanol": {
+     "distance": 3.83,
+     "hit": true,
+     "conf": 0.8308398127555847,
+     "precision": 0.667,
+     "recall": 0.5
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 3.9,
+   "conf_best": 0.8701536059379578,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9O8V_A",
+   "n": 117,
+   "ligand": "HC4",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 1.53,
+     "hit": true,
+     "conf": 0.9436494708061218,
+     "precision": 0.9,
+     "recall": 0.643
+    },
+    "sulfonamide": {
+     "distance": 0.88,
+     "hit": true,
+     "conf": 0.905110776424408,
+     "precision": 0.929,
+     "recall": 0.929
+    },
+    "propanol": {
+     "distance": 3.08,
+     "hit": true,
+     "conf": 0.9521946310997009,
+     "precision": 1.0,
+     "recall": 0.643
+    }
+   },
+   "best_probe": "propanol",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 3.08,
+   "conf_best": 0.9521946310997009,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "6E5X_A",
+   "n": 127,
+   "ligand": "A1ECX",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 20.92,
+     "hit": false,
+     "conf": 0.9362158179283142,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 10.03,
+     "hit": false,
+     "conf": 0.9519156813621521,
+     "precision": 0.222,
+     "recall": 0.222
+    },
+    "propanol": {
+     "distance": 20.14,
+     "hit": false,
+     "conf": 0.920562207698822,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 10.03,
+   "conf_best": 0.9519156813621521,
+   "eclipse1": false,
+   "eclipse3": true
+  },
+  {
+   "key": "9JD1_C",
+   "n": 131,
+   "ligand": "NAG",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 11.84,
+     "hit": false,
+     "conf": 0.8866106271743774,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 11.48,
+     "hit": false,
+     "conf": 0.8479406237602234,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 11.35,
+     "hit": false,
+     "conf": 0.8498711585998535,
+     "precision": 0.143,
+     "recall": 0.25
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 11.84,
+   "conf_best": 0.8866106271743774,
+   "eclipse1": false,
+   "eclipse3": true
+  },
+  {
+   "key": "9ZK4_A",
+   "n": 135,
+   "ligand": "PPV",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 14.76,
+     "hit": false,
+     "conf": 0.8798102736473083,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 20.24,
+     "hit": false,
+     "conf": 0.8729247450828552,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 9.43,
+     "hit": false,
+     "conf": 0.8520551919937134,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 14.76,
+   "conf_best": 0.8798102736473083,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9O16_A",
+   "n": 140,
+   "ligand": "N2L",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 8.42,
+     "hit": false,
+     "conf": 0.8843594789505005,
+     "precision": 1.0,
+     "recall": 0.286
+    },
+    "sulfonamide": {
+     "distance": 6.82,
+     "hit": true,
+     "conf": 0.8617907762527466,
+     "precision": 1.0,
+     "recall": 0.429
+    },
+    "propanol": {
+     "distance": 7.16,
+     "hit": true,
+     "conf": 0.8548019528388977,
+     "precision": 1.0,
+     "recall": 0.19
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": true,
+   "distance_best": 8.42,
+   "conf_best": 0.8843594789505005,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9M2Z_A",
+   "n": 145,
+   "ligand": "A1EMO",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 4.6,
+     "hit": true,
+     "conf": 0.9070867896080017,
+     "precision": 1.0,
+     "recall": 0.455
+    },
+    "sulfonamide": {
+     "distance": 4.35,
+     "hit": true,
+     "conf": 0.9252800345420837,
+     "precision": 0.929,
+     "recall": 0.591
+    },
+    "propanol": {
+     "distance": 4.45,
+     "hit": true,
+     "conf": 0.9125064015388489,
+     "precision": 1.0,
+     "recall": 0.409
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 4.35,
+   "conf_best": 0.9252800345420837,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9GLS_AAA",
+   "n": 148,
+   "ligand": "A1FCQ",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 21.41,
+     "hit": false,
+     "conf": 0.8782840967178345,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 14.82,
+     "hit": false,
+     "conf": 0.9072950482368469,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 22.75,
+     "hit": false,
+     "conf": 0.8756540417671204,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 14.82,
+   "conf_best": 0.9072950482368469,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9ILS_A",
+   "n": 154,
+   "ligand": "ACO",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 10.72,
+     "hit": false,
+     "conf": 0.905407726764679,
+     "precision": 0.2,
+     "recall": 0.037
+    },
+    "sulfonamide": {
+     "distance": 2.48,
+     "hit": true,
+     "conf": 0.8480572700500488,
+     "precision": 1.0,
+     "recall": 0.407
+    },
+    "propanol": {
+     "distance": 6.14,
+     "hit": true,
+     "conf": 0.8998895883560181,
+     "precision": 1.0,
+     "recall": 0.185
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": true,
+   "distance_best": 10.72,
+   "conf_best": 0.905407726764679,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "1YF9_A",
+   "n": 158,
+   "ligand": "LV1",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 14.56,
+     "hit": false,
+     "conf": 0.9669672250747681,
+     "precision": 0.111,
+     "recall": 0.077
+    },
+    "sulfonamide": {
+     "distance": 14.0,
+     "hit": false,
+     "conf": 0.9467119574546814,
+     "precision": 0.1,
+     "recall": 0.077
+    },
+    "propanol": {
+     "distance": 6.07,
+     "hit": true,
+     "conf": 0.9165436029434204,
+     "precision": 0.4,
+     "recall": 0.154
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": true,
+   "distance_best": 14.56,
+   "conf_best": 0.9669672250747681,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "6CD9_A",
+   "n": 166,
+   "ligand": "A1I6F",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 2.93,
+     "hit": true,
+     "conf": 0.9126616716384888,
+     "precision": 0.8,
+     "recall": 0.4
+    },
+    "sulfonamide": {
+     "distance": 0.82,
+     "hit": true,
+     "conf": 0.948145866394043,
+     "precision": 0.867,
+     "recall": 0.65
+    },
+    "propanol": {
+     "distance": 2.11,
+     "hit": true,
+     "conf": 0.9180187582969666,
+     "precision": 0.857,
+     "recall": 0.3
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 0.82,
+   "conf_best": 0.948145866394043,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "3ZJB_A",
+   "n": 172,
+   "ligand": "A1CA9",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 15.03,
+     "hit": false,
+     "conf": 0.8956055045127869,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 6.3,
+     "hit": true,
+     "conf": 0.8985887765884399,
+     "precision": 0.4,
+     "recall": 0.182
+    },
+    "propanol": {
+     "distance": 23.81,
+     "hit": false,
+     "conf": 0.8591300249099731,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 6.3,
+   "conf_best": 0.8985887765884399,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9ZFN_A",
+   "n": 175,
+   "ligand": "AG7",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 5.07,
+     "hit": true,
+     "conf": 0.8908500671386719,
+     "precision": 1.0,
+     "recall": 0.348
+    },
+    "sulfonamide": {
+     "distance": 4.69,
+     "hit": true,
+     "conf": 0.8871378898620605,
+     "precision": 0.833,
+     "recall": 0.435
+    },
+    "propanol": {
+     "distance": 11.03,
+     "hit": false,
+     "conf": 0.826562225818634,
+     "precision": 0.5,
+     "recall": 0.087
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 5.07,
+   "conf_best": 0.8908500671386719,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "5E0S_A",
+   "n": 197,
+   "ligand": "A1C9P",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 22.2,
+     "hit": false,
+     "conf": 0.9328565001487732,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 22.76,
+     "hit": false,
+     "conf": 0.9443987011909485,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 22.6,
+     "hit": false,
+     "conf": 0.9196571707725525,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 22.76,
+   "conf_best": 0.9443987011909485,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9Q5E_A",
+   "n": 205,
+   "ligand": "USR",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 11.77,
+     "hit": false,
+     "conf": 0.9315606355667114,
+     "precision": 0.25,
+     "recall": 0.154
+    },
+    "sulfonamide": {
+     "distance": 1.21,
+     "hit": true,
+     "conf": 0.9216650128364563,
+     "precision": 1.0,
+     "recall": 0.462
+    },
+    "propanol": {
+     "distance": 4.52,
+     "hit": true,
+     "conf": 0.9417843222618103,
+     "precision": 1.0,
+     "recall": 0.462
+    }
+   },
+   "best_probe": "propanol",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 4.52,
+   "conf_best": 0.9417843222618103,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "8XGX_A",
+   "n": 210,
+   "ligand": "UDP",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 19.7,
+     "hit": false,
+     "conf": 0.9103131294250488,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 19.56,
+     "hit": false,
+     "conf": 0.9367325901985168,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 10.16,
+     "hit": false,
+     "conf": 0.8951509594917297,
+     "precision": 0.25,
+     "recall": 0.067
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 19.56,
+   "conf_best": 0.9367325901985168,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "39PC_A",
+   "n": 225,
+   "ligand": "AMP",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 21.77,
+     "hit": false,
+     "conf": 0.9081541299819946,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 23.76,
+     "hit": false,
+     "conf": 0.8832544684410095,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 24.73,
+     "hit": false,
+     "conf": 0.867816150188446,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 21.77,
+   "conf_best": 0.9081541299819946,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9U7U_A",
+   "n": 246,
+   "ligand": "A1EOD",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 42.24,
+     "hit": false,
+     "conf": 0.8214331865310669,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 46.46,
+     "hit": false,
+     "conf": 0.8293046951293945,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 43.59,
+     "hit": false,
+     "conf": 0.8108830451965332,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 46.46,
+   "conf_best": 0.8293046951293945,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9PSJ_A",
+   "n": 252,
+   "ligand": "A1CK9",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 7.0,
+     "hit": true,
+     "conf": 0.8579613566398621,
+     "precision": 0.5,
+     "recall": 0.267
+    },
+    "sulfonamide": {
+     "distance": 19.18,
+     "hit": false,
+     "conf": 0.8306365013122559,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 36.56,
+     "hit": false,
+     "conf": 0.8184733390808105,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 7.0,
+   "conf_best": 0.8579613566398621,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9MUK_A",
+   "n": 260,
+   "ligand": "SAH",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 32.51,
+     "hit": false,
+     "conf": 0.9048860669136047,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 32.04,
+     "hit": false,
+     "conf": 0.8975562453269958,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 34.01,
+     "hit": false,
+     "conf": 0.8903599977493286,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 32.51,
+   "conf_best": 0.9048860669136047,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "9KBC_A",
+   "n": 286,
+   "ligand": "NAP",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 25.54,
+     "hit": false,
+     "conf": 0.9190419316291809,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 13.95,
+     "hit": false,
+     "conf": 0.9176231622695923,
+     "precision": 0.5,
+     "recall": 0.174
+    },
+    "propanol": {
+     "distance": 37.29,
+     "hit": false,
+     "conf": 0.8658510446548462,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 25.54,
+   "conf_best": 0.9190419316291809,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "7KQQ_A",
+   "n": 303,
+   "ligand": "A1BI5",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 3.01,
+     "hit": true,
+     "conf": 0.9495739340782166,
+     "precision": 1.0,
+     "recall": 0.625
+    },
+    "sulfonamide": {
+     "distance": 5.71,
+     "hit": true,
+     "conf": 0.9527174830436707,
+     "precision": 0.727,
+     "recall": 0.5
+    },
+    "propanol": {
+     "distance": 4.17,
+     "hit": true,
+     "conf": 0.9383722543716431,
+     "precision": 1.0,
+     "recall": 0.5
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 5.71,
+   "conf_best": 0.9527174830436707,
+   "eclipse1": true,
+   "eclipse3": true
+  },
+  {
+   "key": "8V98_B",
+   "n": 308,
+   "ligand": "P",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 37.83,
+     "hit": false,
+     "conf": 0.898228108882904,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 13.69,
+     "hit": false,
+     "conf": 0.8862273097038269,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 35.0,
+     "hit": false,
+     "conf": 0.8607718348503113,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 37.83,
+   "conf_best": 0.898228108882904,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9JZY_A",
+   "n": 316,
+   "ligand": "AMP",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 25.39,
+     "hit": false,
+     "conf": 0.8495402336120605,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 2.13,
+     "hit": true,
+     "conf": 0.8685663342475891,
+     "precision": 0.833,
+     "recall": 0.833
+    },
+    "propanol": {
+     "distance": 1.24,
+     "hit": true,
+     "conf": 0.8508783578872681,
+     "precision": 0.833,
+     "recall": 0.833
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": true,
+   "hit_any": true,
+   "distance_best": 2.13,
+   "conf_best": 0.8685663342475891,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9JQS_A",
+   "n": 325,
+   "ligand": "A1EDF",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 20.21,
+     "hit": false,
+     "conf": 0.935619056224823,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 18.54,
+     "hit": false,
+     "conf": 0.9222561717033386,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 13.15,
+     "hit": false,
+     "conf": 0.8979218602180481,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "benzene",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 20.21,
+   "conf_best": 0.935619056224823,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "5MDR_A",
+   "n": 341,
+   "ligand": "LLL",
+   "primary": true,
+   "probes": {
+    "benzene": {
+     "distance": 16.89,
+     "hit": false,
+     "conf": 0.8905863165855408,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 18.42,
+     "hit": false,
+     "conf": 0.9091545939445496,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 27.26,
+     "hit": false,
+     "conf": 0.8973660469055176,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 18.42,
+   "conf_best": 0.9091545939445496,
+   "eclipse1": false,
+   "eclipse3": false
+  },
+  {
+   "key": "9PNJ_A",
+   "n": 491,
+   "ligand": "FUL",
+   "primary": false,
+   "probes": {
+    "benzene": {
+     "distance": 30.98,
+     "hit": false,
+     "conf": 0.886853814125061,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "sulfonamide": {
+     "distance": 20.24,
+     "hit": false,
+     "conf": 0.9022645354270935,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "propanol": {
+     "distance": 23.03,
+     "hit": false,
+     "conf": 0.9016842842102051,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "best_probe": "sulfonamide",
+   "hit_best": false,
+   "hit_any": false,
+   "distance_best": 20.24,
+   "conf_best": 0.9022645354270935,
+   "eclipse1": false,
+   "eclipse3": false
+  }
+ ],
+ "summary": {
+  "PRIMARY best-confidence probe vs ECLIPSE@1": {
+   "boltz": 0.40625,
+   "other": 0.4375,
+   "difference": -0.03125,
+   "ci": [
+    -0.1875,
+    0.125
+   ]
+  },
+  "SECONDARY any of three probes vs ECLIPSE@3": {
+   "boltz": 0.53125,
+   "other": 0.578125,
+   "difference": -0.046875,
+   "ci": [
+    -0.203125,
+    0.125
+   ]
+  }
+ }
+}

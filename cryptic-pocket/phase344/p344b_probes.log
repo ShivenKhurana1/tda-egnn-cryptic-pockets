@@ -1,0 +1,67 @@
+part 1 of 2: 32 chains, 6290 residues in all
+Tesla T4, 15360 MiB
+Tesla T4, 15360 MiB
+$ pip -q install -U uv
+
+$ pip -q install biopython
+
+$ uv python install 3.11
+inux-x86_64-gnu (download) (29.4MiB)
+Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.4MiB)
+ Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+Installed Python 3.11.18 in 3.10s
+ + cpython-3.11.18-linux-x86_64-gnu (python3.11)
+warning: `/root/.local/bin` is not on your PATH. To use installed Python executables, run `export PATH="/root/.local/bin:$PATH"` or `uv python update-shell`.
+$ uv venv --python 3.11 /kaggle/temp/bz
+warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+Using CPython 3.11.18
+Creating virtual environment at: /kaggle/temp/bz
+Activate with: source /kaggle/temp/bz/bin/activate
+$ uv pip install --python /kaggle/temp/bz/bin/python torch --index-url https://download.pytorch.org/whl/cu124
+.127
+ + nvidia-nvtx-cu12==12.4.127
+ + sympy==1.13.1
+ + torch==2.6.0+cu124
+ + triton==3.2.0
+ + typing-extensions==4.16.0
+$ uv pip install --python /kaggle/temp/bz/bin/python boltz==2.2.1
+ + tqdm==4.70.1
+ + types-requests==2.33.0.20261030
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + wandb==0.18.7
+ + yarl==1.25.1
+install 57.37726283073425
+[1/32] 7UCC_F      64 res, probes ok 3/3, 54s last, elapsed 6 min
+[2/32] 1T8K_A      77 res, probes ok 3/3, 58s last, elapsed 9 min
+[3/32] 1FL7_A      86 res, probes ok 3/3, 54s last, elapsed 12 min
+[4/32] 3MGR_C     104 res, probes ok 3/3, 61s last, elapsed 15 min
+[5/32] 9YBR_A     112 res, probes ok 3/3, 62s last, elapsed 18 min
+[6/32] 8CM0_A     114 res, probes ok 3/3, 57s last, elapsed 22 min
+[7/32] 9O8V_A     117 res, probes ok 3/3, 62s last, elapsed 25 min
+[8/32] 6E5X_A     127 res, probes ok 3/3, 59s last, elapsed 28 min
+[9/32] 9JD1_C     131 res, probes ok 3/3, 71s last, elapsed 32 min
+[10/32] 9ZK4_A     135 res, probes ok 3/3, 70s last, elapsed 35 min
+[11/32] 9O16_A     140 res, probes ok 3/3, 67s last, elapsed 39 min
+[12/32] 9M2Z_A     145 res, probes ok 3/3, 62s last, elapsed 42 min
+[13/32] 9GLS_AAA   148 res, probes ok 3/3, 75s last, elapsed 46 min
+[14/32] 9ILS_A     154 res, probes ok 3/3, 77s last, elapsed 50 min
+[15/32] 1YF9_A     158 res, probes ok 3/3, 79s last, elapsed 54 min
+[16/32] 6CD9_A     166 res, probes ok 3/3, 71s last, elapsed 57 min
+[17/32] 3ZJB_A     172 res, probes ok 3/3, 77s last, elapsed 61 min
+[18/32] 9ZFN_A     175 res, probes ok 3/3, 69s last, elapsed 65 min
+[19/32] 5E0S_A     197 res, probes ok 3/3, 96s last, elapsed 70 min
+[20/32] 9Q5E_A     205 res, probes ok 3/3, 85s last, elapsed 74 min
+[21/32] 8XGX_A     210 res, probes ok 3/3, 85s last, elapsed 79 min
+[22/32] 39PC_A     225 res, probes ok 3/3, 105s last, elapsed 84 min
+[23/32] 9U7U_A     246 res, probes ok 3/3, 103s last, elapsed 90 min
+[24/32] 9PSJ_A     252 res, probes ok 3/3, 115s last, elapsed 96 min
+[25/32] 9MUK_A     260 res, probes ok 3/3, 123s last, elapsed 102 min
+[26/32] 9KBC_A     286 res, probes ok 3/3, 135s last, elapsed 110 min
+[27/32] 7KQQ_A     303 res, probes ok 3/3, 128s last, elapsed 117 min
+[28/32] 8V98_B     308 res, probes ok 3/3, 121s last, elapsed 123 min
+[29/32] 9JZY_A     316 res, probes ok 3/3, 152s last, elapsed 132 min
+[30/32] 9JQS_A     325 res, probes ok 3/3, 160s last, elapsed 140 min
+[31/32] 5MDR_A     341 res, probes ok 3/3, 141s last, elapsed 148 min
+[32/32] 9PNJ_A     491 res, probes ok 3/3, 253s last, elapsed 162 min
+done 32 chains in 161.51140472888946 min

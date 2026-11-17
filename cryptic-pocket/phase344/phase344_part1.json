@@ -1,0 +1,1557 @@
+{
+ "7UCC_F": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    35,
+    38,
+    39,
+    42
+   ],
+   "seconds": 243.8,
+   "confidence": 0.9476292729377747,
+   "ligand_iptm": 0.8835228085517883,
+   "complex_plddt": 0.9636558294296265
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    31,
+    34,
+    35,
+    38
+   ],
+   "seconds": 55.3,
+   "confidence": 0.9387389421463013,
+   "ligand_iptm": 0.9200969338417053,
+   "complex_plddt": 0.9433993697166443
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    31,
+    34,
+    35,
+    38
+   ],
+   "seconds": 54.4,
+   "confidence": 0.9462785720825195,
+   "ligand_iptm": 0.8290497064590454,
+   "complex_plddt": 0.9755858182907104
+  }
+ },
+ "1T8K_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    27,
+    38,
+    41,
+    42,
+    45,
+    58,
+    61,
+    67
+   ],
+   "seconds": 58.1,
+   "confidence": 0.9577947854995728,
+   "ligand_iptm": 0.906670093536377,
+   "complex_plddt": 0.9705759286880493
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    27,
+    38,
+    41,
+    42,
+    45,
+    53,
+    58,
+    61,
+    62,
+    67
+   ],
+   "seconds": 58.5,
+   "confidence": 0.9698415994644165,
+   "ligand_iptm": 0.9555268883705139,
+   "complex_plddt": 0.973420262336731
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    27,
+    38,
+    41,
+    42,
+    45,
+    58,
+    61
+   ],
+   "seconds": 57.9,
+   "confidence": 0.9550755620002747,
+   "ligand_iptm": 0.9226856231689453,
+   "complex_plddt": 0.9631730318069458
+  }
+ },
+ "1FL7_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    62,
+    69,
+    70,
+    71
+   ],
+   "seconds": 53.8,
+   "confidence": 0.9079424738883972,
+   "ligand_iptm": 0.8662296533584595,
+   "complex_plddt": 0.9183707237243652
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    10,
+    13,
+    20,
+    22,
+    69,
+    71,
+    72,
+    74
+   ],
+   "seconds": 54.5,
+   "confidence": 0.9141139984130859,
+   "ligand_iptm": 0.9002275466918945,
+   "complex_plddt": 0.9175856113433838
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    9,
+    11,
+    14
+   ],
+   "seconds": 54.0,
+   "confidence": 0.8842399716377258,
+   "ligand_iptm": 0.7610323429107666,
+   "complex_plddt": 0.9150418043136597
+  }
+ },
+ "3MGR_C": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    44,
+    47,
+    48,
+    68
+   ],
+   "seconds": 62.0,
+   "confidence": 0.9249438643455505,
+   "ligand_iptm": 0.8142037987709045,
+   "complex_plddt": 0.9526287913322449
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [],
+   "seconds": 62.3,
+   "confidence": 0.8343351483345032,
+   "ligand_iptm": 0.5543836355209351,
+   "complex_plddt": 0.9043230414390564
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [],
+   "seconds": 61.4,
+   "confidence": 0.8428180813789368,
+   "ligand_iptm": 0.3482033908367157,
+   "complex_plddt": 0.9664717316627502
+  }
+ },
+ "9YBR_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    19,
+    22,
+    51,
+    99,
+    103
+   ],
+   "seconds": 95.5,
+   "confidence": 0.9197492599487305,
+   "ligand_iptm": 0.8433887362480164,
+   "complex_plddt": 0.9388394355773926
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    19,
+    22,
+    51,
+    55,
+    99,
+    103
+   ],
+   "seconds": 62.6,
+   "confidence": 0.9126410484313965,
+   "ligand_iptm": 0.7829768061637878,
+   "complex_plddt": 0.9450570940971375
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    19,
+    22,
+    51,
+    99,
+    103
+   ],
+   "seconds": 61.7,
+   "confidence": 0.9418551325798035,
+   "ligand_iptm": 0.8060654401779175,
+   "complex_plddt": 0.9758026003837585
+  }
+ },
+ "8CM0_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    6,
+    7,
+    10,
+    20,
+    76,
+    78,
+    93,
+    103,
+    107,
+    108,
+    109
+   ],
+   "seconds": 88.1,
+   "confidence": 0.849902331829071,
+   "ligand_iptm": 0.9195578694343567,
+   "complex_plddt": 0.8324884176254272
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    53,
+    56,
+    57,
+    87
+   ],
+   "seconds": 57.8,
+   "confidence": 0.8701536059379578,
+   "ligand_iptm": 0.7955762147903442,
+   "complex_plddt": 0.8887979984283447
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    52,
+    53,
+    56
+   ],
+   "seconds": 56.8,
+   "confidence": 0.8308398127555847,
+   "ligand_iptm": 0.720259428024292,
+   "complex_plddt": 0.8584849238395691
+  }
+ },
+ "9O8V_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    33,
+    37,
+    41,
+    43,
+    53,
+    57,
+    58,
+    60,
+    87,
+    91
+   ],
+   "seconds": 62.5,
+   "confidence": 0.9436494708061218,
+   "ligand_iptm": 0.9461016654968262,
+   "complex_plddt": 0.9430364370346069
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    22,
+    33,
+    37,
+    41,
+    43,
+    53,
+    57,
+    58,
+    59,
+    60,
+    87,
+    88,
+    89,
+    91
+   ],
+   "seconds": 63.3,
+   "confidence": 0.905110776424408,
+   "ligand_iptm": 0.9282667636871338,
+   "complex_plddt": 0.8993217945098877
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    22,
+    33,
+    37,
+    41,
+    43,
+    53,
+    57,
+    58,
+    87
+   ],
+   "seconds": 61.8,
+   "confidence": 0.9521946310997009,
+   "ligand_iptm": 0.9559078216552734,
+   "complex_plddt": 0.9512662291526794
+  }
+ },
+ "6E5X_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    4,
+    7,
+    8,
+    37,
+    40,
+    111
+   ],
+   "seconds": 60.1,
+   "confidence": 0.9362158179283142,
+   "ligand_iptm": 0.9113967418670654,
+   "complex_plddt": 0.9424205422401428
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    24,
+    27,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    95
+   ],
+   "seconds": 60.2,
+   "confidence": 0.9519156813621521,
+   "ligand_iptm": 0.9376274943351746,
+   "complex_plddt": 0.9554876685142517
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    44,
+    45,
+    47,
+    48,
+    113
+   ],
+   "seconds": 59.2,
+   "confidence": 0.920562207698822,
+   "ligand_iptm": 0.7609410285949707,
+   "complex_plddt": 0.9604673981666565
+  }
+ },
+ "9JD1_C": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    31,
+    42,
+    58,
+    62,
+    65,
+    66,
+    69,
+    103,
+    104,
+    107
+   ],
+   "seconds": 105.2,
+   "confidence": 0.8866106271743774,
+   "ligand_iptm": 0.9443492889404297,
+   "complex_plddt": 0.8721759915351868
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    42,
+    44,
+    45,
+    46,
+    92,
+    104,
+    105,
+    107,
+    109
+   ],
+   "seconds": 72.3,
+   "confidence": 0.8479406237602234,
+   "ligand_iptm": 0.9032171964645386,
+   "complex_plddt": 0.8341214656829834
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    44,
+    45,
+    46,
+    92,
+    107,
+    108,
+    109
+   ],
+   "seconds": 70.5,
+   "confidence": 0.8498711585998535,
+   "ligand_iptm": 0.8469296097755432,
+   "complex_plddt": 0.8506065011024475
+  }
+ },
+ "9ZK4_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    1,
+    58,
+    59,
+    60,
+    61
+   ],
+   "seconds": 70.7,
+   "confidence": 0.8798102736473083,
+   "ligand_iptm": 0.7612796425819397,
+   "complex_plddt": 0.9094429016113281
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    42,
+    43,
+    45,
+    47,
+    48,
+    49
+   ],
+   "seconds": 71.8,
+   "confidence": 0.8729247450828552,
+   "ligand_iptm": 0.8071286082267761,
+   "complex_plddt": 0.889373779296875
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    128,
+    131
+   ],
+   "seconds": 70.1,
+   "confidence": 0.8520551919937134,
+   "ligand_iptm": 0.5571392178535461,
+   "complex_plddt": 0.9257841110229492
+  }
+ },
+ "9O16_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    44,
+    47,
+    65,
+    69,
+    81,
+    85
+   ],
+   "seconds": 67.0,
+   "confidence": 0.8843594789505005,
+   "ligand_iptm": 0.8236599564552307,
+   "complex_plddt": 0.8995343446731567
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    36,
+    40,
+    43,
+    44,
+    47,
+    65,
+    69,
+    81,
+    85
+   ],
+   "seconds": 68.0,
+   "confidence": 0.8617907762527466,
+   "ligand_iptm": 0.7264958620071411,
+   "complex_plddt": 0.8956144452095032
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    44,
+    47,
+    69,
+    81
+   ],
+   "seconds": 66.6,
+   "confidence": 0.8548019528388977,
+   "ligand_iptm": 0.6171444058418274,
+   "complex_plddt": 0.9142163395881653
+  }
+ },
+ "9M2Z_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    17,
+    19,
+    46,
+    55,
+    77,
+    79,
+    91,
+    93,
+    106,
+    137
+   ],
+   "seconds": 62.3,
+   "confidence": 0.9070867896080017,
+   "ligand_iptm": 0.9483554363250732,
+   "complex_plddt": 0.8967695236206055
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    21,
+    39,
+    60,
+    62,
+    73,
+    75,
+    77,
+    93,
+    102,
+    126,
+    128,
+    132,
+    135,
+    137
+   ],
+   "seconds": 63.9,
+   "confidence": 0.9252800345420837,
+   "ligand_iptm": 0.9704635739326477,
+   "complex_plddt": 0.9139840602874756
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    17,
+    19,
+    46,
+    55,
+    77,
+    79,
+    91,
+    93,
+    137
+   ],
+   "seconds": 62.1,
+   "confidence": 0.9125064015388489,
+   "ligand_iptm": 0.9465683698654175,
+   "complex_plddt": 0.9039908647537231
+  }
+ },
+ "9GLS_AAA": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    10,
+    13,
+    14,
+    22,
+    23,
+    24
+   ],
+   "seconds": 79.0,
+   "confidence": 0.8782840967178345,
+   "ligand_iptm": 0.6911982893943787,
+   "complex_plddt": 0.9250555634498596
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    69,
+    70,
+    71,
+    72,
+    80,
+    81,
+    82
+   ],
+   "seconds": 77.2,
+   "confidence": 0.9072950482368469,
+   "ligand_iptm": 0.8072695732116699,
+   "complex_plddt": 0.9323014616966248
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    144,
+    145
+   ],
+   "seconds": 75.1,
+   "confidence": 0.8756540417671204,
+   "ligand_iptm": 0.5263696908950806,
+   "complex_plddt": 0.9629751443862915
+  }
+ },
+ "9ILS_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    98,
+    99,
+    102,
+    133,
+    147
+   ],
+   "seconds": 78.2,
+   "confidence": 0.905407726764679,
+   "ligand_iptm": 0.8692525029182434,
+   "complex_plddt": 0.9144465327262878
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    20,
+    25,
+    82,
+    83,
+    84,
+    89,
+    94,
+    123,
+    125,
+    126,
+    129
+   ],
+   "seconds": 79.3,
+   "confidence": 0.8480572700500488,
+   "ligand_iptm": 0.8127669095993042,
+   "complex_plddt": 0.8568798303604126
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    92,
+    93,
+    94,
+    95,
+    129
+   ],
+   "seconds": 76.6,
+   "confidence": 0.8998895883560181,
+   "ligand_iptm": 0.7952155470848083,
+   "complex_plddt": 0.9260580539703369
+  }
+ },
+ "1YF9_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    61,
+    79,
+    83,
+    84,
+    87,
+    97,
+    101,
+    102,
+    105
+   ],
+   "seconds": 79.8,
+   "confidence": 0.9669672250747681,
+   "ligand_iptm": 0.9573991894721985,
+   "complex_plddt": 0.9693592190742493
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    61,
+    79,
+    83,
+    84,
+    87,
+    97,
+    101,
+    102,
+    105,
+    110
+   ],
+   "seconds": 80.6,
+   "confidence": 0.9467119574546814,
+   "ligand_iptm": 0.9083633422851562,
+   "complex_plddt": 0.9562990069389343
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    36,
+    37,
+    38,
+    107,
+    131
+   ],
+   "seconds": 79.0,
+   "confidence": 0.9165436029434204,
+   "ligand_iptm": 0.8083465695381165,
+   "complex_plddt": 0.9435928463935852
+  }
+ },
+ "6CD9_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    37,
+    40,
+    47,
+    49,
+    113,
+    116,
+    125,
+    128,
+    129,
+    130
+   ],
+   "seconds": 70.7,
+   "confidence": 0.9126616716384888,
+   "ligand_iptm": 0.8154582381248474,
+   "complex_plddt": 0.9369625449180603
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    8,
+    35,
+    37,
+    40,
+    47,
+    49,
+    113,
+    116,
+    125,
+    128,
+    129,
+    130,
+    134,
+    149,
+    158
+   ],
+   "seconds": 73.1,
+   "confidence": 0.948145866394043,
+   "ligand_iptm": 0.9478216767311096,
+   "complex_plddt": 0.9482268691062927
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    40,
+    47,
+    49,
+    113,
+    129,
+    130,
+    134
+   ],
+   "seconds": 71.0,
+   "confidence": 0.9180187582969666,
+   "ligand_iptm": 0.877149760723114,
+   "complex_plddt": 0.9282359480857849
+  }
+ },
+ "3ZJB_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    98,
+    124,
+    125,
+    127
+   ],
+   "seconds": 78.0,
+   "confidence": 0.8956055045127869,
+   "ligand_iptm": 0.7829230427742004,
+   "complex_plddt": 0.9237760901451111
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    123,
+    141,
+    142,
+    143,
+    144
+   ],
+   "seconds": 78.6,
+   "confidence": 0.8985887765884399,
+   "ligand_iptm": 0.824162483215332,
+   "complex_plddt": 0.9171952605247498
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    108,
+    159,
+    160,
+    164
+   ],
+   "seconds": 76.6,
+   "confidence": 0.8591300249099731,
+   "ligand_iptm": 0.6230869293212891,
+   "complex_plddt": 0.9181407690048218
+  }
+ },
+ "9ZFN_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    105,
+    114,
+    154,
+    155,
+    156,
+    161,
+    162,
+    163
+   ],
+   "seconds": 68.5,
+   "confidence": 0.8908500671386719,
+   "ligand_iptm": 0.8909222483634949,
+   "complex_plddt": 0.8908320665359497
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+   ],
+   "seconds": 70.6,
+   "confidence": 0.8871378898620605,
+   "ligand_iptm": 0.9090284109115601,
+   "complex_plddt": 0.8816652297973633
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    32,
+    36,
+    54,
+    108
+   ],
+   "seconds": 68.8,
+   "confidence": 0.826562225818634,
+   "ligand_iptm": 0.6906898617744446,
+   "complex_plddt": 0.8605302572250366
+  }
+ },
+ "5E0S_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    67,
+    69,
+    72,
+    96,
+    97,
+    121,
+    123,
+    150
+   ],
+   "seconds": 101.3,
+   "confidence": 0.9328565001487732,
+   "ligand_iptm": 0.829278826713562,
+   "complex_plddt": 0.9587509036064148
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    67,
+    68,
+    69,
+    72,
+    96,
+    97,
+    100,
+    121,
+    122,
+    123,
+    124,
+    150
+   ],
+   "seconds": 97.1,
+   "confidence": 0.9443987011909485,
+   "ligand_iptm": 0.9260835647583008,
+   "complex_plddt": 0.9489774107933044
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    67,
+    69,
+    96,
+    97,
+    121,
+    123,
+    150
+   ],
+   "seconds": 95.9,
+   "confidence": 0.9196571707725525,
+   "ligand_iptm": 0.8076964616775513,
+   "complex_plddt": 0.9476473331451416
+  }
+ },
+ "9Q5E_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    87,
+    88,
+    89,
+    91,
+    92,
+    124,
+    125,
+    126
+   ],
+   "seconds": 86.3,
+   "confidence": 0.9315606355667114,
+   "ligand_iptm": 0.831696629524231,
+   "complex_plddt": 0.9565266370773315
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    40,
+    92,
+    93,
+    94,
+    95,
+    111
+   ],
+   "seconds": 88.8,
+   "confidence": 0.9216650128364563,
+   "ligand_iptm": 0.7554537057876587,
+   "complex_plddt": 0.9632177948951721
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    40,
+    94,
+    95,
+    96,
+    111,
+    120
+   ],
+   "seconds": 85.1,
+   "confidence": 0.9417843222618103,
+   "ligand_iptm": 0.8305444121360779,
+   "complex_plddt": 0.9695942997932434
+  }
+ },
+ "8XGX_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    94,
+    95,
+    123,
+    125,
+    204,
+    205,
+    206,
+    207
+   ],
+   "seconds": 121.5,
+   "confidence": 0.9103131294250488,
+   "ligand_iptm": 0.7394439578056335,
+   "complex_plddt": 0.9530304670333862
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    92,
+    93,
+    94,
+    142,
+    203,
+    204,
+    205,
+    206,
+    207
+   ],
+   "seconds": 87.8,
+   "confidence": 0.9367325901985168,
+   "ligand_iptm": 0.8219252228736877,
+   "complex_plddt": 0.9654344320297241
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    65,
+    154,
+    182,
+    183
+   ],
+   "seconds": 84.8,
+   "confidence": 0.8951509594917297,
+   "ligand_iptm": 0.6410844922065735,
+   "complex_plddt": 0.9586675763130188
+  }
+ },
+ "39PC_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    183,
+    188,
+    191,
+    194,
+    198
+   ],
+   "seconds": 108.4,
+   "confidence": 0.9081541299819946,
+   "ligand_iptm": 0.7831773161888123,
+   "complex_plddt": 0.9393982887268066
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    183,
+    188,
+    191,
+    192,
+    193,
+    194,
+    198
+   ],
+   "seconds": 107.0,
+   "confidence": 0.8832544684410095,
+   "ligand_iptm": 0.7766918540000916,
+   "complex_plddt": 0.909895122051239
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    95,
+    122,
+    153
+   ],
+   "seconds": 105.2,
+   "confidence": 0.867816150188446,
+   "ligand_iptm": 0.6052913069725037,
+   "complex_plddt": 0.9334474205970764
+  }
+ },
+ "9U7U_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    41,
+    42,
+    62,
+    66,
+    72
+   ],
+   "seconds": 130.5,
+   "confidence": 0.8214331865310669,
+   "ligand_iptm": 0.8367405533790588,
+   "complex_plddt": 0.8176062703132629
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    22,
+    70,
+    71,
+    73
+   ],
+   "seconds": 105.4,
+   "confidence": 0.8293046951293945,
+   "ligand_iptm": 0.8888776898384094,
+   "complex_plddt": 0.814411461353302
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    59,
+    63,
+    66
+   ],
+   "seconds": 103.3,
+   "confidence": 0.8108830451965332,
+   "ligand_iptm": 0.7358287572860718,
+   "complex_plddt": 0.829646646976471
+  }
+ },
+ "9PSJ_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    84,
+    86,
+    100,
+    101,
+    102,
+    114,
+    115,
+    116
+   ],
+   "seconds": 121.8,
+   "confidence": 0.8579613566398621,
+   "ligand_iptm": 0.7940892577171326,
+   "complex_plddt": 0.8739293813705444
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    42,
+    43,
+    44,
+    219,
+    220,
+    221,
+    222,
+    227,
+    230,
+    231,
+    232
+   ],
+   "seconds": 122.1,
+   "confidence": 0.8306365013122559,
+   "ligand_iptm": 0.8241464495658875,
+   "complex_plddt": 0.8322590589523315
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    144,
+    147,
+    186,
+    189,
+    190
+   ],
+   "seconds": 115.4,
+   "confidence": 0.8184733390808105,
+   "ligand_iptm": 0.6865812540054321,
+   "complex_plddt": 0.8514463901519775
+  }
+ },
+ "9MUK_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    23,
+    26,
+    94,
+    96
+   ],
+   "seconds": 123.7,
+   "confidence": 0.9048860669136047,
+   "ligand_iptm": 0.7228643894195557,
+   "complex_plddt": 0.950391411781311
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    23,
+    26,
+    94,
+    95,
+    96
+   ],
+   "seconds": 125.1,
+   "confidence": 0.8975562453269958,
+   "ligand_iptm": 0.7185832262039185,
+   "complex_plddt": 0.9422994256019592
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    23,
+    24,
+    26,
+    96
+   ],
+   "seconds": 122.7,
+   "confidence": 0.8903599977493286,
+   "ligand_iptm": 0.637662947177887,
+   "complex_plddt": 0.9535342454910278
+  }
+ },
+ "9KBC_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    174,
+    177,
+    181
+   ],
+   "seconds": 186.2,
+   "confidence": 0.9190419316291809,
+   "ligand_iptm": 0.7661879062652588,
+   "complex_plddt": 0.9572554230690002
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    11,
+    116,
+    118,
+    119,
+    120,
+    170,
+    173,
+    174
+   ],
+   "seconds": 138.1,
+   "confidence": 0.9176231622695923,
+   "ligand_iptm": 0.8234291672706604,
+   "complex_plddt": 0.9411715865135193
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    219,
+    220,
+    221,
+    222,
+    279,
+    280,
+    283
+   ],
+   "seconds": 135.4,
+   "confidence": 0.8658510446548462,
+   "ligand_iptm": 0.5085608959197998,
+   "complex_plddt": 0.9551735520362854
+  }
+ },
+ "7KQQ_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    73,
+    81,
+    83,
+    93,
+    95,
+    112,
+    114,
+    126,
+    127,
+    128
+   ],
+   "seconds": 182.2,
+   "confidence": 0.9495739340782166,
+   "ligand_iptm": 0.9032530784606934,
+   "complex_plddt": 0.9611541628837585
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    81,
+    83,
+    93,
+    95,
+    114,
+    126,
+    127,
+    128,
+    130,
+    131,
+    132
+   ],
+   "seconds": 130.3,
+   "confidence": 0.9527174830436707,
+   "ligand_iptm": 0.9344412684440613,
+   "complex_plddt": 0.9572865962982178
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    81,
+    83,
+    93,
+    95,
+    114,
+    126,
+    127,
+    128
+   ],
+   "seconds": 127.7,
+   "confidence": 0.9383722543716431,
+   "ligand_iptm": 0.8557334542274475,
+   "complex_plddt": 0.959031879901886
+  }
+ },
+ "8V98_B": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    264,
+    276,
+    277,
+    278,
+    284,
+    306,
+    307
+   ],
+   "seconds": 146.5,
+   "confidence": 0.898228108882904,
+   "ligand_iptm": 0.7686808705329895,
+   "complex_plddt": 0.9306148886680603
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    76,
+    107,
+    134,
+    136,
+    150,
+    152,
+    154,
+    172
+   ],
+   "seconds": 123.3,
+   "confidence": 0.8862273097038269,
+   "ligand_iptm": 0.7737895250320435,
+   "complex_plddt": 0.9143368005752563
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    123,
+    127
+   ],
+   "seconds": 121.1,
+   "confidence": 0.8607718348503113,
+   "ligand_iptm": 0.5617310404777527,
+   "complex_plddt": 0.9355320334434509
+  }
+ },
+ "9JZY_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    109,
+    201,
+    204,
+    205,
+    290,
+    291
+   ],
+   "seconds": 212.2,
+   "confidence": 0.8495402336120605,
+   "ligand_iptm": 0.6411443948745728,
+   "complex_plddt": 0.9016391634941101
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    84,
+    114,
+    116,
+    117,
+    118,
+    119
+   ],
+   "seconds": 158.0,
+   "confidence": 0.8685663342475891,
+   "ligand_iptm": 0.7553849816322327,
+   "complex_plddt": 0.8968616127967834
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    84,
+    96,
+    116,
+    117,
+    118,
+    119
+   ],
+   "seconds": 151.5,
+   "confidence": 0.8508783578872681,
+   "ligand_iptm": 0.6582702398300171,
+   "complex_plddt": 0.8990303874015808
+  }
+ },
+ "9JQS_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    46,
+    50,
+    180,
+    208,
+    212,
+    315,
+    319
+   ],
+   "seconds": 161.9,
+   "confidence": 0.935619056224823,
+   "ligand_iptm": 0.8345785737037659,
+   "complex_plddt": 0.9608792066574097
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    46,
+    47,
+    50,
+    180,
+    208,
+    212,
+    315
+   ],
+   "seconds": 163.4,
+   "confidence": 0.9222561717033386,
+   "ligand_iptm": 0.8247320055961609,
+   "complex_plddt": 0.9466372132301331
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    145,
+    148,
+    149,
+    152
+   ],
+   "seconds": 160.1,
+   "confidence": 0.8979218602180481,
+   "ligand_iptm": 0.6792700886726379,
+   "complex_plddt": 0.9525848031044006
+  }
+ },
+ "5MDR_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    35,
+    74,
+    326
+   ],
+   "seconds": 187.3,
+   "confidence": 0.8905863165855408,
+   "ligand_iptm": 0.5808433890342712,
+   "complex_plddt": 0.9680219888687134
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    24,
+    35,
+    74,
+    321,
+    326
+   ],
+   "seconds": 143.7,
+   "confidence": 0.9091545939445496,
+   "ligand_iptm": 0.6832506656646729,
+   "complex_plddt": 0.9656305909156799
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    285,
+    287,
+    303,
+    304,
+    305
+   ],
+   "seconds": 140.9,
+   "confidence": 0.8973660469055176,
+   "ligand_iptm": 0.6106606721878052,
+   "complex_plddt": 0.9690424203872681
+  }
+ },
+ "9PNJ_A": {
+  "benzene": {
+   "ok": true,
+   "pred": [
+    46,
+    48,
+    78,
+    112,
+    113,
+    340,
+    371
+   ],
+   "seconds": 297.3,
+   "confidence": 0.886853814125061,
+   "ligand_iptm": 0.8078353404998779,
+   "complex_plddt": 0.9066083431243896
+  },
+  "sulfonamide": {
+   "ok": true,
+   "pred": [
+    110,
+    283,
+    334,
+    336,
+    337,
+    368,
+    370,
+    384,
+    385,
+    386,
+    419
+   ],
+   "seconds": 254.5,
+   "confidence": 0.9022645354270935,
+   "ligand_iptm": 0.857868492603302,
+   "complex_plddt": 0.913363516330719
+  },
+  "propanol": {
+   "ok": true,
+   "pred": [
+    385,
+    386,
+    419
+   ],
+   "seconds": 253.1,
+   "confidence": 0.9016842842102051,
+   "ligand_iptm": 0.7853003144264221,
+   "complex_plddt": 0.9307802319526672
+  }
+ }
+}
