@@ -139,24 +139,32 @@ if FIGDIR:
     plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
                          "figure.dpi": 150, "savefig.dpi": 200, "font.family": "DejaVu Sans"})
     C_OURS, C_P2, C_SITE = "#4C72B0", "#8C8C8C", "#C44E52"
-    fig, axes = plt.subplots(len(cases), 1, figsize=(7.4, 1.45 * len(cases)), sharex=False)
-    for ax, c in zip(np.atleast_1d(axes), cases):
-        k = c["key"]; y = X[k]["y"].astype(bool); n = len(y); xs = np.arange(n)
-        for j in np.where(y)[0]:
-            ax.axvspan(j - 0.5, j + 0.5, color=C_SITE, alpha=0.30, lw=0)
-        ax.plot(xs, p2res(k), color=C_P2, lw=0.8, label="P2Rank")
-        ax.plot(xs, ens[k], color=C_OURS, lw=1.2, label="ECLIPSE")
-        ax.set_xlim(0, n - 1); ax.set_ylim(0, 1.02); ax.set_yticks([0, 0.5, 1])
-        ax.set_ylabel("probability", fontsize=7.5)
-        ax.set_title(f"{c['apo']} {c['uniprot']}  {c['tag']}:  AUC {c['auc']:.2f} vs P2Rank {c['p2rank_auc']:.2f}"
-                     f"   ({c['named_compound'] or c['ligand']}, {c['holo']}, {c['holo_date'][:4]})", fontsize=8.5, loc="left")
-        ax.tick_params(labelsize=7)
-    np.atleast_1d(axes)[0].legend(fontsize=7.5, loc="upper right", frameon=False, ncol=2)
-    np.atleast_1d(axes)[-1].set_xlabel("residue index in the apo chain (shaded: the ligand site found later)", fontsize=8)
-    fig.tight_layout()
-    for ext in ("png", "svg"):
-        fig.savefig(Path(FIGDIR) / f"fig_case_studies.{ext}", bbox_inches="tight")
-    print("wrote", Path(FIGDIR) / "fig_case_studies.png")
+    def panels(sel, out):
+        fig, axes = plt.subplots(len(sel), 1, figsize=(7.4, 1.45 * len(sel)), sharex=False)
+        for ax, c in zip(np.atleast_1d(axes), sel):
+            k = c["key"]; y = X[k]["y"].astype(bool); n = len(y); xs = np.arange(n)
+            for j in np.where(y)[0]:
+                ax.axvspan(j - 0.5, j + 0.5, color=C_SITE, alpha=0.30, lw=0)
+            ax.plot(xs, p2res(k), color=C_P2, lw=0.8, label="P2Rank")
+            ax.plot(xs, ens[k], color=C_OURS, lw=1.2, label="ECLIPSE")
+            ax.set_xlim(0, n - 1); ax.set_ylim(0, 1.02); ax.set_yticks([0, 0.5, 1])
+            ax.set_ylabel("probability", fontsize=7.5)
+            ax.set_title(f"{c['apo']} {c['uniprot']}  {c['tag']}:  AUC {c['auc']:.2f} vs P2Rank {c['p2rank_auc']:.2f}"
+                         f"   ({c['named_compound'] or c['ligand']}, {c['holo']}, {c['holo_date'][:4]})",
+                         fontsize=8.5, loc="left")
+            ax.tick_params(labelsize=7)
+        np.atleast_1d(axes)[0].legend(fontsize=7.5, loc="upper right", frameon=False, ncol=2)
+        np.atleast_1d(axes)[-1].set_xlabel("residue index in the apo chain (shaded: the ligand site found later)", fontsize=8)
+        fig.tight_layout()
+        for ext in ("png", "svg"):
+            fig.savefig(Path(FIGDIR) / f"{out}.{ext}", bbox_inches="tight")
+        print("wrote", Path(FIGDIR) / f"{out}.png")
+        return fig
+
+    panels(cases, "fig_case_studies")
+    # halves at a larger size, for the explainer document where a nine-panel page is too small to read
+    panels(cases[:5], "fig_case_studies_a")
+    panels(cases[5:], "fig_case_studies_b")
 
     # hero panel: the clean win with the highest AUC, in three dimensions, as the tool would colour it
     h = max((c for c in cases if c["tag"] == "clean win"), key=lambda c: c["auc"])
