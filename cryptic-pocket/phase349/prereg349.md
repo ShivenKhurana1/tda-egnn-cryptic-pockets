@@ -64,3 +64,65 @@ output matters more.
 
 If the auxiliary head's own AUC at separating cryptic from annotated non-cryptic residues is near 0.5, it learned
 nothing and any ranking change is noise. That number is therefore reported first, before the primary.
+
+## Result
+
+Null, and it closes Phase 348 as well.
+
+### The useless-phase check passes: the auxiliary head learned the distinction
+
+Mean AUC at separating cryptic from annotated non-cryptic residues, over 9,772 residues of 274 chains:
+
+| arm | seed 0 | seed 1 | seed 2 | seed 3 | mean |
+|---|---|---|---|---|---|
+| aux | 0.6831 | 0.6825 | 0.6595 | 0.6985 | 0.6809 |
+| tri_split | 0.6920 | 0.7075 | 0.6723 | 0.6603 | 0.6830 |
+
+Nowhere near 0.5 on either arm. The signal is real: from a residue's sequence and apo structure the model can tell a
+cryptic site from a pre-formed one at about 0.68. So any failure below is not a failure to learn the distinction.
+
+### Primary and guards
+
+Paired by seed against `base`, 95% CI from the paired t with 3 degrees of freedom:
+
+| arm | success@1 | 95% CI | per-seed | success@3 | pooled PR |
+|---|---|---|---|---|---|
+| aux | +0.0102 | [-0.053, +0.074] | +0.021, +0.032, -0.049, +0.037 | -0.0016 | -0.0151 |
+| tri_split | +0.0118 | [-0.047, +0.070] | +0.034, +0.039, -0.041, +0.014 | -0.0026 | -0.0324 |
+| aux_mean | -0.1230 | [-0.195, -0.051] | -0.163, -0.120, -0.149, -0.061 | -0.0155 | -0.0151 |
+
+The primary does not clear zero on either live arm, and the pooled-PR guard fails on both (-0.015 and -0.032 against a
+-0.01 limit). `aux_mean` is a confirmed harm: ranking a pocket by the mean of the auxiliary probability over its residues
+costs twelve points of success@1 on all four seeds, because a mean rewards small tight pockets over the large ones that
+real sites tend to be.
+
+### The number that matters most was not the primary
+
+The pre-registration asked for the base arm's seed-to-seed spread, and it is the finding:
+
+```
+base success@1 by seed: 0.4553, 0.4592, 0.5053, 0.4671   range 0.050, sd 0.023
+```
+
+Phase 348 ran two seeds and reported +0.040 on both, with no overlap between arm and base. Phase 349 reproduces those
+two base seeds exactly, 0.4553 and 0.4592, and then shows they are the two **lowest** of four. Base seed 2 alone reaches
+0.5053, higher than every `tri` value Phase 348 measured. The effect Phase 348 reported was seed noise, and the
+"both seeds agree" argument failed for the ordinary reason: two seeds cannot establish a 0.04 effect against a 0.05
+spread. The dissenting seed here is seed 2 on every arm, which is exactly the seed whose base happened to be strong.
+
+### What the diagnosis turned out to be worth
+
+Phase 348's mechanism was partly right and it did not help. Reading the main head for the residue map did recover the
+guard almost entirely on `aux` (-0.015 against `tri_split`'s -0.032, and seed 3 is positive), and per-chain AUC is
+unchanged (+0.0005), which is what the mechanism predicted. But recovering the guard removed the apparent gain with it:
+once the base is measured on four seeds there is no gain to protect. The loss-versus-read question the phase was built
+to answer is therefore moot, since neither read beats the base.
+
+### Conclusion
+
+Three-class supervision is not adopted and the Phase 348 signal is withdrawn. The auxiliary head learns a real
+distinction at 0.68 AUC and that distinction does not convert into pocket selection. This makes the training-side route
+the ninth closed route, not the first open one, and it says something about the instrument that applies to every future
+phase here: pocket success@1 on 760 chains has a seed sd of 0.023, so two seeds can resolve nothing smaller than about
+0.07 and four seeds nothing smaller than about 0.05. Any future pocket-ranking claim needs eight seeds or a larger
+instrument before it is reported as a signal.

@@ -186,3 +186,11 @@ seeds while degrading only the cross-chain comparability of the score, and that 
 with an obvious next test. The two follow-ups, in order: separate what each head is read for, and recover the label
 supply that the 8 A rule removed by adding the Phase 290 other-structure ligand evidence, which roughly doubles the
 class-1 residues and does not depend on CryptoBench's own annotation.
+
+## Correction, written after Phase 349
+
+The signal reported above is withdrawn. Phase 349 ran the same base arm on four seeds and got
+success@1 0.4553, 0.4592, 0.5053, 0.4671: a spread of 0.050, which is larger than the +0.040 reported here. The two
+seeds used above reproduce exactly and are the two lowest of the four. Base seed 2 alone scores higher than any `tri`
+value in the table above, so the "both seeds agree" argument carried no weight against this instrument's own noise. The
+numbers in this file are correct; the inference from them was not.
