@@ -72,18 +72,30 @@ The model's own pockets also beat P2Rank's apo pockets re-ranked by the model (s
 site (isotonic, Phase 329; calibration error 0.036 on test pockets). It runs from about 0.1 to 0.6. It is a lower bound: a pocket at a
 real but unlabelled binding site counts as a miss, and Phase 326 found that most confident misses are such sites.
 
-On the 65 prospective proteins of Phase 333, whose ligand-bound structures were released after the model's training data, the number
-separates outcomes: where the top candidate pocket reaches a confidence of 0.40 or more, a top-3 pocket hits the site for 0.69 of
-chains (42 chains), against 0.35 below that (23 chains), a difference of +0.34 with a 95% interval of +0.09 to +0.57 (Phase 339). The
-0.40 cut was chosen after seeing the result, so read it as a rule of thumb rather than a validated threshold: a low confidence is a
-reason to treat the pockets as a shortlist, not a prediction.
+**How much to trust a pocket.** The confidence was fitted on cross-validation data, and Phase 346 asked whether it still means what
+it says on proteins whose ligand-bound structures were released after the model's training data. Over every candidate pocket of 65
+strictly cryptic prospective chains its expected calibration error is 0.043, against 0.036 measured in distribution, and over the
+446 pockets of 150 borderline-cryptic chains it is 0.084, where it understates: a pocket carrying 0.57 hits 0.79 of the time there.
+So the number is accurate to roughly five to ten points of probability and errs toward promising too little on easier targets. A
+correction fitted on either of those populations made the other worse, so the released calibration is kept unchanged.
 
-The separation holds on a second, independent set: on 150 chains whose bound structures were released after both this model's and
-Boltz-2's training data, top-3 success is 0.891 where the confidence reaches 0.45 and 0.806 below it, and top-1 success 0.756 against
-0.484 (Phase 345). What a low confidence does not justify is swapping in a co-folding prediction. On those 150 chains, replacing the
-pockets with Boltz-2 probe co-folding wherever the confidence fell below 0.45 lowered top-3 success from 0.873 to 0.807, a difference
-of -0.067 with a 95% interval of -0.113 to -0.027, and the loss was larger on the proteins with no training homolog. Treat a low
-confidence as a shortlist to inspect, not as a signal to hand the protein to another tool.
+Per chain, by the confidence of the top candidate pocket, with 95% intervals over chains:
+
+| top pocket confidence | strictly cryptic (65 chains) | borderline cryptic (150 chains) |
+| --- | --- | --- |
+| 0.2 to 0.3 | top-3 0.36 [0.09, 0.64] (n=11) | top-3 0.75 [0.25, 1.00] (n=4) |
+| 0.3 to 0.4 | top-3 0.29 [0.00, 0.71] (n=7) | top-3 0.80 [0.50, 1.00] (n=10) |
+| 0.4 to 0.5 | top-3 0.40 [0.10, 0.70] (n=10) | top-3 0.81 [0.69, 0.94] (n=32) |
+| 0.5 or more | top-3 0.78 [0.62, 0.91] (n=32) | top-3 0.90 [0.85, 0.95] (n=104) |
+
+Half of the strictly cryptic proteins reach the 0.5 or more row. Read the table as the practical rule: at 0.5 or more, three candidate
+pockets usually contain the site; below 0.4, treat them as a shortlist to inspect rather than a prediction. Among chains where some
+candidate pocket does hit, the highest-confidence pocket is the right one about three times in four (0.74 and 0.79 on the two
+populations), which is also the project's main remaining weakness.
+
+What a low confidence does not justify is swapping in a co-folding prediction. On the 150 chains above, replacing the pockets with
+Boltz-2 probe co-folding wherever the confidence fell below 0.45 lowered top-3 success from 0.873 to 0.807, a difference of -0.067
+with a 95% interval of -0.113 to -0.027, and the loss was larger on the proteins with no training homolog (Phase 345).
 
 **Open or closed** (`--p2rank`, needs Java 17 or later and [P2Rank 2.5.1](https://github.com/rdk/p2rank/releases/tag/2.5.1)). P2Rank
 predicts ligand-binding pockets from a single structure, so it sees pockets that are already open. A candidate pocket is `open` when
