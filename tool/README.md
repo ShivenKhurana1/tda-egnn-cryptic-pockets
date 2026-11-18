@@ -89,7 +89,9 @@ Per chain, by the confidence of the top candidate pocket, with 95% intervals ove
 | 0.5 or more | top-3 0.78 [0.62, 0.91] (n=32) | top-3 0.90 [0.85, 0.95] (n=104) |
 
 Half of the strictly cryptic proteins reach the 0.5 or more row. Read the table as the practical rule: at 0.5 or more, three candidate
-pockets usually contain the site; below 0.4, treat them as a shortlist to inspect rather than a prediction. Among chains where some
+pockets usually contain the site; below 0.4, treat them as a shortlist to inspect rather than a prediction. Take the strictly cryptic
+column as the figure to plan with unless you know your site is pre-formed: Phase 347 tested whether the open or closed call below can
+pick the right column for you and it cannot, since at a confidence of 0.5 or more both calls land on the same 0.875 over 136 chains. Among chains where some
 candidate pocket does hit, the highest-confidence pocket is the right one about three times in four (0.74 and 0.79 on the two
 populations), which is also the project's main remaining weakness.
 

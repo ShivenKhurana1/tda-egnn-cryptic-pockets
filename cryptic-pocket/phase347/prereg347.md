@@ -53,3 +53,60 @@ population, since the tool's existing README quotes 52% and 10% on true sites an
 If almost every top pocket in both populations receives the same call, there is nothing to condition on, and the result
 is a statement about the call's dynamic range on predicted pockets rather than about reliability. That outcome is
 reportable as it stands and would still settle what the tool should print.
+
+# Result
+
+Run 2026-11-18. P2Rank 2.5.1 ran on all 150 apo structures of population B, residue coverage 1.000 mean and 0.993 worst;
+population A reused the frozen `p2rank333.json` at coverage 1.000. 215 chains pooled, none skipped.
+
+## The primary is a null
+
+Among the 136 chains whose top pocket carries a confidence of 0.5 or more:
+
+    open    0.875 top-3 (104 chains)
+    closed  0.875 top-3 (32 chains)
+    difference +0.000 [-0.123, +0.142]
+
+The interval includes zero and the point estimate is exactly zero, so by the rule fixed above the call does not refine
+the reliability table. The tool prints the conservative figure, the strictly cryptic 0.78, and says that the open or
+closed call does not sharpen it.
+
+## The call is not broken, it is answering a different question
+
+The failure is specific, which makes it worth recording. As a crypticity classifier the call works well on predicted
+pockets, almost exactly as well as the README reports it working on true sites:
+
+    label strictly cryptic   top pocket closed  46   open  19
+    not strictly cryptic     closed             16   open 134
+    agreement 0.837, sensitivity 0.708, specificity 0.893
+
+The README quotes sensitivity 0.69 and specificity 0.90 for the same call on true sites, so it transfers to predicted
+pockets with no measurable loss. The top pocket's mean P2Rank probability correlates 0.607 with the true site's, and the
+closed rate splits the populations as it should, 0.708 on the strictly cryptic chains against 0.107 on the borderline
+ones.
+
+What it cannot do is predict reliability once the confidence is already high. Both calls land on 0.875 in that stratum.
+So the Phase 346 gap between 0.781 and 0.904 at the same confidence is not the crypticity of the pocket: a closed call
+there carries no penalty at all.
+
+## Secondary observations, not decisions
+
+Unconditionally the direction is the one expected but the interval includes zero: open 0.810 against closed 0.710,
++0.101 [-0.026, +0.230] over all 215 chains, and +0.099 [-0.046, +0.245] at top-1. The full two-way table shows where
+the weakness actually sits:
+
+    closed, confidence below 0.4   n= 17   top-3 0.353 [0.118, 0.588]
+    closed, confidence 0.4 to 0.5  n= 13   top-3 0.769 [0.538, 1.000]
+    closed, confidence 0.5 or more n= 32   top-3 0.875 [0.750, 0.969]
+    open,   confidence below 0.4   n= 20   top-3 0.650 [0.450, 0.850]
+    open,   confidence 0.4 to 0.5  n= 29   top-3 0.690 [0.517, 0.862]
+    open,   confidence 0.5 or more n=104   top-3 0.875 [0.808, 0.933]
+
+The worst cell is a closed call at low confidence, 0.353 on 17 chains. That combination was not pre-registered as a
+decision and the cell is small, so it is recorded as an observation for a later phase rather than acted on here.
+
+## Conclusion
+
+Confidence is the only axis of the two that carries reliability information. The open or closed call says whether a
+pocket looks cryptic, and it says it accurately, but it does not say whether the prediction is right. The tool keeps one
+conservative number per confidence band.
