@@ -1,0 +1,179 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+queries 150 chains, 40,071 residues; holo dates 2024-05-15 .. 2026-11-11
+CryptoBench chains 942 ({'train': 700, 'val': 60, 'test': 182})
+pretraining pool chains with a sequence: 7004 of 7004 clean centres after the Phase 266a exclusions (174 dropped)
+easy-search vs pool: 130/150 queries with a hit, 492 hits [5s]
+easy-search vs cb: 46/150 queries with a hit, 422 hits [4s]
+pool entries hit 325; released on or after 2024-05-08: 71
+pool_late 71, pool_any 130, cb_any 46 of 150
+30% identity leak test [22s]: 114/150 of the 150 share a cluster with the pretraining pool or the CryptoBench train split
+  for comparison, Phase 277c measured this on the earlier external sets, and Phase 326 measured per-protein scores of 0.875 with a training homolog against 0.760 without
+PRE-REGISTERED SCREEN 2: primary set = 79 of 150 chains (71 excluded for a post-2024-05-08 pretraining-pool homolog)
+  1H7S_A    P54278      holo 2026-06-03 | pool   2 hits (best ident 0.39)      | cb   0 hits (best 0.00 None ) | leak30 1
+  1JVW_A    Q09734      holo 2024-06-12 | pool   3 hits (best ident 0.48)      | cb   2 hits (best 0.48 train) | leak30 0
+  1MVH_A    O60016      holo 2025-04-30 | pool   3 hits (best ident 0.35) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  1RYP_I    P25043      holo 2024-07-10 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  1RYP_J    P25451      holo 2024-07-10 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  1RYP_L    P30656      holo 2024-07-10 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  1SL4_A    Q9NNX6      holo 2024-11-13 | pool   9 hits (best ident 0.40) LATE | cb   2 hits (best 0.43 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  1VYB_A    O00370      holo 2024-05-22 | pool   1 hits (best ident 1.00)      | cb   0 hits (best 0.00 None ) | leak30 1
+  22HR_A    V5V8B6      holo 2026-05-20 | pool   2 hits (best ident 0.42)      | cb   1 hits (best 0.51 train) | leak30 1
+  25RT_A    B7WRK6      holo 2026-10-14 | pool  20 hits (best ident 0.32) LATE | cb  12 hits (best 0.38 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  28JI_A    Q6GWS2      holo 2026-10-07 | pool   1 hits (best ident 0.55)      | cb   0 hits (best 0.00 None ) | leak30 1
+  2FOZ_A    Q9NX46      holo 2025-09-24 | pool   2 hits (best ident 0.97)      | cb   0 hits (best 0.00 None ) | leak30 1
+  2FPZ_A    P20231      holo 2025-03-26 | pool   3 hits (best ident 0.37) LATE | cb   9 hits (best 0.42 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  2V62_A    Q86Y07      holo 2024-09-11 | pool   6 hits (best ident 0.54)      | cb   8 hits (best 0.55 train) | leak30 1
+  2X3Y_A    Q93UJ2      holo 2026-10-14 | pool   2 hits (best ident 0.99)      | cb   0 hits (best 0.00 None ) | leak30 1
+  2XI5_A    A5HC98      holo 2026-04-15 | pool   1 hits (best ident 0.51)      | cb   0 hits (best 0.00 None ) | leak30 1
+  30VH_A    Q842E2      holo 2026-08-26 | pool   1 hits (best ident 0.22)      | cb   0 hits (best 0.00 None ) | leak30 0
+  36YZ_B    A0A1W1WVA9  holo 2026-11-04 | pool   1 hits (best ident 0.38)      | cb   0 hits (best 0.00 None ) | leak30 1
+  3E0H_A    Q8KFZ1      holo 2025-07-30 | pool   1 hits (best ident 0.30)      | cb   0 hits (best 0.00 None ) | leak30 0
+  3HKV_A    Q53GL7      holo 2026-01-14 | pool   1 hits (best ident 0.42) LATE | cb   1 hits (best 0.42 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  3S5B_B    Q95NM6      holo 2026-03-04 | pool   2 hits (best ident 0.39)      | cb   0 hits (best 0.00 None ) | leak30 1
+  3TF5_A    O60701      holo 2026-06-24 | pool   2 hits (best ident 0.33)      | cb   1 hits (best 0.27 train) | leak30 1
+  3ZSJ_A    P17931      holo 2026-07-08 | pool   4 hits (best ident 0.34)      | cb   3 hits (best 0.41 train) | leak30 1
+  44MO_A    A5F6Z2      holo 2026-09-16 | pool   2 hits (best ident 0.84)      | cb   0 hits (best 0.00 None ) | leak30 1
+  4A2V_A    D3TI84      holo 2025-12-31 | pool   1 hits (best ident 0.96) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  4FZ2_A    C7DIA5      holo 2025-09-10 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  4H02_A    Q8IDJ8      holo 2025-09-10 | pool   2 hits (best ident 0.34)      | cb   1 hits (best 0.21 train) | leak30 1
+  4H18_A    Q8NTG4      holo 2025-02-12 | pool   2 hits (best ident 0.97)      | cb   1 hits (best 0.28 train) | leak30 1
+  4IDZ_A    Q9C0B1      holo 2025-11-05 | pool   1 hits (best ident 0.98)      | cb   0 hits (best 0.00 None ) | leak30 1
+  4L4Q_A    Q5JF22      holo 2026-09-30 | pool   1 hits (best ident 0.60)      | cb   0 hits (best 0.00 None ) | leak30 1
+  4LKB_A    A0ACD6B994  holo 2025-03-05 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  4NFM_A    Q5TCY1      holo 2026-07-29 | pool  15 hits (best ident 0.28) LATE | cb  27 hits (best 0.29 train) | leak30 0  [EXCLUDED FROM PRIMARY]
+  4QQT_A    P22455      holo 2024-07-31 | pool  14 hits (best ident 0.30) LATE | cb  43 hits (best 0.52 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  5AFW_A    O14646      holo 2026-05-20 | pool   3 hits (best ident 0.94) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  5AIR_A    Q9WV60      holo 2024-08-28 | pool  16 hits (best ident 0.34) LATE | cb  40 hits (best 0.34 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  5H1D_A    P52566      holo 2025-10-29 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  5J1N_A    Q6GWS6      holo 2026-04-15 | pool   1 hits (best ident 0.56)      | cb   0 hits (best 0.00 None ) | leak30 1
+  5JRB_K    P43351      holo 2026-10-21 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  5RA5_A    P47811      holo 2025-02-05 | pool  19 hits (best ident 0.32) LATE | cb  43 hits (best 0.38 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  5ULX_A    Q9UNA4      holo 2025-07-09 | pool   5 hits (best ident 0.35)      | cb   1 hits (best 0.29 train) | leak30 1
+  5VPJ_F    A0A2D0TCG5  holo 2025-06-25 | pool   1 hits (best ident 0.98) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  5W2G_A    Q8NFU5      holo 2026-09-23 | pool   5 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  5WWQ_B    Q8TEA1      holo 2025-01-08 | pool   2 hits (best ident 0.37)      | cb   0 hits (best 0.00 None ) | leak30 1
+  5Z8B_A    Q47332      holo 2026-10-28 | pool   1 hits (best ident 0.32) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  5ZX8_A    Q5SHZ2      holo 2024-11-20 | pool   1 hits (best ident 0.36)      | cb   0 hits (best 0.00 None ) | leak30 1
+  6FLM_A    Q14258      holo 2025-05-21 | pool   2 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  6HV3_H    P40306      holo 2024-07-17 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  6U69_A    A0A1D8PKB4  holo 2026-08-19 | pool  10 hits (best ident 0.37) LATE | cb  21 hits (best 0.29 train) | leak30 0  [EXCLUDED FROM PRIMARY]
+  6XY7_AAA  Q92835      holo 2024-10-23 | pool   3 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  6Y23_A    Q08345      holo 2026-07-29 | pool  14 hits (best ident 0.29) LATE | cb  39 hits (best 0.46 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  7EIE_A    Q9ULM3      holo 2026-01-07 | pool   3 hits (best ident 0.39)      | cb   0 hits (best 0.00 None ) | leak30 1
+  7H51_A    Q65900      holo 2025-04-02 | pool   1 hits (best ident 0.98)      | cb   0 hits (best 0.00 None ) | leak30 1
+  7LTC_A    Q8EGW3      holo 2025-01-29 | pool   1 hits (best ident 0.38)      | cb   0 hits (best 0.00 None ) | leak30 1
+  7M08_A    Q9UGP5      holo 2026-01-21 | pool   3 hits (best ident 0.31)      | cb   1 hits (best 0.35 train) | leak30 1
+  7QH8_A    P9WFU9      holo 2025-08-13 | pool   2 hits (best ident 0.35)      | cb   1 hits (best 0.24 train) | leak30 1
+  7SHQ_A    O00418      holo 2026-03-04 | pool   3 hits (best ident 0.98)      | cb   0 hits (best 0.00 None ) | leak30 1
+  7T7A_A    Q9UQ13      holo 2025-04-02 | pool  17 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  7WXE_A    I0BDU9      holo 2024-08-21 | pool   5 hits (best ident 0.42) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  7YVR_A    A0A437Q8X1  holo 2026-01-07 | pool   3 hits (best ident 0.45)      | cb   0 hits (best 0.00 None ) | leak30 1
+  7ZTB_A    A0A1B0VBT5  holo 2024-11-06 | pool   1 hits (best ident 0.99) LATE | cb   1 hits (best 0.27 test ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8B3X_A    Q5XX06      holo 2026-08-12 | pool   1 hits (best ident 0.96)      | cb   0 hits (best 0.00 None ) | leak30 1
+  8C9K_A    A0A7H0DNF0  holo 2026-05-27 | pool   1 hits (best ident 0.99) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8CQ4_A    A0ACD6BAV7  holo 2024-07-10 | pool   8 hits (best ident 0.50) LATE | cb   1 hits (best 0.29 train) | leak30 0  [EXCLUDED FROM PRIMARY]
+  8DL5_A    A0A0A2J6G6  holo 2024-07-17 | pool   2 hits (best ident 0.23)      | cb   0 hits (best 0.00 None ) | leak30 0
+  8EBL_A    Q9Y2U9      holo 2024-11-06 | pool   2 hits (best ident 0.97) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8HHD_A    Q9I5U0      holo 2026-07-29 | pool   3 hits (best ident 1.00) LATE | cb   1 hits (best 0.26 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8IJ0_A    O95619      holo 2026-02-25 | pool   3 hits (best ident 0.40)      | cb   0 hits (best 0.00 None ) | leak30 1
+  8JVC_A    Q5JIY7      holo 2024-06-19 | pool   1 hits (best ident 0.91) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8JYB_A    A0A345DF50  holo 2025-05-14 | pool   2 hits (best ident 0.79) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8KB9_A    A4D1P6      holo 2024-10-16 | pool   6 hits (best ident 0.98) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8POQ_A    Q5GS31      holo 2024-06-12 | pool   1 hits (best ident 0.34)      | cb   0 hits (best 0.00 None ) | leak30 1
+  8PU3_C    A0A3E3DY42  holo 2024-07-24 | pool   1 hits (best ident 0.97) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8QPM_A    Q58929      holo 2024-05-29 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8QSW_A    Q5T280      holo 2024-10-23 | pool   1 hits (best ident 0.98)      | cb   0 hits (best 0.00 None ) | leak30 1
+  8RLJ_A    Q9HT32      holo 2024-08-14 | pool   3 hits (best ident 0.29)      | cb   2 hits (best 0.29 train) | leak30 0
+  8RND_A    P25774      holo 2024-09-04 | pool   2 hits (best ident 0.32)      | cb   2 hits (best 0.55 test ) | leak30 1
+  8ROD_A    Q14683      holo 2024-09-11 | pool   2 hits (best ident 0.94) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8S6Q_A    K4R812      holo 2025-03-12 | pool   1 hits (best ident 0.99) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8SNQ_A    A0A4U7I1I9  holo 2025-04-02 | pool   1 hits (best ident 0.99) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8TFI_A    O57899      holo 2024-06-19 | pool   1 hits (best ident 0.43)      | cb   0 hits (best 0.00 None ) | leak30 1
+  8TYU_A    Q9UBH6      holo 2024-06-12 | pool   2 hits (best ident 0.98) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8U04_D    A0ABW6RKW0  holo 2024-09-04 | pool   3 hits (best ident 0.38) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8X6K_A    Q9HJN6      holo 2025-04-02 | pool   1 hits (best ident 0.54)      | cb   0 hits (best 0.00 None ) | leak30 1
+  8XSH_A    C5RYK2      holo 2025-01-15 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8YUF_A    Q5ZRG2      holo 2024-12-18 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8YV4_A    A0A0A7GDU7  holo 2025-04-02 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  8ZB3_A    A0A0U1C370  holo 2024-12-11 | pool   1 hits (best ident 0.28)      | cb   1 hits (best 0.28 train) | leak30 0
+  8ZC7_A    Q9X5Q9      holo 2024-11-27 | pool  10 hits (best ident 0.38) LATE | cb   2 hits (best 0.30 val  ) | leak30 0  [EXCLUDED FROM PRIMARY]
+  8ZIE_A    P0DPA9      holo 2024-10-23 | pool   0 hits (best ident 0.00)      | cb   1 hits (best 0.35 test ) | leak30 0
+  8ZR7_A    A0A8M3AT32  holo 2025-06-11 | pool   3 hits (best ident 0.32) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9AUB_A    A0ABZ1KN95  holo 2025-07-02 | pool   2 hits (best ident 0.99) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9CSC_B    A6LM39      holo 2025-02-05 | pool   1 hits (best ident 0.99) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9E4S_A    F4Y2B0      holo 2025-02-26 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9FHK_A    P04021      holo 2025-03-12 | pool   1 hits (best ident 0.23)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9FMQ_A    M1UWB5      holo 2025-06-18 | pool  13 hits (best ident 0.31) LATE | cb  37 hits (best 0.36 train) | leak30 0  [EXCLUDED FROM PRIMARY]
+  9FRW_N    P28065      holo 2024-07-17 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9FTB_A    Q9R9S4      holo 2024-10-09 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9G9M_A    P0AAA7      holo 2025-01-22 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9GCY_A    Q8A622      holo 2025-08-13 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9GD5_A    O15164      holo 2025-08-13 | pool  16 hits (best ident 0.45) LATE | cb   5 hits (best 0.44 test ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9GLH_AAA  Q9Y3C8      holo 2026-11-11 | pool   1 hits (best ident 0.99)      | cb   0 hits (best 0.00 None ) | leak30 1
+  9H88_A    A2RI36      holo 2024-07-17 | pool   2 hits (best ident 0.94)      | cb   0 hits (best 0.00 None ) | leak30 1
+  9H8J_A    A0A1E4R1F9  holo 2025-02-05 | pool   2 hits (best ident 0.34) LATE | cb   2 hits (best 0.41 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9HBL_A    Q60350      holo 2025-06-04 | pool   7 hits (best ident 0.31) LATE | cb   1 hits (best 0.31 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9HJZ_A    O95749      holo 2026-10-28 | pool   6 hits (best ident 0.39)      | cb   3 hits (best 0.39 train) | leak30 1
+  9HL5_A    A0A1S8DDV9  holo 2026-09-23 | pool   2 hits (best ident 0.62)      | cb   0 hits (best 0.00 None ) | leak30 1
+  9HRJ_A    A0A085U4N5  holo 2025-11-12 | pool   2 hits (best ident 0.96) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9HTX_A    B3XPQ7      holo 2025-04-23 | pool   0 hits (best ident 0.00)      | cb   1 hits (best 0.25 test ) | leak30 0
+  9HYE_A    Q8VBX4      holo 2026-02-25 | pool   9 hits (best ident 0.96) LATE | cb   1 hits (best 0.32 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9I7A_A    Q7Z4V5      holo 2024-11-06 | pool   1 hits (best ident 0.40) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9IJL_A    A0AAV2WF13  holo 2025-06-18 | pool   5 hits (best ident 1.00) LATE | cb   1 hits (best 0.26 test ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9IQZ_A    Q7Y5D5      holo 2025-07-16 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9IR1_A    A0A977K7H6  holo 2026-10-07 | pool   1 hits (best ident 0.96) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9J8L_A    Q16774      holo 2025-09-03 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9JI0_A    C7H5K9      holo 2024-11-06 | pool   2 hits (best ident 0.34)      | cb   1 hits (best 0.38 test ) | leak30 1
+  9JJU_A    Q2VPQ0      holo 2025-04-23 | pool   3 hits (best ident 0.89) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9K06_A    Q9UY56      holo 2025-10-15 | pool   3 hits (best ident 0.36) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9KQ6_A    A0A831ERP2  holo 2025-10-01 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9KUQ_A    O06428      holo 2025-07-09 | pool   6 hits (best ident 0.31)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9L1H_A    F2QX95      holo 2025-12-17 | pool   2 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9LDD_A    Q5JFX3      holo 2025-11-12 | pool   2 hits (best ident 0.43)      | cb   0 hits (best 0.00 None ) | leak30 1
+  9LN0_A    Q8X251      holo 2025-11-19 | pool   2 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9LQ9_A    A0A2M9V7I2  holo 2025-11-26 | pool   1 hits (best ident 0.98) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9M1Q_A    P9WFQ3      holo 2025-09-03 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9MDM_A    Q73QT1      holo 2025-02-12 | pool   1 hits (best ident 0.28)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9NK3_A    A0A0N9XAG5  holo 2026-02-18 | pool   1 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9NNQ_A    A4F9A2      holo 2025-05-28 | pool   2 hits (best ident 1.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9NZB_A    Q9I562      holo 2024-05-15 | pool   2 hits (best ident 0.42)      | cb   0 hits (best 0.00 None ) | leak30 1
+  9O90_A    Q7VTV0      holo 2025-10-08 | pool   3 hits (best ident 0.41)      | cb   1 hits (best 0.26 train) | leak30 1
+  9OMH_A    A0A6P1C6J0  holo 2025-10-29 | pool   1 hits (best ident 0.98) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9PGQ_A    Q7VZB9      holo 2025-07-16 | pool   0 hits (best ident 0.00)      | cb   1 hits (best 0.51 train) | leak30 1
+  9PS9_A    A0A655NVH2  holo 2026-06-03 | pool   1 hits (best ident 0.30)      | cb   1 hits (best 0.41 test ) | leak30 0
+  9QL9_A    Q8F424      holo 2026-04-08 | pool   1 hits (best ident 0.94) LATE | cb   1 hits (best 0.28 test ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9SJQ_A    P03377      holo 2026-05-13 | pool   3 hits (best ident 0.96)      | cb   0 hits (best 0.00 None ) | leak30 1
+  9SQ9_A    A0A8B6J667  holo 2025-10-08 | pool   2 hits (best ident 0.98) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9UPH_B    A0AAC9HQB1  holo 2026-06-17 | pool   4 hits (best ident 0.43) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9UPQ_A    Q9RAH6      holo 2025-05-14 | pool   1 hits (best ident 0.96) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9V4G_A    A0A0F7CMZ4  holo 2025-10-01 | pool   6 hits (best ident 0.96) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9VCO_A    O52541      holo 2025-03-12 | pool   9 hits (best ident 1.00) LATE | cb   0 hits (best 0.00 None ) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9W17_A    D4JZK1      holo 2026-04-15 | pool   2 hits (best ident 0.34)      | cb   1 hits (best 0.39 test ) | leak30 1
+  9W59_A    Q8PWG1      holo 2026-04-29 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9WN0_A    A0A4Q7ABV3  holo 2026-04-29 | pool   2 hits (best ident 0.33) LATE | cb   0 hits (best 0.00 None ) | leak30 0  [EXCLUDED FROM PRIMARY]
+  9WUH_A    Q8ZUN8      holo 2026-09-23 | pool   4 hits (best ident 0.38)      | cb   0 hits (best 0.00 None ) | leak30 1
+  9WYQ_A    A0A0P0XII1  holo 2026-02-18 | pool  16 hits (best ident 0.33) LATE | cb  41 hits (best 0.37 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9X6I_A    A0A844HLS7  holo 2026-03-18 | pool  17 hits (best ident 0.37) LATE | cb  10 hits (best 0.32 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9X8G_A    Q0P9K4      holo 2026-10-28 | pool   4 hits (best ident 0.35)      | cb   0 hits (best 0.00 None ) | leak30 1
+  9XBC_A    A0ABR8EEE9  holo 2026-09-02 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9Z8K_B    Q582V7      holo 2026-02-04 | pool  18 hits (best ident 0.30) LATE | cb  43 hits (best 0.36 train) | leak30 1  [EXCLUDED FROM PRIMARY]
+  9ZB0_A    P26572      holo 2026-09-23 | pool   0 hits (best ident 0.00)      | cb   0 hits (best 0.00 None ) | leak30 0
+  9ZRE_A    M1JQW9      holo 2026-08-12 | pool   4 hits (best ident 0.33)      | cb   3 hits (best 0.33 test ) | leak30 1
+saved -> phase345h_homology.json
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 113623 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 423888 bytes to __results__.html
