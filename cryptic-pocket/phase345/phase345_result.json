@@ -1,0 +1,2919 @@
+{
+ "rows": [
+  {
+   "key": "1H7S_A",
+   "n": 321,
+   "ligand": "A1JMJ",
+   "conf": 0.5319,
+   "apo_mean_p": 0.132105,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "1JVW_A",
+   "n": 160,
+   "ligand": "WS5",
+   "conf": 0.5978,
+   "apo_mean_p": 0.15296,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "1MVH_A",
+   "n": 269,
+   "ligand": "SAM",
+   "conf": 0.434,
+   "apo_mean_p": 0.085811,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 12.6,
+     "hit": false,
+     "conf": 0.8694952130317688
+    },
+    "sulfonamide": {
+     "distance": 6.16,
+     "hit": true,
+     "conf": 0.8253256678581238
+    },
+    "propanol": {
+     "distance": 19.8,
+     "hit": false,
+     "conf": 0.8435494303703308
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": true,
+   "probe_conf": 0.8694952130317688
+  },
+  {
+   "key": "1RYP_I",
+   "n": 222,
+   "ligand": "A1IFK",
+   "conf": 0.5323,
+   "apo_mean_p": 0.282044,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "1RYP_J",
+   "n": 204,
+   "ligand": "A1IFK",
+   "conf": 0.5323,
+   "apo_mean_p": 0.15975,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "1RYP_L",
+   "n": 212,
+   "ligand": "A1IFK",
+   "conf": 0.5978,
+   "apo_mean_p": 0.260256,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "1SL4_A",
+   "n": 132,
+   "ligand": "A1H5Z",
+   "conf": 0.5978,
+   "apo_mean_p": 0.0731,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "1VYB_A",
+   "n": 236,
+   "ligand": "AMH",
+   "conf": 0.4375,
+   "apo_mean_p": 0.16568,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 27.48,
+     "hit": false,
+     "conf": 0.963537871837616
+    },
+    "sulfonamide": {
+     "distance": 17.81,
+     "hit": false,
+     "conf": 0.8934063911437988
+    },
+    "propanol": {
+     "distance": 11.13,
+     "hit": false,
+     "conf": 0.9182741045951843
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.963537871837616
+  },
+  {
+   "key": "22HR_A",
+   "n": 300,
+   "ligand": "GDP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.291641,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "25RT_A",
+   "n": 238,
+   "ligand": "NAP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.193927,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "28JI_A",
+   "n": 169,
+   "ligand": "XI7",
+   "conf": 0.3071,
+   "apo_mean_p": 0.167125,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 8.61,
+     "hit": false,
+     "conf": 0.9134532809257507
+    },
+    "sulfonamide": {
+     "distance": 8.61,
+     "hit": false,
+     "conf": 0.8894758224487305
+    },
+    "propanol": {
+     "distance": 8.61,
+     "hit": false,
+     "conf": 0.8949304819107056
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9134532809257507
+  },
+  {
+   "key": "2FOZ_A",
+   "n": 339,
+   "ligand": "A1JFJ",
+   "conf": 0.5978,
+   "apo_mean_p": 0.308033,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "2FPZ_A",
+   "n": 243,
+   "ligand": "A1I52",
+   "conf": 0.5978,
+   "apo_mean_p": 0.071923,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "2V62_A",
+   "n": 309,
+   "ligand": "REB",
+   "conf": 0.4842,
+   "apo_mean_p": 0.107394,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 30.47,
+     "hit": false,
+     "conf": 0.8553298115730286
+    },
+    "sulfonamide": {
+     "distance": 1.49,
+     "hit": true,
+     "conf": 0.8900770545005798
+    },
+    "propanol": {
+     "distance": 30.7,
+     "hit": false,
+     "conf": 0.858832061290741
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.8900770545005798
+  },
+  {
+   "key": "2X3Y_A",
+   "n": 202,
+   "ligand": "JEM",
+   "conf": 0.5319,
+   "apo_mean_p": 0.271883,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "2XI5_A",
+   "n": 184,
+   "ligand": "A1J4F",
+   "conf": 0.4842,
+   "apo_mean_p": 0.160767,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 19.01,
+     "hit": false,
+     "conf": 0.9267942309379578
+    },
+    "sulfonamide": {
+     "distance": 3.63,
+     "hit": true,
+     "conf": 0.9085115790367126
+    },
+    "propanol": {
+     "distance": 3.73,
+     "hit": true,
+     "conf": 0.9212179183959961
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": true,
+   "probe_conf": 0.9267942309379578
+  },
+  {
+   "key": "30VH_A",
+   "n": 411,
+   "ligand": "ANP",
+   "conf": 0.4842,
+   "apo_mean_p": 0.268584,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 16.52,
+     "hit": false,
+     "conf": 0.9237638711929321
+    },
+    "sulfonamide": {
+     "distance": 16.83,
+     "hit": false,
+     "conf": 0.930573582649231
+    },
+    "propanol": {
+     "distance": 15.7,
+     "hit": false,
+     "conf": 0.9143887758255005
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.930573582649231
+  },
+  {
+   "key": "36YZ_B",
+   "n": 103,
+   "ligand": "ATP",
+   "conf": 0.3071,
+   "apo_mean_p": 0.10144,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 1.76,
+     "hit": true,
+     "conf": 0.8679354786872864
+    },
+    "sulfonamide": {
+     "distance": 20.02,
+     "hit": false,
+     "conf": 0.8990762829780579
+    },
+    "propanol": {
+     "distance": 4.6,
+     "hit": true,
+     "conf": 0.827663242816925
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": false,
+   "probe3": true,
+   "probe_conf": 0.8990762829780579
+  },
+  {
+   "key": "3E0H_A",
+   "n": 153,
+   "ligand": "A1EI4",
+   "conf": 0.5978,
+   "apo_mean_p": 0.17366,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "3HKV_A",
+   "n": 192,
+   "ligand": "A1IFB",
+   "conf": 0.5978,
+   "apo_mean_p": 0.080659,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "3S5B_B",
+   "n": 243,
+   "ligand": "STL",
+   "conf": 0.5323,
+   "apo_mean_p": 0.197371,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "3TF5_A",
+   "n": 458,
+   "ligand": "UDX",
+   "conf": 0.5978,
+   "apo_mean_p": 0.192436,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "3ZSJ_A",
+   "n": 138,
+   "ligand": "A1JIR",
+   "conf": 0.5323,
+   "apo_mean_p": 0.084413,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "44MO_A",
+   "n": 271,
+   "ligand": "3VV",
+   "conf": 0.5978,
+   "apo_mean_p": 0.159421,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "4A2V_A",
+   "n": 122,
+   "ligand": "GTP",
+   "conf": 0.4375,
+   "apo_mean_p": 0.184908,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 6.1,
+     "hit": true,
+     "conf": 0.9157809615135193
+    },
+    "sulfonamide": {
+     "distance": 3.7,
+     "hit": true,
+     "conf": 0.8746153116226196
+    },
+    "propanol": {
+     "distance": 4.85,
+     "hit": true,
+     "conf": 0.9017391204833984
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9157809615135193
+  },
+  {
+   "key": "4FZ2_A",
+   "n": 386,
+   "ligand": "A23",
+   "conf": 0.3071,
+   "apo_mean_p": 0.137307,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 25.99,
+     "hit": false,
+     "conf": 0.9373380541801453
+    },
+    "sulfonamide": {
+     "distance": 13.72,
+     "hit": false,
+     "conf": 0.8848431706428528
+    },
+    "propanol": {
+     "distance": 23.55,
+     "hit": false,
+     "conf": 0.9142854809761047
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9373380541801453
+  },
+  {
+   "key": "4H02_A",
+   "n": 469,
+   "ligand": "KAA",
+   "conf": 0.5323,
+   "apo_mean_p": 0.1427,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "4H18_A",
+   "n": 311,
+   "ligand": "VBL",
+   "conf": 0.5323,
+   "apo_mean_p": 0.211029,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "4IDZ_A",
+   "n": 437,
+   "ligand": "A1ER2",
+   "conf": 0.5978,
+   "apo_mean_p": 0.258453,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "4L4Q_A",
+   "n": 402,
+   "ligand": "A1JV3",
+   "conf": 0.4842,
+   "apo_mean_p": 0.270189,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 18.19,
+     "hit": false,
+     "conf": 0.8926190733909607
+    },
+    "sulfonamide": {
+     "distance": 8.34,
+     "hit": false,
+     "conf": 0.8883674740791321
+    },
+    "propanol": {
+     "distance": 21.06,
+     "hit": false,
+     "conf": 0.8855960965156555
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.8926190733909607
+  },
+  {
+   "key": "4LKB_A",
+   "n": 121,
+   "ligand": "A1AWY",
+   "conf": 0.5978,
+   "apo_mean_p": 0.172778,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "4NFM_A",
+   "n": 293,
+   "ligand": "A1J95",
+   "conf": 0.5323,
+   "apo_mean_p": 0.14866,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "4QQT_A",
+   "n": 283,
+   "ligand": "VVW",
+   "conf": 0.5978,
+   "apo_mean_p": 0.24969,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "5AFW_A",
+   "n": 163,
+   "ligand": "A1JUR",
+   "conf": 0.3071,
+   "apo_mean_p": 0.068727,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {
+    "benzene": {
+     "distance": 4.52,
+     "hit": true,
+     "conf": 0.9109787940979004
+    },
+    "sulfonamide": {
+     "distance": 9.4,
+     "hit": false,
+     "conf": 0.9478966593742371
+    },
+    "propanol": {
+     "distance": 7.58,
+     "hit": true,
+     "conf": 0.9097132086753845
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": false,
+   "probe3": true,
+   "probe_conf": 0.9478966593742371
+  },
+  {
+   "key": "5AIR_A",
+   "n": 353,
+   "ligand": "ADP",
+   "conf": 0.5319,
+   "apo_mean_p": 0.249959,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "5H1D_A",
+   "n": 135,
+   "ligand": "A1EY2",
+   "conf": 0.5319,
+   "apo_mean_p": 0.219425,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "5J1N_A",
+   "n": 171,
+   "ligand": "A1J4F",
+   "conf": 0.3071,
+   "apo_mean_p": 0.191608,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 13.06,
+     "hit": false,
+     "conf": 0.9414178133010864
+    },
+    "sulfonamide": {
+     "distance": 15.59,
+     "hit": false,
+     "conf": 0.8954616785049438
+    },
+    "propanol": {
+     "distance": 13.38,
+     "hit": false,
+     "conf": 0.9273734092712402
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9414178133010864
+  },
+  {
+   "key": "5JRB_K",
+   "n": 188,
+   "ligand": "A1KCG",
+   "conf": 0.2286,
+   "apo_mean_p": 0.097233,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 1.66,
+     "hit": true,
+     "conf": 0.915785014629364
+    },
+    "sulfonamide": {
+     "distance": 12.02,
+     "hit": false,
+     "conf": 0.9038050770759583
+    },
+    "propanol": {
+     "distance": 11.36,
+     "hit": false,
+     "conf": 0.8922997713088989
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.915785014629364
+  },
+  {
+   "key": "5RA5_A",
+   "n": 348,
+   "ligand": "WHE",
+   "conf": 0.5323,
+   "apo_mean_p": 0.143323,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "5ULX_A",
+   "n": 373,
+   "ligand": "TTP",
+   "conf": 0.5323,
+   "apo_mean_p": 0.109733,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "5VPJ_F",
+   "n": 139,
+   "ligand": "DCC",
+   "conf": 0.5,
+   "apo_mean_p": 0.133178,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "5W2G_A",
+   "n": 234,
+   "ligand": "A1DH6",
+   "conf": 0.5323,
+   "apo_mean_p": 0.091514,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "5WWQ_B",
+   "n": 446,
+   "ligand": "SFG",
+   "conf": 0.5978,
+   "apo_mean_p": 0.1288,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "5Z8B_A",
+   "n": 209,
+   "ligand": "UDP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.148636,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "5ZX8_A",
+   "n": 186,
+   "ligand": "AMP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.15874,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "6FLM_A",
+   "n": 198,
+   "ligand": "A1IZK",
+   "conf": 0.5323,
+   "apo_mean_p": 0.067922,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "6HV3_H",
+   "n": 226,
+   "ligand": "A1IFL",
+   "conf": 0.5323,
+   "apo_mean_p": 0.160768,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "6U69_A",
+   "n": 306,
+   "ligand": "A1DLO",
+   "conf": 0.5323,
+   "apo_mean_p": 0.135447,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "6XY7_AAA",
+   "n": 460,
+   "ligand": "X3F",
+   "conf": 0.4842,
+   "apo_mean_p": 0.200167,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {
+    "benzene": {
+     "distance": 13.56,
+     "hit": false,
+     "conf": 0.9217070937156677
+    },
+    "sulfonamide": {
+     "distance": 24.73,
+     "hit": false,
+     "conf": 0.8722780346870422
+    },
+    "propanol": {
+     "distance": 17.32,
+     "hit": false,
+     "conf": 0.9238042831420898
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9238042831420898
+  },
+  {
+   "key": "6Y23_A",
+   "n": 305,
+   "ligand": "A1JN1",
+   "conf": 0.5978,
+   "apo_mean_p": 0.075258,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "7EIE_A",
+   "n": 122,
+   "ligand": "BZ2",
+   "conf": 0.4375,
+   "apo_mean_p": 0.098825,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 10.98,
+     "hit": false,
+     "conf": 0.9235116243362427
+    },
+    "sulfonamide": {
+     "distance": 3.1,
+     "hit": true,
+     "conf": 0.9258953332901001
+    },
+    "propanol": {
+     "distance": 2.81,
+     "hit": true,
+     "conf": 0.9399762153625488
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9399762153625488
+  },
+  {
+   "key": "7H51_A",
+   "n": 140,
+   "ligand": "A1B3E",
+   "conf": 0.5323,
+   "apo_mean_p": 0.1482,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "7LTC_A",
+   "n": 262,
+   "ligand": "SAM",
+   "conf": 0.5978,
+   "apo_mean_p": 0.185111,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "7M08_A",
+   "n": 325,
+   "ligand": "DUP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.193781,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "7QH8_A",
+   "n": 472,
+   "ligand": "A1I50",
+   "conf": 0.5323,
+   "apo_mean_p": 0.304837,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "7SHQ_A",
+   "n": 491,
+   "ligand": "ADP",
+   "conf": 0.4842,
+   "apo_mean_p": 0.273964,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {
+    "benzene": {
+     "distance": 6.52,
+     "hit": true,
+     "conf": 0.8717900514602661
+    },
+    "sulfonamide": {
+     "distance": 14.2,
+     "hit": false,
+     "conf": 0.8798123598098755
+    },
+    "propanol": {
+     "distance": 9.0,
+     "hit": false,
+     "conf": 0.8742923736572266
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": false,
+   "probe3": true,
+   "probe_conf": 0.8798123598098755
+  },
+  {
+   "key": "7T7A_A",
+   "n": 494,
+   "ligand": "A1ATZ",
+   "conf": 0.4375,
+   "apo_mean_p": 0.082838,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 50.78,
+     "hit": false,
+     "conf": 0.9401981234550476
+    },
+    "sulfonamide": {
+     "distance": 13.53,
+     "hit": false,
+     "conf": 0.9220887422561646
+    },
+    "propanol": {
+     "distance": 27.54,
+     "hit": false,
+     "conf": 0.9115405082702637
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9401981234550476
+  },
+  {
+   "key": "7WXE_A",
+   "n": 286,
+   "ligand": "P4C",
+   "conf": 0.5978,
+   "apo_mean_p": 0.280267,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "7YVR_A",
+   "n": 341,
+   "ligand": "PLG",
+   "conf": 0.5323,
+   "apo_mean_p": 0.238808,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "7ZTB_A",
+   "n": 344,
+   "ligand": "ATP",
+   "conf": 0.5323,
+   "apo_mean_p": 0.118744,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8B3X_A",
+   "n": 261,
+   "ligand": "A1JLM",
+   "conf": 0.5319,
+   "apo_mean_p": 0.1593,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8C9K_A",
+   "n": 194,
+   "ligand": "4BW",
+   "conf": 0.4483,
+   "apo_mean_p": 0.152537,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {
+    "benzene": {
+     "distance": 20.41,
+     "hit": false,
+     "conf": 0.9244399070739746
+    },
+    "sulfonamide": {
+     "distance": 30.05,
+     "hit": false,
+     "conf": 0.9221101999282837
+    },
+    "propanol": {
+     "distance": 37.16,
+     "hit": false,
+     "conf": 0.8956834077835083
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9244399070739746
+  },
+  {
+   "key": "8CQ4_A",
+   "n": 393,
+   "ligand": "TSA",
+   "conf": 0.5978,
+   "apo_mean_p": 0.217731,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8DL5_A",
+   "n": 402,
+   "ligand": "PLP",
+   "conf": 0.3071,
+   "apo_mean_p": 0.159842,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 4.51,
+     "hit": true,
+     "conf": 0.900561511516571
+    },
+    "sulfonamide": {
+     "distance": 6.5,
+     "hit": true,
+     "conf": 0.9021129012107849
+    },
+    "propanol": {
+     "distance": 4.51,
+     "hit": true,
+     "conf": 0.9030815362930298
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9030815362930298
+  },
+  {
+   "key": "8EBL_A",
+   "n": 335,
+   "ligand": "A1APT",
+   "conf": 0.5323,
+   "apo_mean_p": 0.092419,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8HHD_A",
+   "n": 224,
+   "ligand": "UTP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.124189,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8IJ0_A",
+   "n": 141,
+   "ligand": "A1B9P",
+   "conf": 0.4842,
+   "apo_mean_p": 0.084792,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 13.16,
+     "hit": false,
+     "conf": 0.9335861206054688
+    },
+    "sulfonamide": {
+     "distance": 2.33,
+     "hit": true,
+     "conf": 0.9677320718765259
+    },
+    "propanol": {
+     "distance": 18.64,
+     "hit": false,
+     "conf": 0.8857607245445251
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9677320718765259
+  },
+  {
+   "key": "8JVC_A",
+   "n": 172,
+   "ligand": "GTP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.098167,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8JYB_A",
+   "n": 191,
+   "ligand": "DST",
+   "conf": 0.5319,
+   "apo_mean_p": 0.162737,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8KB9_A",
+   "n": 333,
+   "ligand": "A1BBV",
+   "conf": 0.3071,
+   "apo_mean_p": 0.096779,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 34.71,
+     "hit": false,
+     "conf": 0.9149996042251587
+    },
+    "sulfonamide": {
+     "distance": 13.4,
+     "hit": false,
+     "conf": 0.8533967137336731
+    },
+    "propanol": {
+     "distance": 11.77,
+     "hit": false,
+     "conf": 0.8804327845573425
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9149996042251587
+  },
+  {
+   "key": "8POQ_A",
+   "n": 161,
+   "ligand": "EYT",
+   "conf": 0.4483,
+   "apo_mean_p": 0.18905,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 15.03,
+     "hit": false,
+     "conf": 0.8544180989265442
+    },
+    "sulfonamide": {
+     "distance": 4.57,
+     "hit": true,
+     "conf": 0.9012195467948914
+    },
+    "propanol": {
+     "distance": 4.57,
+     "hit": true,
+     "conf": 0.8305500149726868
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9012195467948914
+  },
+  {
+   "key": "8PU3_C",
+   "n": 203,
+   "ligand": "APC",
+   "conf": 0.3071,
+   "apo_mean_p": 0.224238,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 9.85,
+     "hit": false,
+     "conf": 0.9228463172912598
+    },
+    "sulfonamide": {
+     "distance": 7.83,
+     "hit": true,
+     "conf": 0.8815155029296875
+    },
+    "propanol": {
+     "distance": 24.57,
+     "hit": false,
+     "conf": 0.8786592483520508
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": true,
+   "probe_conf": 0.9228463172912598
+  },
+  {
+   "key": "8QPM_A",
+   "n": 329,
+   "ligand": "F42",
+   "conf": 0.5319,
+   "apo_mean_p": 0.212248,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8QSW_A",
+   "n": 286,
+   "ligand": "SAH",
+   "conf": 0.5978,
+   "apo_mean_p": 0.089322,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8RLJ_A",
+   "n": 346,
+   "ligand": "MER",
+   "conf": 0.5978,
+   "apo_mean_p": 0.079487,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8RND_A",
+   "n": 219,
+   "ligand": "KH0",
+   "conf": 0.5978,
+   "apo_mean_p": 0.071224,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8ROD_A",
+   "n": 357,
+   "ligand": "ADP",
+   "conf": 0.3071,
+   "apo_mean_p": 0.210479,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {
+    "benzene": {
+     "distance": 25.18,
+     "hit": false,
+     "conf": 0.9333092570304871
+    },
+    "sulfonamide": {
+     "distance": 18.22,
+     "hit": false,
+     "conf": 0.8856757283210754
+    },
+    "propanol": {
+     "distance": 30.04,
+     "hit": false,
+     "conf": 0.8637092709541321
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9333092570304871
+  },
+  {
+   "key": "8S6Q_A",
+   "n": 206,
+   "ligand": "RS3",
+   "conf": 0.434,
+   "apo_mean_p": 0.218886,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {
+    "benzene": {
+     "distance": 16.6,
+     "hit": false,
+     "conf": 0.8517162203788757
+    },
+    "sulfonamide": {
+     "distance": 28.26,
+     "hit": false,
+     "conf": 0.8452540636062622
+    },
+    "propanol": {
+     "distance": 32.41,
+     "hit": false,
+     "conf": 0.8639373779296875
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.8639373779296875
+  },
+  {
+   "key": "8SNQ_A",
+   "n": 170,
+   "ligand": "A1EEN",
+   "conf": 0.4483,
+   "apo_mean_p": 0.068041,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 6.73,
+     "hit": true,
+     "conf": 0.9368529319763184
+    },
+    "sulfonamide": {
+     "distance": 2.18,
+     "hit": true,
+     "conf": 0.9205884337425232
+    },
+    "propanol": {
+     "distance": 23.69,
+     "hit": false,
+     "conf": 0.9009151458740234
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9368529319763184
+  },
+  {
+   "key": "8TFI_A",
+   "n": 177,
+   "ligand": "AMP",
+   "conf": 0.5323,
+   "apo_mean_p": 0.130457,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8TYU_A",
+   "n": 177,
+   "ligand": "I8P",
+   "conf": 0.4483,
+   "apo_mean_p": 0.064163,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 26.05,
+     "hit": false,
+     "conf": 0.8812304735183716
+    },
+    "sulfonamide": {
+     "distance": 21.49,
+     "hit": false,
+     "conf": 0.8726911544799805
+    },
+    "propanol": {
+     "distance": 28.45,
+     "hit": false,
+     "conf": 0.9234550595283508
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9234550595283508
+  },
+  {
+   "key": "8U04_D",
+   "n": 278,
+   "ligand": "NAP",
+   "conf": 0.4842,
+   "apo_mean_p": 0.133141,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 40.24,
+     "hit": false,
+     "conf": 0.9245803952217102
+    },
+    "sulfonamide": {
+     "distance": 42.12,
+     "hit": false,
+     "conf": 0.9180540442466736
+    },
+    "propanol": {
+     "distance": 14.48,
+     "hit": false,
+     "conf": 0.925144612789154
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.925144612789154
+  },
+  {
+   "key": "8X6K_A",
+   "n": 150,
+   "ligand": "MTA",
+   "conf": 0.5978,
+   "apo_mean_p": 0.087967,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8XSH_A",
+   "n": 339,
+   "ligand": "URI",
+   "conf": 0.5978,
+   "apo_mean_p": 0.183217,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8YUF_A",
+   "n": 133,
+   "ligand": "AMP",
+   "conf": 0.5319,
+   "apo_mean_p": 0.153667,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8YV4_A",
+   "n": 171,
+   "ligand": "ATP",
+   "conf": 0.4842,
+   "apo_mean_p": 0.099767,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 14.5,
+     "hit": false,
+     "conf": 0.9173405766487122
+    },
+    "sulfonamide": {
+     "distance": 4.47,
+     "hit": true,
+     "conf": 0.8952190279960632
+    },
+    "propanol": {
+     "distance": 24.24,
+     "hit": false,
+     "conf": 0.8967199325561523
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": true,
+   "probe_conf": 0.9173405766487122
+  },
+  {
+   "key": "8ZB3_A",
+   "n": 290,
+   "ligand": "AMP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.26762,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8ZC7_A",
+   "n": 266,
+   "ligand": "SAH",
+   "conf": 0.5978,
+   "apo_mean_p": 0.228264,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8ZIE_A",
+   "n": 268,
+   "ligand": "SAH",
+   "conf": 0.5978,
+   "apo_mean_p": 0.210509,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "8ZR7_A",
+   "n": 469,
+   "ligand": "ANP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.2527,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9AUB_A",
+   "n": 498,
+   "ligand": "AN7",
+   "conf": 0.5323,
+   "apo_mean_p": 0.24196,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9CSC_B",
+   "n": 214,
+   "ligand": "COA",
+   "conf": 0.5978,
+   "apo_mean_p": 0.189739,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9E4S_A",
+   "n": 420,
+   "ligand": "NAD",
+   "conf": 0.5978,
+   "apo_mean_p": 0.284303,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9FHK_A",
+   "n": 348,
+   "ligand": "A1ICJ",
+   "conf": 0.2571,
+   "apo_mean_p": 0.307373,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {
+    "benzene": {
+     "distance": 20.17,
+     "hit": false,
+     "conf": 0.8328667879104614
+    },
+    "sulfonamide": {
+     "distance": 20.26,
+     "hit": false,
+     "conf": 0.8735658526420593
+    },
+    "propanol": {
+     "distance": 26.18,
+     "hit": false,
+     "conf": 0.8477587103843689
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.8735658526420593
+  },
+  {
+   "key": "9FMQ_A",
+   "n": 355,
+   "ligand": "ADN",
+   "conf": 0.5978,
+   "apo_mean_p": 0.225572,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9FRW_N",
+   "n": 196,
+   "ligand": "A1IF8",
+   "conf": 0.5,
+   "apo_mean_p": 0.256624,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9FTB_A",
+   "n": 234,
+   "ligand": "A1IF6",
+   "conf": 0.5978,
+   "apo_mean_p": 0.092485,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9G9M_A",
+   "n": 415,
+   "ligand": "MPG",
+   "conf": 0.5323,
+   "apo_mean_p": 0.199785,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9GCY_A",
+   "n": 424,
+   "ligand": "EB4",
+   "conf": 0.4842,
+   "apo_mean_p": 0.088989,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 22.81,
+     "hit": false,
+     "conf": 0.8889889717102051
+    },
+    "sulfonamide": {
+     "distance": 7.28,
+     "hit": true,
+     "conf": 0.903265118598938
+    },
+    "propanol": {
+     "distance": 31.17,
+     "hit": false,
+     "conf": 0.8869099617004395
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.903265118598938
+  },
+  {
+   "key": "9GD5_A",
+   "n": 177,
+   "ligand": "A1IKF",
+   "conf": 0.5323,
+   "apo_mean_p": 0.303242,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9GLH_AAA",
+   "n": 165,
+   "ligand": "CXS",
+   "conf": 0.4842,
+   "apo_mean_p": 0.2252,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 13.12,
+     "hit": false,
+     "conf": 0.9199622273445129
+    },
+    "sulfonamide": {
+     "distance": 14.87,
+     "hit": false,
+     "conf": 0.9151784777641296
+    },
+    "propanol": {
+     "distance": 14.07,
+     "hit": false,
+     "conf": 0.9144411087036133
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9199622273445129
+  },
+  {
+   "key": "9H88_A",
+   "n": 111,
+   "ligand": "U1O",
+   "conf": 0.2516,
+   "apo_mean_p": 0.270417,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 11.83,
+     "hit": false,
+     "conf": 0.9229981303215027
+    },
+    "sulfonamide": {
+     "distance": 28.48,
+     "hit": false,
+     "conf": 0.9087182879447937
+    },
+    "propanol": {
+     "distance": 8.42,
+     "hit": false,
+     "conf": 0.9390383958816528
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9390383958816528
+  },
+  {
+   "key": "9H8J_A",
+   "n": 244,
+   "ligand": "TMP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.13073,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9HBL_A",
+   "n": 242,
+   "ligand": "AN2",
+   "conf": 0.5978,
+   "apo_mean_p": 0.116454,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9HJZ_A",
+   "n": 276,
+   "ligand": "GRG",
+   "conf": 0.5323,
+   "apo_mean_p": 0.160264,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9HL5_A",
+   "n": 268,
+   "ligand": "UB7",
+   "conf": 0.5978,
+   "apo_mean_p": 0.287886,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9HRJ_A",
+   "n": 329,
+   "ligand": "NTA",
+   "conf": 0.5319,
+   "apo_mean_p": 0.258633,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9HTX_A",
+   "n": 335,
+   "ligand": "UD1",
+   "conf": 0.4483,
+   "apo_mean_p": 0.306176,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 27.61,
+     "hit": false,
+     "conf": 0.8859078288078308
+    },
+    "sulfonamide": {
+     "distance": 10.1,
+     "hit": false,
+     "conf": 0.9006050229072571
+    },
+    "propanol": {
+     "distance": 9.94,
+     "hit": false,
+     "conf": 0.889129638671875
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9006050229072571
+  },
+  {
+   "key": "9HYE_A",
+   "n": 136,
+   "ligand": "A1JHV",
+   "conf": 0.5323,
+   "apo_mean_p": 0.072678,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9I7A_A",
+   "n": 94,
+   "ligand": "A1AM6",
+   "conf": 0.3071,
+   "apo_mean_p": 0.192888,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 1.98,
+     "hit": true,
+     "conf": 0.9391655921936035
+    },
+    "sulfonamide": {
+     "distance": 4.78,
+     "hit": true,
+     "conf": 0.9169647097587585
+    },
+    "propanol": {
+     "distance": 1.98,
+     "hit": true,
+     "conf": 0.9446870684623718
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9446870684623718
+  },
+  {
+   "key": "9IJL_A",
+   "n": 322,
+   "ligand": "PLP",
+   "conf": 0.5323,
+   "apo_mean_p": 0.301553,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9IQZ_A",
+   "n": 366,
+   "ligand": "UDP",
+   "conf": 0.5323,
+   "apo_mean_p": 0.123595,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9IR1_A",
+   "n": 127,
+   "ligand": "A1EYS",
+   "conf": 0.5978,
+   "apo_mean_p": 0.10595,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9J8L_A",
+   "n": 194,
+   "ligand": "5GP",
+   "conf": 0.4842,
+   "apo_mean_p": 0.188584,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {
+    "benzene": {
+     "distance": 4.26,
+     "hit": true,
+     "conf": 0.9180837869644165
+    },
+    "sulfonamide": {
+     "distance": 1.27,
+     "hit": true,
+     "conf": 0.9469095468521118
+    },
+    "propanol": {
+     "distance": 3.29,
+     "hit": true,
+     "conf": 0.9117230772972107
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9469095468521118
+  },
+  {
+   "key": "9JI0_A",
+   "n": 289,
+   "ligand": "CAA",
+   "conf": 0.5978,
+   "apo_mean_p": 0.220695,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9JJU_A",
+   "n": 354,
+   "ligand": "GDP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.100991,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9K06_A",
+   "n": 325,
+   "ligand": "ADP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.183417,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9KQ6_A",
+   "n": 222,
+   "ligand": "ATP",
+   "conf": 0.5323,
+   "apo_mean_p": 0.206364,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9KUQ_A",
+   "n": 309,
+   "ligand": "IPE",
+   "conf": 0.5978,
+   "apo_mean_p": 0.139681,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9L1H_A",
+   "n": 243,
+   "ligand": "NAP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.096158,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9LDD_A",
+   "n": 176,
+   "ligand": "A1EJE",
+   "conf": 0.5978,
+   "apo_mean_p": 0.085623,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9LN0_A",
+   "n": 154,
+   "ligand": "UMP",
+   "conf": 0.4375,
+   "apo_mean_p": 0.166253,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 3.3,
+     "hit": true,
+     "conf": 0.8878800272941589
+    },
+    "sulfonamide": {
+     "distance": 3.62,
+     "hit": true,
+     "conf": 0.8985190391540527
+    },
+    "propanol": {
+     "distance": 4.01,
+     "hit": true,
+     "conf": 0.9042010307312012
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9042010307312012
+  },
+  {
+   "key": "9LQ9_A",
+   "n": 245,
+   "ligand": "A1EL3",
+   "conf": 0.4483,
+   "apo_mean_p": 0.108229,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 6.15,
+     "hit": true,
+     "conf": 0.881117045879364
+    },
+    "sulfonamide": {
+     "distance": 4.78,
+     "hit": true,
+     "conf": 0.871895968914032
+    },
+    "propanol": {
+     "distance": 13.38,
+     "hit": false,
+     "conf": 0.8885952234268188
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": false,
+   "probe3": true,
+   "probe_conf": 0.8885952234268188
+  },
+  {
+   "key": "9M1Q_A",
+   "n": 156,
+   "ligand": "UD1",
+   "conf": 0.4842,
+   "apo_mean_p": 0.280933,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 21.99,
+     "hit": false,
+     "conf": 0.8773918151855469
+    },
+    "sulfonamide": {
+     "distance": 5.97,
+     "hit": true,
+     "conf": 0.9202901124954224
+    },
+    "propanol": {
+     "distance": 23.33,
+     "hit": false,
+     "conf": 0.8709346055984497
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9202901124954224
+  },
+  {
+   "key": "9MDM_A",
+   "n": 437,
+   "ligand": "E64",
+   "conf": 0.5978,
+   "apo_mean_p": 0.132594,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9NK3_A",
+   "n": 154,
+   "ligand": "FMN",
+   "conf": 0.5323,
+   "apo_mean_p": 0.239853,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9NNQ_A",
+   "n": 436,
+   "ligand": "ACO",
+   "conf": 0.5978,
+   "apo_mean_p": 0.290896,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9NZB_A",
+   "n": 268,
+   "ligand": "COA",
+   "conf": 0.5978,
+   "apo_mean_p": 0.210373,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9O90_A",
+   "n": 275,
+   "ligand": "UPG",
+   "conf": 0.5978,
+   "apo_mean_p": 0.110307,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9OMH_A",
+   "n": 271,
+   "ligand": "GFB",
+   "conf": 0.5323,
+   "apo_mean_p": 0.28655,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9PGQ_A",
+   "n": 338,
+   "ligand": "NAD",
+   "conf": 0.4842,
+   "apo_mean_p": 0.246,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 8.17,
+     "hit": false,
+     "conf": 0.9193641543388367
+    },
+    "sulfonamide": {
+     "distance": 9.67,
+     "hit": false,
+     "conf": 0.924153745174408
+    },
+    "propanol": {
+     "distance": 10.46,
+     "hit": false,
+     "conf": 0.9343296885490417
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9343296885490417
+  },
+  {
+   "key": "9PS9_A",
+   "n": 257,
+   "ligand": "GDP",
+   "conf": 0.5323,
+   "apo_mean_p": 0.15665,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9QL9_A",
+   "n": 154,
+   "ligand": "ADP",
+   "conf": 0.4842,
+   "apo_mean_p": 0.131638,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 5.89,
+     "hit": true,
+     "conf": 0.9118391871452332
+    },
+    "sulfonamide": {
+     "distance": 2.04,
+     "hit": true,
+     "conf": 0.9202916026115417
+    },
+    "propanol": {
+     "distance": 6.03,
+     "hit": true,
+     "conf": 0.8742255568504333
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9202916026115417
+  },
+  {
+   "key": "9SJQ_A",
+   "n": 193,
+   "ligand": "2AN",
+   "conf": 0.2976,
+   "apo_mean_p": 0.07005,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 20.92,
+     "hit": false,
+     "conf": 0.9200734496116638
+    },
+    "sulfonamide": {
+     "distance": 19.61,
+     "hit": false,
+     "conf": 0.8705407977104187
+    },
+    "propanol": {
+     "distance": 20.92,
+     "hit": false,
+     "conf": 0.929374635219574
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.929374635219574
+  },
+  {
+   "key": "9SQ9_A",
+   "n": 393,
+   "ligand": "ANP",
+   "conf": 0.5319,
+   "apo_mean_p": 0.091929,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9UPH_B",
+   "n": 288,
+   "ligand": "NAP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.06545,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9UPQ_A",
+   "n": 280,
+   "ligand": "SAH",
+   "conf": 0.5978,
+   "apo_mean_p": 0.100583,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9V4G_A",
+   "n": 313,
+   "ligand": "FPS",
+   "conf": 0.5323,
+   "apo_mean_p": 0.1299,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9VCO_A",
+   "n": 321,
+   "ligand": "NAD",
+   "conf": 0.5323,
+   "apo_mean_p": 0.10997,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9W17_A",
+   "n": 290,
+   "ligand": "NAD",
+   "conf": 0.5978,
+   "apo_mean_p": 0.175696,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9W59_A",
+   "n": 155,
+   "ligand": "DUT",
+   "conf": 0.4483,
+   "apo_mean_p": 0.105733,
+   "eclipse1": false,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 11.49,
+     "hit": false,
+     "conf": 0.9147685170173645
+    },
+    "sulfonamide": {
+     "distance": 4.06,
+     "hit": true,
+     "conf": 0.9264251589775085
+    },
+    "propanol": {
+     "distance": 2.81,
+     "hit": true,
+     "conf": 0.8991838693618774
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": true,
+   "probe3": true,
+   "probe_conf": 0.9264251589775085
+  },
+  {
+   "key": "9WN0_A",
+   "n": 333,
+   "ligand": "4BW",
+   "conf": 0.5978,
+   "apo_mean_p": 0.161906,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9WUH_A",
+   "n": 328,
+   "ligand": "PQQ",
+   "conf": 0.4375,
+   "apo_mean_p": 0.192821,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 21.36,
+     "hit": false,
+     "conf": 0.9409591555595398
+    },
+    "sulfonamide": {
+     "distance": 2.79,
+     "hit": true,
+     "conf": 0.9142104983329773
+    },
+    "propanol": {
+     "distance": 30.99,
+     "hit": false,
+     "conf": 0.8634099364280701
+    }
+   },
+   "probe_best": "benzene",
+   "probe1": false,
+   "probe3": true,
+   "probe_conf": 0.9409591555595398
+  },
+  {
+   "key": "9WYQ_A",
+   "n": 254,
+   "ligand": "ADP",
+   "conf": 0.5323,
+   "apo_mean_p": 0.107463,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9X6I_A",
+   "n": 242,
+   "ligand": "NAP",
+   "conf": 0.5978,
+   "apo_mean_p": 0.298634,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9X8G_A",
+   "n": 346,
+   "ligand": "X8Z",
+   "conf": 0.5978,
+   "apo_mean_p": 0.213271,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9XBC_A",
+   "n": 125,
+   "ligand": "AMP",
+   "conf": 0.4375,
+   "apo_mean_p": 0.27018,
+   "eclipse1": false,
+   "eclipse3": false,
+   "probes": {
+    "benzene": {
+     "distance": 14.23,
+     "hit": false,
+     "conf": 0.8731542825698853
+    },
+    "sulfonamide": {
+     "distance": 14.68,
+     "hit": false,
+     "conf": 0.8381215333938599
+    },
+    "propanol": {
+     "distance": 17.04,
+     "hit": false,
+     "conf": 0.8752671480178833
+    }
+   },
+   "probe_best": "propanol",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.8752671480178833
+  },
+  {
+   "key": "9Z8K_B",
+   "n": 272,
+   "ligand": "ANP",
+   "conf": 0.5323,
+   "apo_mean_p": 0.308072,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  },
+  {
+   "key": "9ZB0_A",
+   "n": 333,
+   "ligand": "UDP",
+   "conf": 0.4375,
+   "apo_mean_p": 0.085731,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {
+    "benzene": {
+     "distance": 12.91,
+     "hit": false,
+     "conf": 0.8957821130752563
+    },
+    "sulfonamide": {
+     "distance": 8.76,
+     "hit": false,
+     "conf": 0.9080287218093872
+    },
+    "propanol": {
+     "distance": 15.51,
+     "hit": false,
+     "conf": 0.9007302522659302
+    }
+   },
+   "probe_best": "sulfonamide",
+   "probe1": false,
+   "probe3": false,
+   "probe_conf": 0.9080287218093872
+  },
+  {
+   "key": "9ZRE_A",
+   "n": 161,
+   "ligand": "AR6",
+   "conf": 0.5323,
+   "apo_mean_p": 0.296485,
+   "eclipse1": true,
+   "eclipse3": true,
+   "probes": {},
+   "probe_best": null,
+   "probe1": null,
+   "probe3": null,
+   "probe_conf": null
+  }
+ ],
+ "summary": {
+  "primary": {
+   "n": 150,
+   "switched": 31,
+   "rule": 0.8066666666666666,
+   "eclipse": 0.8733333333333333,
+   "difference": -0.06666666666666667,
+   "ci": [
+    -0.11333333333333333,
+    -0.02666666666666667
+   ],
+   "clears": false,
+   "width": 0.04666666666666666
+  },
+  "at1": {
+   "n": 150,
+   "switched": 31,
+   "rule": 0.66,
+   "eclipse": 0.7,
+   "difference": -0.04,
+   "ci": [
+    -0.08666666666666667,
+    0.006666666666666667
+   ],
+   "clears": false,
+   "width": 0.04666666666666667
+  },
+  "t0.4": {
+   "n": 150,
+   "switched": 14,
+   "rule": 0.84,
+   "eclipse": 0.8733333333333333,
+   "difference": -0.03333333333333333,
+   "ci": [
+    -0.06666666666666667,
+    0.0
+   ],
+   "clears": false,
+   "width": 0.03333333333333333
+  },
+  "t0.5": {
+   "n": 150,
+   "switched": 46,
+   "rule": 0.7866666666666666,
+   "eclipse": 0.8733333333333333,
+   "difference": -0.08666666666666667,
+   "ci": [
+    -0.14666666666666667,
+    -0.03333333333333333
+   ],
+   "clears": false,
+   "width": 0.06
+  },
+  "most_cryptic_third": {
+   "n": 50,
+   "switched": 13,
+   "rule": 0.88,
+   "eclipse": 0.96,
+   "difference": -0.08,
+   "ci": [
+    -0.18,
+    0.0
+   ],
+   "clears": false,
+   "width": 0.09999999999999999
+  },
+  "probed_subset": {
+   "n": 46,
+   "probes": 0.5217391304347826,
+   "eclipse": 0.8043478260869565,
+   "union": 0.8695652173913043,
+   "union_diff": [
+    0.06521739130434782,
+    0.0,
+    0.15217391304347827
+   ]
+  }
+ },
+ "fell_back": []
+}

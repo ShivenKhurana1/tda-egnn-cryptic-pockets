@@ -1,0 +1,39 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+parts: ['phase345_part0.json', 'phase345_part1.json']
+held-out chains 150 | probe predictions 46
+chains where the probes returned nothing although the rule wanted them: 0 []
+
+PRIMARY
+success@3, T=0.45                  n=150 switched= 31  rule 0.807 vs ECLIPSE 0.873  difference -0.067 [-0.113, -0.027]  includes zero
+
+SECONDARY
+success@1, T=0.45                  n=150 switched= 31  rule 0.660 vs ECLIPSE 0.700  difference -0.040 [-0.087, +0.007]  includes zero
+success@3, T=0.4                   n=150 switched= 14  rule 0.840 vs ECLIPSE 0.873  difference -0.033 [-0.067, +0.000]  includes zero
+success@3, T=0.5                   n=150 switched= 46  rule 0.787 vs ECLIPSE 0.873  difference -0.087 [-0.147, -0.033]  includes zero
+success@3, most cryptic third      n= 50 switched= 13  rule 0.880 vs ECLIPSE 0.960  difference -0.080 [-0.180, +0.000]  includes zero
+probe benzene      hit 0.261 on 46 chains
+probe sulfonamide  hit 0.435 on 46 chains
+probe propanol     hit 0.261 on 46 chains
+Boltz-2 confidence when right 0.922, when wrong 0.916
+
+on the 46 probed chains: probes 0.522, ECLIPSE 0.804, oracle union 0.870, union advantage +0.065 [+0.000, +0.152]
+
+DECISION: NULL, the interval includes zero and is tight enough to say so
+wrote phase345_result.json
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 9700 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 315611 bytes to __results__.html

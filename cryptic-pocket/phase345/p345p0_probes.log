@@ -1,0 +1,75 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+part 0 of 2: 23 chains, 5576 residues in all
+Tesla T4, 15360 MiB
+Tesla T4, 15360 MiB
+$ pip -q install -U uv
+
+$ pip -q install biopython
+
+$ uv python install 3.11
+Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.4MiB)
+ Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+Installed Python 3.11.18 in 1.30s
+ + cpython-3.11.18-linux-x86_64-gnu (python3.11)
+warning: `/root/.local/bin` is not on your PATH. To use installed Python executables, run `export PATH="/root/.local/bin:$PATH"` or `uv python update-shell`.
+$ uv venv --python 3.11 /kaggle/temp/bz
+warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+Using CPython 3.11.18
+Creating virtual environment at: /kaggle/temp/bz
+Activate with: source /kaggle/temp/bz/bin/activate
+$ uv pip install --python /kaggle/temp/bz/bin/python torch --index-url https://download.pytorch.org/whl/cu124
+.127
+ + nvidia-nvtx-cu12==12.4.127
+ + sympy==1.13.1
+ + torch==2.6.0+cu124
+ + triton==3.2.0
+ + typing-extensions==4.16.0
+$ uv pip install --python /kaggle/temp/bz/bin/python boltz==2.2.1
+ + tqdm==4.70.1
+ + types-requests==2.33.0.20261030
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + wandb==0.18.7
+ + yarl==1.25.1
+install 56.33649301528931
+[1/23] 9I7A_A      94 res, probes ok 3/3, 59s last, elapsed 5 min
+[2/23] 9H88_A     111 res, probes ok 3/3, 62s last, elapsed 9 min
+[3/23] 7EIE_A     122 res, probes ok 3/3, 61s last, elapsed 12 min
+[4/23] 8IJ0_A     141 res, probes ok 3/3, 65s last, elapsed 16 min
+[5/23] 9QL9_A     154 res, probes ok 3/3, 70s last, elapsed 20 min
+[6/23] 9M1Q_A     156 res, probes ok 3/3, 72s last, elapsed 24 min
+[7/23] 5AFW_A     163 res, probes ok 3/3, 70s last, elapsed 28 min
+[8/23] 28JI_A     169 res, probes ok 3/3, 64s last, elapsed 31 min
+[9/23] 5J1N_A     171 res, probes ok 3/3, 63s last, elapsed 34 min
+[10/23] 8TYU_A     177 res, probes ok 3/3, 72s last, elapsed 38 min
+[11/23] 5JRB_K     188 res, probes ok 3/3, 72s last, elapsed 43 min
+[12/23] 8C9K_A     194 res, probes ok 3/3, 70s last, elapsed 47 min
+[13/23] 8PU3_C     203 res, probes ok 3/3, 74s last, elapsed 51 min
+[14/23] 1VYB_A     236 res, probes ok 3/3, 96s last, elapsed 56 min
+[15/23] 1MVH_A     269 res, probes ok 3/3, 115s last, elapsed 62 min
+[16/23] 2V62_A     309 res, probes ok 3/3, 126s last, elapsed 70 min
+[17/23] 8KB9_A     333 res, probes ok 3/3, 138s last, elapsed 78 min
+[18/23] 9HTX_A     335 res, probes ok 3/3, 127s last, elapsed 84 min
+[19/23] 9FHK_A     348 res, probes ok 3/3, 134s last, elapsed 92 min
+[20/23] 4FZ2_A     386 res, probes ok 3/3, 162s last, elapsed 100 min
+[21/23] 8DL5_A     402 res, probes ok 3/3, 179s last, elapsed 110 min
+[22/23] 9GCY_A     424 res, probes ok 3/3, 185s last, elapsed 120 min
+[23/23] 7SHQ_A     491 res, probes ok 3/3, 265s last, elapsed 134 min
+done 23 chains in 133.92869359254837 min
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 13287 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 311125 bytes to __results__.html
