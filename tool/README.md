@@ -78,6 +78,13 @@ chains (42 chains), against 0.35 below that (23 chains), a difference of +0.34 w
 0.40 cut was chosen after seeing the result, so read it as a rule of thumb rather than a validated threshold: a low confidence is a
 reason to treat the pockets as a shortlist, not a prediction.
 
+The separation holds on a second, independent set: on 150 chains whose bound structures were released after both this model's and
+Boltz-2's training data, top-3 success is 0.891 where the confidence reaches 0.45 and 0.806 below it, and top-1 success 0.756 against
+0.484 (Phase 345). What a low confidence does not justify is swapping in a co-folding prediction. On those 150 chains, replacing the
+pockets with Boltz-2 probe co-folding wherever the confidence fell below 0.45 lowered top-3 success from 0.873 to 0.807, a difference
+of -0.067 with a 95% interval of -0.113 to -0.027, and the loss was larger on the proteins with no training homolog. Treat a low
+confidence as a shortlist to inspect, not as a signal to hand the protein to another tool.
+
 **Open or closed** (`--p2rank`, needs Java 17 or later and [P2Rank 2.5.1](https://github.com/rdk/p2rank/releases/tag/2.5.1)). P2Rank
 predicts ligand-binding pockets from a single structure, so it sees pockets that are already open. A candidate pocket is `open` when
 its residues' mean P2Rank probability in the input structure exceeds 0.063, meaning a pocket is already visible there and is likely
