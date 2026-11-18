@@ -1,0 +1,147 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+litellm 1.93.2 requires tokenizers<1.0,>=0.21.0, but you have tokenizers 0.20.3 which is incompatible.
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.[0m[31m
+[0mprospective chains: 150 in 148 apo entries
+holo release dates 2024-05-15 .. 2026-11-11 (CryptoBench's newest entry: 2024-05-08)
+unambiguous ligand 150, flagged 0
+fetched 148/148 apo structures
+usable chains: 150/150; failures: 0
+chains with a partially transferred site: 0 []
+residues 40,071 | cryptic-site residues 2,464 (6.15%)
+PRE-REGISTERED PIPELINE GUARD: 150 of 150 chains survive screen 1 (PASS)
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  42 tasks      | elapsed:  1.1min
+
+[Parallel(n_jobs=4)]: Done  42 tasks      | elapsed:  1.1min
+[Parallel(n_jobs=4)]: Done 150 out of 150 | elapsed:  4.1min finished
+
+[Parallel(n_jobs=4)]: Done 150 out of 150 | elapsed:  4.1min finished
+topology computed for 150 chains in 4.1 min
+reusing training-time topology stats: 34 columns, N_PRE=2587; ESM fidelity reference chains [254, 264, 284, 224, 297]
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue A1EJT is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue A1EJT is an unknown modified amino acid
+  warnings.warn(
+
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue A1EJT is an unknown modified amino acid
+  warnings.warn(
+[Parallel(n_jobs=4)]: Done  42 tasks      | elapsed:   10.0s
+
+[Parallel(n_jobs=4)]: Done  42 tasks      | elapsed:   10.0s
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid
+  warnings.warn(
+
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid
+  warnings.warn(
+
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+
+dihedrals recovered for 150/150 chains in 0.7 min
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+[Parallel(n_jobs=4)]: Done 150 out of 150 | elapsed:   41.1s finished
+
+/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid
+  warnings.warn(
+[Parallel(n_jobs=4)]: Done 150 out of 150 | elapsed:   41.1s finished
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794956058.112685      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794956058.112685      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794956058.112685      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794956076.691029      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794956076.691029      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794956076.691029      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING:torchao.kernel.intmm:Warning: Detected no triton, on systems without Triton certain kernels will not work
+
+WARNING:torchao.kernel.intmm:Warning: Detected no triton, on systems without Triton certain kernels will not work
+low_cpu_mem_usage unavailable: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+Some weights of EsmModel were not initialized from the model checkpoint at facebook/esm2_t36_3B_UR50D and are newly initialized: ['esm.pooler.dense.bias', 'esm.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+Some weights of EsmModel were not initialized from the model checkpoint at facebook/esm2_t36_3B_UR50D and are newly initialized: ['esm.pooler.dense.bias', 'esm.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+facebook/esm2_t36_3B_UR50D: hidden 2560, device cpu, dtype torch.float32
+  0/150  [0.5m]
+  20/150  [3.6m]
+  40/150  [7.3m]
+  60/150  [12.0m]
+  80/150  [17.1m]
+  100/150  [26.3m]
+  120/150  [36.7m]
+  140/150  [51.3m]
+
+ESM2 embeddings for 150 chains / 40,071 residues in 60.6 min (90.81 ms/residue)
+ESM2-3B fidelity against the Phase 48 fp16 GPU features, 5 CryptoBench chains:
+   254 aa | max abs diff 0.0273 | mean abs diff 0.00086 | feature scale 0.1342 (0.64% of scale) | correlation 0.999990
+   264 aa | max abs diff 0.0312 | mean abs diff 0.00075 | feature scale 0.1223 (0.61% of scale) | correlation 0.999993
+   284 aa | max abs diff 0.0312 | mean abs diff 0.00100 | feature scale 0.1360 (0.73% of scale) | correlation 0.999987
+   224 aa | max abs diff 0.0234 | mean abs diff 0.00067 | feature scale 0.1277 (0.53% of scale) | correlation 0.999995
+   297 aa | max abs diff 0.0547 | mean abs diff 0.00109 | feature scale 0.1706 (0.64% of scale) | correlation 0.999979
+worst chain: max 0.0547, mean 0.00109, lowest correlation 0.999979
+built 150 graphs (0 dropped: [])
+residues 40071 | positives 2464 (6.15%)
+site size: median 16, min 5, max 34
+saved -> phase345a_heldout_graphs.pt, phase345a_manifest.json
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 222469 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 569599 bytes to __results__.html

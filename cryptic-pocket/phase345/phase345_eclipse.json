@@ -1,0 +1,3997 @@
+{
+ "1H7S_A": {
+  "n": 321,
+  "ligand": "A1JMJ",
+  "ligand_name": "~{N}-[2-[2-(cyclohexylmethoxy)-3-methyl-4,6-bis(oxidanyl)phenyl]carbonyl-1,3-dih",
+  "holo": "9S89",
+  "holo_date": "2026-06-03",
+  "uniprot": "P54278",
+  "apo_mean_p": 0.132105,
+  "confidence": 0.5319,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.05,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 15.33,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 20.82,
+    "hit": false
+   }
+  ]
+ },
+ "1JVW_A": {
+  "n": 160,
+  "ligand": "WS5",
+  "ligand_name": "(2~{S})-1-[(4-fluorophenyl)methylsulfonyl]-~{N}-[(2~{S})-4-methyl-1-oxidanyliden",
+  "holo": "8P3D",
+  "holo_date": "2024-06-12",
+  "uniprot": "Q09734",
+  "apo_mean_p": 0.15296,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.94,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 10.4,
+    "hit": false
+   }
+  ]
+ },
+ "1MVH_A": {
+  "n": 269,
+  "ligand": "SAM",
+  "ligand_name": "S-ADENOSYLMETHIONINE",
+  "holo": "9IT4",
+  "holo_date": "2025-04-30",
+  "uniprot": "O60016",
+  "apo_mean_p": 0.085811,
+  "confidence": 0.434,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 7.53,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 6.44,
+    "hit": true
+   }
+  ]
+ },
+ "1RYP_I": {
+  "n": 222,
+  "ligand": "A1IFK",
+  "ligand_name": "tert-butyl 4-[2-[[(2S)-1-[[(2S)-1-[[(1S)-2-cyclohexyl-1-[(2R,3S,6R,7S)-3-methano",
+  "holo": "9FT1",
+  "holo_date": "2024-07-10",
+  "uniprot": "P25043",
+  "apo_mean_p": 0.282044,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.82,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.38,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 11.3,
+    "hit": false
+   }
+  ]
+ },
+ "1RYP_J": {
+  "n": 204,
+  "ligand": "A1IFK",
+  "ligand_name": "tert-butyl 4-[2-[[(2S)-1-[[(2S)-1-[[(1S)-2-cyclohexyl-1-[(2R,3S,6R,7S)-3-methano",
+  "holo": "9FT1",
+  "holo_date": "2024-07-10",
+  "uniprot": "P25451",
+  "apo_mean_p": 0.15975,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 17.15,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 22.58,
+    "hit": false
+   }
+  ]
+ },
+ "1RYP_L": {
+  "n": 212,
+  "ligand": "A1IFK",
+  "ligand_name": "tert-butyl 4-[2-[[(2S)-1-[[(2S)-1-[[(1S)-2-cyclohexyl-1-[(2R,3S,6R,7S)-3-methano",
+  "holo": "9FT1",
+  "holo_date": "2024-07-10",
+  "uniprot": "P30656",
+  "apo_mean_p": 0.260256,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.39,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 6.61,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 12.04,
+    "hit": false
+   }
+  ]
+ },
+ "1SL4_A": {
+  "n": 132,
+  "ligand": "A1H5Z",
+  "ligand_name": "(2~{R},3~{S},4~{R},5~{S},6~{S})-2-(hydroxymethyl)-5-(4-phenyl-1,2,3-triazol-1-yl",
+  "holo": "9EMQ",
+  "holo_date": "2024-11-13",
+  "uniprot": "Q9NNX6",
+  "apo_mean_p": 0.0731,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.96,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.87,
+    "hit": false
+   }
+  ]
+ },
+ "1VYB_A": {
+  "n": 236,
+  "ligand": "AMH",
+  "ligand_name": "TRANS-4-AMINOMETHYLCYCLOHEXANE-1-CARBOXYLIC ACID",
+  "holo": "8SP7",
+  "holo_date": "2024-05-22",
+  "uniprot": "O00370",
+  "apo_mean_p": 0.16568,
+  "confidence": 0.4375,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 7.19,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.11,
+    "hit": false
+   }
+  ]
+ },
+ "22HR_A": {
+  "n": 300,
+  "ligand": "GDP",
+  "ligand_name": "GUANOSINE-5'-DIPHOSPHATE",
+  "holo": "22HQ",
+  "holo_date": "2026-05-20",
+  "uniprot": "V5V8B6",
+  "apo_mean_p": 0.291641,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 6.01,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.37,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 9.67,
+    "hit": false
+   }
+  ]
+ },
+ "25RT_A": {
+  "n": 238,
+  "ligand": "NAP",
+  "ligand_name": "NADP NICOTINAMIDE-ADENINE-DINUCLEOTIDE PHOSPHATE",
+  "holo": "9XMK",
+  "holo_date": "2026-10-14",
+  "uniprot": "B7WRK6",
+  "apo_mean_p": 0.193927,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.03,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 11.35,
+    "hit": false
+   }
+  ]
+ },
+ "28JI_A": {
+  "n": 169,
+  "ligand": "XI7",
+  "ligand_name": "2-4-DIOXO-4-PHENYLBUTANOIC ACID",
+  "holo": "28UB",
+  "holo_date": "2026-10-07",
+  "uniprot": "Q6GWS2",
+  "apo_mean_p": 0.167125,
+  "confidence": 0.3071,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.29,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.16,
+    "hit": false
+   }
+  ]
+ },
+ "2FOZ_A": {
+  "n": 339,
+  "ligand": "A1JFJ",
+  "ligand_name": "2-[(2~{E})-2-[1-(4-aminophenyl)ethylidene]hydrazinyl]-6-methyl-1~{H}-pyrimidin-4",
+  "holo": "9RFE",
+  "holo_date": "2025-09-24",
+  "uniprot": "Q9NX46",
+  "apo_mean_p": 0.308033,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 16.64,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 6.37,
+    "hit": true
+   }
+  ]
+ },
+ "2FPZ_A": {
+  "n": 243,
+  "ligand": "A1I52",
+  "ligand_name": "~{N}-[(1~{S},2~{S})-6-azanyl-1-[5-[[4-[2-(3,4-dichlorophenyl)ethoxy]phenyl]methy",
+  "holo": "9QFU",
+  "holo_date": "2025-03-26",
+  "uniprot": "P20231",
+  "apo_mean_p": 0.071923,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 9.06,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 5.92,
+    "hit": true
+   }
+  ]
+ },
+ "2V62_A": {
+  "n": 309,
+  "ligand": "REB",
+  "ligand_name": "[4-({4-[(5-cyclopropyl-1H-pyrazol-3-yl)amino]pyrimidin-2-yl}amino)phenyl]acetoni",
+  "holo": "9FET",
+  "holo_date": "2024-09-11",
+  "uniprot": "Q86Y07",
+  "apo_mean_p": 0.107394,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.87,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.1,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 11.0,
+    "hit": false
+   }
+  ]
+ },
+ "2X3Y_A": {
+  "n": 202,
+  "ligand": "JEM",
+  "ligand_name": "7-O-phosphono-D-glycero-D-gluco-heptonic acid",
+  "holo": "39FN",
+  "holo_date": "2026-10-14",
+  "uniprot": "Q93UJ2",
+  "apo_mean_p": 0.271883,
+  "confidence": 0.5319,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.07,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.9,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 22.32,
+    "hit": false
+   }
+  ]
+ },
+ "2XI5_A": {
+  "n": 184,
+  "ligand": "A1J4F",
+  "ligand_name": "9-oxidanyl-6-[(1-phenylcyclohexyl)methyl]-2-propan-2-yl-3,4-dihydropyrazino[1,2-",
+  "holo": "29TA",
+  "holo_date": "2026-04-15",
+  "uniprot": "A5HC98",
+  "apo_mean_p": 0.160767,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.22,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.94,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 12.64,
+    "hit": false
+   }
+  ]
+ },
+ "30VH_A": {
+  "n": 411,
+  "ligand": "ANP",
+  "ligand_name": "PHOSPHOAMINOPHOSPHONIC ACID-ADENYLATE ESTER",
+  "holo": "30VQ",
+  "holo_date": "2026-08-26",
+  "uniprot": "Q842E2",
+  "apo_mean_p": 0.268584,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 14.17,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 4.68,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 10.37,
+    "hit": false
+   }
+  ]
+ },
+ "36YZ_B": {
+  "n": 103,
+  "ligand": "ATP",
+  "ligand_name": "ADENOSINE-5'-TRIPHOSPHATE",
+  "holo": "36YY",
+  "holo_date": "2026-11-04",
+  "uniprot": "A0A1W1WVA9",
+  "apo_mean_p": 0.10144,
+  "confidence": 0.3071,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 21.04,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 9.44,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 1.92,
+    "hit": true
+   }
+  ]
+ },
+ "3E0H_A": {
+  "n": 153,
+  "ligand": "A1EI4",
+  "ligand_name": "[9-(2-carboxyphenyl)-6-(dimethylamino)xanthen-3-ylidene]-dimethyl-azanium",
+  "holo": "9RTL",
+  "holo_date": "2025-07-30",
+  "uniprot": "Q8KFZ1",
+  "apo_mean_p": 0.17366,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 6.08,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 14.11,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 7.02,
+    "hit": true
+   }
+  ]
+ },
+ "3HKV_A": {
+  "n": 192,
+  "ligand": "A1IFB",
+  "ligand_name": "4-[[4-fluoranyl-3-[[(5~{S})-5-methyl-3-(1,3-thiazol-2-yl)-6,8-dihydro-5~{H}-[1,2",
+  "holo": "9FRP",
+  "holo_date": "2026-01-14",
+  "uniprot": "Q53GL7",
+  "apo_mean_p": 0.080659,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.2,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.67,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 11.7,
+    "hit": false
+   }
+  ]
+ },
+ "3S5B_B": {
+  "n": 243,
+  "ligand": "STL",
+  "ligand_name": "RESVERATROL",
+  "holo": "9M1E",
+  "holo_date": "2026-03-04",
+  "uniprot": "Q95NM6",
+  "apo_mean_p": 0.197371,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 11.11,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 5.04,
+    "hit": true
+   }
+  ]
+ },
+ "3TF5_A": {
+  "n": 458,
+  "ligand": "UDX",
+  "ligand_name": "URIDINE-5'-DIPHOSPHATE-XYLOPYRANOSE",
+  "holo": "9OU8",
+  "holo_date": "2026-06-24",
+  "uniprot": "O60701",
+  "apo_mean_p": 0.192436,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 6.29,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 14.15,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 20.97,
+    "hit": false
+   }
+  ]
+ },
+ "3ZSJ_A": {
+  "n": 138,
+  "ligand": "A1JIR",
+  "ligand_name": "(2~{S})-2-[4,4-bis(fluoranyl)-1-oxidanyl-cyclohexyl]-2-[(2~{S},3~{R},4~{S},5~{R}",
+  "holo": "9RR6",
+  "holo_date": "2026-07-08",
+  "uniprot": "P17931",
+  "apo_mean_p": 0.084413,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.58,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 12.01,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 15.37,
+    "hit": false
+   }
+  ]
+ },
+ "44MO_A": {
+  "n": 271,
+  "ligand": "3VV",
+  "ligand_name": "S-{(3R,5R,9R)-1-[(2R,3S,4R,5R)-5-(6-amino-9H-purin-9-yl)-4-hydroxy-3-(phosphonoo",
+  "holo": "44MS",
+  "holo_date": "2026-09-16",
+  "uniprot": "A5F6Z2",
+  "apo_mean_p": 0.159421,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.1,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.35,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 13.67,
+    "hit": false
+   }
+  ]
+ },
+ "4A2V_A": {
+  "n": 122,
+  "ligand": "GTP",
+  "ligand_name": "GUANOSINE-5'-TRIPHOSPHATE",
+  "holo": "9TKV",
+  "holo_date": "2025-12-31",
+  "uniprot": "D3TI84",
+  "apo_mean_p": 0.184908,
+  "confidence": 0.4375,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.81,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 19.18,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 19.83,
+    "hit": false
+   }
+  ]
+ },
+ "4FZ2_A": {
+  "n": 386,
+  "ligand": "A23",
+  "ligand_name": "ADENOSINE-5'-PHOSPHATE-2',3'-CYCLIC PHOSPHATE",
+  "holo": "9W2K",
+  "holo_date": "2025-09-10",
+  "uniprot": "C7DIA5",
+  "apo_mean_p": 0.137307,
+  "confidence": 0.3071,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 20.07,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 5.9,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 7.55,
+    "hit": true
+   }
+  ]
+ },
+ "4H02_A": {
+  "n": 469,
+  "ligand": "KAA",
+  "ligand_name": "5'-O-[(L-LYSYLAMINO)SULFONYL]ADENOSINE",
+  "holo": "8YLW",
+  "holo_date": "2025-09-10",
+  "uniprot": "Q8IDJ8",
+  "apo_mean_p": 0.1427,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.55,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 11.92,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 8.81,
+    "hit": false
+   }
+  ]
+ },
+ "4H18_A": {
+  "n": 311,
+  "ligand": "VBL",
+  "ligand_name": "(2~{S},3~{R})-2-pentyloctane-1,3-diol",
+  "holo": "8QHF",
+  "holo_date": "2025-02-12",
+  "uniprot": "Q8NTG4",
+  "apo_mean_p": 0.211029,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 0.76,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.69,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 10.97,
+    "hit": false
+   }
+  ]
+ },
+ "4IDZ_A": {
+  "n": 437,
+  "ligand": "A1ER2",
+  "ligand_name": "2-[[2-chloranyl-6-ethyl-4-[2-[[(E)-4-oxidanyl-4-oxidanylidene-but-2-enoyl]amino]",
+  "holo": "9VG4",
+  "holo_date": "2025-11-05",
+  "uniprot": "Q9C0B1",
+  "apo_mean_p": 0.258453,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 8.31,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 9.67,
+    "hit": false
+   }
+  ]
+ },
+ "4L4Q_A": {
+  "n": 402,
+  "ligand": "A1JV3",
+  "ligand_name": "(2~{R})-4-[[(2~{S},3~{S},4~{R},5~{R})-5-(6-aminopurin-9-yl)-3,4-bis(oxidanyl)oxo",
+  "holo": "9SQ1",
+  "holo_date": "2026-09-30",
+  "uniprot": "Q5JF22",
+  "apo_mean_p": 0.270189,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 13.0,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 44.34,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 2.32,
+    "hit": true
+   }
+  ]
+ },
+ "4LKB_A": {
+  "n": 121,
+  "ligand": "A1AWY",
+  "ligand_name": "3-bromo-3-oxopropanoic acid",
+  "holo": "9C4L",
+  "holo_date": "2025-03-05",
+  "uniprot": "A0ACD6B994",
+  "apo_mean_p": 0.172778,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.25,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 14.31,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 27.0,
+    "hit": false
+   }
+  ]
+ },
+ "4NFM_A": {
+  "n": 293,
+  "ligand": "A1J95",
+  "ligand_name": "~{N}-[4-(furan-2-yl)phenyl]-7~{H}-pyrrolo[2,3-d]pyrimidin-4-amine",
+  "holo": "31HO",
+  "holo_date": "2026-07-29",
+  "uniprot": "Q5TCY1",
+  "apo_mean_p": 0.14866,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 8.55,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 1.59,
+    "hit": true
+   }
+  ]
+ },
+ "4QQT_A": {
+  "n": 283,
+  "ligand": "VVW",
+  "ligand_name": "1-[4-[(1~{R})-1-[3,5-bis(chloranyl)pyridin-4-yl]ethoxy]-5-cyano-pyridin-2-yl]-3-",
+  "holo": "8KH9",
+  "holo_date": "2024-07-31",
+  "uniprot": "P22455",
+  "apo_mean_p": 0.24969,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.18,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.94,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 11.52,
+    "hit": false
+   }
+  ]
+ },
+ "5AFW_A": {
+  "n": 163,
+  "ligand": "A1JUR",
+  "ligand_name": "2-[4-(dimethylamino)piperidin-1-yl]-7-ethoxy-~{N}-[1-(phenylmethyl)piperidin-4-y",
+  "holo": "9T9F",
+  "holo_date": "2026-05-20",
+  "uniprot": "O14646",
+  "apo_mean_p": 0.068727,
+  "confidence": 0.3071,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 9.34,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 10.02,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 25.77,
+    "hit": false
+   }
+  ]
+ },
+ "5AIR_A": {
+  "n": 353,
+  "ligand": "ADP",
+  "ligand_name": "ADENOSINE-5'-DIPHOSPHATE",
+  "holo": "8VME",
+  "holo_date": "2024-08-28",
+  "uniprot": "Q9WV60",
+  "apo_mean_p": 0.249959,
+  "confidence": 0.5319,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 6.32,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.3,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 8.33,
+    "hit": false
+   }
+  ]
+ },
+ "5H1D_A": {
+  "n": 135,
+  "ligand": "A1EY2",
+  "ligand_name": "(~{R})-(4-phenylphenyl)-thiophen-2-yl-methanamine",
+  "holo": "9X59",
+  "holo_date": "2025-10-29",
+  "uniprot": "P52566",
+  "apo_mean_p": 0.219425,
+  "confidence": 0.5319,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.55,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.54,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 11.26,
+    "hit": false
+   }
+  ]
+ },
+ "5J1N_A": {
+  "n": 171,
+  "ligand": "A1J4F",
+  "ligand_name": "9-oxidanyl-6-[(1-phenylcyclohexyl)methyl]-2-propan-2-yl-3,4-dihydropyrazino[1,2-",
+  "holo": "29TQ",
+  "holo_date": "2026-04-15",
+  "uniprot": "Q6GWS6",
+  "apo_mean_p": 0.191608,
+  "confidence": 0.3071,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 6.56,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 6.45,
+    "hit": true
+   }
+  ]
+ },
+ "5JRB_K": {
+  "n": 188,
+  "ligand": "A1KCG",
+  "ligand_name": "6-(benzimidazol-1-yl)pyridine-3-carboxylic acid",
+  "holo": "31ZI",
+  "holo_date": "2026-10-21",
+  "uniprot": "P43351",
+  "apo_mean_p": 0.097233,
+  "confidence": 0.2286,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 14.76,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 16.7,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 1.56,
+    "hit": true
+   }
+  ]
+ },
+ "5RA5_A": {
+  "n": 348,
+  "ligand": "WHE",
+  "ligand_name": "(4P)-4-{6-[(azetidin-1-yl)methyl]-5-(2-chloro-6-fluoroanilino)-1H-indazol-1-yl}-",
+  "holo": "8VWM",
+  "holo_date": "2025-02-05",
+  "uniprot": "P47811",
+  "apo_mean_p": 0.143323,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.06,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.07,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 14.12,
+    "hit": false
+   }
+  ]
+ },
+ "5ULX_A": {
+  "n": 373,
+  "ligand": "TTP",
+  "ligand_name": "THYMIDINE-5'-TRIPHOSPHATE",
+  "holo": "9DDR",
+  "holo_date": "2025-07-09",
+  "uniprot": "Q9UNA4",
+  "apo_mean_p": 0.109733,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.81,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 17.86,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 6.34,
+    "hit": true
+   }
+  ]
+ },
+ "5VPJ_F": {
+  "n": 139,
+  "ligand": "DCC",
+  "ligand_name": "DODECYL-COA",
+  "holo": "9CCR",
+  "holo_date": "2025-06-25",
+  "uniprot": "A0A2D0TCG5",
+  "apo_mean_p": 0.133178,
+  "confidence": 0.5,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 7.57,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 27.78,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 3.26,
+    "hit": true
+   }
+  ]
+ },
+ "5W2G_A": {
+  "n": 234,
+  "ligand": "A1DH6",
+  "ligand_name": "(5P)-3-([1,1'-biphenyl]-4-yl)-5-(1H-tetrazol-5-yl)-2,1-benzoxazole",
+  "holo": "35WK",
+  "holo_date": "2026-09-23",
+  "uniprot": "Q8NFU5",
+  "apo_mean_p": 0.091514,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.7,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.84,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 16.3,
+    "hit": false
+   }
+  ]
+ },
+ "5WWQ_B": {
+  "n": 446,
+  "ligand": "SFG",
+  "ligand_name": "SINEFUNGIN",
+  "holo": "9IMB",
+  "holo_date": "2025-01-08",
+  "uniprot": "Q8TEA1",
+  "apo_mean_p": 0.1288,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.53,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.0,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 15.4,
+    "hit": false
+   }
+  ]
+ },
+ "5Z8B_A": {
+  "n": 209,
+  "ligand": "UDP",
+  "ligand_name": "URIDINE-5'-DIPHOSPHATE",
+  "holo": "27ON",
+  "holo_date": "2026-10-28",
+  "uniprot": "Q47332",
+  "apo_mean_p": 0.148636,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.61,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 11.65,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 21.53,
+    "hit": false
+   }
+  ]
+ },
+ "5ZX8_A": {
+  "n": 186,
+  "ligand": "AMP",
+  "ligand_name": "ADENOSINE MONOPHOSPHATE",
+  "holo": "8X5T",
+  "holo_date": "2024-11-20",
+  "uniprot": "Q5SHZ2",
+  "apo_mean_p": 0.15874,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.21,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.25,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 7.92,
+    "hit": true
+   }
+  ]
+ },
+ "6FLM_A": {
+  "n": 198,
+  "ligand": "A1IZK",
+  "ligand_name": "1-[4-(3-methyl-4-phenyl-phenyl)carbonyl-1,4-diazepan-1-yl]ethanone",
+  "holo": "9I0T",
+  "holo_date": "2025-05-21",
+  "uniprot": "Q14258",
+  "apo_mean_p": 0.067922,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.61,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.01,
+    "hit": false
+   }
+  ]
+ },
+ "6HV3_H": {
+  "n": 226,
+  "ligand": "A1IFL",
+  "ligand_name": "(2S)-N-[(2S)-1-[[(1S)-2-cyclohexyl-1-[(2R,3S,6R,7S)-3-methanoyl-2,6-dimethyl-6,7",
+  "holo": "9FSV",
+  "holo_date": "2024-07-17",
+  "uniprot": "P40306",
+  "apo_mean_p": 0.160768,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.74,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.17,
+    "hit": true
+   }
+  ]
+ },
+ "6U69_A": {
+  "n": 306,
+  "ligand": "A1DLO",
+  "ligand_name": "~{N}-[4-[6-cyano-2-(4-fluorophenyl)pyrazolo[1,5-a]pyridin-3-yl]pyridin-2-yl]etha",
+  "holo": "36JD",
+  "holo_date": "2026-08-19",
+  "uniprot": "A0A1D8PKB4",
+  "apo_mean_p": 0.135447,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 8.42,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 2.34,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 12.89,
+    "hit": false
+   }
+  ]
+ },
+ "6XY7_AAA": {
+  "n": 460,
+  "ligand": "X3F",
+  "ligand_name": "5-(1,4-oxazepan-4-yl)-6-propanoylpyridine-2-carbonitrile",
+  "holo": "8UM5",
+  "holo_date": "2024-10-23",
+  "uniprot": "Q92835",
+  "apo_mean_p": 0.200167,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 27.77,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 27.41,
+    "hit": false
+   }
+  ]
+ },
+ "6Y23_A": {
+  "n": 305,
+  "ligand": "A1JN1",
+  "ligand_name": "~{N}-methyl-5-[(3~{S})-3-[2-methyl-5-[[3-(trifluoromethyl)phenyl]carbamoyl]pheny",
+  "holo": "9SI2",
+  "holo_date": "2026-07-29",
+  "uniprot": "Q08345",
+  "apo_mean_p": 0.075258,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.51,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 12.41,
+    "hit": false
+   }
+  ]
+ },
+ "7EIE_A": {
+  "n": 122,
+  "ligand": "BZ2",
+  "ligand_name": "1-benzofuran-2-carboxylic acid",
+  "holo": "9PKU",
+  "holo_date": "2026-01-07",
+  "uniprot": "Q9ULM3",
+  "apo_mean_p": 0.098825,
+  "confidence": 0.4375,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.52,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 13.06,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 8.44,
+    "hit": false
+   }
+  ]
+ },
+ "7H51_A": {
+  "n": 140,
+  "ligand": "A1B3E",
+  "ligand_name": "1-[(3S)-3-(fluoromethyl)piperidin-1-yl]-2-[2-(methylsulfanyl)phenyl]ethan-1-one",
+  "holo": "7I4X",
+  "holo_date": "2025-04-02",
+  "uniprot": "Q65900",
+  "apo_mean_p": 0.1482,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.53,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 11.82,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 5.91,
+    "hit": true
+   }
+  ]
+ },
+ "7LTC_A": {
+  "n": 262,
+  "ligand": "SAM",
+  "ligand_name": "S-ADENOSYLMETHIONINE",
+  "holo": "9CHK",
+  "holo_date": "2025-01-29",
+  "uniprot": "Q8EGW3",
+  "apo_mean_p": 0.185111,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 7.71,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.19,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 13.45,
+    "hit": false
+   }
+  ]
+ },
+ "7M08_A": {
+  "n": 325,
+  "ligand": "DUP",
+  "ligand_name": "2'-DEOXYURIDINE 5'-ALPHA,BETA-IMIDO-TRIPHOSPHATE",
+  "holo": "9NPU",
+  "holo_date": "2026-01-21",
+  "uniprot": "Q9UGP5",
+  "apo_mean_p": 0.193781,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 0.94,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.54,
+    "hit": false
+   }
+  ]
+ },
+ "7QH8_A": {
+  "n": 472,
+  "ligand": "A1I50",
+  "ligand_name": "2-azanyl-4-methoxy-6-[(1~{R},2~{S})-2-oxidanylcycloheptyl]-7~{H}-pyrrolo[3,4-d]p",
+  "holo": "9QC3",
+  "holo_date": "2025-08-13",
+  "uniprot": "P9WFU9",
+  "apo_mean_p": 0.304837,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.0,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 14.9,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 11.89,
+    "hit": false
+   }
+  ]
+ },
+ "7SHQ_A": {
+  "n": 491,
+  "ligand": "ADP",
+  "ligand_name": "ADENOSINE-5'-DIPHOSPHATE",
+  "holo": "9OCW",
+  "holo_date": "2026-03-04",
+  "uniprot": "O00418",
+  "apo_mean_p": 0.273964,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 13.05,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 29.46,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 21.97,
+    "hit": false
+   }
+  ]
+ },
+ "7T7A_A": {
+  "n": 494,
+  "ligand": "A1ATZ",
+  "ligand_name": "(2S)-{2-[(4-chloro[1,1'-biphenyl]-3-yl)methoxy]phenyl}[(2-oxo-2,3-dihydro-1,3-be",
+  "holo": "9BTP",
+  "holo_date": "2025-04-02",
+  "uniprot": "Q9UQ13",
+  "apo_mean_p": 0.082838,
+  "confidence": 0.4375,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 9.85,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 26.59,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 7.77,
+    "hit": true
+   }
+  ]
+ },
+ "7WXE_A": {
+  "n": 286,
+  "ligand": "P4C",
+  "ligand_name": "O-ACETALDEHYDYL-HEXAETHYLENE GLYCOL",
+  "holo": "8KFK",
+  "holo_date": "2024-08-21",
+  "uniprot": "I0BDU9",
+  "apo_mean_p": 0.280267,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 37.88,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 23.38,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 48.2,
+    "hit": false
+   }
+  ]
+ },
+ "7YVR_A": {
+  "n": 341,
+  "ligand": "PLG",
+  "ligand_name": "N-GLYCINE-[3-HYDROXY-2-METHYL-5-PHOSPHONOOXYMETHYL-PYRIDIN-4-YL-METHANE]",
+  "holo": "9L9G",
+  "holo_date": "2026-01-07",
+  "uniprot": "A0A437Q8X1",
+  "apo_mean_p": 0.238808,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.46,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 12.8,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 9.89,
+    "hit": false
+   }
+  ]
+ },
+ "7ZTB_A": {
+  "n": 344,
+  "ligand": "ATP",
+  "ligand_name": "ADENOSINE-5'-TRIPHOSPHATE",
+  "holo": "9ERV",
+  "holo_date": "2024-11-06",
+  "uniprot": "A0A1B0VBT5",
+  "apo_mean_p": 0.118744,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 1.78,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 10.43,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 10.34,
+    "hit": false
+   }
+  ]
+ },
+ "8B3X_A": {
+  "n": 261,
+  "ligand": "A1JLM",
+  "ligand_name": "2-oxidanyl-5-(2-phenylethylcarbamoylamino)benzoic acid",
+  "holo": "9S40",
+  "holo_date": "2026-08-12",
+  "uniprot": "Q5XX06",
+  "apo_mean_p": 0.1593,
+  "confidence": 0.5319,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.81,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 21.95,
+    "hit": false
+   }
+  ]
+ },
+ "8C9K_A": {
+  "n": 194,
+  "ligand": "4BW",
+  "ligand_name": "2-amino-9-[(2R,3R,3aS,5R,7aR,9R,10R,10aS,12R,14aR)-9-(6-amino-9H-purin-9-yl)-3,5",
+  "holo": "9XUT",
+  "holo_date": "2026-05-27",
+  "uniprot": "A0A7H0DNF0",
+  "apo_mean_p": 0.152537,
+  "confidence": 0.4483,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 34.36,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 21.21,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 21.65,
+    "hit": false
+   }
+  ]
+ },
+ "8CQ4_A": {
+  "n": 393,
+  "ligand": "TSA",
+  "ligand_name": "8-HYDROXY-2-OXA-BICYCLO[3.3.1]NON-6-ENE-3,5-DICARBOXYLIC ACID",
+  "holo": "8PNH",
+  "holo_date": "2024-07-10",
+  "uniprot": "A0ACD6BAV7",
+  "apo_mean_p": 0.217731,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 43.96,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 3.57,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 45.97,
+    "hit": false
+   }
+  ]
+ },
+ "8DL5_A": {
+  "n": 402,
+  "ligand": "PLP",
+  "ligand_name": "PYRIDOXAL-5'-PHOSPHATE",
+  "holo": "9AZA",
+  "holo_date": "2024-07-17",
+  "uniprot": "A0A0A2J6G6",
+  "apo_mean_p": 0.159842,
+  "confidence": 0.3071,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.33,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.6,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 23.27,
+    "hit": false
+   }
+  ]
+ },
+ "8EBL_A": {
+  "n": 335,
+  "ligand": "A1APT",
+  "ligand_name": "N-({2-[8-(2-methoxyethoxy)naphthalen-2-yl]-1,3-thiazol-4-yl}acetyl)glycine",
+  "holo": "9BCC",
+  "holo_date": "2024-11-06",
+  "uniprot": "Q9Y2U9",
+  "apo_mean_p": 0.092419,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.27,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.79,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 14.58,
+    "hit": false
+   }
+  ]
+ },
+ "8HHD_A": {
+  "n": 224,
+  "ligand": "UTP",
+  "ligand_name": "URIDINE 5'-TRIPHOSPHATE",
+  "holo": "9SMV",
+  "holo_date": "2026-07-29",
+  "uniprot": "Q9I5U0",
+  "apo_mean_p": 0.124189,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 0.85,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 14.82,
+    "hit": false
+   }
+  ]
+ },
+ "8IJ0_A": {
+  "n": 141,
+  "ligand": "A1B9P",
+  "ligand_name": "N-[5-(3-{(5M)-5-[3-(aminomethyl)phenyl]-1,3-thiazol-2-yl}azetidine-1-carbonyl)th",
+  "holo": "9O4Y",
+  "holo_date": "2026-02-25",
+  "uniprot": "O95619",
+  "apo_mean_p": 0.084792,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.93,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 15.46,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 24.48,
+    "hit": false
+   }
+  ]
+ },
+ "8JVC_A": {
+  "n": 172,
+  "ligand": "GTP",
+  "ligand_name": "GUANOSINE-5'-TRIPHOSPHATE",
+  "holo": "8JVF",
+  "holo_date": "2024-06-19",
+  "uniprot": "Q5JIY7",
+  "apo_mean_p": 0.098167,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 6.79,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 15.0,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 7.28,
+    "hit": true
+   }
+  ]
+ },
+ "8JYB_A": {
+  "n": 191,
+  "ligand": "DST",
+  "ligand_name": "DIMETHYLALLYL S-THIOLODIPHOSPHATE",
+  "holo": "9LN2",
+  "holo_date": "2025-05-14",
+  "uniprot": "A0A345DF50",
+  "apo_mean_p": 0.162737,
+  "confidence": 0.5319,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.93,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 11.99,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 8.06,
+    "hit": false
+   }
+  ]
+ },
+ "8KB9_A": {
+  "n": 333,
+  "ligand": "A1BBV",
+  "ligand_name": "N-(1-benzoyl-1,2,3,4-tetrahydroquinolin-6-yl)-2-(3-cyano-2-methoxyphenyl)acetami",
+  "holo": "9DTA",
+  "holo_date": "2024-10-16",
+  "uniprot": "A4D1P6",
+  "apo_mean_p": 0.096779,
+  "confidence": 0.3071,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.31,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 6.84,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 16.8,
+    "hit": false
+   }
+  ]
+ },
+ "8POQ_A": {
+  "n": 161,
+  "ligand": "EYT",
+  "ligand_name": "[(1~{R},5~{S},6~{R},8~{R},9'~{S})-9'-(aminomethyl)-8-(6-aminopurin-9-yl)-2'-brom",
+  "holo": "8POR",
+  "holo_date": "2024-06-12",
+  "uniprot": "Q5GS31",
+  "apo_mean_p": 0.18905,
+  "confidence": 0.4483,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.74,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.72,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 9.53,
+    "hit": false
+   }
+  ]
+ },
+ "8PU3_C": {
+  "n": 203,
+  "ligand": "APC",
+  "ligand_name": "DIPHOSPHOMETHYLPHOSPHONIC ACID ADENOSYL ESTER",
+  "holo": "8PU1",
+  "holo_date": "2024-07-24",
+  "uniprot": "A0A3E3DY42",
+  "apo_mean_p": 0.224238,
+  "confidence": 0.3071,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 8.31,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 6.01,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 9.91,
+    "hit": false
+   }
+  ]
+ },
+ "8QPM_A": {
+  "n": 329,
+  "ligand": "F42",
+  "ligand_name": "COENZYME F420",
+  "holo": "8QPL",
+  "holo_date": "2024-05-29",
+  "uniprot": "Q58929",
+  "apo_mean_p": 0.212248,
+  "confidence": 0.5319,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.23,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 19.03,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 8.39,
+    "hit": false
+   }
+  ]
+ },
+ "8QSW_A": {
+  "n": 286,
+  "ligand": "SAH",
+  "ligand_name": "S-ADENOSYL-L-HOMOCYSTEINE",
+  "holo": "8QSU",
+  "holo_date": "2024-10-23",
+  "uniprot": "Q5T280",
+  "apo_mean_p": 0.089322,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.96,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.31,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 9.75,
+    "hit": false
+   }
+  ]
+ },
+ "8RLJ_A": {
+  "n": 346,
+  "ligand": "MER",
+  "ligand_name": "(4R,5S)-3-{[(3S,5S)-5-(dimethylcarbamoyl)pyrrolidin-3-yl]sulfanyl}-5-[(2S,3R)-3-",
+  "holo": "8RLK",
+  "holo_date": "2024-08-14",
+  "uniprot": "Q9HT32",
+  "apo_mean_p": 0.079487,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 1.36,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 10.05,
+    "hit": false
+   }
+  ]
+ },
+ "8RND_A": {
+  "n": 219,
+  "ligand": "KH0",
+  "ligand_name": "~{tert}-butyl ~{N}-[1-[(2~{S})-3-cyclopropyl-1-oxidanylidene-1-[[(2~{S},3~{S})-3",
+  "holo": "9GJ2",
+  "holo_date": "2024-09-04",
+  "uniprot": "P25774",
+  "apo_mean_p": 0.071224,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.08,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.72,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 15.99,
+    "hit": false
+   }
+  ]
+ },
+ "8ROD_A": {
+  "n": 357,
+  "ligand": "ADP",
+  "ligand_name": "ADENOSINE-5'-DIPHOSPHATE",
+  "holo": "8ROE",
+  "holo_date": "2024-09-11",
+  "uniprot": "Q14683",
+  "apo_mean_p": 0.210479,
+  "confidence": 0.3071,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 8.88,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 31.78,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 16.14,
+    "hit": false
+   }
+  ]
+ },
+ "8S6Q_A": {
+  "n": 206,
+  "ligand": "RS3",
+  "ligand_name": "1-deoxy-1-[8-(dimethylamino)-7-methyl-2,4-dioxo-3,4-dihydrobenzo[g]pteridin-10(2",
+  "holo": "8S6R",
+  "holo_date": "2025-03-12",
+  "uniprot": "K4R812",
+  "apo_mean_p": 0.218886,
+  "confidence": 0.434,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 9.65,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 10.83,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 8.41,
+    "hit": false
+   }
+  ]
+ },
+ "8SNQ_A": {
+  "n": 170,
+  "ligand": "A1EEN",
+  "ligand_name": "[4-[[2,4,6-tris(oxidanylidene)-1,3-diazinan-5-ylidene]methyl]phenyl] (2~{S})-4-m",
+  "holo": "9K3G",
+  "holo_date": "2025-04-02",
+  "uniprot": "A0A4U7I1I9",
+  "apo_mean_p": 0.068041,
+  "confidence": 0.4483,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 1.41,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.13,
+    "hit": false
+   }
+  ]
+ },
+ "8TFI_A": {
+  "n": 177,
+  "ligand": "AMP",
+  "ligand_name": "ADENOSINE MONOPHOSPHATE",
+  "holo": "8TKB",
+  "holo_date": "2024-06-19",
+  "uniprot": "O57899",
+  "apo_mean_p": 0.130457,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 9.03,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 11.64,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 23.38,
+    "hit": false
+   }
+  ]
+ },
+ "8TYU_A": {
+  "n": 177,
+  "ligand": "I8P",
+  "ligand_name": "(1R,3S,4R,5S,6R)-2,4,5,6-tetrakis(phosphonooxy)cyclohexane-1,3-diyl bis[trihydro",
+  "holo": "8TYV",
+  "holo_date": "2024-06-12",
+  "uniprot": "Q9UBH6",
+  "apo_mean_p": 0.064163,
+  "confidence": 0.4483,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.97,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.08,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 22.94,
+    "hit": false
+   }
+  ]
+ },
+ "8U04_D": {
+  "n": 278,
+  "ligand": "NAP",
+  "ligand_name": "NADP NICOTINAMIDE-ADENINE-DINUCLEOTIDE PHOSPHATE",
+  "holo": "8U06",
+  "holo_date": "2024-09-04",
+  "uniprot": "A0ABW6RKW0",
+  "apo_mean_p": 0.133141,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 11.04,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 3.95,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 43.12,
+    "hit": false
+   }
+  ]
+ },
+ "8X6K_A": {
+  "n": 150,
+  "ligand": "MTA",
+  "ligand_name": "5'-DEOXY-5'-METHYLTHIOADENOSINE",
+  "holo": "9U46",
+  "holo_date": "2025-04-02",
+  "uniprot": "Q9HJN6",
+  "apo_mean_p": 0.087967,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.7,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 18.03,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 8.85,
+    "hit": false
+   }
+  ]
+ },
+ "8XSH_A": {
+  "n": 339,
+  "ligand": "URI",
+  "ligand_name": "URIDINE",
+  "holo": "8XSG",
+  "holo_date": "2025-01-15",
+  "uniprot": "C5RYK2",
+  "apo_mean_p": 0.183217,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 15.09,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 11.67,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 26.37,
+    "hit": false
+   }
+  ]
+ },
+ "8YUF_A": {
+  "n": 133,
+  "ligand": "AMP",
+  "ligand_name": "ADENOSINE MONOPHOSPHATE",
+  "holo": "8XDJ",
+  "holo_date": "2024-12-18",
+  "uniprot": "Q5ZRG2",
+  "apo_mean_p": 0.153667,
+  "confidence": 0.5319,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 20.73,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 33.48,
+    "hit": false
+   }
+  ]
+ },
+ "8YV4_A": {
+  "n": 171,
+  "ligand": "ATP",
+  "ligand_name": "ADENOSINE-5'-TRIPHOSPHATE",
+  "holo": "8YV5",
+  "holo_date": "2025-04-02",
+  "uniprot": "A0A0A7GDU7",
+  "apo_mean_p": 0.099767,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 6.88,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.29,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 18.0,
+    "hit": false
+   }
+  ]
+ },
+ "8ZB3_A": {
+  "n": 290,
+  "ligand": "AMP",
+  "ligand_name": "ADENOSINE MONOPHOSPHATE",
+  "holo": "8ZB5",
+  "holo_date": "2024-12-11",
+  "uniprot": "A0A0U1C370",
+  "apo_mean_p": 0.26762,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 8.57,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 12.63,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 7.19,
+    "hit": true
+   }
+  ]
+ },
+ "8ZC7_A": {
+  "n": 266,
+  "ligand": "SAH",
+  "ligand_name": "S-ADENOSYL-L-HOMOCYSTEINE",
+  "holo": "8ZC8",
+  "holo_date": "2024-11-27",
+  "uniprot": "Q9X5Q9",
+  "apo_mean_p": 0.228264,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 1.21,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 10.68,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 16.41,
+    "hit": false
+   }
+  ]
+ },
+ "8ZIE_A": {
+  "n": 268,
+  "ligand": "SAH",
+  "ligand_name": "S-ADENOSYL-L-HOMOCYSTEINE",
+  "holo": "9FMI",
+  "holo_date": "2024-10-23",
+  "uniprot": "P0DPA9",
+  "apo_mean_p": 0.210509,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 1.98,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 14.33,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 10.57,
+    "hit": false
+   }
+  ]
+ },
+ "8ZR7_A": {
+  "n": 469,
+  "ligand": "ANP",
+  "ligand_name": "PHOSPHOAMINOPHOSPHONIC ACID-ADENYLATE ESTER",
+  "holo": "8ZR0",
+  "holo_date": "2025-06-11",
+  "uniprot": "A0A8M3AT32",
+  "apo_mean_p": 0.2527,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.34,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 25.59,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 50.21,
+    "hit": false
+   }
+  ]
+ },
+ "9AUB_A": {
+  "n": 498,
+  "ligand": "AN7",
+  "ligand_name": "(3E)-4-{3-hydroxy-2-methyl-5-[(phosphonooxy)methyl]pyridin-4-yl}-2-oxobut-3-enoi",
+  "holo": "9AUA",
+  "holo_date": "2025-07-02",
+  "uniprot": "A0ABZ1KN95",
+  "apo_mean_p": 0.24196,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.47,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.04,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 14.66,
+    "hit": false
+   }
+  ]
+ },
+ "9CSC_B": {
+  "n": 214,
+  "ligand": "COA",
+  "ligand_name": "COENZYME A",
+  "holo": "9CTD",
+  "holo_date": "2025-02-05",
+  "uniprot": "A6LM39",
+  "apo_mean_p": 0.189739,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 11.54,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 3.21,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 10.32,
+    "hit": false
+   }
+  ]
+ },
+ "9E4S_A": {
+  "n": 420,
+  "ligand": "NAD",
+  "ligand_name": "NICOTINAMIDE-ADENINE-DINUCLEOTIDE",
+  "holo": "9E50",
+  "holo_date": "2025-02-26",
+  "uniprot": "F4Y2B0",
+  "apo_mean_p": 0.284303,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.47,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.19,
+    "hit": false
+   }
+  ]
+ },
+ "9FHK_A": {
+  "n": 348,
+  "ligand": "A1ICJ",
+  "ligand_name": "Tecovirimat",
+  "holo": "9HAH",
+  "holo_date": "2025-03-12",
+  "uniprot": "P04021",
+  "apo_mean_p": 0.307373,
+  "confidence": 0.2571,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 22.34,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 15.02,
+    "hit": false
+   }
+  ]
+ },
+ "9FMQ_A": {
+  "n": 355,
+  "ligand": "ADN",
+  "ligand_name": "ADENOSINE",
+  "holo": "9FMP",
+  "holo_date": "2025-06-18",
+  "uniprot": "M1UWB5",
+  "apo_mean_p": 0.225572,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.47,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.56,
+    "hit": false
+   }
+  ]
+ },
+ "9FRW_N": {
+  "n": 196,
+  "ligand": "A1IF8",
+  "ligand_name": "azanylidene-[2-[[(2S)-1-[(2S)-2-[[(2S)-1-[[(1S)-2-cyclohexyl-1-[(2R,3S,6R,7S)-3-",
+  "holo": "9FST",
+  "holo_date": "2024-07-17",
+  "uniprot": "P28065",
+  "apo_mean_p": 0.256624,
+  "confidence": 0.5,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.38,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.23,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 11.4,
+    "hit": false
+   }
+  ]
+ },
+ "9FTB_A": {
+  "n": 234,
+  "ligand": "A1IF6",
+  "ligand_name": "(2~{R},4~{S},5~{S},6~{S})-5-acetamido-6-[(1~{S},2~{S})-1-acetamido-2-oxidanyl-pr",
+  "holo": "9FTC",
+  "holo_date": "2024-10-09",
+  "uniprot": "Q9R9S4",
+  "apo_mean_p": 0.092485,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.69,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 11.82,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 12.82,
+    "hit": false
+   }
+  ]
+ },
+ "9G9M_A": {
+  "n": 415,
+  "ligand": "MPG",
+  "ligand_name": "[(Z)-octadec-9-enyl] (2R)-2,3-bis(oxidanyl)propanoate",
+  "holo": "9G97",
+  "holo_date": "2025-01-22",
+  "uniprot": "P0AAA7",
+  "apo_mean_p": 0.199785,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 11.65,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 27.73,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 16.48,
+    "hit": false
+   }
+  ]
+ },
+ "9GCY_A": {
+  "n": 424,
+  "ligand": "EB4",
+  "ligand_name": "N,N',N''-[(3S,7S,11S)-2,6,10-trioxo-1,5,9-trioxacyclododecane-3,7,11-triyl]tris(",
+  "holo": "9GCZ",
+  "holo_date": "2025-08-13",
+  "uniprot": "Q8A622",
+  "apo_mean_p": 0.088989,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.53,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 20.67,
+    "hit": false
+   }
+  ]
+ },
+ "9GD5_A": {
+  "n": 177,
+  "ligand": "A1IKF",
+  "ligand_name": "N-(2-(2-(2-acetamidoethoxy)ethoxy)ethyl)-3-(N-(1,3-dimethyl-2-oxo-6-(3-propoxyph",
+  "holo": "9GDG",
+  "holo_date": "2025-08-13",
+  "uniprot": "O15164",
+  "apo_mean_p": 0.303242,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 6.01,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 32.0,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 20.21,
+    "hit": false
+   }
+  ]
+ },
+ "9GLH_AAA": {
+  "n": 165,
+  "ligand": "CXS",
+  "ligand_name": "3-CYCLOHEXYL-1-PROPYLSULFONIC ACID",
+  "holo": "9Z52",
+  "holo_date": "2026-11-11",
+  "uniprot": "Q9Y3C8",
+  "apo_mean_p": 0.2252,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 15.66,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 7.37,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 17.99,
+    "hit": false
+   }
+  ]
+ },
+ "9H88_A": {
+  "n": 111,
+  "ligand": "U1O",
+  "ligand_name": "N-(9-oxidanylidenethioxanthen-2-yl)ethanamide",
+  "holo": "8ZF1",
+  "holo_date": "2024-07-17",
+  "uniprot": "A2RI36",
+  "apo_mean_p": 0.270417,
+  "confidence": 0.2516,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 21.75,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 13.1,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 3.03,
+    "hit": true
+   }
+  ]
+ },
+ "9H8J_A": {
+  "n": 244,
+  "ligand": "TMP",
+  "ligand_name": "THYMIDINE-5'-PHOSPHATE",
+  "holo": "9H8L",
+  "holo_date": "2025-02-05",
+  "uniprot": "A0A1E4R1F9",
+  "apo_mean_p": 0.13073,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 17.12,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 18.19,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 8.16,
+    "hit": false
+   }
+  ]
+ },
+ "9HBL_A": {
+  "n": 242,
+  "ligand": "AN2",
+  "ligand_name": "AMP PHOSPHORAMIDATE",
+  "holo": "9H7X",
+  "holo_date": "2025-06-04",
+  "uniprot": "Q60350",
+  "apo_mean_p": 0.116454,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.43,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 18.51,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 26.53,
+    "hit": false
+   }
+  ]
+ },
+ "9HJZ_A": {
+  "n": 276,
+  "ligand": "GRG",
+  "ligand_name": "GERANYLGERANYL DIPHOSPHATE",
+  "holo": "12YZ",
+  "holo_date": "2026-10-28",
+  "uniprot": "O95749",
+  "apo_mean_p": 0.160264,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 7.88,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.76,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 17.42,
+    "hit": false
+   }
+  ]
+ },
+ "9HL5_A": {
+  "n": 268,
+  "ligand": "UB7",
+  "ligand_name": "terephthalic acid",
+  "holo": "9XUH",
+  "holo_date": "2026-09-23",
+  "uniprot": "A0A1S8DDV9",
+  "apo_mean_p": 0.287886,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.33,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 12.13,
+    "hit": false
+   }
+  ]
+ },
+ "9HRJ_A": {
+  "n": 329,
+  "ligand": "NTA",
+  "ligand_name": "NITRILOTRIACETIC ACID",
+  "holo": "9HT5",
+  "holo_date": "2025-11-12",
+  "uniprot": "A0A085U4N5",
+  "apo_mean_p": 0.258633,
+  "confidence": 0.5319,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.04,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.56,
+    "hit": false
+   }
+  ]
+ },
+ "9HTX_A": {
+  "n": 335,
+  "ligand": "UD1",
+  "ligand_name": "URIDINE-DIPHOSPHATE-N-ACETYLGLUCOSAMINE",
+  "holo": "9HU9",
+  "holo_date": "2025-04-23",
+  "uniprot": "B3XPQ7",
+  "apo_mean_p": 0.306176,
+  "confidence": 0.4483,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 9.1,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 4.79,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 10.66,
+    "hit": false
+   }
+  ]
+ },
+ "9HYE_A": {
+  "n": 136,
+  "ligand": "A1JHV",
+  "ligand_name": "2,3-dimethyl-5-oxidanylidene-[1,3]thiazolo[3,2-a]pyrimidine-6-carboxylic acid",
+  "holo": "9RKO",
+  "holo_date": "2026-02-25",
+  "uniprot": "Q8VBX4",
+  "apo_mean_p": 0.072678,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.98,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 33.72,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 12.89,
+    "hit": false
+   }
+  ]
+ },
+ "9I7A_A": {
+  "n": 94,
+  "ligand": "A1AM6",
+  "ligand_name": "2-[4-(propan-2-yl)piperazin-1-yl]pyrimidine",
+  "holo": "7HGR",
+  "holo_date": "2024-11-06",
+  "uniprot": "Q7Z4V5",
+  "apo_mean_p": 0.192888,
+  "confidence": 0.3071,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 0.74,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.72,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 10.84,
+    "hit": false
+   }
+  ]
+ },
+ "9IJL_A": {
+  "n": 322,
+  "ligand": "PLP",
+  "ligand_name": "PYRIDOXAL-5'-PHOSPHATE",
+  "holo": "8ZXB",
+  "holo_date": "2025-06-18",
+  "uniprot": "A0AAV2WF13",
+  "apo_mean_p": 0.301553,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.23,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.21,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 10.15,
+    "hit": false
+   }
+  ]
+ },
+ "9IQZ_A": {
+  "n": 366,
+  "ligand": "UDP",
+  "ligand_name": "URIDINE-5'-DIPHOSPHATE",
+  "holo": "9IR0",
+  "holo_date": "2025-07-16",
+  "uniprot": "Q7Y5D5",
+  "apo_mean_p": 0.123595,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.6,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.73,
+    "hit": false
+   }
+  ]
+ },
+ "9IR1_A": {
+  "n": 127,
+  "ligand": "A1EYS",
+  "ligand_name": "5,5-dimethyl-2-[[4-(trifluoromethyl)phenyl]methyl]hexa-2,3-dienoic acid",
+  "holo": "9WZW",
+  "holo_date": "2026-10-07",
+  "uniprot": "A0A977K7H6",
+  "apo_mean_p": 0.10595,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.94,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.12,
+    "hit": false
+   }
+  ]
+ },
+ "9J8L_A": {
+  "n": 194,
+  "ligand": "5GP",
+  "ligand_name": "GUANOSINE-5'-MONOPHOSPHATE",
+  "holo": "9JAC",
+  "holo_date": "2025-09-03",
+  "uniprot": "Q16774",
+  "apo_mean_p": 0.188584,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 14.87,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 8.48,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 20.4,
+    "hit": false
+   }
+  ]
+ },
+ "9JI0_A": {
+  "n": 289,
+  "ligand": "CAA",
+  "ligand_name": "ACETOACETYL-COENZYME A",
+  "holo": "9JHY",
+  "holo_date": "2024-11-06",
+  "uniprot": "C7H5K9",
+  "apo_mean_p": 0.220695,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 15.95,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 4.11,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 12.7,
+    "hit": false
+   }
+  ]
+ },
+ "9JJU_A": {
+  "n": 354,
+  "ligand": "GDP",
+  "ligand_name": "GUANOSINE-5'-DIPHOSPHATE",
+  "holo": "9JJV",
+  "holo_date": "2025-04-23",
+  "uniprot": "Q2VPQ0",
+  "apo_mean_p": 0.100991,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.24,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 13.21,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 14.52,
+    "hit": false
+   }
+  ]
+ },
+ "9K06_A": {
+  "n": 325,
+  "ligand": "ADP",
+  "ligand_name": "ADENOSINE-5'-DIPHOSPHATE",
+  "holo": "9K04",
+  "holo_date": "2025-10-15",
+  "uniprot": "Q9UY56",
+  "apo_mean_p": 0.183417,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 18.78,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 8.53,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 18.28,
+    "hit": false
+   }
+  ]
+ },
+ "9KQ6_A": {
+  "n": 222,
+  "ligand": "ATP",
+  "ligand_name": "ADENOSINE-5'-TRIPHOSPHATE",
+  "holo": "9KQD",
+  "holo_date": "2025-10-01",
+  "uniprot": "A0A831ERP2",
+  "apo_mean_p": 0.206364,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.06,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.25,
+    "hit": false
+   }
+  ]
+ },
+ "9KUQ_A": {
+  "n": 309,
+  "ligand": "IPE",
+  "ligand_name": "3-METHYLBUT-3-ENYL TRIHYDROGEN DIPHOSPHATE",
+  "holo": "9IMR",
+  "holo_date": "2025-07-09",
+  "uniprot": "O06428",
+  "apo_mean_p": 0.139681,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.32,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 13.92,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 10.84,
+    "hit": false
+   }
+  ]
+ },
+ "9L1H_A": {
+  "n": 243,
+  "ligand": "NAP",
+  "ligand_name": "NADP NICOTINAMIDE-ADENINE-DINUCLEOTIDE PHOSPHATE",
+  "holo": "9L1F",
+  "holo_date": "2025-12-17",
+  "uniprot": "F2QX95",
+  "apo_mean_p": 0.096158,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.88,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 15.67,
+    "hit": false
+   }
+  ]
+ },
+ "9LDD_A": {
+  "n": 176,
+  "ligand": "A1EJE",
+  "ligand_name": "[[(3~{a}~{R},5~{R},6~{R},6~{a}~{R})-2,6-bis(oxidanyl)-2-oxidanylidene-3~{a},5,6,",
+  "holo": "9LDF",
+  "holo_date": "2025-11-12",
+  "uniprot": "Q5JFX3",
+  "apo_mean_p": 0.085623,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.41,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 14.15,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 6.89,
+    "hit": true
+   }
+  ]
+ },
+ "9LN0_A": {
+  "n": 154,
+  "ligand": "UMP",
+  "ligand_name": "2'-DEOXYURIDINE 5'-MONOPHOSPHATE",
+  "holo": "9LN3",
+  "holo_date": "2025-11-19",
+  "uniprot": "Q8X251",
+  "apo_mean_p": 0.166253,
+  "confidence": 0.4375,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 16.16,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 3.72,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 6.41,
+    "hit": true
+   }
+  ]
+ },
+ "9LQ9_A": {
+  "n": 245,
+  "ligand": "A1EL3",
+  "ligand_name": "[(2~{S},3~{S},4~{R},5~{R})-5-(6-aminopurin-9-yl)-3-[[(2~{R},3~{S},4~{R},5~{R})-5",
+  "holo": "9LQA",
+  "holo_date": "2025-11-26",
+  "uniprot": "A0A2M9V7I2",
+  "apo_mean_p": 0.108229,
+  "confidence": 0.4483,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 7.64,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 9.42,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 8.15,
+    "hit": false
+   }
+  ]
+ },
+ "9M1Q_A": {
+  "n": 156,
+  "ligand": "UD1",
+  "ligand_name": "URIDINE-DIPHOSPHATE-N-ACETYLGLUCOSAMINE",
+  "holo": "9M1V",
+  "holo_date": "2025-09-03",
+  "uniprot": "P9WFQ3",
+  "apo_mean_p": 0.280933,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 10.46,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 2.62,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 22.09,
+    "hit": false
+   }
+  ]
+ },
+ "9MDM_A": {
+  "n": 437,
+  "ligand": "E64",
+  "ligand_name": "N-[N-[1-HYDROXYCARBOXYETHYL-CARBONYL]LEUCYLAMINO-BUTYL]-GUANIDINE",
+  "holo": "9MDK",
+  "holo_date": "2025-02-12",
+  "uniprot": "Q73QT1",
+  "apo_mean_p": 0.132594,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.8,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 6.13,
+    "hit": true
+   }
+  ]
+ },
+ "9NK3_A": {
+  "n": 154,
+  "ligand": "FMN",
+  "ligand_name": "FLAVIN MONONUCLEOTIDE",
+  "holo": "9NK1",
+  "holo_date": "2026-02-18",
+  "uniprot": "A0A0N9XAG5",
+  "apo_mean_p": 0.239853,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.61,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 10.23,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 14.94,
+    "hit": false
+   }
+  ]
+ },
+ "9NNQ_A": {
+  "n": 436,
+  "ligand": "ACO",
+  "ligand_name": "ACETYL COENZYME *A",
+  "holo": "9NNR",
+  "holo_date": "2025-05-28",
+  "uniprot": "A4F9A2",
+  "apo_mean_p": 0.290896,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 1.55,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 10.7,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 10.92,
+    "hit": false
+   }
+  ]
+ },
+ "9NZB_A": {
+  "n": 268,
+  "ligand": "COA",
+  "ligand_name": "COENZYME A",
+  "holo": "8KHL",
+  "holo_date": "2024-05-15",
+  "uniprot": "Q9I562",
+  "apo_mean_p": 0.210373,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 11.79,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 1.64,
+    "hit": true
+   }
+  ]
+ },
+ "9O90_A": {
+  "n": 275,
+  "ligand": "UPG",
+  "ligand_name": "URIDINE-5'-DIPHOSPHATE-GLUCOSE",
+  "holo": "9YFK",
+  "holo_date": "2025-10-08",
+  "uniprot": "Q7VTV0",
+  "apo_mean_p": 0.110307,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 6.4,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 6.79,
+    "hit": true
+   }
+  ]
+ },
+ "9OMH_A": {
+  "n": 271,
+  "ligand": "GFB",
+  "ligand_name": "GUANOSINE-5'-DIPHOSPHATE-BETA-L-FUCOPYRANOSE",
+  "holo": "9OMJ",
+  "holo_date": "2025-10-29",
+  "uniprot": "A0A6P1C6J0",
+  "apo_mean_p": 0.28655,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 13.32,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 4.72,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 13.76,
+    "hit": false
+   }
+  ]
+ },
+ "9PGQ_A": {
+  "n": 338,
+  "ligand": "NAD",
+  "ligand_name": "NICOTINAMIDE-ADENINE-DINUCLEOTIDE",
+  "holo": "9PG6",
+  "holo_date": "2025-07-16",
+  "uniprot": "Q7VZB9",
+  "apo_mean_p": 0.246,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.17,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 13.52,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 9.27,
+    "hit": false
+   }
+  ]
+ },
+ "9PS9_A": {
+  "n": 257,
+  "ligand": "GDP",
+  "ligand_name": "GUANOSINE-5'-DIPHOSPHATE",
+  "holo": "9PSD",
+  "holo_date": "2026-06-03",
+  "uniprot": "A0A655NVH2",
+  "apo_mean_p": 0.15665,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.64,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 11.52,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 10.34,
+    "hit": false
+   }
+  ]
+ },
+ "9QL9_A": {
+  "n": 154,
+  "ligand": "ADP",
+  "ligand_name": "ADENOSINE-5'-DIPHOSPHATE",
+  "holo": "9QJG",
+  "holo_date": "2026-04-08",
+  "uniprot": "Q8F424",
+  "apo_mean_p": 0.131638,
+  "confidence": 0.4842,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.56,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 10.3,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 37.56,
+    "hit": false
+   }
+  ]
+ },
+ "9SJQ_A": {
+  "n": 193,
+  "ligand": "2AN",
+  "ligand_name": "8-ANILINO-1-NAPHTHALENE SULFONATE",
+  "holo": "9SJP",
+  "holo_date": "2026-05-13",
+  "uniprot": "P03377",
+  "apo_mean_p": 0.07005,
+  "confidence": 0.2976,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 11.57,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 20.11,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 6.82,
+    "hit": true
+   }
+  ]
+ },
+ "9SQ9_A": {
+  "n": 393,
+  "ligand": "ANP",
+  "ligand_name": "PHOSPHOAMINOPHOSPHONIC ACID-ADENYLATE ESTER",
+  "holo": "9SQJ",
+  "holo_date": "2025-10-08",
+  "uniprot": "A0A8B6J667",
+  "apo_mean_p": 0.091929,
+  "confidence": 0.5319,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.71,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 15.05,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 11.45,
+    "hit": false
+   }
+  ]
+ },
+ "9UPH_B": {
+  "n": 288,
+  "ligand": "NAP",
+  "ligand_name": "NADP NICOTINAMIDE-ADENINE-DINUCLEOTIDE PHOSPHATE",
+  "holo": "27IL",
+  "holo_date": "2026-06-17",
+  "uniprot": "A0AAC9HQB1",
+  "apo_mean_p": 0.06545,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.76,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.97,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 19.22,
+    "hit": false
+   }
+  ]
+ },
+ "9UPQ_A": {
+  "n": 280,
+  "ligand": "SAH",
+  "ligand_name": "S-ADENOSYL-L-HOMOCYSTEINE",
+  "holo": "8ZHV",
+  "holo_date": "2025-05-14",
+  "uniprot": "Q9RAH6",
+  "apo_mean_p": 0.100583,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.16,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.24,
+    "hit": true
+   }
+  ]
+ },
+ "9V4G_A": {
+  "n": 313,
+  "ligand": "FPS",
+  "ligand_name": "S-[(2E,6E)-3,7,11-TRIMETHYLDODECA-2,6,10-TRIENYL] TRIHYDROGEN THIODIPHOSPHATE",
+  "holo": "9V4J",
+  "holo_date": "2025-10-01",
+  "uniprot": "A0A0F7CMZ4",
+  "apo_mean_p": 0.1299,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 7.25,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.03,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 14.8,
+    "hit": false
+   }
+  ]
+ },
+ "9VCO_A": {
+  "n": 321,
+  "ligand": "NAD",
+  "ligand_name": "NICOTINAMIDE-ADENINE-DINUCLEOTIDE",
+  "holo": "8W9S",
+  "holo_date": "2025-03-12",
+  "uniprot": "O52541",
+  "apo_mean_p": 0.10997,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.25,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 15.93,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 6.75,
+    "hit": true
+   }
+  ]
+ },
+ "9W17_A": {
+  "n": 290,
+  "ligand": "NAD",
+  "ligand_name": "NICOTINAMIDE-ADENINE-DINUCLEOTIDE",
+  "holo": "9W16",
+  "holo_date": "2026-04-15",
+  "uniprot": "D4JZK1",
+  "apo_mean_p": 0.175696,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 2.16,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 7.95,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 17.06,
+    "hit": false
+   }
+  ]
+ },
+ "9W59_A": {
+  "n": 155,
+  "ligand": "DUT",
+  "ligand_name": "DEOXYURIDINE-5'-TRIPHOSPHATE",
+  "holo": "9W5A",
+  "holo_date": "2026-04-29",
+  "uniprot": "Q8PWG1",
+  "apo_mean_p": 0.105733,
+  "confidence": 0.4483,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 18.78,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 5.34,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 14.6,
+    "hit": false
+   }
+  ]
+ },
+ "9WN0_A": {
+  "n": 333,
+  "ligand": "4BW",
+  "ligand_name": "2-amino-9-[(2R,3R,3aS,5R,7aR,9R,10R,10aS,12R,14aR)-9-(6-amino-9H-purin-9-yl)-3,5",
+  "holo": "9WN1",
+  "holo_date": "2026-04-29",
+  "uniprot": "A0A4Q7ABV3",
+  "apo_mean_p": 0.161906,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 23.31,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 17.37,
+    "hit": false
+   }
+  ]
+ },
+ "9WUH_A": {
+  "n": 328,
+  "ligand": "PQQ",
+  "ligand_name": "PYRROLOQUINOLINE QUINONE",
+  "holo": "9WUI",
+  "holo_date": "2026-09-23",
+  "uniprot": "Q8ZUN8",
+  "apo_mean_p": 0.192821,
+  "confidence": 0.4375,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.95,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.16,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 13.14,
+    "hit": false
+   }
+  ]
+ },
+ "9WYQ_A": {
+  "n": 254,
+  "ligand": "ADP",
+  "ligand_name": "ADENOSINE-5'-DIPHOSPHATE",
+  "holo": "9V7E",
+  "holo_date": "2026-02-18",
+  "uniprot": "A0A0P0XII1",
+  "apo_mean_p": 0.107463,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.63,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.96,
+    "hit": false
+   }
+  ]
+ },
+ "9X6I_A": {
+  "n": 242,
+  "ligand": "NAP",
+  "ligand_name": "NADP NICOTINAMIDE-ADENINE-DINUCLEOTIDE PHOSPHATE",
+  "holo": "9XAX",
+  "holo_date": "2026-03-18",
+  "uniprot": "A0A844HLS7",
+  "apo_mean_p": 0.298634,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.74,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 11.16,
+    "hit": false
+   }
+  ]
+ },
+ "9X8G_A": {
+  "n": 346,
+  "ligand": "X8Z",
+  "ligand_name": "L-CAPTOPRIL",
+  "holo": "9X75",
+  "holo_date": "2026-10-28",
+  "uniprot": "Q0P9K4",
+  "apo_mean_p": 0.213271,
+  "confidence": 0.5978,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.25,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 8.24,
+    "hit": false
+   }
+  ]
+ },
+ "9XBC_A": {
+  "n": 125,
+  "ligand": "AMP",
+  "ligand_name": "ADENOSINE MONOPHOSPHATE",
+  "holo": "9XBD",
+  "holo_date": "2026-09-02",
+  "uniprot": "A0ABR8EEE9",
+  "apo_mean_p": 0.27018,
+  "confidence": 0.4375,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 8.48,
+    "hit": false
+   },
+   {
+    "rank": 2,
+    "distance": 18.8,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 33.9,
+    "hit": false
+   }
+  ]
+ },
+ "9Z8K_B": {
+  "n": 272,
+  "ligand": "ANP",
+  "ligand_name": "PHOSPHOAMINOPHOSPHONIC ACID-ADENYLATE ESTER",
+  "holo": "10JU",
+  "holo_date": "2026-02-04",
+  "uniprot": "Q582V7",
+  "apo_mean_p": 0.308072,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 4.91,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.6,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 11.89,
+    "hit": false
+   }
+  ]
+ },
+ "9ZB0_A": {
+  "n": 333,
+  "ligand": "UDP",
+  "ligand_name": "URIDINE-5'-DIPHOSPHATE",
+  "holo": "9ZAZ",
+  "holo_date": "2026-09-23",
+  "uniprot": "P26572",
+  "apo_mean_p": 0.085731,
+  "confidence": 0.4375,
+  "switched": true,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 3.58,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 10.5,
+    "hit": false
+   },
+   {
+    "rank": 3,
+    "distance": 17.17,
+    "hit": false
+   }
+  ]
+ },
+ "9ZRE_A": {
+  "n": 161,
+  "ligand": "AR6",
+  "ligand_name": "[(2R,3S,4R,5R)-5-(6-AMINOPURIN-9-YL)-3,4-DIHYDROXY-OXOLAN-2-YL]METHYL[HYDROXY-[[",
+  "holo": "9ZRF",
+  "holo_date": "2026-08-12",
+  "uniprot": "M1JQW9",
+  "apo_mean_p": 0.296485,
+  "confidence": 0.5323,
+  "switched": false,
+  "eclipse": [
+   {
+    "rank": 1,
+    "distance": 5.51,
+    "hit": true
+   },
+   {
+    "rank": 2,
+    "distance": 5.3,
+    "hit": true
+   },
+   {
+    "rank": 3,
+    "distance": 11.08,
+    "hit": false
+   }
+  ]
+ }
+}
