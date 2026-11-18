@@ -97,3 +97,22 @@ the conclusion that the label structure was not the constraint either.
 If `base` and `tri` differ by less than the seed-to-seed spread of `base` itself, two seeds cannot tell them apart. The
 screen therefore reports that spread first, and if the arms sit inside it the result is "underpowered, needs the 8-seed
 run to say anything", not "null".
+
+## Clarifications, fixed before any arm ran
+
+Three details the section above left implicit, written down now so they cannot be chosen later.
+
+**The primary's chain set is all 760 cross-validation chains**, not a cryptic subset. There is no strictly cryptic
+definition for the cross-validation chains: Phase 325 tried to build one by relabelling and it failed its own gate. The
+quantity used is therefore the one the tool's README already reports for this instrument, pocket success@3 on the 760,
+which stands at 0.70. The cryptic-enriched subsets that Phase 322's analysis script defines are a secondary read.
+
+**Pocket grouping inside the kernel uses CA coordinates**, as Phase 334's pocket term did, rather than the heavy-atom
+residue centroids the released tool uses. Both arms and the base are scored with the identical rule, so the comparison is
+unaffected; the absolute value will sit slightly off the released figure, and the heavy-atom version is used if the
+screen promotes.
+
+**Labels are matched by residue token, not by position.** The relabel cell already computes each chain's author residue
+numbers in the graph's own order to place the official labels; the non-cryptic tokens go through that same list, so no
+separate residue ordering is trusted. 696 chains carry at least one annotated pocket, 7,583 pockets in all, median 13
+residues. The count of chains where no token matches, and of pockets dropped by the 8 A rule, is reported with the result.
