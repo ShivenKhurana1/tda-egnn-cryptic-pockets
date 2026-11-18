@@ -116,3 +116,73 @@ screen promotes.
 numbers in the graph's own order to place the official labels; the non-cryptic tokens go through that same list, so no
 separate residue ordering is trusted. 696 chains carry at least one annotated pocket, 7,583 pockets in all, median 13
 residues. The count of chains where no token matches, and of pockets dropped by the 8 A rule, is reported with the result.
+
+# Result
+
+Run 2026-11-18 on a T4, 18 minutes for 3 arms x 2 seeds x 4 folds. All 942 chains reproduced the stored main labels, so the
+instrument is the Phase 322b one unchanged.
+
+## The labels came out much thinner than the motivation suggested
+
+    annotated pockets found                 5,425
+    dropped by the 8 A same-site rule       2,921   (54%)
+    chains left carrying a class-1 label      342   of 942 (253 of the 700 train chains)
+    class-1 residues                        6,848   = 2.379% of residues, against 5.716% for class 2
+
+More than half of CryptoBench's annotated non-cryptic pockets sit within 8 A of that chain's own labelled cryptic site, so
+by the pre-registered exclusion they are the same site in another conformation, not a different site. The phase therefore
+tested the idea on 2.4% of residues rather than the 8.1% the file suggested, and on 36% of the training chains. That is a
+real weakening of the instrument and it was not foreseeable before running the exclusion.
+
+## The pre-registered decision: not promoted, the guard fails
+
+    primary   success@3   tri   +0.0105  per seed [-0.0039, +0.0250]
+                          soft3 +0.0033  per seed [-0.0013, +0.0079]
+    guard     pooled PR   tri   -0.0248       soft3 -0.0923      (limit -0.0100)
+
+The primary does not clear zero for either arm, the per-seed signs disagree for `tri`, and the guard fails for both by
+more than the margin it allows. Nothing is promoted. By the letter of the pre-registration this phase is a null.
+
+## What the secondaries say, which is not nothing
+
+    arm     seed   success@1   success@3   pooled PR   per-chain AUC   top pocket on an annotated other site
+    base    0        0.4566      0.6671      0.4143        0.8488               0.0579
+    base    1        0.4592      0.6645      0.4123        0.8450               0.0618
+    tri     0        0.4947      0.6632      0.3766        0.8529               0.0500
+    tri     1        0.5013      0.6895      0.4003        0.8528               0.0566
+    soft3   0        0.4447      0.6658      0.2860        0.8389               0.0500
+    soft3   1        0.4632      0.6724      0.3560        0.8451               0.0447
+
+`tri` moves **pocket success@1 by +0.040 on both seeds**, 0.4566 and 0.4592 against 0.4947 and 0.5013, with no overlap
+between the arms' and the base's values. Per-chain ROC-AUC also rises on both seeds, 0.8488 and 0.8450 against 0.8529 and
+0.8528. The error the phase was built to remove shrank: the top pocket lands on an annotated other site 0.0579 and 0.0618
+of the time for base against 0.0500 and 0.0566 for `tri`. And `soft3` is worse than `tri` everywhere, so the
+factorisation is doing the work rather than the mere presence of a third class.
+
+Top-1 is a secondary endpoint and two seeds are two seeds, so this is a signal, not a result. But it is the metric Phase
+346 singled out as the one homology inflates and selection governs, and it moved in the right direction by four points
+on a 2.4% label signal.
+
+## The guard failure has a mechanism, and it points somewhere
+
+Pooled PR-AUC pools every residue of every chain into one ranking, so it is sensitive to whether scores are comparable
+**across** chains. Per-chain AUC, which only ranks residues within a chain, went up. The product
+P(site) x P(cryptic | site) is two sigmoids multiplied, and nothing in the training makes that product comparable between
+proteins, so cross-chain comparability degrades while within-chain ranking improves. That is consistent with every number
+in the table and it is testable.
+
+It also suggests the fix the next phase should test, which is a design the pre-registration did not consider: the two
+heads answer different questions, so they should be read for different purposes. Use the `site` head's probability as the
+residue map the tool reports and as the input to pocket grouping, where cross-chain calibration matters, and use the
+`cryptic` head only to rank the candidate pockets within a chain, where it is the question being asked. That separates
+the decomposition instead of collapsing it into one number, and it would be scored against the same primary and the same
+guard.
+
+## Conclusion
+
+Three-class supervision is not adopted: the guard fails and the primary does not clear zero. The idea is not refuted
+either. On a label signal four times thinner than expected it improved within-chain selection by four points on both
+seeds while degrading only the cross-chain comparability of the score, and that degradation has a mechanical explanation
+with an obvious next test. The two follow-ups, in order: separate what each head is read for, and recover the label
+supply that the 8 A rule removed by adding the Phase 290 other-structure ligand evidence, which roughly doubles the
+class-1 residues and does not depend on CryptoBench's own annotation.

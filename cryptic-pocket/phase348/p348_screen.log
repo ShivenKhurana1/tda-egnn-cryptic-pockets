@@ -1,0 +1,137 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+  Installing build dependencies ... [?25l[?25hdone
+  Getting requirements to build wheel ... [?25l[?25hdone
+  Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+  Building wheel for biopython (pyproject.toml) ... [?25l[?25hdone
+GPU: Tesla T4 (probe PASS)
+device cuda | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182
+pool geometry stats loaded; pretrain n_train 7004
+node dim 2638 = 2587 + 34 + 17; splits {'train': 700, 'val': 60, 'test': 182}
+fetched 942/942 structures
+all 942 chains reproduce the stored main labels exactly
+positives main 13,246 -> official 16,450 (+24.2%); chains changed 441
+  train 700 chains: positives 9,803 -> 12,095
+  val   60 chains: positives 846 -> 1,220
+  test  182 chains: positives 2,597 -> 3,135
+POS_WEIGHT 20.728 -> 16.496
+Phase 348 labels: 342 chains carry a surviving annotated pocket (file has 553 of 942; 0 failed the residue match)
+  annotated pockets seen 5425, dropped as the same site (8 A) 2921
+  class-1 residues 6,848 of 287,808 (2.379%); class 2 is 5.716%
+  train chains with class 1: 253/700
+  val   chains with class 1: 21/60
+  test  chains with class 1: 68/182
+  POS_WEIGHT 16.496 for the cryptic class, SITE_POS_WEIGHT 11.353 for the union, which is the target of the site head
+  fold 0: 181 chains, 54,241 residues, 3,113 positives
+  fold 1: 193 chains, 61,761 residues, 3,510 positives
+  fold 2: 191 chains, 58,010 residues, 3,395 positives
+  fold 3: 195 chains, 58,804 residues, 3,297 positives
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] [1mEsmModel LOAD REPORT[0m from: facebook/esm2_t33_650M_UR50D
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+[transformers] [1mEsmModel LOAD REPORT[0m from: facebook/esm2_t33_650M_UR50D
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+frozen 650M embeddings for 942 chains [7.1m]
+ProtT5 embeddings for 942 chains [8.2m]
+foldseek avx2
+PDB write failed (chain gets '#' tokens): 6two AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7av9 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7bn2 BBB PDBIOException
+PDB write failed (chain gets '#' tokens): 7oap EEE PDBIOException
+PDB write failed (chain gets '#' tokens): 7p75 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7qni AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 7r00 AAA PDBIOException
+PDB write failed (chain gets '#' tokens): 8bp9 BBB PDBIOException
+3Di: 934/942 chains exact, residues without structure token 2003/287808
+[transformers] [1mEsmModel LOAD REPORT[0m from: westlake-repl/SaProt_650M_PDB
+Key                            | Status     | 
+-------------------------------+------------+-
+lm_head.decoder.weight         | UNEXPECTED | 
+lm_head.dense.weight           | UNEXPECTED | 
+lm_head.bias                   | UNEXPECTED | 
+lm_head.layer_norm.weight      | UNEXPECTED | 
+lm_head.layer_norm.bias        | UNEXPECTED | 
+lm_head.dense.bias             | UNEXPECTED | 
+contact_head.regression.bias   | MISSING    | 
+contact_head.regression.weight | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+[transformers] [1mEsmModel LOAD REPORT[0m from: westlake-repl/SaProt_650M_PDB
+Key                            | Status     | 
+-------------------------------+------------+-
+lm_head.decoder.weight         | UNEXPECTED | 
+lm_head.dense.weight           | UNEXPECTED | 
+lm_head.bias                   | UNEXPECTED | 
+lm_head.layer_norm.weight      | UNEXPECTED | 
+lm_head.layer_norm.bias        | UNEXPECTED | 
+lm_head.dense.bias             | UNEXPECTED | 
+contact_head.regression.bias   | MISSING    | 
+contact_head.regression.weight | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+SaProt embeddings [1.0m]
+CV chains with >= 1 sibling 490/760; siblings 1994
+CV chains with an AlphaFold model 720/760; of which without a PDB sibling 253
+=== arm base, TRI_MODE None
+  seed 0 [base] held-out PR apo 0.3974, sibling-averaged 0.4066, + AlphaFold 0.4143  epochs [10, 16, 12, 11]  [3.2m]
+  seed 1 [base] held-out PR apo 0.3907, sibling-averaged 0.4011, + AlphaFold 0.4123  epochs [10, 15, 16, 13]  [6.7m]
+=== arm tri, TRI_MODE tri
+  seed 0 [tri] held-out PR apo 0.3459, sibling-averaged 0.3697, + AlphaFold 0.3766  epochs [11, 10, 12, 9]  [9.6m]
+  seed 1 [tri] held-out PR apo 0.3707, sibling-averaged 0.3886, + AlphaFold 0.4003  epochs [10, 9, 10, 11]  [12.4m]
+=== arm soft3, TRI_MODE soft3
+  seed 0 [soft3] held-out PR apo 0.2648, sibling-averaged 0.2757, + AlphaFold 0.2860  epochs [9, 10, 9, 9]  [15.0m]
+  seed 1 [soft3] held-out PR apo 0.3136, sibling-averaged 0.3424, + AlphaFold 0.3560  epochs [9, 9, 9, 11]  [17.7m]
+  base   seed 0: pocket success@1 0.4566 @3 0.6671 on 760 chains | pooled PR 0.4143 | per-chain AUC 0.8488 | top pocket on an annotated non-cryptic pocket 0.0579
+  base   seed 1: pocket success@1 0.4592 @3 0.6645 on 760 chains | pooled PR 0.4123 | per-chain AUC 0.8450 | top pocket on an annotated non-cryptic pocket 0.0618
+  tri    seed 0: pocket success@1 0.4947 @3 0.6632 on 760 chains | pooled PR 0.3766 | per-chain AUC 0.8529 | top pocket on an annotated non-cryptic pocket 0.0500
+  tri    seed 1: pocket success@1 0.5013 @3 0.6895 on 760 chains | pooled PR 0.4003 | per-chain AUC 0.8528 | top pocket on an annotated non-cryptic pocket 0.0566
+  soft3  seed 0: pocket success@1 0.4447 @3 0.6658 on 760 chains | pooled PR 0.2860 | per-chain AUC 0.8389 | top pocket on an annotated non-cryptic pocket 0.0500
+  soft3  seed 1: pocket success@1 0.4632 @3 0.6724 on 760 chains | pooled PR 0.3560 | per-chain AUC 0.8451 | top pocket on an annotated non-cryptic pocket 0.0447
+
+PRIMARY (pocket success@3, deployed probability, paired by seed):
+  tri    vs base: success@3 +0.0105 per seed [-0.0039, 0.025] | pooled PR -0.0248 (guard: not below -0.01)
+  soft3  vs base: success@3 +0.0033 per seed [-0.0013, 0.0079] | pooled PR -0.0923 (guard: not below -0.01)
+base seed-to-seed spread, the floor this screen can resolve: [0.6671, 0.6645]
+done
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 351138 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 775561 bytes to __results__.html

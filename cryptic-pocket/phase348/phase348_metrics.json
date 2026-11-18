@@ -1,0 +1,75 @@
+{
+ "metrics": {
+  "base": {
+   "0": {
+    "n": 760,
+    "success1": 0.45657894736842103,
+    "success3": 0.6671052631578948,
+    "top_on_noncryptic": 0.05789473684210526,
+    "pooled_pr": 0.41426041564138744,
+    "per_chain_auc": 0.8488182277751762
+   },
+   "1": {
+    "n": 760,
+    "success1": 0.45921052631578946,
+    "success3": 0.6644736842105263,
+    "top_on_noncryptic": 0.06184210526315789,
+    "pooled_pr": 0.4123283226723982,
+    "per_chain_auc": 0.8449896207158198
+   }
+  },
+  "tri": {
+   "0": {
+    "n": 760,
+    "success1": 0.49473684210526314,
+    "success3": 0.6631578947368421,
+    "top_on_noncryptic": 0.05,
+    "pooled_pr": 0.3766240523212809,
+    "per_chain_auc": 0.8529286752169349
+   },
+   "1": {
+    "n": 760,
+    "success1": 0.5013157894736842,
+    "success3": 0.6894736842105263,
+    "top_on_noncryptic": 0.056578947368421055,
+    "pooled_pr": 0.40028797090623447,
+    "per_chain_auc": 0.8527516894913185
+   }
+  },
+  "soft3": {
+   "0": {
+    "n": 760,
+    "success1": 0.44473684210526315,
+    "success3": 0.6657894736842105,
+    "top_on_noncryptic": 0.05,
+    "pooled_pr": 0.2859839383283798,
+    "per_chain_auc": 0.8388635976750415
+   },
+   "1": {
+    "n": 760,
+    "success1": 0.4631578947368421,
+    "success3": 0.6723684210526316,
+    "top_on_noncryptic": 0.04473684210526316,
+    "pooled_pr": 0.35597995568844243,
+    "per_chain_auc": 0.8451419690635866
+   }
+  }
+ },
+ "nc_stats": {
+  "chains_with_file": 553,
+  "chains_used": 342,
+  "pockets_seen": 5425,
+  "dropped_near_site": 2921,
+  "dropped_no_match": 0,
+  "residues": 75842,
+  "residues_after_positives": 6848
+ },
+ "seeds": 2,
+ "grouping": {
+  "k": 30,
+  "radius": 12.0,
+  "min_size": 3,
+  "hit": 8.0,
+  "coords": "CA"
+ }
+}
