@@ -115,12 +115,38 @@ def pocket_volume_fast(per, g, box=BOX, spacing=1.5, exclude_r=1.6, near_r=4.5, 
     return int((hit.mean(1) >= block_frac).sum())
 
 
+def base_rows(r, pk, J):
+    """The pool with its labels and psum, and openability undefined. Used when the mode spectrum is degenerate, so that such a
+    chain keeps its denominator and an openability arm falls back to the reference ordering on it."""
+    return [dict(src=int(q["src"]), size=int(len(q["idx"])), psum=float(q["score"]), v0=None,
+                 open_max=None, open_mean=None, open_slope=None, open_frac=None, hinge=None,
+                 hit=bool(j["dcc"] <= 8), dcc=float(j["dcc"])) for q, j in zip(pk, J)]
+
+
 def one(i, nmode=NMODE):
+    try:
+        return _one(i, nmode)
+    except Exception as e:                                       # one bad chain must not kill the run
+        r = R[i]
+        try:
+            pk = pool(r); J = judge(r, pk); rows = base_rows(r, pk, J)
+        except Exception:
+            rows = []
+        return i, dict(key=r["key"], group=r["group"], n=len(r["cen"]), rows=rows, error=f"{type(e).__name__}: {e}")
+
+
+def _one(i, nmode=NMODE):
     r = R[i]
     cen = np.asarray(r["cen"], float); per = [np.asarray(a, float) for a in r["per"]]
     pk = pool(r); J = judge(r, pk)
+    if len(cen) < 20:
+        return i, dict(key=r["key"], group=r["group"], n=len(cen), rows=base_rows(r, pk, J), degenerate="too short")
     lam, U = modes(cen, nmode)
+    # Gate 0a's own guard, carried over: a non-positive eigenvalue makes the equal-energy amplitude undefined.
+    if not np.isfinite(lam).all() or (lam <= 1e-9).any():
+        return i, dict(key=r["key"], group=r["group"], n=len(cen), rows=base_rows(r, pk, J), degenerate="spectrum")
     amp = amplitudes(lam, len(cen))
+    assert np.isfinite(amp).all(), "non-finite amplitude"
     v0 = [pocket_volume_fast(per, q["idx"]) for q in pk]
     gain = np.zeros((len(pk), nmode, 2))
     for k in range(nmode):
@@ -148,7 +174,7 @@ def one(i, nmode=NMODE):
         gk = gain[pi].mean(1)                                    # mean over the two directions, per mode
         rows.append(dict(src=int(q["src"]), size=int(len(g)), psum=float(q["score"]), v0=int(v0[pi]),
                          open_max=float(gain[pi].max()), open_mean=float(gain[pi].mean()),
-                         open_slope=float(np.polyfit(np.arange(nmode), gk, 1)[0]),
+                         open_slope=float(np.polyfit(np.arange(nmode), gk, 1)[0]) if np.isfinite(gk).all() else 0.0,
                          open_frac=float((gain[pi] > 0).mean()), hinge=hinge,
                          hit=bool(j["dcc"] <= 8), dcc=float(j["dcc"])))
     return i, dict(key=r["key"], group=r["group"], n=len(cen), rows=rows)
@@ -186,4 +212,8 @@ if __name__ == "__main__":
             out[i] = d
             if k % 50 == 0: print(f"  {k}/{len(idx)}  {time.time() - t0:.0f}s", flush=True)
     pickle.dump(dict(nmode=nmode, rmsd1=RMSD1, box=BOX, site_r=SITE_R, out=out), open(OUT, "wb"))
+    nerr = [d["key"] for d in out.values() if "error" in d]
+    ndeg = [d["key"] for d in out.values() if "degenerate" in d]
     print(f"chains {len(out)}  pockets {sum(len(d['rows']) for d in out.values())}  {time.time() - t0:.0f}s -> {OUT}")
+    print(f"degenerate (openability undefined, falls back to the reference ordering): {len(ndeg)} {ndeg}")
+    print(f"errors: {len(nerr)} {nerr}")
