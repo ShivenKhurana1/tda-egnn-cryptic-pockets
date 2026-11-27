@@ -1,0 +1,41 @@
+strict chains 114  success@1 0.500  success@3 0.693
+
+==== arm deploy ====
+GATE A coverage 109/114 >= 90: PASS
+GATE B site pocket annotated 0.718 vs random pocket 0.467 on n 78 (+0.251 [+0.176, +0.324]): PASS
+GATE C random triple annotated on misses 0.823 < 0.60: FAIL
+PRIMARY misses n 32: top-3 annotated 0.812 vs random triple 0.823 (-0.010 [-0.057, +0.027])
+context: hit chains top-3 annotated 0.818 | every pocket 0.441 | non-site pockets 0.333
+  thr   chosen  random     diff            site   rand1
+  0.1  0.969  0.958  +0.011 [+0.000,+0.029]  0.910  0.736
+  0.2  0.969  0.950  +0.019 [+0.000,+0.042]  0.885  0.655
+  0.3  0.906  0.894  +0.012 [+0.000,+0.033]  0.833  0.588
+  0.4  0.906  0.886  +0.021 [+0.000,+0.047]  0.769  0.521
+  0.5  0.812  0.823  -0.010 [-0.057,+0.027]  0.718  0.467
+  0.6  0.750  0.776  -0.026 [-0.101,+0.033]  0.667  0.396
+  0.7  0.719  0.694  +0.025 [+0.000,+0.052]  0.551  0.318
+  0.8  0.531  0.507  +0.024 [+0.000,+0.051]  0.462  0.266
+  0.9  0.375  0.358  +0.017 [+0.000,+0.042]  0.321  0.167
+POST HOC misses top-1 annotated 0.688 vs random single pocket 0.465 (+0.222 [+0.113, +0.334])
+POST HOC hit chains top-1 annotated 0.714
+
+==== arm strict ====
+GATE A coverage 99/114 >= 90: PASS
+GATE B site pocket annotated 0.714 vs random pocket 0.441 on n 70 (+0.273 [+0.193, +0.348]): PASS
+GATE C random triple annotated on misses 0.820 < 0.60: FAIL
+PRIMARY misses n 30: top-3 annotated 0.833 vs random triple 0.820 (+0.013 [+0.000, +0.035])
+context: hit chains top-3 annotated 0.812 | every pocket 0.427 | non-site pockets 0.319
+  thr   chosen  random     diff            site   rand1
+  0.1  0.933  0.922  +0.012 [+0.000,+0.031]  0.886  0.725
+  0.2  0.933  0.922  +0.012 [+0.000,+0.033]  0.857  0.649
+  0.3  0.900  0.888  +0.012 [+0.000,+0.032]  0.814  0.575
+  0.4  0.900  0.888  +0.012 [+0.000,+0.034]  0.743  0.487
+  0.5  0.833  0.820  +0.013 [+0.000,+0.038]  0.714  0.441
+  0.6  0.733  0.712  +0.021 [+0.000,+0.050]  0.614  0.363
+  0.7  0.633  0.604  +0.030 [+0.003,+0.062]  0.514  0.291
+  0.8  0.467  0.446  +0.021 [+0.000,+0.048]  0.400  0.228
+  0.9  0.400  0.379  +0.021 [+0.000,+0.049]  0.300  0.163
+POST HOC misses top-1 annotated 0.700 vs random single pocket 0.471 (+0.229 [+0.116, +0.345])
+POST HOC hit chains top-1 annotated 0.725
+
+wrote cryptic-pocket/phase351/phase351_result.json
