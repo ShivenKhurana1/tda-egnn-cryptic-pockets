@@ -140,3 +140,75 @@ which is roughly 220,000 local grid calls. Stage 0 times `grid_voxels` on one lo
 total exceeds eight hours over four workers, the pre-registered fallback is five modes instead of ten, halving the count and
 keeping the softest modes, which are the ones the equal-energy budget favours anyway. That fallback is recorded here so it is
 not a choice made after seeing a clock.
+
+## Result
+
+```
+chains cv+strict 874, degenerate 5 (openability undefined, falls back to the reference ordering)
+GATE 0a median rho(MSF, burial) -0.797 <= -0.30: PASS   (1033 of 1040 chains scored, all 1033 negative)
+GATE 0b share of chains with >= 3 distinct open_max 0.999 >= 0.80: PASS   (median 11 distinct values)
+GATE 0c median within-chain |rho(open_max, psum)| 0.421 < 0.70: PASS
+
+base   cv success@3 0.695 size 10.1 precision 0.330 (guard needs <= 25 and >= 0.304) passes
+
+CV selection, bar +0.020 over 0.695
+  base    success@3 0.687 (-0.008) @1 0.518 size 22.3 precision 0.228 guard out
+  omax    success@3 0.549 (-0.146) @1 0.286 size 17.3 precision 0.186 guard out
+  oslope  success@3 0.447 (-0.248) @1 0.212 size 12.7 precision 0.170 guard out
+  hinge   success@3 0.563 (-0.132) @1 0.263 size 16.7 precision 0.186 guard out
+  pxo     success@3 0.667 (-0.028) @1 0.439 size 21.3 precision 0.216 guard out
+  pxoh    success@3 0.672 (-0.023) @1 0.454 size 21.3 precision 0.216 guard out
+  diagnostic, not eligible: hinge descending 0.122
+arms clearing the bar with the guard: none
+```
+
+All three stage 0 gates passed, which is the point of having had them. The network behaves like an elastic network, openability
+varies within a chain with a median of eleven distinct values across the candidates, and it is not a re-description of the
+probability map at a median within-chain absolute Spearman of 0.42. So the null below is a statement about openability and not
+about a misbuilt Hessian, a flat feature, or a redundant column.
+
+Two consistency checks worth recording. `base` here is 0.687, which is Phase 337 stage 1b's `psum` on the same pool to three
+decimals, so this pipeline reproduces that phase's number through independently written scoring code. And every arm including
+`base` fails the precision half of the guard, which Phase 337 already documented as a property of the union pool rather than of
+any ranker: the added P2Rank pockets are larger and dilute the top-3 residue list.
+
+## What the measurement turned out to be worth
+
+The quantities are not noise. Pooled over the 666 CV chains whose pool contains the site, at a mean pool size of 13.8:
+
+```
+pocket-level AUC, hit against non-hit:  psum 0.848 | hinge 0.700 | open_max 0.639 | open_slope 0.511
+true site's open_max above its chain's median candidate: 0.805   (psum 0.910)
+random top-3 expectation on this pool: 0.237
+```
+
+Openability does point at cryptic sites. `open_max` at 0.639 and `hinge` at 0.700 are well clear of 0.5, the true site sits
+above its chain's median candidate four times in five, and `omax`'s 0.549 success@3 is more than twice the 0.237 a random top-3
+would get. The elastic cost of opening is therefore a real and independent signal about which pocket is the cryptic one.
+
+It is also strictly dominated and non-additive. Every openability arm is far below `base`, and adding openability to the
+probability map makes it worse rather than better: `pxo` 0.667 and `pxoh` 0.672 against `base` 0.687. The shape is Phase 337's
+exactly, where the three arms carrying information the model did not already have were the three worst of seven. The model's
+own residue probabilities already contain whatever openability knows about site identity, and more of it.
+
+The direction of `hinge` was fixed on the physical argument that a pocket spanning a dynamic boundary has low internal
+correlation, and the diagnostic confirms the argument rather than the scoreboard choosing for us: ascending scores 0.563 and
+descending 0.122.
+
+## Conclusion
+
+The kill criterion fired. No arm clears the bar, so the mechanics route closes and this is the tenth closed route into pocket
+selection. All three physical descriptions of the problem are now bounded: chemistry by Phase 341's ligand oracle at +0.000,
+endpoint conformation by Phase 312's holo oracle at +0.04 on detection, and the elastic cost of opening by this phase.
+
+What this phase corrects from Phase 349's write-up is worth stating plainly, because the correction was the reason to run it.
+The claim there was that the information needed to pick the site is not in the inputs. The elastic response is in the inputs, it
+was never tested, and it does carry signal about site identity. The claim was wrong as stated. The replacement claim is narrower
+and better supported: the apo structure contains openability information, the model has already extracted it, and no
+reweighting of it against the probability map recovers anything.
+
+The pre-registered limitation stands and is now better bounded. A residue-centre network with rigid sidechain propagation
+cannot represent rotamer-level opening, so an all-atom network remains untested. But the result is stronger than weakness: the
+signal is dominated and anti-additive, so an all-atom version would have to be qualitatively different in what it sees, not
+incrementally better at seeing the same thing. That follow-up is not authorised by this scope and would need its own
+pre-registration with that bar stated in advance.

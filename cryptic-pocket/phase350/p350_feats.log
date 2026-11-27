@@ -1,0 +1,22 @@
+records 1040  cv+strict 874  modes 10
+  0/874  495s
+  50/874  1746s
+  100/874  2929s
+  150/874  4949s
+  200/874  7037s
+  250/874  8709s
+  300/874  11181s
+  350/874  12698s
+  400/874  14506s
+  450/874  15642s
+  500/874  17013s
+  550/874  18335s
+  600/874  20721s
+  650/874  22392s
+  700/874  24516s
+  750/874  25569s
+  800/874  26784s
+  850/874  29410s
+chains 874  pockets 12042  30173s -> /private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/p350_open.pkl
+degenerate (openability undefined, falls back to the reference ordering): 5 ['2rfj_B', '2fyu_D', '4c6b_A', '5ics_C', '6ddl_B']
+errors: 0 []
