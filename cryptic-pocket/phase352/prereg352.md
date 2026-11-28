@@ -80,3 +80,9 @@ released tool shows a user, which is a real but different thing. No number from 
 10.4 GPU hours. Split into three kernels of ten seeds each, about 3.5 hours apiece, to stay inside both the 12 hour kernel cap
 and the notebook's own 11 hour budget guard. That is within one week of the 30 hour quota. The quota is not circumvented: if a
 push is refused for quota, the phase waits for the reset.
+
+## Analysis code frozen before the data
+
+`analyze352.py` was written and its mechanics tested on a stand-in third shard while the real shard 2 was still on the GPU, so
+the estimator, the two intervals, the decomposition and the guard arithmetic were all fixed before thirty seeds existed. The
+stand-in was a renumbered copy of shard 1 and its intervals are therefore meaningless; only its control flow was being checked.
