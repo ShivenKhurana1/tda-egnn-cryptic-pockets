@@ -1,0 +1,32 @@
+seeds 30  0..29  arms ['base', 'aux', 'tri_split', 'aux_mean']
+
+base success@1 over 30 seeds: mean 0.4811  sd 0.0162  min 0.4539  max 0.5118
+base success@3 over 30 seeds: mean 0.6811  sd 0.0115
+
+aux vs base
+  success@1 delta -0.0050  sd 0.0252  naive sem 0.0046
+    naive     95% [-0.0139, +0.0039]
+    clustered 95% [-0.0108, +0.0020]   <- primary interval
+  guards: success@3 -0.0060 PASS | pooled PR -0.0101 FAIL
+  variance: sd total 0.0252  between-ck 0.0000  within-ck 0.0267  ICC 0.000
+  clustered lower bound > 0: False   > bar 0.02: False
+
+tri_split vs base
+  success@1 delta +0.0070  sd 0.0209  naive sem 0.0038
+    naive     95% [-0.0003, +0.0142]
+    clustered 95% [+0.0003, +0.0148]   <- primary interval
+  guards: success@3 -0.0052 PASS | pooled PR -0.0279 FAIL
+  variance: sd total 0.0209  between-ck 0.0043  within-ck 0.0204  ICC 0.042
+  clustered lower bound > 0: True   > bar 0.02: False
+
+aux_mean vs base
+  success@1 delta -0.1375  sd 0.0266  naive sem 0.0049
+    naive     95% [-0.1466, -0.1280]
+    clustered 95% [-0.1462, -0.1281]   <- primary interval
+  guards: success@3 -0.0208 FAIL | pooled PR -0.0101 FAIL
+  variance: sd total 0.0266  between-ck 0.0039  within-ck 0.0263  ICC 0.021
+  clustered lower bound > 0: False   > bar 0.02: False
+
+PRIMARY tri_split: adopted False (guard failure)
+
+wrote /private/tmp/claude-502/-Users-shivenkhurana-Documents-kaggle-agri/a5826b8e-d179-454e-863d-4285b720b3c5/scratchpad/all352/phase352_result.json
