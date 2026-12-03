@@ -239,7 +239,9 @@ d = ROOT_OUT / "355c"; d.mkdir(parents=True, exist_ok=True)
 o = d / "phase355c_controls.ipynb"; o.write_text(json.dumps(nb, indent=1) + "\n")
 meta = json.load(open(tmp / "349" / "kernel-metadata.json"))
 meta.update(id="blackpearls1/phase355c-trunk-controls", title="Phase355c Trunk Controls", code_file=o.name)
-meta["kernel_sources"] = ["blackpearls1/phase355b-boltz-trunk"]
+ks = list(meta.get("kernel_sources", []))        # 349's sources carry the blob; APPEND, never replace
+assert any("phase48" in s for s in ks), ks
+meta["kernel_sources"] = ks + ["blackpearls1/phase355b-boltz-trunk"]
 meta["enable_internet"] = True
 (d / "kernel-metadata.json").write_text(json.dumps(meta, indent=2) + "\n")
 print("wrote", o, f"({len(nb['cells'])} cells)")
