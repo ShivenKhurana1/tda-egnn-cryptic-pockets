@@ -1,0 +1,105 @@
+# Phase 355 pre-registration: does a structure-prediction model's trunk carry pocket information ESM2 does not?
+
+Fixed before `build_nb355a.py` was written and before any Boltz representation was extracted. The gate below is set now, in
+advance of the feasibility kernel, so that nothing about the science is decided after seeing data.
+
+## Why this phase exists
+
+Phases 353 and 354 closed the representation question on both halves: the best frozen layer is the one already in use, and
+LoRA-adapting the late layers excludes a 5 percent gain and overfits instead. Both of those tested **sequence** models. Every
+language model in the shipped pipeline (3B, 650M, ProtT5, SaProt) is trained on sequences, and SaProt's structure tokens are
+discrete 3Di labels rather than a learned geometric state.
+
+What has never entered this project is the internal state of a **structure-prediction** model. A grep for `pair_repr`,
+`single_repr`, `pairformer`, `evoformer` and `trunk embed` across the repo returns nothing. Phases 343 to 345 used Boltz-2 but
+only ever its **outputs**: a predicted ligand position, then a confidence handoff that the held-out test rejected. Nobody asked
+whether the representation Boltz builds on the way to that structure carries information about where a cryptic pocket is.
+
+There is a specific reason to think it might. A pocket is a geometric and dynamic property, and a model trained to fold
+sequences into coordinates has to represent local packing, burial and backbone strain to do its job. That is a different kind
+of information from what a masked language model learns, and Phase 353's finding that binding-site signal concentrates in late
+semantic layers of ESM2 suggests ESM2 is carrying this as a function-level correlate rather than as geometry.
+
+## What this phase is, and is not
+
+A screen in the same probe setting as Phases 353a and 354, deliberately, so the three results sit on one instrument. It trains
+no EGNN, reports no pocket metric, and cannot move strict top-3, which stays 0.693.
+
+It is run in two kernels and the division is strict:
+
+- **355a is feasibility only.** It resolves engineering unknowns: whether the trunk representation can be extracted at all and
+  how, how long a chain takes with and without an MSA, and what Boltz writes to disk. It states no hypothesis and has no gate,
+  and no number from it is evidence about anything.
+- **355b is the pre-registered comparison**, with the design and gate below, which 355a is not permitted to change. The only
+  thing 355a decides is the subsample size, by the rule given below.
+
+## Inputs: protein sequence only
+
+Boltz is given the apo chain's sequence and nothing else. No ligand, no SMILES, no pocket, no coordinates. Giving it the
+ligand would be oracle information, and the project has already established that such information does not help: Phase 341's
+ligand-complementarity oracle moved strict top-3 by +0.000, and Phase 344 showed Phase 343's apparent co-folding win was chain
+length rather than the ligand.
+
+## Arms
+
+| arm | features per residue |
+|---|---|
+| `esm` | frozen ESM2-650M final layer, 1280 dims. The reference, and the same features Phases 353a and 354 used. |
+| `boltz` | the Boltz trunk single representation. |
+| `both` | the two concatenated. |
+
+## Primary endpoint and gate
+
+**`both` against `esm`**, pooled fold-out PR, chain bootstrap on shared draws. That is the decision-relevant question: does
+the Boltz trunk add information ESM2 does not already have? An arm that merely matches ESM2 is not interesting, because the
+pipeline already has ESM2 and four language models besides.
+
+Stage 2, the production integration, is justified if `both` clears **+5 percent relative** over `esm` with its bootstrap
+interval excluding zero. That is the same bar Phases 353 and 354 used, so all three parts of the representation question are
+held to one standard.
+
+`boltz` alone against `esm` alone is a secondary, reported because a representation that is competitive on its own while adding
+nothing in combination is a different and interesting finding from one that is simply weaker.
+
+## Subsample, and the one thing 355a decides
+
+Phases 353a and 354 used 200 CV chains. Boltz is far too slow for that: Phase 343 measured a median of 100 seconds per chain on
+the 20 **shortest** chains of its set, with a maximum of 166, so 200 typical chains would not fit in a session.
+
+355b therefore uses a random subsample of those 200, drawn with `RandomState(355)`, of a size `N` set so that 355a's measured
+per-chain time fits inside a 9 hour budget. **The draw is random and not length-ordered**, because Phase 344 already caught a
+Boltz result that turned out to be chain length, and the shortest chains are exactly the ones a greedy subsample would pick.
+The length distribution of the drawn subset is reported against the full 200 so any residual imbalance is visible.
+
+The reference arm is recomputed on the same `N` chains in the same kernel rather than carried over from Phase 353a, so the
+comparison is paired on one set.
+
+## Probe, unchanged from Phases 353a and 354
+
+One linear layer, no structure, no topology, no graph. AdamW, head lr 1e-3, weight decay 1e-4, `pos_weight` from the training
+split, 60 epochs with the epoch chosen by pooled PR on an 8 percent early-stopping carve, identical for every arm. Features
+standardised per dimension on training-fold statistics only. Three folds train, the held-out fold is scored, pooled over four.
+
+## MSA, and what it does to the claim
+
+355a times both single-sequence mode and `--use_msa_server`. If MSAs are affordable they are used, because a structure
+prediction pipeline is what would actually be deployed, and if they are not, single-sequence mode is used. Which one ran is
+reported with the result, and it changes what the comparison means: with MSAs this measures **the Boltz pipeline against
+ESM2**, including coevolution information ESM2 does not have, rather than one architecture against another. That is the more
+useful question for the project and the weaker claim about architecture, and the result will say so rather than blur it.
+
+## Kill criterion, and what a null does not license
+
+If `both` fails the gate, the structure-trunk route is recorded as not supporting stage 2. Following Phase 354, the realised
+per-seed and per-chain precision is reported so the floor the screen could resolve is explicit, and a null is only called an
+exclusion if the interval actually excludes the bar. If it does not, the phase says the screen was underpowered and declines
+rather than closes. The project has made that mistake once, in Phase 349, and will not make it again.
+
+Stated in advance: the probe is linear, and a trunk representation could carry geometry that a linear readout cannot extract
+while the EGNN could. This phase is evidence about linearly decodable information, which is what it can afford to measure.
+
+## Cost
+
+355a is one short kernel: install, inspection, and one or two chains timed both ways. Under 30 minutes.
+355b is bounded by a 9 hour budget guard with incremental saves after every chain, so a timeout returns a usable smaller `N`
+rather than nothing. The quota is not circumvented: if a push is refused for quota, the phase waits for the reset.
