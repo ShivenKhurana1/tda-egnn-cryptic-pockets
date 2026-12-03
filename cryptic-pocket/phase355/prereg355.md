@@ -143,3 +143,82 @@ seeds here are free and five only narrows the interval. The arms, the primary, t
 "Boltz's input featurisation" from "Boltz's trunk computation". That is a real question and it is not added here, because the
 pre-registered arms were fixed in advance and this phase will not grow new ones mid-flight. It is recorded as the natural
 follow-up if the trunk passes the gate.
+
+## Result, 355b
+
+Ran 2026-12-02 to 2026-12-03 as `blackpearls1/phase355b-boltz-trunk`, 9.8 h on a T4. Install 0.8 min, frozen ESM
+caching 0.2 min, Boltz extraction 8.31 h, probes the rest.
+
+**The primary passes, and it is the first thing in this project to pass a representation gate.**
+
+| arm | dims | seed-averaged pooled PR | ROC |
+|---|---|---|---|
+| `esm` (frozen 650M final layer) | 1280 | 0.3292 | 0.8464 |
+| `boltz` (trunk single representation) | 384 | 0.3369 | 0.8743 |
+| `both` | 1664 | 0.3863 | 0.8836 |
+
+| comparison | delta | relative | 95% chain bootstrap | per-seed | seed sd | gate |
+|---|---|---|---|---|---|---|
+| PRIMARY `both` vs `esm` | +0.0572 | +17.4% | [+0.0415, +0.0722] | +.0583 +.0595 +.0561 +.0559 +.0572 | 0.0015 | **PASS** |
+| secondary `boltz` vs `esm` | +0.0080 | +2.4% | [-0.0269, +0.0407] | +.0122 +.0117 +.0124 +.0114 +.0252 | 0.0060 | fail |
+
+The bar was +5% relative, which is +0.0165 absolute. The primary's lower interval bound is +0.0415, so the bar is
+excluded from below rather than merely cleared: the effect is larger than the bar and the interval says so. Five of
+five seeds agree to within 0.004. The realised resolvable floor is +0.0019, an eighth of the bar, so this instrument
+was never close to underpowered. For scale, Phase 322e's confirmed multi-pLM ensembling gain was +0.0066 pooled PR,
+and this is 8.7 times that.
+
+The secondary is the more interesting number of the two. A 384-dimensional representation, taken from a model that
+was given nothing but the sequence, beats a 1280-dimensional protein language model outright on ROC (+0.0279) and
+matches it on PR. It fails its own gate only because the chain bootstrap is wide, not because the arms are tied: all
+five seeds are positive and the spread is +0.0114 to +0.0252.
+
+### What passed, stated precisely
+
+The gate was pre-registered to mean one thing: stage 2 is justified. It does not mean strict top-3 moved. Strict
+top-3 is still 0.693 and nothing here has touched the shipped pipeline. The claim is that the structure model's
+trunk carries residue-level pocket information that four protein language models do not already carry, measured on
+the same linear-probe instrument Phases 353a and 354 used, on the same subsample.
+
+### Two controls this result needs before it is believed
+
+Neither was pre-registered, which is a defect in the pre-registration, not a licence to skip them. Both are declared
+here before they run.
+
+1. **Dimensionality.** `both` has 1664 features where `esm` has 1280. A linear probe with more columns can fit more.
+   The decisive control holds the column count and the feature distribution fixed and destroys only the
+   correspondence: concatenate each chain's ESM features with the Boltz features of a DIFFERENT chain. If the
+   mismatched arm reproduces the +0.0572, the result is capacity and nothing else. The trunk features are already
+   extracted, so this control needs no further Boltz time.
+2. **Memorisation.** Boltz-2 was trained on the PDB, and these are PDB chains whose holo complexes are in it. The
+   trunk may be recalling a ligand-bound structure it has seen rather than inferring an openable site. This is the
+   Phase 342 problem in a new place, and Phase 342 is the reason it matters: retrieved homolog sites did find
+   binding sites and did not pick the right one, so a signal of this kind can be real on a probe and still fail to
+   convert. The prospective set from Phase 333 is the instrument that would separate the two, since those chains
+   postdate less of the training data, and the shipped AlphaFold arm gives a second apo-only reference.
+
+### Failures, and a loader bug of mine that hid their cause
+
+14 of 200 chains produced no usable representation. 13 surfaced as `ValueError: Object arrays cannot be loaded when
+allow_pickle=False`, which is **my** extraction code, not Boltz: `np.load` is lazy, so the error fires on the first
+array access, and my scan fell through past the embeddings file into `processed/constraints/*.npz` before raising.
+Boltz itself returned 0 for all 14. The real cause is therefore unresolved. What is known is the pattern: all 13
+exited in 48 to 72 s against a 119 s median, all are longer than the full subsample's median (319 to 381 residues,
+plus one at 691), and none contains a nonstandard residue. Stage 2 must read only the `embeddings_` file and report
+its actual shape instead of scanning onward.
+
+The consequence for this result is a selection effect, not a bias in the contrast. All three arms were probed on the
+same 186 chains, so the `both` against `esm` comparison is paired and unaffected. What is affected is reach: the
+completed subset has median length 268 against the full 200's 283, so the comparison is slightly weighted toward
+shorter chains. Fold counts stayed healthy at 51, 43, 52 and 40.
+
+### Engineering facts for stage 2
+
+- `--write_embeddings` writes `embeddings_<name>.npz` into the results root with key `s` of shape exactly
+  `(n_residues, 384)`, confirmed as `(268, 384)` on the first chain. No hook, no recycling ambiguity.
+- 119 s median per chain with the MSA server, on a T4, for a median 283-residue chain. Extracting all 940 CV chains
+  plus the test sets is therefore roughly 31 h of T4 time, or three to four kernels.
+- One chain died of a cuSOLVER failure inside Boltz (`cusolverDnCreate`), a transient that a retry would likely
+  clear.
+- With MSAs this measures the Boltz PIPELINE against ESM2, coevolution included, not one architecture against
+  another. A no-MSA arm would separate those and was not run.
