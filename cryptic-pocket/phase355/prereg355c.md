@@ -62,3 +62,59 @@ It also cannot say anything about strict top-3, which stays 0.693 until features
 
 No Boltz time. 355b's trunk extraction is mounted as a kernel source. Six arms times five seeds times four folds of
 a linear probe, which Phase 354 measured at 1.6 to 3.1 min per fit for a comparable size, so well under an hour.
+
+## Result, 355c
+
+Ran 2026-12-03 as `blackpearls1/phase355c-trunk-controls`, version 3. **All three gates pass.** 355b's gain is
+residue-level: it is not capacity, not chain-level statistics, and not the feature marginals of a real chain.
+
+| arm | columns | pooled PR | ROC |
+|---|---|---|---|
+| `esm` | 1280 | 0.3292 | 0.8464 |
+| `both` | 1664 | 0.3863 | 0.8836 |
+| `noise` | 1664 | 0.3219 | 0.8401 |
+| `shuffle_within` | 1664 | 0.3256 | 0.8457 |
+| `mismatch` | 1664 | 0.3151 | 0.8412 |
+| `boltz` | 384 | 0.3369 | 0.8743 |
+
+The gate, `both` against each control:
+
+| comparison | delta | relative | 95% chain bootstrap | gate |
+|---|---|---|---|---|
+| `both` vs `noise` | +0.0644 | +20.0% | [+0.0498, +0.0795] | **PASS** |
+| `both` vs `shuffle_within` | +0.0608 | +18.7% | [+0.0468, +0.0746] | **PASS** |
+| `both` vs `mismatch` | +0.0712 | +22.6% | [+0.0563, +0.0857] | **PASS** |
+
+The diagnostic, each control against `esm`, which is where the phase actually earns its keep:
+
+| control | delta vs `esm` | 95% chain bootstrap | reading |
+|---|---|---|---|
+| `noise` | **-0.0073** | [-0.0116, -0.0030] | 384 extra columns of noise make the probe WORSE, and the interval excludes zero |
+| `shuffle_within` | -0.0036 | [-0.0106, +0.0033] | null: permuting the rows within a chain destroys the whole gain |
+| `mismatch` | -0.0140 | [-0.0205, -0.0081] | worse than noise: plausible but wrong features mislead more than nonsense does |
+| `boltz` alone | +0.0080 | [-0.0269, +0.0407] | as in 355b |
+
+### What this settles
+
+**Capacity is refuted, and refuted in the strong direction.** The instrument does not reward columns, it mildly
+penalises them: `noise` is 0.0073 below `esm` with the interval excluding zero. This retrospectively strengthens
+Phases 353a and 354, both of which compared representations of differing size and could have been accused of the
+same confound.
+
+**Chain-level statistics are refuted.** `shuffle_within` keeps every per-chain column mean exactly and reorders only
+the rows, and it lands at -0.0036, statistically indistinguishable from `esm`. So essentially none of 355b's
++0.0572 is a per-chain quality or pocket-richness signal. The information is attached to specific residues. This is
+the reading that matters for the project, because every pocket-ranking question here is within-chain, and a
+chain-level signal could not have ranked anything.
+
+`mismatch` landing below `noise` is a small bonus observation: real trunk features from the wrong chain are more
+harmful than Gaussian noise, which is what one expects if the probe learns to trust those columns and they then lie.
+
+### What remains
+
+Memorisation, untouched and now the only surviving threat. Boltz-2 trained on the PDB and these are PDB chains
+whose holo complexes are in it, so every arm in this phase shares whatever the trunk remembers and the comparison
+is blind to it. Phase 342 is the precedent that makes this more than a formality: retrieved homolog sites did find
+binding sites and did not pick the right one, so a signal can be real, residue-level and still fail to convert.
+
+Strict top-3 is still 0.693. Nothing has entered the shipped pipeline.
