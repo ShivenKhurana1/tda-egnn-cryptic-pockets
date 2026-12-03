@@ -1,0 +1,65 @@
+  Installing build dependencies ... [?25l[?25hdone
+  Getting requirements to build wheel ... [?25l[?25hdone
+  Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+  Building wheel for biopython (pyproject.toml) ... [?25l[?25hdone
+GPU: Tesla T4 (probe PASS)
+device cuda | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182
+pool geometry stats loaded; pretrain n_train 7004
+node dim 2638 = 2587 + 34 + 17; splits {'train': 700, 'val': 60, 'test': 182}
+fetched 942/942 structures
+all 942 chains reproduce the stored main labels exactly
+positives main 13,246 -> official 16,450 (+24.2%); chains changed 441
+  train 700 chains: positives 9,803 -> 12,095
+  val   60 chains: positives 846 -> 1,220
+  test  182 chains: positives 2,597 -> 3,135
+POS_WEIGHT 20.728 -> 16.496
+Phase 348 labels: 342 chains carry a surviving annotated pocket (file has 553 of 942; 0 failed the residue match)
+  annotated pockets seen 5425, dropped as the same site (8 A) 2921
+  class-1 residues 6,848 of 287,808 (2.379%); class 2 is 5.716%
+  train chains with class 1: 253/700
+  val   chains with class 1: 21/60
+  test  chains with class 1: 68/182
+  POS_WEIGHT 16.496 for the cryptic class, SITE_POS_WEIGHT 11.353 for the union, which is the target of the site head
+  fold 0: 181 chains, 54,241 residues, 3,113 positives
+  fold 1: 193 chains, 61,761 residues, 3,510 positives
+  fold 2: 191 chains, 58,010 residues, 3,395 positives
+  fold 3: 195 chains, 58,804 residues, 3,297 positives
+probe subsample 200 chains, 60,782 residues, 3,647 positives (6.000%)
+  fold 0: 54 chains, 16,888 residues, 997 positives
+  fold 1: 45 chains, 12,840 residues, 836 positives
+  fold 2: 59 chains, 17,655 residues, 1,075 positives
+  fold 3: 42 chains, 13,399 residues, 739 positives
+sequences for 200 chains [1.0m]
+pre-drew 4000 shared chain bootstraps
+  3B 50/200 [1.3m]
+  3B 100/200 [1.5m]
+  3B 150/200 [1.6m]
+  3B 200/200 [1.7m]
+3B: extracted 9 layers, dim 2560 [1.7m]
+  3B layer 9 probed [1.8m]
+  3B layer 14 probed [1.8m]
+  3B layer 18 probed [1.9m]
+  3B layer 21 probed [1.9m]
+  3B layer 24 probed [2.0m]
+  3B layer 27 probed [2.0m]
+  3B layer 30 probed [2.1m]
+  3B layer 33 probed [2.1m]
+  3B layer 36 probed [2.2m]
+
+=== 3B: probe PR by hidden_states index (final layer 36 = current practice) ===
+  layer  9 (depth 0.25)  PR 0.1495  ROC 0.6926  rel -48.5%
+  layer 14 (depth 0.39)  PR 0.1674  ROC 0.7157  rel -42.3%
+  layer 18 (depth 0.50)  PR 0.1907  ROC 0.7272  rel -34.3%
+  layer 21 (depth 0.58)  PR 0.2163  ROC 0.7516  rel -25.5%
+  layer 24 (depth 0.67)  PR 0.2060  ROC 0.7556  rel -28.8%  <- pre-specified
+  layer 27 (depth 0.75)  PR 0.2335  ROC 0.7687  rel -19.4%
+  layer 30 (depth 0.83)  PR 0.2657  ROC 0.7886  rel -8.3%
+  layer 33 (depth 0.92)  PR 0.2923  ROC 0.8107  rel +0.8%
+  layer 36 (depth 1.00)  PR 0.2904  ROC 0.8057  <- current
+  PRE-SPECIFIED layer 24: -0.0836 (-28.8%) 95% [-0.1110, -0.0572]  gate False
+  ARGMAX (exploratory) layer 33: +0.0022 (+0.8%) Bonferroni 95% [-0.0173, +0.0215]  gate False
+  GATE for stage 2 on 3B: False
+saved after 3B [12.4m]
+
+gates {'3B': False}  ->  stage 2 justified: False
+done

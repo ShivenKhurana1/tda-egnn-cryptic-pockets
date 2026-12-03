@@ -10,6 +10,9 @@ import json, subprocess, sys, tempfile
 from pathlib import Path
 
 ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
+OPT = {sys.argv[i]: sys.argv[i + 1] for i in range(1, len(sys.argv) - 1) if sys.argv[i].startswith("--")}
+ONLY = [s for s in OPT.get("--only", "650M,3B").split(",") if s]
+TAG = OPT.get("--tag", "")
 ROOT_OUT = Path(ARGS[0]).resolve()
 HERE = Path(__file__).resolve().parent
 
@@ -46,6 +49,8 @@ PROBE_CELLS = [
 import gc
 from sklearn.metrics import average_precision_score, roc_auc_score
 
+ONLY = __ONLY__        # prereg353.md: the layer grid, the subsample and the probe are unchanged
+SUFFIX = "_" + "_".join(ONLY) if len(ONLY) < 2 else ""
 NSUB, NBOOT, ALPHA = 200, 4000, 0.05
 PROBE = dict(lr=1e-3, wd=1e-4, epochs=60, batch=8192, seed=353)
 rs_ = np.random.RandomState(353)
@@ -125,8 +130,11 @@ _rg = np.random.default_rng(353)
 DRAWS = [np.concatenate([GRP[k] for k in _rg.integers(0, NCHA, NCHA)]) for _ in range(NBOOT)]
 print(f"pre-drew {len(DRAWS)} shared chain bootstraps", flush=True)
 
+# the 3B repo id is esm2_t36_3B_UR50D; the first run of this phase passed "esm2_t36_3B", which is the string
+# the project's filenames and dataset slugs use, and HuggingFace rejected it. Recorded in prereg353.md.
 MODELS = [("650M", "facebook/esm2_t33_650M_UR50D", 33, [8, 12, 17, 19, 22, 25, 27, 30, 33], 22),
-          ("3B",   "facebook/esm2_t36_3B",         36, [9, 14, 18, 21, 24, 27, 30, 33, 36], 24)]
+          ("3B",   "facebook/esm2_t36_3B_UR50D",   36, [9, 14, 18, 21, 24, 27, 30, 33, 36], 24)]
+MODELS = [m for m in MODELS if m[0] in ONLY]
 RESULT = dict(nsub=NSUB, nres=int(NRES), npos=int(NPOS), nboot=NBOOT, probe=PROBE,
               chains=[f"{d.pdb_id}_{d.chain_id}" for d in SUB], models={})
 
@@ -183,7 +191,7 @@ for tag, name, nlayer, idxs, prespec in MODELS:
     except Exception as e:
         print(f"{tag}: model unavailable, skipped ({type(e).__name__}: {str(e)[:160]})", flush=True)
         RESULT["models"][tag] = dict(error=f"{type(e).__name__}: {str(e)[:300]}")
-        json.dump(RESULT, open(WORK / "phase353a_probe.json", "w"), indent=1)
+        json.dump(RESULT, open(WORK / f"phase353a_probe{SUFFIX}.json", "w"), indent=1)
         continue
     X = {i: [] for i in idxs}
     for k, s in enumerate(SEQ):
@@ -203,12 +211,12 @@ for tag, name, nlayer, idxs, prespec in MODELS:
     del X; gc.collect()
     RESULT["models"][tag] = report(tag, nlayer, idxs, prespec, P)
     del P; gc.collect()
-    json.dump(RESULT, open(WORK / "phase353a_probe.json", "w"), indent=1)
+    json.dump(RESULT, open(WORK / f"phase353a_probe{SUFFIX}.json", "w"), indent=1)
     print(f"saved after {tag} [{(time.time()-t0)/60:.1f}m]", flush=True)
 
 G = {k: v.get("gate") for k, v in RESULT["models"].items()}
 RESULT["gate_any"] = bool(any(v for v in G.values() if v is not None))
-json.dump(RESULT, open(WORK / "phase353a_probe.json", "w"), indent=1)
+json.dump(RESULT, open(WORK / f"phase353a_probe{SUFFIX}.json", "w"), indent=1)
 print(f"\ngates {G}  ->  stage 2 justified: {RESULT['gate_any']}")
 print("done")
 '''),
@@ -216,6 +224,7 @@ print("done")
 
 keep = cells[:12]
 for kind, body in PROBE_CELLS:
+    body = body.replace("__ONLY__", repr(ONLY))
     if kind == "mark":
         keep.append({"cell_type": "markdown", "metadata": {}, "source": body})
     else:
@@ -232,10 +241,12 @@ for j, c in enumerate(cells):
     except SyntaxError as e:
         raise SystemExit(f"cell {j} does not compile: {e}")
 
-d = ROOT_OUT / "353a"; d.mkdir(parents=True, exist_ok=True)
-o = d / "phase353a_probe.ipynb"; o.write_text(json.dumps(nb, indent=1) + "\n")
+SUF = f"-{TAG}" if TAG else ""
+d = ROOT_OUT / f"353a{SUF}"; d.mkdir(parents=True, exist_ok=True)
+o = d / f"phase353a_probe{SUF.replace('-', '_')}.ipynb"; o.write_text(json.dumps(nb, indent=1) + "\n")
 meta = json.load(open(tmp / "349" / "kernel-metadata.json"))
-meta.update(id="blackpearls1/phase353a-layer-probe", title="Phase353a Layer Probe", code_file=o.name)
+meta.update(id=f"blackpearls1/phase353a-layer-probe{SUF}",
+            title=f"Phase353a Layer Probe{SUF.replace('-', ' ').title()}", code_file=o.name)
 (d / "kernel-metadata.json").write_text(json.dumps(meta, indent=2) + "\n")
 print("wrote", o, f"({len(cells)} cells)")
 print("meta", meta["id"], meta.get("enable_gpu"), meta.get("machine_shape"))

@@ -1,0 +1,67 @@
+  Installing build dependencies ... [?25l[?25hdone
+  Getting requirements to build wheel ... [?25l[?25hdone
+  Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+  Building wheel for biopython (pyproject.toml) ... [?25l[?25hdone
+GPU: Tesla T4 (probe PASS)
+device cuda | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182
+pool geometry stats loaded; pretrain n_train 7004
+node dim 2638 = 2587 + 34 + 17; splits {'train': 700, 'val': 60, 'test': 182}
+fetched 942/942 structures
+all 942 chains reproduce the stored main labels exactly
+positives main 13,246 -> official 16,450 (+24.2%); chains changed 441
+  train 700 chains: positives 9,803 -> 12,095
+  val   60 chains: positives 846 -> 1,220
+  test  182 chains: positives 2,597 -> 3,135
+POS_WEIGHT 20.728 -> 16.496
+Phase 348 labels: 342 chains carry a surviving annotated pocket (file has 553 of 942; 0 failed the residue match)
+  annotated pockets seen 5425, dropped as the same site (8 A) 2921
+  class-1 residues 6,848 of 287,808 (2.379%); class 2 is 5.716%
+  train chains with class 1: 253/700
+  val   chains with class 1: 21/60
+  test  chains with class 1: 68/182
+  POS_WEIGHT 16.496 for the cryptic class, SITE_POS_WEIGHT 11.353 for the union, which is the target of the site head
+  fold 0: 181 chains, 54,241 residues, 3,113 positives
+  fold 1: 193 chains, 61,761 residues, 3,510 positives
+  fold 2: 191 chains, 58,010 residues, 3,395 positives
+  fold 3: 195 chains, 58,804 residues, 3,297 positives
+probe subsample 200 chains, 60,782 residues, 3,647 positives (6.000%)
+  fold 0: 54 chains, 16,888 residues, 997 positives
+  fold 1: 45 chains, 12,840 residues, 836 positives
+  fold 2: 59 chains, 17,655 residues, 1,075 positives
+  fold 3: 42 chains, 13,399 residues, 739 positives
+sequences for 200 chains [1.0m]
+pre-drew 4000 shared chain bootstraps
+  650M 50/200 [0.4m]
+  650M 100/200 [0.4m]
+  650M 150/200 [0.5m]
+  650M 200/200 [0.5m]
+650M: extracted 9 layers, dim 1280 [0.5m]
+  650M layer 8 probed [0.6m]
+  650M layer 12 probed [0.6m]
+  650M layer 17 probed [0.7m]
+  650M layer 19 probed [0.7m]
+  650M layer 22 probed [0.7m]
+  650M layer 25 probed [0.8m]
+  650M layer 27 probed [0.8m]
+  650M layer 30 probed [0.9m]
+  650M layer 33 probed [0.9m]
+
+=== 650M: probe PR by hidden_states index (final layer 33 = current practice) ===
+  layer  8 (depth 0.24)  PR 0.1498  ROC 0.7064  rel -52.9%
+  layer 12 (depth 0.36)  PR 0.1947  ROC 0.7439  rel -38.6%
+  layer 17 (depth 0.52)  PR 0.2059  ROC 0.7494  rel -35.0%
+  layer 19 (depth 0.58)  PR 0.2175  ROC 0.7524  rel -31.4%
+  layer 22 (depth 0.67)  PR 0.2340  ROC 0.7720  rel -26.2%  <- pre-specified
+  layer 25 (depth 0.76)  PR 0.2611  ROC 0.7896  rel -17.7%
+  layer 27 (depth 0.82)  PR 0.2719  ROC 0.7997  rel -14.3%
+  layer 30 (depth 0.91)  PR 0.3055  ROC 0.8295  rel -3.7%
+  layer 33 (depth 1.00)  PR 0.3173  ROC 0.8338  <- current
+  PRE-SPECIFIED layer 22: -0.0832 (-26.2%) 95% [-0.1053, -0.0618]  gate False
+  ARGMAX (exploratory) layer 30: -0.0117 (-3.7%) Bonferroni 95% [-0.0317, +0.0086]  gate False
+  GATE for stage 2 on 650M: False
+saved after 650M [10.9m]
+3B: model unavailable, skipped (OSError: facebook/esm2_t36_3B is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'
+If this is a private repository, make s)
+
+gates {'650M': False, '3B': None}  ->  stage 2 justified: False
+done

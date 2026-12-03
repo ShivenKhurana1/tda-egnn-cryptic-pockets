@@ -107,3 +107,82 @@ are processed one at a time and freed. Probe fits are seconds each on GPU. Estim
 kernels and Phase 322a recorded Kaggle egress throttling on large fetches. If the 3B download fails the phase still returns a
 complete 650M answer, which is also the cheaper half of the stage 2 decision. The quota is not circumvented: if a push is
 refused for quota, the phase waits for the reset.
+
+---
+
+# Result
+
+Two kernels, about 23 GPU minutes in total. 200 CV chains, 60,782 residues, 3,647 positives (6.000%), the Phase 291 union
+labels and the four `folds.json` folds. Nine layers per model, fold-out predictions pooled, 4000 shared chain bootstraps.
+
+## ESM2-650M (33 layers)
+
+| hidden_states | relative depth | probe PR | probe ROC | relative to final |
+|---|---|---|---|---|
+| 8 | 0.24 | 0.1498 | 0.7064 | -52.9% |
+| 12 | 0.36 | 0.1947 | 0.7439 | -38.6% |
+| 17 | 0.52 | 0.2059 | 0.7494 | -35.0% |
+| 19 | 0.58 | 0.2175 | 0.7524 | -31.4% |
+| **22** | 0.67 | 0.2340 | 0.7720 | **-26.2%** (pre-specified) |
+| 25 | 0.76 | 0.2611 | 0.7896 | -17.7% |
+| 27 | 0.82 | 0.2719 | 0.7997 | -14.3% |
+| 30 | 0.91 | 0.3055 | 0.8295 | -3.7% |
+| **33** | 1.00 | **0.3173** | **0.8338** | current practice |
+
+Pre-specified layer 22: -0.0832 (-26.2%), 95% [-0.1053, -0.0618]. Argmax layer 30: -0.0117 (-3.7%), Bonferroni 95%
+[-0.0317, +0.0086]. **Both gates fail.**
+
+## ESM2-3B (36 layers)
+
+| hidden_states | relative depth | probe PR | probe ROC | relative to final |
+|---|---|---|---|---|
+| 9 | 0.25 | 0.1495 | 0.6926 | -48.5% |
+| 14 | 0.39 | 0.1674 | 0.7157 | -42.3% |
+| 18 | 0.50 | 0.1907 | 0.7272 | -34.3% |
+| 21 | 0.58 | 0.2163 | 0.7516 | -25.5% |
+| **24** | 0.67 | 0.2060 | 0.7556 | **-28.8%** (pre-specified) |
+| 27 | 0.75 | 0.2335 | 0.7687 | -19.4% |
+| 30 | 0.83 | 0.2657 | 0.7886 | -8.3% |
+| 33 | 0.92 | 0.2923 | 0.8107 | +0.8% |
+| **36** | 1.00 | 0.2904 | 0.8057 | current practice |
+
+Pre-specified layer 24: -0.0836 (-28.8%), 95% [-0.1110, -0.0572]. Argmax layer 33: +0.0022 (+0.8%), Bonferroni 95%
+[-0.0173, +0.0215]. **Both gates fail.**
+
+## Verdict
+
+**Stage 2 is not justified and does not run.** Both models are close to monotonically increasing in depth, the final layer is
+the best or is statistically tied with the layer below it, and no alternative layer comes near the +5% gate. The project's
+default, chosen without measurement, was the right choice. 3B layer 33 is the only layer anywhere above its final layer, by
++0.8% with an interval spanning zero, which is not a reason to re-extract embeddings and re-pretrain eight checkpoints.
+
+The prior that motivated this phase is simply wrong here. Mid-depth advantage is reported in the literature for secondary
+structure and contacts; the target here is cryptic ligand-binding sites, which track function and conservation rather than
+local geometry, and function-level information in a masked language model concentrates late. That is a hypothesis this phase
+suggests and does not test.
+
+## An observation this phase did not set out to make
+
+650M probes **better** than 3B: 0.3173 against 0.2904 pooled PR at the final layer, on the same chains, folds and residues.
+The 1280-dimensional auxiliary stream is more linearly informative about cryptic sites than the 2560-dimensional main stream
+the architecture is built around. No interval is given because per-residue predictions were not retained across the two
+kernels and no paired cross-model bootstrap was computed, so this is an observation and not a result. It is worth a cheap
+check later, since the two streams enter the model very differently: 3B through the pretrained trunk, 650M through a
+zero-initialised 16-dimensional projection.
+
+## What this closes, and what it does not
+
+Closed: selecting a better frozen layer. For both probed models, at the level of linear decodability, there is nothing to pick.
+
+Not closed, and explicitly outside this phase: fine-tuning or LoRA on the language model, which adapts the representation to the
+task rather than selecting among frozen ones, and using a structure-prediction model's internal trunk representations as node
+features, which the repo has never done (Phases 343 to 345 used Boltz-2's outputs, not its representations). This phase is
+evidence about layer choice, not about whether the representation is sufficient.
+
+## Error recorded
+
+The first run passed `facebook/esm2_t36_3B` as the 3B repo id, which is the string the project's filenames and dataset slugs
+use; the HuggingFace id is `facebook/esm2_t36_3B_UR50D`. HuggingFace rejected it and the 3B arm was skipped with its exception
+captured. The pre-registered ordering, 650M probed and saved before 3B is attempted, meant the failure cost nothing but a
+second 12 minute kernel. The 3B rerun was given its own slug, `phase353a-layer-probe-3b`, so the 650M output stayed
+retrievable rather than being replaced by a new version of the same kernel.
