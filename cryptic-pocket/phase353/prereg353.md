@@ -186,3 +186,16 @@ use; the HuggingFace id is `facebook/esm2_t36_3B_UR50D`. HuggingFace rejected it
 captured. The pre-registered ordering, 650M probed and saved before 3B is attempted, meant the failure cost nothing but a
 second 12 minute kernel. The 3B rerun was given its own slug, `phase353a-layer-probe-3b`, so the 650M output stayed
 retrievable rather than being replaced by a new version of the same kernel.
+
+## Caveat found while building Phase 354, recorded here rather than left implicit
+
+HuggingFace's `EsmEncoder` appends `all_hidden_states[i]` as the *input* to layer `i` for `i` below the stack height, and the
+final entry is the output of the last layer **after** `emb_layer_norm_after`. So in the tables above the final layer is the only
+one that is layer-normalised; the other eight are raw layer inputs. Per-dimension standardisation inside the probe removes mean
+and scale differences but not the per-token normalisation, so the final-against-others comparison is not perfectly matched.
+
+This does not change the verdict. Among the eight mutually matched, un-normalised layers the trend is monotone on its own
+(650M 0.1498 at depth 0.24 rising to 0.3055 at depth 0.91; 3B 0.1495 rising to 0.2923), so "deeper is better" holds without
+relying on the final layer at all. The only quantity the mismatch could affect is the last step, which is -3.7% for 650M and
++0.8% for 3B, both already inside the gate's rejection region. Phase 354 caches at a layer input and reconstructs the normalised
+output itself, so it is not exposed to this.
