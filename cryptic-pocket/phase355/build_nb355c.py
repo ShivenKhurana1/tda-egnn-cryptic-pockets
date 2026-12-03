@@ -54,7 +54,10 @@ for d, k in zip(SUB, KEY):
     s = seq_of(str(d.pdb_id), str(d.chain_id)); assert len(s) == d.num_nodes
     SEQ[k] = s; Y[k] = d.y.numpy().astype(np.float32); FLD[k] = int(d.fold)
 
-blob355 = torch.load(glob.glob("/kaggle/input/*/phase355b_trunk.pt")[0], map_location="cpu")
+hits = sorted(Path("/kaggle/input").rglob("phase355b_trunk.pt"))
+assert hits, f"355b features not mounted; /kaggle/input holds {[p.name for p in Path('/kaggle/input').iterdir()]}"
+print("355b features at", hits[0], flush=True)
+blob355 = torch.load(hits[0], map_location="cpu")
 TRUNK = blob355["s"]
 DONE = [k for k in KEY if k in TRUNK]
 assert len(DONE) == 186, f"{len(DONE)} chains, 355b completed 186"
@@ -241,7 +244,9 @@ meta = json.load(open(tmp / "349" / "kernel-metadata.json"))
 meta.update(id="blackpearls1/phase355c-trunk-controls", title="Phase355c Trunk Controls", code_file=o.name)
 ks = list(meta.get("kernel_sources", []))        # 349's sources carry the blob; APPEND, never replace
 assert any("phase48" in s for s in ks), ks
-meta["kernel_sources"] = ks + ["blackpearls1/phase355b-boltz-trunk"]
+meta["kernel_sources"] = ks
+# 355b's trunk features as a dataset, not a kernel source: a sixth kernel source did not mount
+meta["dataset_sources"] = list(meta.get("dataset_sources", [])) + ["blackpearls1/phase355b-trunk"]
 meta["enable_internet"] = True
 (d / "kernel-metadata.json").write_text(json.dumps(meta, indent=2) + "\n")
 print("wrote", o, f"({len(nb['cells'])} cells)")
