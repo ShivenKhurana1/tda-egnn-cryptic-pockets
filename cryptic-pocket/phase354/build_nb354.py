@@ -107,95 +107,95 @@ CUTS = sorted({NL - k for _, k in ARMS if k})          # first adapted layer ind
 print("cache points (layer index of the first adapted layer):", CUTS)
 
 
+# The encoder does not build the rotary position embeddings either: its signature takes them as an argument,
+# so EsmModel builds them and passes them down. Rather than hunt for that module, capture the exact value the
+# model passes, with a forward pre-hook on the encoder during the caching forward, and replay it for the sliced
+# call. That is version-agnostic: whatever this transformers release passes is what gets reused.
+CAP = {}
+
+
+def _grab(mod, args, kwargs):
+    pe = kwargs.get("position_embeddings")
+    if pe is None and len(args) > 4: pe = args[4]
+    CAP["pe"] = pe
+
+
+_H = plm.encoder.register_forward_pre_hook(_grab, with_kwargs=True)
+
+
+def _pe_cpu(pe):
+    if pe is None: return None
+    if isinstance(pe, (tuple, list)): return tuple(x.detach().float().cpu() for x in pe)
+    return pe.detach().float().cpu()
+
+
+def _pe_dev(pe):
+    if pe is None: return None
+    if isinstance(pe, (tuple, list)): return tuple(x.to(DEVICE) for x in pe)
+    return pe.to(DEVICE)
+
+
 @torch.no_grad()
 def full_and_prefix(seq, cuts):
-    """One frozen forward. Returns last_hidden_state (residues only) and, per cut, the FULL token-length hidden
-    state that is the input to that layer. Terminal tokens are kept, because the layers above attend over them."""
+    """One frozen forward. Returns last_hidden_state (residues only), the FULL token-length hidden state that is
+    the input to each cut layer, and the position embeddings the model built for this sequence. Terminal tokens
+    are kept in the prefix, because the layers above attend over them."""
     ids = tok(seq, return_tensors="pt").to(DEVICE)
+    CAP.pop("pe", None)
     with torch.autocast("cuda", dtype=torch.float16, enabled=DEVICE.type == "cuda"):
         o = plm(**ids, output_hidden_states=True)
     hs = o.hidden_states
     assert len(hs) == NL + 1, f"hidden_states {len(hs)} vs {NL+1}"
-    return o.last_hidden_state[0, 1:-1].float().cpu(), {k: hs[k][0].float().cpu() for k in cuts}
+    return (o.last_hidden_state[0, 1:-1].float().cpu(),
+            {k: hs[k][0].float().cpu() for k in cuts},
+            _pe_cpu(CAP.get("pe")))
 
 
-# Running the layer loop by hand does not work: in this transformers version the ENCODER builds the rotary
-# position embeddings and passes (cos, sin) into every layer, so a layer called directly raises
-# "cannot unpack non-iterable NoneType object". The first run of this phase failed exactly there, which is what
-# the equivalence check exists for. Instead of reimplementing that, temporarily slice encoder.layer and let
-# HuggingFace's own encoder run: it builds the position embeddings and applies emb_layer_norm_after itself.
-# The slices hold the SAME layer objects, so LoRA wrappers attached by setattr are preserved and gradients flow.
-# Rotary positions are absolute per token and identical at every depth, so slicing is exactly equivalent.
+# Slicing encoder.layer keeps the SAME layer objects, so LoRA wrappers attached by setattr are preserved and
+# gradients flow. Rotary positions are absolute per token and identical at every depth, so starting the stack
+# partway down is exactly equivalent provided the same position embeddings are supplied.
 SLICES = {k: nn.ModuleList(list(LAYERS)[k:]) for k in CUTS}
-CALL_MODE = None
 
 
-def _run(h, k, mode):
+def continue_stack(h, k, pe):
+    """Layers k..NL-1 plus emb_layer_norm_after, via the encoder itself. h is [T, D] on DEVICE."""
     saved = plm.encoder.layer
     try:
         plm.encoder.layer = SLICES[k]
-        x = h.unsqueeze(0)
-        if mode == "none":
-            o = plm.encoder(x, attention_mask=None)
-        elif mode == "ext":
-            o = plm.encoder(x, attention_mask=torch.zeros(1, 1, 1, x.shape[1], device=x.device, dtype=x.dtype))
-        elif mode == "bare":
-            o = plm.encoder(x)
-        else:
-            raise ValueError(mode)
+        o = plm.encoder(h.unsqueeze(0), attention_mask=None, position_embeddings=_pe_dev(pe))
         return (o.last_hidden_state if hasattr(o, "last_hidden_state") else o[0])[0]
     finally:
         plm.encoder.layer = saved
 
 
-def continue_stack(h, k):
-    """Layers k..NL-1 plus emb_layer_norm_after, via the encoder itself. h is [T, D] on DEVICE, terminal tokens included."""
-    return _run(h, k, CALL_MODE)
-
-
 # ---- equivalence check before any training, prereg354.md ----
-# The call convention of EsmEncoder.forward varies between transformers versions, so rather than assume one,
-# try each and keep whichever reproduces the full model. At least one must, or the phase stops here.
 t_ = time.time()
 TOL = 2e-2
 import inspect
 print("EsmEncoder.forward signature:", inspect.signature(plm.encoder.forward))
-print("EsmLayer.forward signature:  ", inspect.signature(LAYERS[0].forward))
-last0, pref0 = full_and_prefix(SEQ[0], CUTS)
-TRIED = {}
-for mode in ("none", "ext", "bare"):
-    try:
-        with torch.no_grad(), torch.autocast("cuda", dtype=torch.float16, enabled=DEVICE.type == "cuda"):
-            rec = _run(pref0[CUTS[0]].to(DEVICE), CUTS[0], mode)[1:-1].float().cpu()
-        rel = (rec - last0).abs().max().item() / last0.abs().max().item()
-        TRIED[mode] = rel
-        print(f"  call mode {mode!r}: relative deviation {rel:.2e}")
-        if rel < TOL and CALL_MODE is None: CALL_MODE = mode
-    except Exception as e:
-        TRIED[mode] = f"{type(e).__name__}: {str(e)[:120]}"
-        print(f"  call mode {mode!r}: {TRIED[mode]}")
-assert CALL_MODE is not None, f"no call convention reproduces the full model: {TRIED}"
-print(f"using call mode {CALL_MODE!r}", flush=True)
-
 CHECK = []
 for j in range(3):
-    last, pref = full_and_prefix(SEQ[j], CUTS)
+    last, pref, pe = full_and_prefix(SEQ[j], CUTS)
+    assert pe is not None, "no position embeddings were captured; the hook did not fire"
+    if j == 0:
+        shp = [tuple(x.shape) for x in pe] if isinstance(pe, (tuple, list)) else tuple(pe.shape)
+        print(f"captured position_embeddings: {type(pe).__name__} {shp}")
     for k in CUTS:
         with torch.no_grad(), torch.autocast("cuda", dtype=torch.float16, enabled=DEVICE.type == "cuda"):
-            rec = continue_stack(pref[k].to(DEVICE), k)[1:-1].float().cpu()
+            rec = continue_stack(pref[k].to(DEVICE), k, pe)[1:-1].float().cpu()
         dev = (rec - last).abs().max().item(); rel = dev / last.abs().max().item()
         CHECK.append((j, k, dev, rel))
         print(f"  chain {j} cut {k}: max abs deviation {dev:.2e}, relative {rel:.2e}")
 assert all(r < TOL for _, _, _, r in CHECK), f"partial-stack forward does not reproduce the full model: {CHECK}"
-print(f"equivalence check PASSED for cuts {CUTS} via {CALL_MODE!r} [{(time.time()-t_):.0f}s]", flush=True)
+print(f"equivalence check PASSED for cuts {CUTS} [{(time.time()-t_):.0f}s]", flush=True)
 
 # ---- cache: frozen final layer for the head arms, and the prefix at each cut ----
 t_ = time.time()
-FROZEN = []; PREF = {k: [] for k in CUTS}
+FROZEN = []; PREF = {k: [] for k in CUTS}; PE = []
 for j, s in enumerate(SEQ):
-    last, pref = full_and_prefix(s, CUTS)
+    last, pref, pe = full_and_prefix(s, CUTS)
     assert last.shape[0] == len(s)
-    FROZEN.append(last.half())
+    FROZEN.append(last.half()); PE.append(pe)
     for k in CUTS: PREF[k].append(pref[k].half())
     if (j + 1) % 50 == 0: print(f"  cached {j+1}/{len(SEQ)} [{(time.time()-t_)/60:.1f}m]", flush=True)
 XF = torch.cat(FROZEN); del FROZEN
@@ -267,7 +267,7 @@ def train_head(Xtr, ytr, Xes, yes_, mu, sd, seed, epochs, head=None, lora=None, 
             ps = []
             for c in chains_es:
                 with torch.autocast("cuda", dtype=torch.float16, enabled=DEVICE.type == "cuda"):
-                    h = continue_stack(PREF[cut][c].to(DEVICE).float(), cut)[1:-1]
+                    h = continue_stack(PREF[cut][c].to(DEVICE).float(), cut, PE[c])[1:-1]
                     ps.append(torch.sigmoid(head((h.float() - mu) / sd).squeeze(-1)).cpu().numpy())
             return pooled(np.concatenate([Y[ROWS[c]] for c in chains_es]), np.concatenate(ps))
 
@@ -282,7 +282,7 @@ def train_head(Xtr, ytr, Xes, yes_, mu, sd, seed, epochs, head=None, lora=None, 
             opt.zero_grad()
             for i, c in enumerate(order):
                 with torch.autocast("cuda", dtype=torch.float16, enabled=DEVICE.type == "cuda"):
-                    h = continue_stack(PREF[cut][c].to(DEVICE).float(), cut)[1:-1]
+                    h = continue_stack(PREF[cut][c].to(DEVICE).float(), cut, PE[c])[1:-1]
                     logit = head((h.float() - mu) / sd).squeeze(-1)
                     loss = crit(logit, torch.from_numpy(Y[ROWS[c]]).to(DEVICE)) / ACCUM
                 scaler.scale(loss).backward()
@@ -305,7 +305,6 @@ RES = dict(nsub=NSUB, nres=int(NRES), npos=int(NPOS), nboot=NBOOT, seeds=N_SEEDS
            cfg=dict(head_epochs=HEAD_EPOCHS, adapt_epochs=ADAPT_EPOCHS, head_lr=HEAD_LR, lora_lr=LORA_LR,
                     r=LORA_R, alpha=LORA_ALPHA, accum=ACCUM, es_frac=ES_FRAC, plm=PLM_NAME),
            equivalence=[dict(chain=j, cut=k, abs=d, rel=r) for j, k, d, r in CHECK],
-           call_mode=CALL_MODE, call_tried={k: str(v) for k, v in TRIED.items()},
            arms={}, stopped=None)
 
 for seed in range(N_SEEDS):
@@ -337,12 +336,12 @@ for seed in range(N_SEEDS):
                     with torch.no_grad():
                         for c in te:
                             with torch.autocast("cuda", dtype=torch.float16, enabled=DEVICE.type == "cuda"):
-                                h = continue_stack(PREF[NL - nk][c].to(DEVICE).float(), NL - nk)[1:-1]
+                                h = continue_stack(PREF[NL - nk][c].to(DEVICE).float(), NL - nk, PE[c])[1:-1]
                                 pred[ROWS[c]] = torch.sigmoid(head((h.float() - mu) / sd).squeeze(-1)).cpu().numpy()
                         tp = []
                         for c in tr_ch[:60]:
                             with torch.autocast("cuda", dtype=torch.float16, enabled=DEVICE.type == "cuda"):
-                                h = continue_stack(PREF[NL - nk][c].to(DEVICE).float(), NL - nk)[1:-1]
+                                h = continue_stack(PREF[NL - nk][c].to(DEVICE).float(), NL - nk, PE[c])[1:-1]
                                 tp.append(torch.sigmoid(head((h.float() - mu) / sd).squeeze(-1)).cpu().numpy())
                         trpred[f] = (np.concatenate([Y[ROWS[c]] for c in tr_ch[:60]]), np.concatenate(tp))
                 finally:
