@@ -92,3 +92,83 @@ Caching is one frozen pass over 200 chains, about 2 minutes by Phase 353a's meas
 fold and `lora12` twice that, so three seeds of both is about 2 to 2.5 GPU hours; the frozen arms are seconds. Results are
 saved after every arm and seed and a wall-clock guard stops the run before the session limit, so a timeout still returns
 whatever finished. The quota is not circumvented: if a push is refused for quota, the phase waits for the reset.
+
+---
+
+# Result
+
+One kernel, **14.9 minutes**, all four arms and all three seeds completed, nothing hit the budget guard.
+
+## The forward pass is exact
+
+The captured position embeddings are a tuple of two `(1, T, 64)` tensors, and continuing the stack from either cache point
+reproduces the full model's `last_hidden_state` with a maximum absolute deviation of **0.00e+00** on all three chains at both
+cuts. Not within tolerance: bit-identical. Whatever else this phase shows, it is not an artifact of a partial forward pass.
+
+## Arms
+
+| arm | fold-out PR | per seed | train PR | ROC |
+|---|---|---|---|---|
+| `frozen` | 0.3089 | 0.3143, 0.3009, 0.3116 | 0.4060 | 0.8353 |
+| `frozen_plus` | 0.3171 | 0.3160, 0.3229, 0.3123 | 0.4411 | 0.8399 |
+| `lora6` | 0.3136 | 0.3112, 0.3137, 0.3161 | 0.4611 | 0.8442 |
+| `lora12` | 0.3144 | 0.3126, 0.3144, 0.3161 | 0.4721 | 0.8461 |
+
+## Primary
+
+| arm vs `frozen_plus` | delta | relative | 95% CI | per-seed deltas | gate |
+|---|---|---|---|---|---|
+| `lora6` | -0.0045 | -1.4% | [-0.0126, +0.0034] | -0.0049, -0.0093, +0.0038 | **False** |
+| `lora12` | -0.0035 | -1.1% | [-0.0118, +0.0046] | -0.0034, -0.0086, +0.0038 | **False** |
+
+**Stage 2 is not justified.** Both point estimates are negative and both intervals span zero.
+
+## This is stronger than the pre-registration promised
+
+The realised per-seed sd is 0.0066 and 0.0062, so the delta three seeds could resolve is about **+0.0106**, while the gate bar
+is 5 percent of 0.3171, which is **+0.0159**. The screen was therefore adequately powered for its own bar, and the upper
+interval bounds, +0.0034 and +0.0046, sit far below it. So this does not merely fail to detect a 5 percent gain; it
+**excludes** one. The Phase 349 caveat written into this document turns out not to be needed for the question actually asked.
+
+What is not excluded is a smaller gain, of order 2 to 3 percent. That is deliberately not chased, and the reason is
+decision-relevance rather than cost: Phase 322e's confirmed representation win was +0.0066 pooled PR, about the size of the
+effect that would remain available here, and it did not move strict top-3 off 0.693. An effect that small is not a route to
+0.80, so spending on it would be spending to resolve a number that cannot change the answer.
+
+## Why it fails, which the arms make visible
+
+Train PR rises monotonically with adaptation while held-out PR does not: 0.4060, 0.4411, 0.4611, 0.4721 against 0.3089,
+0.3171, 0.3136, 0.3144. The train-to-held-out gap widens from 0.097 to 0.158. The adapters are learning; they are learning
+things that do not generalise from 150 training chains. This is the ordinary small-data outcome for fine-tuning a 650M-parameter
+model, and reporting train PR was pre-registered precisely so it would be visible rather than inferred.
+
+## A secondary that points the other way, reported because it is real
+
+ROC goes **up** with adaptation, consistently: `lora12` beats `frozen_plus` on all three seeds, +0.0036, +0.0058, +0.0090, mean
++0.0061. Pooled PR is the pre-registered primary and is flat to negative. Taken together these say the adapters improve the bulk
+ordering of residues while not improving the high-precision region, and the high-precision region is the one pocket selection
+depends on, since pockets are built from top-ranked residues. That is consistent with the project's standing finding that
+selection rather than detection is the constraint. It is not pre-registered and is not grounds for anything on its own.
+
+## Controls and caveats
+
+`frozen` came in at 0.3089 against Phase 353a's 0.3173 for the same features. The difference is the protocol, not the pipeline:
+Phase 353a trained the head for a fixed 60 epochs, while this phase selects the epoch by early stopping, which chose between 3
+and 42. `frozen_plus` landed at 0.3171, which matches Phase 353a to 0.0002. The control is satisfied.
+
+In 5 of 12 `lora6` fold-fits the selected epoch was at or near the cap of 6, so the adaptation schedule may be truncating.
+Given the train-to-held-out gap is already widening, more epochs would more likely overfit further than help, but that is an
+assumption and not something this phase tested.
+
+Cost was badly over-estimated in advance: 14.9 minutes against the 2 to 2.5 GPU hours projected, because caching took 0.2
+minutes rather than 2 and each LoRA fit took 1.6 to 3.1 minutes rather than 15 to 30. A powered version at 16 seeds would cost
+about 1.3 hours, which is why the decision not to run one rests on decision-relevance and not on budget.
+
+## Two failed runs recorded
+
+The first two attempts errored in the equivalence check, before any training, both from the same wrong assumption about where
+ESM builds its rotary position embeddings. The layer does not build them, and neither does the encoder: its signature takes
+`position_embeddings` as an argument, so `EsmModel` builds them and passes them down. The fix stopped guessing at the internal
+API and captured the real value with a forward pre-hook on the encoder during the caching pass, replaying it into the sliced
+call, which is why the deviation is now exactly zero. Each failure cost about four GPU minutes and was caught by a check that
+runs before training rather than by a wrong number afterwards.

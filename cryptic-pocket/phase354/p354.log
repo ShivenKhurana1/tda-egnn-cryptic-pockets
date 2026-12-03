@@ -1,0 +1,83 @@
+  Installing build dependencies ... [?25l[?25hdone
+  Getting requirements to build wheel ... [?25l[?25hdone
+  Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+  Building wheel for biopython (pyproject.toml) ... [?25l[?25hdone
+GPU: Tesla T4 (probe PASS)
+device cuda | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182
+pool geometry stats loaded; pretrain n_train 7004
+node dim 2638 = 2587 + 34 + 17; splits {'train': 700, 'val': 60, 'test': 182}
+fetched 942/942 structures
+all 942 chains reproduce the stored main labels exactly
+positives main 13,246 -> official 16,450 (+24.2%); chains changed 441
+  train 700 chains: positives 9,803 -> 12,095
+  val   60 chains: positives 846 -> 1,220
+  test  182 chains: positives 2,597 -> 3,135
+POS_WEIGHT 20.728 -> 16.496
+Phase 348 labels: 342 chains carry a surviving annotated pocket (file has 553 of 942; 0 failed the residue match)
+  annotated pockets seen 5425, dropped as the same site (8 A) 2921
+  class-1 residues 6,848 of 287,808 (2.379%); class 2 is 5.716%
+  train chains with class 1: 253/700
+  val   chains with class 1: 21/60
+  test  chains with class 1: 68/182
+  POS_WEIGHT 16.496 for the cryptic class, SITE_POS_WEIGHT 11.353 for the union, which is the target of the site head
+  fold 0: 181 chains, 54,241 residues, 3,113 positives
+  fold 1: 193 chains, 61,761 residues, 3,510 positives
+  fold 2: 191 chains, 58,010 residues, 3,395 positives
+  fold 3: 195 chains, 58,804 residues, 3,297 positives
+subsample 200 chains, 60,782 residues, 3,647 positives (6.000%)
+sequences for 200 chains [1.1m]
+pre-drew 4000 shared chain bootstraps
+LoRA target path verified: layer.attention.self.{query,value}
+facebook/esm2_t33_650M_UR50D: 33 layers, hidden 1280, emb_layer_norm_after True
+cache points (layer index of the first adapted layer): [21, 27]
+EsmEncoder.forward signature: (hidden_states, attention_mask=None, encoder_hidden_states=None, encoder_attention_mask=None, position_embeddings: torch.Tensor | None = None, **kwargs: Unpack[transformers.utils.generic.TransformersKwargs])
+captured position_embeddings: tuple [(1, 310, 64), (1, 310, 64)]
+  chain 0 cut 21: max abs deviation 0.00e+00, relative 0.00e+00
+  chain 0 cut 27: max abs deviation 0.00e+00, relative 0.00e+00
+  chain 1 cut 21: max abs deviation 0.00e+00, relative 0.00e+00
+  chain 1 cut 27: max abs deviation 0.00e+00, relative 0.00e+00
+  chain 2 cut 21: max abs deviation 0.00e+00, relative 0.00e+00
+  chain 2 cut 27: max abs deviation 0.00e+00, relative 0.00e+00
+equivalence check PASSED for cuts [21, 27] [1s]
+  cached 50/200 [0.0m]
+  cached 100/200 [0.1m]
+  cached 150/200 [0.1m]
+  cached 200/200 [0.2m]
+cached frozen features (60782, 1280) and 2 prefixes [0.2m]
+standardisation fixed from frozen training-fold statistics
+frozen seed 0: fold-out PR 0.3143  ROC 0.8388  train PR 0.4133  epochs [8, 17, 16, 12]  [0.1m]
+frozen_plus seed 0: fold-out PR 0.3160  ROC 0.8388  train PR 0.4299  epochs [2, 4, 3, 1]  [0.1m]
+lora6 seed 0: fold-out PR 0.3112  ROC 0.8397  train PR 0.4544  epochs [2, 6, 2, 5]  [1.7m]
+lora12 seed 0: fold-out PR 0.3126  ROC 0.8424  train PR 0.4684  epochs [2, 6, 5, 4]  [3.1m]
+frozen seed 1: fold-out PR 0.3009  ROC 0.8307  train PR 0.3783  epochs [10, 3, 18, 11]  [0.1m]
+frozen_plus seed 1: fold-out PR 0.3229  ROC 0.8452  train PR 0.4516  epochs [6, 6, 1, 2]  [0.1m]
+lora6 seed 1: fold-out PR 0.3137  ROC 0.8493  train PR 0.4704  epochs [5, 2, 6, 6]  [1.6m]
+lora12 seed 1: fold-out PR 0.3144  ROC 0.8510  train PR 0.4813  epochs [5, 2, 5, 6]  [3.1m]
+frozen seed 2: fold-out PR 0.3116  ROC 0.8365  train PR 0.4265  epochs [42, 40, 12, 8]  [0.1m]
+frozen_plus seed 2: fold-out PR 0.3123  ROC 0.8358  train PR 0.4418  epochs [6, 1, 3, 2]  [0.1m]
+lora6 seed 2: fold-out PR 0.3161  ROC 0.8437  train PR 0.4584  epochs [6, 2, 2, 4]  [1.6m]
+lora12 seed 2: fold-out PR 0.3161  ROC 0.8448  train PR 0.4666  epochs [6, 2, 2, 4]  [3.1m]
+
+training done [14.9m]  stopped=None
+arms completed: {'frozen': [0, 1, 2], 'frozen_plus': [0, 1, 2], 'lora6': [0, 1, 2], 'lora12': [0, 1, 2]}
+seeds present in every arm: [0, 1, 2]
+  frozen       fold-out PR 0.3089  per seed [0.3143, 0.3009, 0.3116]  train PR 0.4060
+  frozen_plus  fold-out PR 0.3171  per seed [0.316, 0.3229, 0.3123]  train PR 0.4411
+  lora6        fold-out PR 0.3136  per seed [0.3112, 0.3137, 0.3161]  train PR 0.4611
+  lora12       fold-out PR 0.3144  per seed [0.3126, 0.3144, 0.3161]  train PR 0.4721
+
+Phase 353a's frozen 650M final-layer probe was 0.3173; this run's frozen arm is 0.3089 (control on the pipeline)
+
+lora6 vs frozen_plus: -0.0045 (-1.4%) 95% [-0.0126, +0.0034]
+  per-seed deltas [-0.0049, -0.0093, 0.0038]  sd 0.0066
+  gate (>= +5% and CI excludes zero): False
+  floor this many seeds could resolve: +0.0106
+
+lora12 vs frozen_plus: -0.0035 (-1.1%) 95% [-0.0118, +0.0046]
+  per-seed deltas [-0.0034, -0.0086, 0.0038]  sd 0.0062
+  gate (>= +5% and CI excludes zero): False
+  floor this many seeds could resolve: +0.0100
+
+GATE: stage 2 justified: False
+A null here declines to open stage 2 and does not close the route (prereg354.md).
+done
