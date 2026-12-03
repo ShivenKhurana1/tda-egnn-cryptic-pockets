@@ -119,19 +119,64 @@ def full_and_prefix(seq, cuts):
     return o.last_hidden_state[0, 1:-1].float().cpu(), {k: hs[k][0].float().cpu() for k in cuts}
 
 
+# Running the layer loop by hand does not work: in this transformers version the ENCODER builds the rotary
+# position embeddings and passes (cos, sin) into every layer, so a layer called directly raises
+# "cannot unpack non-iterable NoneType object". The first run of this phase failed exactly there, which is what
+# the equivalence check exists for. Instead of reimplementing that, temporarily slice encoder.layer and let
+# HuggingFace's own encoder run: it builds the position embeddings and applies emb_layer_norm_after itself.
+# The slices hold the SAME layer objects, so LoRA wrappers attached by setattr are preserved and gradients flow.
+# Rotary positions are absolute per token and identical at every depth, so slicing is exactly equivalent.
+SLICES = {k: nn.ModuleList(list(LAYERS)[k:]) for k in CUTS}
+CALL_MODE = None
+
+
+def _run(h, k, mode):
+    saved = plm.encoder.layer
+    try:
+        plm.encoder.layer = SLICES[k]
+        x = h.unsqueeze(0)
+        if mode == "none":
+            o = plm.encoder(x, attention_mask=None)
+        elif mode == "ext":
+            o = plm.encoder(x, attention_mask=torch.zeros(1, 1, 1, x.shape[1], device=x.device, dtype=x.dtype))
+        elif mode == "bare":
+            o = plm.encoder(x)
+        else:
+            raise ValueError(mode)
+        return (o.last_hidden_state if hasattr(o, "last_hidden_state") else o[0])[0]
+    finally:
+        plm.encoder.layer = saved
+
+
 def continue_stack(h, k):
-    """Run layers k..NL-1 then emb_layer_norm_after. h is [T, D] on DEVICE. Mirrors EsmEncoder.forward with no padding,
-    so attention_mask is None; hidden_states[k] is the INPUT to layer k and the final entry is post-norm."""
-    x = h.unsqueeze(0)
-    for layer in LAYERS[k:]:
-        x = layer(x, attention_mask=None)[0]
-    if NORM_AFTER is not None:
-        x = NORM_AFTER(x)
-    return x[0]
+    """Layers k..NL-1 plus emb_layer_norm_after, via the encoder itself. h is [T, D] on DEVICE, terminal tokens included."""
+    return _run(h, k, CALL_MODE)
 
 
 # ---- equivalence check before any training, prereg354.md ----
+# The call convention of EsmEncoder.forward varies between transformers versions, so rather than assume one,
+# try each and keep whichever reproduces the full model. At least one must, or the phase stops here.
 t_ = time.time()
+TOL = 2e-2
+import inspect
+print("EsmEncoder.forward signature:", inspect.signature(plm.encoder.forward))
+print("EsmLayer.forward signature:  ", inspect.signature(LAYERS[0].forward))
+last0, pref0 = full_and_prefix(SEQ[0], CUTS)
+TRIED = {}
+for mode in ("none", "ext", "bare"):
+    try:
+        with torch.no_grad(), torch.autocast("cuda", dtype=torch.float16, enabled=DEVICE.type == "cuda"):
+            rec = _run(pref0[CUTS[0]].to(DEVICE), CUTS[0], mode)[1:-1].float().cpu()
+        rel = (rec - last0).abs().max().item() / last0.abs().max().item()
+        TRIED[mode] = rel
+        print(f"  call mode {mode!r}: relative deviation {rel:.2e}")
+        if rel < TOL and CALL_MODE is None: CALL_MODE = mode
+    except Exception as e:
+        TRIED[mode] = f"{type(e).__name__}: {str(e)[:120]}"
+        print(f"  call mode {mode!r}: {TRIED[mode]}")
+assert CALL_MODE is not None, f"no call convention reproduces the full model: {TRIED}"
+print(f"using call mode {CALL_MODE!r}", flush=True)
+
 CHECK = []
 for j in range(3):
     last, pref = full_and_prefix(SEQ[j], CUTS)
@@ -141,8 +186,8 @@ for j in range(3):
         dev = (rec - last).abs().max().item(); rel = dev / last.abs().max().item()
         CHECK.append((j, k, dev, rel))
         print(f"  chain {j} cut {k}: max abs deviation {dev:.2e}, relative {rel:.2e}")
-assert all(r < 2e-2 for _, _, _, r in CHECK), f"partial-stack forward does not reproduce the full model: {CHECK}"
-print(f"equivalence check PASSED for cuts {CUTS} [{(time.time()-t_):.0f}s]", flush=True)
+assert all(r < TOL for _, _, _, r in CHECK), f"partial-stack forward does not reproduce the full model: {CHECK}"
+print(f"equivalence check PASSED for cuts {CUTS} via {CALL_MODE!r} [{(time.time()-t_):.0f}s]", flush=True)
 
 # ---- cache: frozen final layer for the head arms, and the prefix at each cut ----
 t_ = time.time()
@@ -260,6 +305,7 @@ RES = dict(nsub=NSUB, nres=int(NRES), npos=int(NPOS), nboot=NBOOT, seeds=N_SEEDS
            cfg=dict(head_epochs=HEAD_EPOCHS, adapt_epochs=ADAPT_EPOCHS, head_lr=HEAD_LR, lora_lr=LORA_LR,
                     r=LORA_R, alpha=LORA_ALPHA, accum=ACCUM, es_frac=ES_FRAC, plm=PLM_NAME),
            equivalence=[dict(chain=j, cut=k, abs=d, rel=r) for j, k, d, r in CHECK],
+           call_mode=CALL_MODE, call_tried={k: str(v) for k, v in TRIED.items()},
            arms={}, stopped=None)
 
 for seed in range(N_SEEDS):
