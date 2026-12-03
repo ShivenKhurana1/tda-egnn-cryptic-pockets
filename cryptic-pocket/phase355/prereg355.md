@@ -103,3 +103,43 @@ while the EGNN could. This phase is evidence about linearly decodable informatio
 355a is one short kernel: install, inspection, and one or two chains timed both ways. Under 30 minutes.
 355b is bounded by a 9 hour budget guard with incremental saves after every chain, so a timeout returns a usable smaller `N`
 rather than nothing. The quota is not circumvented: if a push is refused for quota, the phase waits for the reset.
+
+---
+
+# What 355a resolved, fixed before 355b runs
+
+355a completed. All four timing runs returned rc 0. Recording its answers here, with the consequent choices, before 355b is
+built, so none of them is made after seeing an outcome.
+
+**There is a sanctioned mechanism and no hook is needed.** `boltz predict --write_embeddings` exists and dumps "the s and z
+embeddings into a npz". 355b uses that rather than the forward hook 355a also demonstrated, because the flag returns the final
+values with no ambiguity about recycling. 355a's hook captured `PairformerModule` three times, once per recycling step, and its
+`setdefault` kept the **first**; a hook-based 355b would have had to take the last instead. Using the flag removes that trap
+entirely.
+
+**Shapes.** The trunk single representation is `[1, n_tokens, 384]` with `n_tokens` exactly equal to the chain length for a
+protein-only input, verified at 284. The pair representation is `[1, n, n, 128]`, which at the subsample's longest chain of 791
+residues is a 320 MB array, so `z` is extracted and discarded per chain and never accumulated. Only `s` is kept, as fp16.
+
+**Timing, and the MSA decision.** With the MSA server: 129 s at 284 residues and 314 s at 493. Without: 242 s at 493. The
+210 s recorded for the first run is contaminated by the one-off weight download and is not used. MSAs are therefore affordable,
+so by the rule already written above they are used, and the result will state that this measures the Boltz pipeline against
+ESM2 rather than one architecture against another. Per-chain failures are tolerated and counted rather than fatal, since 200
+sequential calls to a public service will not all succeed.
+
+**Subsample size.** Fitting the two MSA points linearly and flooring at the observed minimum gives a median of 128 s and a mean
+of 166 s per chain over the real length distribution, so a 9 hour budget should reach about 193 of the 200. 355b therefore
+attempts **all 200** in a `RandomState(355)` random order with a 9 hour guard and a save after every chain, and reports the `N`
+that completed. Random order matters for more than the draw: because a chain completes according to the cumulative time of
+those before it rather than its own length, truncating at the budget leaves a uniformly random subset rather than a short-chain
+one. Phase 344 already caught a Boltz result that was chain length, so this is guarded twice.
+
+**Seeds.** Five, with the primary bootstrap computed on the seed-averaged predictions. The probe is a linear head on cached
+features and costs seconds, so unlike Phase 354, where the LoRA arms made seeds expensive and three was the affordable number,
+seeds here are free and five only narrows the interval. The arms, the primary, the gate and the +5 percent bar are unchanged.
+
+**An exploratory arm that 355a made available and 355b does not use.** The hook showed `InputEmbedder` also outputs
+`[1, n, 384]`, which is what Boltz knows before any pair reasoning. Comparing it against the trunk output would separate
+"Boltz's input featurisation" from "Boltz's trunk computation". That is a real question and it is not added here, because the
+pre-registered arms were fixed in advance and this phase will not grow new ones mid-flight. It is recorded as the natural
+follow-up if the trunk passes the gate.
