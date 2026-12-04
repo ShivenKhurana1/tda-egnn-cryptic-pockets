@@ -186,3 +186,77 @@ in this phase's design, which is why it is run separately and reported separatel
 One Kaggle kernel: the released `predict()` on 75 partner chains, 13,288 residues, siblings and AlphaFold off, 8 seeds. The
 tool's own per-chain cost on a T4 sets the bill, so about 1 h with a 4 h guard. The analysis is local CPU on cached
 probabilities, so all five arms cost nothing extra.
+
+## Result
+
+Stage 1 ran on a T4: 73 of 73 partner chains scored, zero failures, 1.61 h, median 89 s a chain. The baseline check passed
+first, before any arm was read: arm `single` reproduces Phase 340 on all 65 chains, 37/65 overall and 4/12 interfacial, with no
+per-chain disagreement.
+
+**The gate FAILS, on both halves of it.**
+
+| endpoint | arm | delta | 95% interval | gained | lost |
+|---|---|---|---|---|---|
+| **primary**, top-3 on the 12 interfacial | `extend` | **+0.0000** | [+0.000, +0.000] | 0 | 0 |
+| **co-primary safety**, top-3 on the 53 others | `extend` | **-0.0189** | [-0.057, +0.000] | 0 | 1 |
+| net, all 65 (the deployment number) | `extend` | -0.0154 | [-0.046, +0.000] | 0 | 1 |
+| secondary, distance to site, the 12 | `extend` | -0.71 A | [-1.95, +0.00] | 2 closer | 0 further |
+| secondary, distance to site, all 65 | `extend` | -0.10 A | [-0.57, +0.34] | 5 closer | 3 further |
+
+The primary is not a small effect that the instrument could not resolve. It is exactly zero: **none of the 6 convertible
+interfacial misses converted**, and no interfacial chain changed state in either direction. The power table reserved a verdict
+for 2 conversions and that caution is not needed, because the count is 0. The safety endpoint fails separately: its lower bound
+is -0.057, below the pre-registered -0.05, on a single lost chain.
+
+The other three arms are worse, monotonically in how much freedom the partner chain is given:
+
+| arm | 12 interfacial | 53 others | all 65 | distance, the 12 |
+|---|---|---|---|---|
+| `extend` (primary) | +0.000 | -0.019 | -0.015 | -0.71 A |
+| `consistent` | -0.083 | -0.019 | -0.031 | -0.04 A |
+| `pool` | -0.083 | -0.038 | -0.046 | +7.60 A |
+| `pool_scaled` | -0.083 | -0.057 | **-0.062 [-0.123, -0.015]** | +2.76 A |
+
+`pool_scaled` is the only arm whose interval excludes zero, and it does so on the wrong side. Letting partner residues seed
+candidates, rather than only join groups seeded on the labelled chain, moves the nearest top-3 centre **7.6 A further** from the
+site on the interfacial chains, 8 chains further against 2 closer. Admitting the partner chain creates high-scoring groups on
+the partner, away from the site.
+
+### The plumbing worked, which is what makes this a real null
+
+The arms were not inert. Of the 65 chains, 35 gained at least one partner under the label-free filters, and partner residues
+entered a top-3 group on 18 of those 35, 132 residues in total (491 under `pool`, across 34 chains). So partner residues were
+available, were admitted, and did join candidates. What they did not do is move them: **only 8 of 65 chains had the distance
+from their nearest top-3 centre to the site centre change at all**, and 5 of those 8 moved closer.
+
+The mechanism is visible in the per-chain table. On `8CM0_A`, `5VZ4_B` and `3QR7_A` no partner residue joined any top-3 group
+despite 159, 108 and 115 residues passing the filters, because every candidate seed comes from the labelled chain's own top 30
+and none of those seeds sits within 12 A of a partner residue. On `5MDR_A` and `7EOD_A` partner residues did join (4 and 2, and
+3) and the distance did not move one hundredth of an angstrom. Partner residues join the groups the model already liked and
+tug their centres; they never create a candidate at the interface, because nothing elevates interface residues into the seed
+set. This is Phase 337's finding again in a new place: the pool contains the site and the selection step does not reach it.
+
+### The two movers, and the one loss
+
+Named so that neither is oversold:
+
+- `9JQS_A` went from 15.78 A to 8.33 A, which is 0.33 A short of the 8 A hit radius. One chain, one third of an angstrom. It is
+  not a conversion and a 65-chain instrument cannot make it into evidence.
+- `5B3J_C` went from 14.43 A to 13.42 A. Still a miss by a wide margin.
+- `7UCC_F` is the lost chain and it is the case the safety endpoint was written for. Its external fraction is 0.00, meaning the
+  site is entirely on its own chain, so the partner has no business near it. Two partner residues joined its third top-3 group
+  and pulled a 5.08 A hit out to 8.78 A. The harm is not hypothetical and it lands on a chain the route was never meant to
+  touch.
+
+### Verdict, as pre-registered
+
+**Fail with the continuous secondary null.** On the 12 the secondary is directionally toward the site, 2 chains closer and 0
+further, but its interval touches zero, which the power table classified in advance as unresolved; on all 65 it is flat and its
+interval spans zero in both directions. There is no resolved continuous signal to carry forward.
+
+So the pre-registered reading applies without adjustment: inference-only pooling does not convert these cases. The remaining
+form of the idea is training on multi-chain inputs, which Phase 340 put out of scope and which this result does not justify.
+Taken with stage 0b, which withdrew the CryptoBench half of Phase 340's deficit, the interfacial weakness stands as a
+documented limitation measured on one instrument, and the README's "known weak point" section stays a known weak point.
+
+Strict top-3 is unchanged at 0.693. This is the eleventh closed route.
