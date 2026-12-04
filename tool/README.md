@@ -115,17 +115,25 @@ The model scores one chain. When a pocket is formed partly by a neighbouring cha
 for 0.33 of them against 0.62 for the rest, a difference of -0.289 with an interval of -0.577 to +0.017. **That interval includes
 zero**: with 12 such chains the weakness is consistent in sign and size but it is not established, and an earlier version of this
 section overstated it (Phase 357 found a chain-matching bug in the Phase 340 count that had manufactured 13 of its 15 interfacial
-chains; see the correction note in that phase).
+chains).
 
 The labelled benchmark cannot settle it either way, because it barely contains the case: 4 of 940 labelled chains, 0.4%, and none
 of the 16 strict test chains. That is itself the more useful finding here, since 18.5% of a set built straight from the PDB by the
 same site rule is interfacial (difference +0.180, interval +0.174 to +0.294, Fisher p = 3e-12). The benchmark differs from the PDB
 on this axis by a factor of forty.
 
+Pooling the assembly at inference does not fix it, and this was measured rather than assumed. Phase 357 fed the neighbouring
+chains' own predicted probabilities and residue positions into the same pocket grouping, in deposited coordinates and with no
+retraining, on the 6 interfacial misses that had a partner chain reaching within 12 A of the site centre. **None of them
+converted**, the change on the 12 interfacial chains was exactly 0.000, and one non-interfacial chain was broken by it. Partner
+residues did join candidate pockets, 132 of them across 18 chains, but they only tugged the centres of pockets the model already
+favoured; they never created a candidate at the interface, because every candidate is seeded from the scored chain's own top
+residues. Letting the partner seed candidates too made things worse, moving the nearest candidate 7.6 A further from the site.
+
 So if your target binds its ligand in a cleft between subunits, treat the output as weak evidence, and note that the evidence
-about how weak is itself thin: run each chain of the assembly separately, look at where the high-probability residues sit relative
-to the interface, and do not expect the candidate pockets to span it, since the grouping cannot place a pocket on residues it
-never saw.
+about how weak is itself thin: run each chain of the assembly separately and look at where the high-probability residues sit
+relative to the interface. Do not expect the candidate pockets to span the interface, and do not expect pooling the chains
+yourself to recover it.
 
 ## Options
 
