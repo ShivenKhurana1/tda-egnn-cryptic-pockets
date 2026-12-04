@@ -1,0 +1,159 @@
+# Phase 357 pre-registration: assembly-aware inference, and a correction to Phase 340
+
+Written before the kernel runs. Phase 340 scoped this fix, measured the case for it, and closed it on the count half of its
+gate. Two things have changed since, one of them a bug of mine found while scoping this phase.
+
+## Why it is being reopened
+
+**The instrument, not the hypothesis, was what failed.** Phase 340 ended with a sentence that names the real obstacle: the
+limitation "is not fixed, because no instrument this project owns could show that a fix worked." Its arithmetic was on
+CryptoBench, where the interfacial share is tiny and closing the deficit entirely would gain 0.006. Phase 356 has since
+re-established, at the cost of a route, that deployment-matched evaluation is the gate that decides. On the deployment-matched
+instrument the arithmetic is different: Phase 340's own stage 1b counted 7 of the 65 prospective chains as interfacial misses
+whose partner chain sits near the site in the apo entry, so the ceiling there is about +0.1 rather than +0.006. Stage 0 below
+measures that ceiling exactly and puts it at **6 of 65**.
+
+## Correction to Phase 340, recorded before this phase uses any of it
+
+`powered340.py` compares `e["holo_chain"]` against Biopython chain ids, one character each. **13 of the 940 CryptoBench records
+carry a multi-chain label such as `A-B`, which can never equal a chain id**, so for those rows `own` is 0 and the external
+fraction is 1.0 by construction. All 13 were classified interfacial, and they are 13 of the 15 chains the powered result rests
+on. The 2 interfacial chains measured correctly are `1nd7_A` at 0.5 and `6ace_A` at 0.25, both misses.
+
+So Phase 340's powered claim, "the deficit is real" at -0.378 with the interval excluding zero, **is withdrawn**. It was computed
+on 13 artifact rows and 2 real ones. The direction may well survive a correct recount, since the 13 are harder than average
+(top-3 success 5 of 13 against 0.711 overall) and a record whose site spans two holo chains is a plausible interface, but their
+interfacial status is undetermined rather than refuted, and nothing may be claimed from them until they are recounted.
+
+Three things this does not touch:
+
+- **The prospective measurement stands.** `final333_strict.json` carries no hyphenated `holo_chain`: 64 single-character values
+  and one legitimate two-character chain id. `interface340.py` resolves a single chain and its 12 interfacial chains are sound.
+  That is the instrument this phase uses.
+- **Phase 340's decision for CryptoBench stands and is strengthened.** A smaller true interfacial share makes the +0.006 cap
+  smaller, not larger.
+- **The benchmark-bias finding needs recomputing**, since the 1.6% CryptoBench figure is the one affected. Stage 0b below does
+  it. The released tool's README states this limitation and will be corrected to whatever the recount says.
+
+## The instrument, and a check on it that must pass first
+
+The 65 Phase 333 prospective chains, apo probabilities from the released `stack3` weights in the deployed protocol, the mean over
+the apo chain, its ligand-free PDB siblings and its AlphaFold model, then over 8 seeds. Recovered from the
+`phase333d-prospective-inference-gpu` kernel output and converted by `phase322/allavg_preds.py`, which is the conversion Phase
+340 used and which overwrites `p` with the structure-averaged value.
+
+**Stage 0 gate: my re-derived single-chain baseline must reproduce `phase340_apo.json` chain for chain.** The paired comparison
+is against that baseline, so if it is not the same baseline Phase 340 measured, nothing may be claimed. 12 interfacial chains at
+an external fraction of 0.25 or more, 53 others, top-3 success 37 of 65 overall and 4 of 12 on the interfacial group.
+
+**This has been run and it passes**: 37 of 65, 4 of 12 interfacial, zero per-chain disagreements over all 65. It passes only
+under the deployed structure-averaged protocol; apo-only probabilities give 36 of 65 and flip `7UAV_A`, which is why the arm
+table below carries `consistent` separately instead of quietly using apo-only everywhere.
+
+## What assembly-aware inference means here, exactly
+
+No retraining, as in Phase 340's stage 2. The model scores each chain of the apo entry on its own; what changes is the grouping.
+`group_pockets` takes the 30 most probable residues, grows each greedily to everything within 12 A, drops groups under 3 and
+ranks by summed probability. Pooling residues across chains in deposited coordinates lets a candidate pocket span an interface,
+which the single-chain grouping cannot express at all.
+
+Partner chains are every protein chain of the same deposited entry that passes two filters, **neither of which looks at the
+site**, because the site is the answer:
+
+- **At least 30 and at most 1500 residues**, which is the released model's own trained domain; it refuses anything else.
+- **A heavy atom within 12 A of the labelled chain.** This is not a convenience cut. `group_pockets` grows a group to residues
+  within 12 A of its seed, and under the primary arm every seed lies on the labelled chain, so a chain further than 12 A from
+  that chain provably cannot enter any group. The same set is used for the `pool` arms, where it is a real restriction rather
+  than an identity: pooling over an entire crystal entry is not a configuration anyone would ship, and one entry here is a
+  ribosome with 105 partner chains. The contacting neighbourhood is what "the assembly" means in this phase.
+
+Measured: 205 partner chains across the 64 entries, of which **75 pass both filters** (10 outside the size domain, 120 beyond
+12 A), 61 unique sequences, 13,288 residues. 35 of the 65 chains gain at least one partner, including 10 of the 12 interfacial
+chains. The largest surviving assembly carries 7 partners.
+
+Partner chains
+get apo-only predictions, 8 seeds, since they have no sibling or AlphaFold set. This asymmetry is declared and it does not
+inflate the fix: partner probabilities are the noisier of the two, so they can add spurious candidates and harm, not help. Arm
+`consistent` below removes the asymmetry at zero extra cost.
+
+Limitation stated now: the deposited asymmetric unit is used, so symmetry-generated partners are missed. On this set that costs
+no upside. Both interfacial chains whose apo entry is a monomer, `1T8K_A` and `9IB6_A`, are already hits.
+
+| arm | grouping |
+|---|---|
+| `single` | baseline, the labelled chain alone, the shipped configuration |
+| `extend` | **primary.** the 30 candidate seeds come from the labelled chain exactly as shipped, and a group may absorb partner residues within 12 A of its seed |
+| `pool` | Phase 340's literal stage 2 text: the 30 most probable residues over all pooled residues of the assembly |
+| `pool_scaled` | exploratory: `pool` with the candidate budget scaled by residue count so each chain keeps its share |
+| `consistent` | `extend` with apo-only probabilities for the labelled chain too, removing the asymmetry |
+
+**`extend` is primary and the reason is fixed now.** With the budget held at 30, `pool` lets partner chains consume candidate
+slots that the labelled chain would have used, so a failure under `pool` would be attributable to the budget rather than to the
+hypothesis, and the budget is an implementation detail of the shipped tool rather than a fact about proteins. `extend` changes
+pocket extent, centre and summed score while leaving the shipped ranking of seeds intact, which is the narrowest change that can
+express the hypothesis.
+
+## Endpoints and the gate
+
+Everything is paired on the same chains, bootstrap over chains, 4000 resamples, and the discordant-pair sign test reported
+beside it because the counts are small enough that the exact test matters.
+
+- **Primary: paired top-3 success on the 12 interfacial chains, `extend` against `single`, with the 95% interval excluding
+  zero.** That is where the mechanism lives and where Phase 340's stage 1b located the headroom.
+- **Co-primary, safety: top-3 success on the 53 non-interfacial chains must not fall, with the lower bound of the interval above
+  -0.05.** Pooling moves pocket centres toward interfaces everywhere, not only where the site is, so this can hurt. A gain on
+  the 12 bought with a loss on the 53 is not a fix and will not be reported as one.
+- Reported beside them, not gated: the net on all 65, which is the deployment number, and the same three on `pool`,
+  `pool_scaled` and `consistent`.
+- **Secondary, continuous and better powered: the paired change in the distance from the nearest top-3 pocket centre to the site
+  centre**, on the 12 and on all 65. A binary hit rate throws away most of what 65 chains can tell us, and this is the measure
+  that says whether partner residues move candidates toward the site even when they do not cross the 8 A line.
+
+## The ceiling and the power, both measured before the run
+
+Of the 12 interfacial chains, 8 are current misses. **6 of those 8 have a partner that both contacts the labelled chain and
+brings residues within 12 A of the site centre**, so 6 is the most that can convert: `5B3J_C`, `5E0S_A`, `5MDR_A`, `5VZ4_B`,
+`7EOD_A`, `9JQS_A`. The ceiling is **+0.500 on the 12 and +0.092 on the 65**.
+
+The other two are worth naming, because they are a finding in themselves and they are not fixable by this route. `3QR7_A` and
+`8CM0_A` are 61% and 80% interfacial in the holo structure and their apo entry does carry the partner chain in contact, but that
+partner's nearest atom is 13.9 A and 17.6 A from the site centre. The partner is present and is not at the site. Phase 340's
+stage 1b counted 7 of 8 rather than 6 because it asked whether any partner residue comes within 6 A of any site residue, which
+`3QR7_A` passes on the edge of an elongated site while contributing nothing within reach of its centre. The stricter count is
+the one that predicts convertibility under the 8 A hit rule, so 6 is used.
+
+Power, on the 12-chain primary, with 6 convertible and the bar at an interval excluding zero:
+
+| conversions | delta on the 12 | chain bootstrap | sign test |
+|---|---|---|---|
+| 6 of 6 | +0.500 | excludes zero | 0.016 |
+| 4 of 6 | +0.333 | excludes zero | 0.062 |
+| 3 of 6 | +0.250 | excludes zero, barely | 0.125 |
+| 2 of 6 | +0.167 | touches zero | 0.250 |
+
+**So the bootstrap resolves 3 or more conversions provided nothing regresses, and cannot resolve 2.** Any regression on the 12
+raises that floor. This is the honest limit of a 65-chain instrument with a 12-chain interfacial subset, it is why the
+continuous secondary is pre-registered alongside, and it is stated now so that a 2-conversion result is not written up
+afterwards as encouraging.
+
+## What each outcome means
+
+- **Pass.** Assembly-aware grouping is a real fix, obtained without retraining, on the only instrument that could show it. It
+  goes into the released tool, and the README limitation becomes a fixed limitation.
+- **Fail with the continuous secondary null.** Inference-only pooling does not convert these cases. The remaining form of the
+  idea is training on multi-chain inputs, which Phase 340 put out of scope and which this result would not justify.
+- **Fail with the continuous secondary positive.** Partner residues move candidates toward the site without crossing 8 A. That
+  is a lead for the retraining version and would be reported as such and no more.
+
+## Stage 0b, the recount, independent of the above
+
+For the 13 affected CryptoBench records: resolve which holo chain corresponds to the labelled apo chain by sequence identity,
+recount the ligand contacts, and report the corrected interfacial count and the corrected CryptoBench-against-prospective share
+comparison. Local, CPU, the 13 apo structures are already staged. The outcome changes the README's limitation text and nothing
+in this phase's design, which is why it is run separately and reported separately.
+
+## Cost
+
+One Kaggle kernel: the released `predict()` on 75 partner chains, 13,288 residues, siblings and AlphaFold off, 8 seeds. The
+tool's own per-chain cost on a T4 sets the bill, so about 1 h with a 4 h guard. The analysis is local CPU on cached
+probabilities, so all five arms cost nothing extra.
