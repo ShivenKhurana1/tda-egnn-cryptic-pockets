@@ -128,3 +128,101 @@ under a spread this wide resolves nothing.
   when the open conformation is handed over**. That is the headline, not a twelfth null.
 - **Below +0.05 on P1 but the control also moves.** The setup is confounded and neither reading stands; report that and stop
   rather than interpreting the primary.
+
+## Result
+
+**Stage 0 passed on all 180 chains.** The local reproduction of Phase 312's apo-to-holo mapping matched the stored
+`holo_stats` exactly: `n` and `n_map` identical on every chain and both RMSDs within 1e-3 A. Zero chains rejected. The
+coordinates are therefore Phase 312's coordinates and the arms were read. No GPU was used in this phase.
+
+### The gate is CLOSED
+
+| population | n | apo baseline | `holo_both` | 95% interval | gained | lost | sign p |
+|---|---|---|---|---|---|---|---|
+| **P1 strictly cryptic** | 16 | 6/16 = 0.375 | **+0.1875** | [+0.000, +0.375] | 3 | 0 | 0.250 |
+| **P2 site moves > 2 A** | 107 | 84/107 = 0.785 | **+0.0187** | [-0.037, +0.075] | 6 | 4 | 0.754 |
+| P3 all | 180 | 132/180 = 0.733 | +0.0444 | [+0.000, +0.089] | 12 | 4 | 0.077 |
+| control, site moves <= 1 A | 27 | 13/27 = 0.481 | +0.0741 | [+0.000, +0.185] | 2 | 0 | 0.500 |
+
+P1's lower bound is +0.0000 and P2's is -0.0374. **Neither clears the +0.05 bar, so the pre-registered verdict is that the
+conformational route does not open.**
+
+One correction to my own pre-registration. It projected that "roughly 3 net conversions and nothing regressing" would clear a
++0.05 lower bound on P1. Three conversions with zero regressions is exactly what happened and the lower bound came out at
++0.0000, because with 3 movers in 16 chains about 5% of bootstrap resamples contain none of them. The power projection was
+optimistic by at least one chain.
+
+### The open cavity's geometry does nothing, which is the most solid finding here
+
+The 2x2 separates the two ways conformation could help, and the answer is one-sided:
+
+| arm | isolates | P1 | P2 | P3 |
+|---|---|---|---|---|
+| `holo_probs` | better probabilities alone | +0.1875 | +0.0280 | +0.0389 |
+| `holo_frame` | **open geometry alone** | **+0.0625 (1 chain)** | **+0.0000** | +0.0167 |
+| `holo_both` | the full oracle | +0.1875 | +0.0187 | +0.0444 |
+
+Handing the grouper the real open cavity, while leaving the probabilities as they are, buys **exactly nothing** on the 107
+chains whose site moves (4 gained, 4 lost). The full oracle is no better than the probability half of it on either P1 or P2.
+So the pocket machinery is not failing for want of an open cavity to group; it is failing because the residue probabilities do
+not mark the right place. That is Phase 337's "selection, not detection" again, now shown to survive even when the site is
+physically open.
+
+### The control is not flat, and the per-chain detail explains why
+
+The control gained 2 of 27 and the point estimate (+0.0741) **exceeds P2's (+0.0187)**. The effect is largest where the site
+barely moves, which is the opposite of the mechanism's signature. The per-chain numbers show what is happening: both control
+conversions are chains that were already sitting just outside the hit radius, at 8.48 A and 8.21 A, and got nudged across it.
+
+Sorting all 48 apo misses by how far they start from the site makes the artifact plain:
+
+| apo misses | n | converted | rate |
+|---|---|---|---|
+| already within 10 A of the site | 13 | 8 | 0.615 |
+| 10 A or further | 35 | 4 | 0.114 |
+
+Most of the headline movement is chains tipping across an 8 A threshold, not pockets being found. Two of P1's three
+conversions are of this kind: `5e0v_A` at 8.16 A and `3jzg_A` at 8.21 A. `3jzg_A` is the clearest case, because its site moves
+**0.43 A**, so whatever converted it cannot be conformational change. Only `1bzj_A` is a real conformational conversion,
+20.93 A to 5.25 A on a site that moves 4.76 A.
+
+### Post hoc, and labelled as such: a hypothesis the gate did not test
+
+Removing the boundary cases leaves a cell where the mechanism could show up cleanly, and it does lean the right way:
+
+| apo misses 10 A or further | n | converted | rate |
+|---|---|---|---|
+| site still, <= 1 A | 11 | 0 | 0.00 |
+| site moves, > 2 A | 18 | 4 | 0.22 |
+
+Fisher exact p = 0.268. The four are `1bzj_A` (20.9 to 5.3 A), `3v55_A` (23.4 to 4.7 A), `5igh_A` (12.8 to 7.9 A) and
+`6g6y_A` (10.8 to 2.8 A), and those are not marginal movements.
+
+**This split was not pre-registered and is not a finding.** Phase 349 and Phase 351 are the precedents for what post-hoc
+subsetting does in this project, and 0 of 11 against 4 of 18 at p = 0.27 is not resolved by any standard this phase set. It is
+a hypothesis: that an 8 A binary threshold mixes real conformational conversions together with boundary noise at a rate that
+hides the former inside populations the size of P1 and P2.
+
+### Verdict
+
+The pre-registered reading stands: **the oracle does not clear the bar, so conformational generation is not opened by this
+phase.** Two things are now established that were not before, both on the right endpoint:
+
+1. The open cavity's geometry contributes nothing to pocket selection (`holo_frame`, +0.0000 on P2). Any conformational
+   benefit would have to arrive through the residue probabilities.
+2. The apparent benefit of the true open structure is dominated by chains already within 10 A of the site crossing an 8 A
+   line, at 0.615 against 0.114 for chains further out, and it appears in the control where no conformational change exists.
+
+What this phase does **not** establish is that the far-miss effect is absent, because P1 holds 16 chains and the clean cell
+holds 29. The bounded experiment that would settle it is extending this oracle to the `csb98` chains, taking the strictly
+cryptic count from 16 to about 114, which needs the holo state featurised and scored for 98 chains. That is a GPU job of a
+few hours, and it is the only follow-up this result justifies.
+
+Two caveats on its value, stated now. The baseline here is a single apo structure, 6/16 on the strictly cryptic chains against
+the shipped 0.693 on the 114-chain instrument, because the deployed protocol averages the apo chain with its PDB siblings and
+its AlphaFold model and that was not reproduced. A depressed baseline gives the oracle more room, so the null on P2 is
+conservative, but part of P1's three conversions may be recoverable by structure averaging alone, which already ships. And
+every conversion above uses the deposited open structure: a generator would have to produce a 4.76 A site rearrangement
+correctly to convert `1bzj_A`, which is the bar Phase 312 was right to be sceptical of.
+
+Strict top-3 on the shipped instrument is unchanged at 0.693.

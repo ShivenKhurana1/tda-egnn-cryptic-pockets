@@ -1,0 +1,6639 @@
+{
+ "stage0": "PASS",
+ "n": 180,
+ "hit_radius": 8.0,
+ "nboot": 4000,
+ "moved_cut": 2.0,
+ "still_cut": 1.0,
+ "pops": {
+  "P1_cryptic": {
+   "n": 16,
+   "base_hits": 6,
+   "base_rate": 0.375,
+   "holo_probs": {
+    "hit3": {
+     "n": 16,
+     "delta": 0.1875,
+     "ci": [
+      0.0,
+      0.375
+     ],
+     "up": 3,
+     "down": 0,
+     "sign_p": 0.25
+    },
+    "dmin": {
+     "n": 16,
+     "delta": -0.5076401758172279,
+     "ci": [
+      -2.8206875111534693,
+      1.5045676869562736
+     ],
+     "up": 8,
+     "down": 8,
+     "sign_p": 1.0
+    }
+   },
+   "holo_frame": {
+    "hit3": {
+     "n": 16,
+     "delta": 0.0625,
+     "ci": [
+      0.0,
+      0.1875
+     ],
+     "up": 1,
+     "down": 0,
+     "sign_p": 1.0
+    },
+    "dmin": {
+     "n": 16,
+     "delta": 0.8229533990484896,
+     "ci": [
+      0.11500800109031198,
+      1.646844492734676
+     ],
+     "up": 11,
+     "down": 5,
+     "sign_p": 0.210113525390625
+    }
+   },
+   "holo_both": {
+    "hit3": {
+     "n": 16,
+     "delta": 0.1875,
+     "ci": [
+      0.0,
+      0.375
+     ],
+     "up": 3,
+     "down": 0,
+     "sign_p": 0.25
+    },
+    "dmin": {
+     "n": 16,
+     "delta": -0.3313516302884285,
+     "ci": [
+      -2.894667479325703,
+      1.7478171640318425
+     ],
+     "up": 11,
+     "down": 5,
+     "sign_p": 0.210113525390625
+    }
+   },
+   "holo_struct": {
+    "hit3": {
+     "n": 16,
+     "delta": 0.125,
+     "ci": [
+      0.0,
+      0.3125
+     ],
+     "up": 2,
+     "down": 0,
+     "sign_p": 0.5
+    },
+    "dmin": {
+     "n": 16,
+     "delta": 0.8573896803337135,
+     "ci": [
+      -0.4041336312108095,
+      2.343362792745426
+     ],
+     "up": 12,
+     "down": 4,
+     "sign_p": 0.076812744140625
+    }
+   },
+   "holo_3di": {
+    "hit3": {
+     "n": 16,
+     "delta": 0.125,
+     "ci": [
+      0.0,
+      0.3125
+     ],
+     "up": 2,
+     "down": 0,
+     "sign_p": 0.5
+    },
+    "dmin": {
+     "n": 16,
+     "delta": -0.14452671220740293,
+     "ci": [
+      -0.6113411691750074,
+      0.1870352065716051
+     ],
+     "up": 6,
+     "down": 10,
+     "sign_p": 0.454498291015625
+    }
+   }
+  },
+  "P2_moved": {
+   "n": 107,
+   "base_hits": 84,
+   "base_rate": 0.7850467289719626,
+   "holo_probs": {
+    "hit3": {
+     "n": 107,
+     "delta": 0.028037383177570093,
+     "ci": [
+      -0.018691588785046728,
+      0.07476635514018691
+     ],
+     "up": 5,
+     "down": 2,
+     "sign_p": 0.453125
+    },
+    "dmin": {
+     "n": 107,
+     "delta": -0.1258389545258046,
+     "ci": [
+      -0.7027456371021289,
+      0.40433584888047813
+     ],
+     "up": 60,
+     "down": 47,
+     "sign_p": 0.2458913146126843
+    }
+   },
+   "holo_frame": {
+    "hit3": {
+     "n": 107,
+     "delta": 0.0,
+     "ci": [
+      -0.04672897196261682,
+      0.056074766355140186
+     ],
+     "up": 4,
+     "down": 4,
+     "sign_p": 1.0
+    },
+    "dmin": {
+     "n": 107,
+     "delta": 0.06111792085736931,
+     "ci": [
+      -0.3013541840995545,
+      0.4587330214121322
+     ],
+     "up": 50,
+     "down": 57,
+     "sign_p": 0.5620926850537896
+    }
+   },
+   "holo_both": {
+    "hit3": {
+     "n": 107,
+     "delta": 0.018691588785046728,
+     "ci": [
+      -0.037383177570093455,
+      0.07476635514018691
+     ],
+     "up": 6,
+     "down": 4,
+     "sign_p": 0.75390625
+    },
+    "dmin": {
+     "n": 107,
+     "delta": -0.4696048830057545,
+     "ci": [
+      -1.110348786471139,
+      0.09820126495630171
+     ],
+     "up": 49,
+     "down": 58,
+     "sign_p": 0.43944010177908255
+    }
+   },
+   "holo_struct": {
+    "hit3": {
+     "n": 107,
+     "delta": 0.037383177570093455,
+     "ci": [
+      -0.009345794392523364,
+      0.09345794392523364
+     ],
+     "up": 6,
+     "down": 2,
+     "sign_p": 0.2890625
+    },
+    "dmin": {
+     "n": 107,
+     "delta": -0.28144641752847843,
+     "ci": [
+      -0.819652842120858,
+      0.21433330468571274
+     ],
+     "up": 46,
+     "down": 61,
+     "sign_p": 0.17564027334487992
+    }
+   },
+   "holo_3di": {
+    "hit3": {
+     "n": 107,
+     "delta": -0.009345794392523364,
+     "ci": [
+      -0.028037383177570093,
+      0.0
+     ],
+     "up": 0,
+     "down": 1,
+     "sign_p": 1.0
+    },
+    "dmin": {
+     "n": 107,
+     "delta": 0.025271717565728675,
+     "ci": [
+      -0.09384401255590087,
+      0.13673153263503615
+     ],
+     "up": 65,
+     "down": 42,
+     "sign_p": 0.03294666029982693
+    }
+   }
+  },
+  "P3_all": {
+   "n": 180,
+   "base_hits": 132,
+   "base_rate": 0.7333333333333333,
+   "holo_probs": {
+    "hit3": {
+     "n": 180,
+     "delta": 0.03888888888888889,
+     "ci": [
+      0.0,
+      0.07777777777777778
+     ],
+     "up": 10,
+     "down": 3,
+     "sign_p": 0.09228515625
+    },
+    "dmin": {
+     "n": 180,
+     "delta": -0.03736247769314725,
+     "ci": [
+      -0.4358477965928158,
+      0.3208422676429624
+     ],
+     "up": 96,
+     "down": 84,
+     "sign_p": 0.4123505574140877
+    }
+   },
+   "holo_frame": {
+    "hit3": {
+     "n": 180,
+     "delta": 0.016666666666666666,
+     "ci": [
+      -0.016666666666666666,
+      0.05
+     ],
+     "up": 7,
+     "down": 4,
+     "sign_p": 0.548828125
+    },
+    "dmin": {
+     "n": 180,
+     "delta": -0.016994155638048646,
+     "ci": [
+      -0.24969688001471127,
+      0.23111615170169197
+     ],
+     "up": 88,
+     "down": 92,
+     "sign_p": 0.8231404466836135
+    }
+   },
+   "holo_both": {
+    "hit3": {
+     "n": 180,
+     "delta": 0.044444444444444446,
+     "ci": [
+      0.0,
+      0.08888888888888889
+     ],
+     "up": 12,
+     "down": 4,
+     "sign_p": 0.076812744140625
+    },
+    "dmin": {
+     "n": 180,
+     "delta": -0.3742311372837204,
+     "ci": [
+      -0.793161850828363,
+      0.02393401792931541
+     ],
+     "up": 87,
+     "down": 93,
+     "sign_p": 0.709499742202283
+    }
+   },
+   "holo_struct": {
+    "hit3": {
+     "n": 180,
+     "delta": 0.05,
+     "ci": [
+      0.011111111111111112,
+      0.09444444444444444
+     ],
+     "up": 12,
+     "down": 3,
+     "sign_p": 0.03515625
+    },
+    "dmin": {
+     "n": 180,
+     "delta": -0.24998146786158226,
+     "ci": [
+      -0.637049790553014,
+      0.11024572217192379
+     ],
+     "up": 86,
+     "down": 94,
+     "sign_p": 0.6019687530156485
+    }
+   },
+   "holo_3di": {
+    "hit3": {
+     "n": 180,
+     "delta": 0.011111111111111112,
+     "ci": [
+      -0.011111111111111112,
+      0.03333333333333333
+     ],
+     "up": 3,
+     "down": 1,
+     "sign_p": 0.625
+    },
+    "dmin": {
+     "n": 180,
+     "delta": 0.02684896387667513,
+     "ci": [
+      -0.12866169052699558,
+      0.16277208942284344
+     ],
+     "up": 104,
+     "down": 76,
+     "sign_p": 0.04387101145390338
+    }
+   }
+  },
+  "control_still": {
+   "n": 27,
+   "base_hits": 13,
+   "base_rate": 0.48148148148148145,
+   "holo_probs": {
+    "hit3": {
+     "n": 27,
+     "delta": 0.037037037037037035,
+     "ci": [
+      0.0,
+      0.1111111111111111
+     ],
+     "up": 1,
+     "down": 0,
+     "sign_p": 1.0
+    },
+    "dmin": {
+     "n": 27,
+     "delta": 0.23032259553863077,
+     "ci": [
+      -0.5075330480781864,
+      1.0094685036223179
+     ],
+     "up": 14,
+     "down": 13,
+     "sign_p": 1.0
+    }
+   },
+   "holo_frame": {
+    "hit3": {
+     "n": 27,
+     "delta": 0.037037037037037035,
+     "ci": [
+      0.0,
+      0.1111111111111111
+     ],
+     "up": 1,
+     "down": 0,
+     "sign_p": 1.0
+    },
+    "dmin": {
+     "n": 27,
+     "delta": -0.11654825880114472,
+     "ci": [
+      -0.3994358052590928,
+      0.12717669317862695
+     ],
+     "up": 14,
+     "down": 13,
+     "sign_p": 1.0
+    }
+   },
+   "holo_both": {
+    "hit3": {
+     "n": 27,
+     "delta": 0.07407407407407407,
+     "ci": [
+      0.0,
+      0.18518518518518517
+     ],
+     "up": 2,
+     "down": 0,
+     "sign_p": 0.5
+    },
+    "dmin": {
+     "n": 27,
+     "delta": 0.057080486066639964,
+     "ci": [
+      -0.6045838871468755,
+      0.7171439978086988
+     ],
+     "up": 15,
+     "down": 12,
+     "sign_p": 0.7011080384254456
+    }
+   },
+   "holo_struct": {
+    "hit3": {
+     "n": 27,
+     "delta": 0.07407407407407407,
+     "ci": [
+      0.0,
+      0.18518518518518517
+     ],
+     "up": 2,
+     "down": 0,
+     "sign_p": 0.5
+    },
+    "dmin": {
+     "n": 27,
+     "delta": -0.09311813928296114,
+     "ci": [
+      -1.1538158761135113,
+      0.7710665307794802
+     ],
+     "up": 16,
+     "down": 11,
+     "sign_p": 0.44206833839416504
+    }
+   },
+   "holo_3di": {
+    "hit3": {
+     "n": 27,
+     "delta": 0.037037037037037035,
+     "ci": [
+      0.0,
+      0.1111111111111111
+     ],
+     "up": 1,
+     "down": 0,
+     "sign_p": 1.0
+    },
+    "dmin": {
+     "n": 27,
+     "delta": -0.012776753919897776,
+     "ci": [
+      -0.856935038576291,
+      0.6288458159658887
+     ],
+     "up": 16,
+     "down": 11,
+     "sign_p": 0.44206833839416504
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "key": "1arl_A",
+   "holo": "3cpa_A",
+   "n": 307,
+   "n_map": 300,
+   "cryptic": false,
+   "rmsd_all": 0.21536112929591222,
+   "rmsd_site": 0.22364512836804995,
+   "n_site": 17,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.267477443709708
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.298701871827495
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.134973613812034
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.167407643312008
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.428412395838711
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.28930269829122
+   }
+  },
+  {
+   "key": "1bk2_A",
+   "holo": "5ihk_A",
+   "n": 57,
+   "n_map": 54,
+   "cryptic": false,
+   "rmsd_all": 0.3002331883687023,
+   "rmsd_site": 0.24327534532318423,
+   "n_site": 5,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.203105811396792
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.027804269417664
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.52044615740194
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.3515621486653
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.362646966259323
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.188278747504504
+   }
+  },
+  {
+   "key": "1bzj_A",
+   "holo": "5qel_A",
+   "n": 297,
+   "n_map": 289,
+   "cryptic": true,
+   "rmsd_all": 1.589653380330151,
+   "rmsd_site": 4.76445173587881,
+   "n_site": 10,
+   "apo": {
+    "hit3": false,
+    "dmin": 20.927146006514068
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.726626821082861
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 25.62794450808001
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.251646560240437
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 23.9981906973644
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 20.901542024026142
+   }
+  },
+  {
+   "key": "1cwq_A",
+   "holo": "1xji_A",
+   "n": 238,
+   "n_map": 225,
+   "cryptic": false,
+   "rmsd_all": 1.4874337007117209,
+   "rmsd_site": 2.773766590602797,
+   "n_site": 6,
+   "apo": {
+    "hit3": false,
+    "dmin": 19.495312421496507
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 18.963579103677056
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 19.812137272239816
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 19.183815358946667
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 19.25847693937688
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 19.632423325162776
+   }
+  },
+  {
+   "key": "1dq2_A",
+   "holo": "1qdc_A",
+   "n": 224,
+   "n_map": 224,
+   "cryptic": false,
+   "rmsd_all": 1.0518814981761482,
+   "rmsd_site": 2.1582547824305904,
+   "n_site": 11,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.405044279772934
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.2170670555236995
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.9165046416856755
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.9520654913731645
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.1751483479828546
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.3685883736329485
+   }
+  },
+  {
+   "key": "1e6k_A",
+   "holo": "3rvr_A",
+   "n": 130,
+   "n_map": 124,
+   "cryptic": false,
+   "rmsd_all": 0.6630542877915236,
+   "rmsd_site": 1.2166497061812331,
+   "n_site": 9,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.827200209216078
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.968809213978277
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.7613608310995033
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.9536914946444726
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.5038496101543997
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.845876994805611
+   }
+  },
+  {
+   "key": "1evy_A",
+   "holo": "1n1e_B",
+   "n": 346,
+   "n_map": 346,
+   "cryptic": false,
+   "rmsd_all": 1.4489077042851657,
+   "rmsd_site": 2.108100455623618,
+   "n_site": 33,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.820438031149776
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.656698194885411
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.372200987630431
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.6892071873385275
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.042185671864733
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.915439953567728
+   }
+  },
+  {
+   "key": "1g59_A",
+   "holo": "1j09_A",
+   "n": 468,
+   "n_map": 465,
+   "cryptic": false,
+   "rmsd_all": 1.9815524966956586,
+   "rmsd_site": 1.716829998588908,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.856885557278001
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.223590985223775
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.428623041985277
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.000128451023638
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.34143096835384
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.877744392177744
+   }
+  },
+  {
+   "key": "1h13_A",
+   "holo": "2b4f_A",
+   "n": 404,
+   "n_map": 403,
+   "cryptic": false,
+   "rmsd_all": 0.267949178757234,
+   "rmsd_site": 0.3219727889747977,
+   "n_site": 5,
+   "apo": {
+    "hit3": true,
+    "dmin": 0.7426762209149547
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 0.8451832815266743
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 0.8057205865312383
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 0.7988725423959206
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 0.7826242801728203
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.100488062084486
+   }
+  },
+  {
+   "key": "1i7n_A",
+   "holo": "1i7l_A",
+   "n": 308,
+   "n_map": 308,
+   "cryptic": false,
+   "rmsd_all": 1.5200552626218582,
+   "rmsd_site": 2.1160588234525264,
+   "n_site": 25,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.461376391373795
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.298357941653485
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.997800714530174
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.721042273991293
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.855838468260311
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.790389753490355
+   }
+  },
+  {
+   "key": "1k47_D",
+   "holo": "3gon_A",
+   "n": 322,
+   "n_map": 320,
+   "cryptic": false,
+   "rmsd_all": 1.7729408118572778,
+   "rmsd_site": 2.2311607084390688,
+   "n_site": 14,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.6443551528974263
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.053900036802587
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.6894226668611396
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.183692484400636
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.1686833455465817
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.6411435125333456
+   }
+  },
+  {
+   "key": "1ksg_B",
+   "holo": "4jv6_B",
+   "n": 128,
+   "n_map": 127,
+   "cryptic": false,
+   "rmsd_all": 2.852822935323728,
+   "rmsd_site": 4.626246954389276,
+   "n_site": 31,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.7695576282669485
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.841154734386776
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.73986300210769
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.9853499399196406
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.9666775808242813
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.7625035916062957
+   }
+  },
+  {
+   "key": "1kx9_A",
+   "holo": "1n8v_B",
+   "n": 108,
+   "n_map": 100,
+   "cryptic": false,
+   "rmsd_all": 2.5892066910887968,
+   "rmsd_site": 1.776586781188652,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.916348991739568
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.12291629495449
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.647472006435924
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.832826223594994
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.646549032400771
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.787846805734274
+   }
+  },
+  {
+   "key": "1kxr_A",
+   "holo": "2g8j_A",
+   "n": 320,
+   "n_map": 319,
+   "cryptic": false,
+   "rmsd_all": 1.239716911943449,
+   "rmsd_site": 1.8354102401345376,
+   "n_site": 19,
+   "apo": {
+    "hit3": true,
+    "dmin": 1.665014493238775
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 1.8704022178724606
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.1569459088076997
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.0485746454487197
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.147903410354187
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 1.825143516921907
+   }
+  },
+  {
+   "key": "1lbe_B",
+   "holo": "3i9l_A",
+   "n": 248,
+   "n_map": 247,
+   "cryptic": false,
+   "rmsd_all": 0.6851050244959676,
+   "rmsd_site": 2.0962344541946187,
+   "n_site": 20,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.497196058270346
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.1924003334176545
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.658902176248392
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.7070506354304413
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.681474995823616
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.4104425426745095
+   }
+  },
+  {
+   "key": "1m5w_D",
+   "holo": "1ixn_A",
+   "n": 242,
+   "n_map": 242,
+   "cryptic": false,
+   "rmsd_all": 1.9846029655430357,
+   "rmsd_site": 4.828760446946112,
+   "n_site": 21,
+   "apo": {
+    "hit3": true,
+    "dmin": 1.7609728384937773
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 1.9198847193161328
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.212741790615822
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.245783184904904
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.4061585782147406
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 1.7677256639011596
+   }
+  },
+  {
+   "key": "1nd7_A",
+   "holo": "8ei4_A",
+   "n": 374,
+   "n_map": 365,
+   "cryptic": false,
+   "rmsd_all": 1.1719606021944935,
+   "rmsd_site": 3.1376074438745456,
+   "n_site": 4,
+   "apo": {
+    "hit3": false,
+    "dmin": 30.560993964478495
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 31.17274020683202
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 30.872996888709093
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 31.20826656738378
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 31.502393318956624
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 29.463226838271172
+   }
+  },
+  {
+   "key": "1p4o_B",
+   "holo": "1jqh_A",
+   "n": 314,
+   "n_map": 290,
+   "cryptic": false,
+   "rmsd_all": 3.6936506496972807,
+   "rmsd_site": 3.083622081245509,
+   "n_site": 28,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.891772762227542
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.179767376494077
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.227055270705911
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.212755277744983
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.9619873265108545
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.02180871198918
+   }
+  },
+  {
+   "key": "1p4v_A",
+   "holo": "4r4y_A",
+   "n": 296,
+   "n_map": 291,
+   "cryptic": false,
+   "rmsd_all": 1.4524373992838593,
+   "rmsd_site": 0.8363613021729571,
+   "n_site": 16,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.2733333850644573
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.3088332043279607
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.9349640871285056
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.2960636204464384
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.1370750851746667
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.3005529708457737
+   }
+  },
+  {
+   "key": "1p9o_A",
+   "holo": "7edz_C",
+   "n": 269,
+   "n_map": 269,
+   "cryptic": false,
+   "rmsd_all": 1.5305224640791684,
+   "rmsd_site": 2.6304051617812156,
+   "n_site": 16,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.149449537766968
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.513097971825953
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.712923908399718
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 7.505909949445812
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 7.5131509585922345
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.1556574458366695
+   }
+  },
+  {
+   "key": "1pu5_C",
+   "holo": "2ag2_B",
+   "n": 161,
+   "n_map": 161,
+   "cryptic": false,
+   "rmsd_all": 1.4168777317068224,
+   "rmsd_site": 2.444402942746221,
+   "n_site": 11,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.2164478914311068
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.799085108542761
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.951300134359442
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.548234714027868
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.837961322901437
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.5066778696913077
+   }
+  },
+  {
+   "key": "1rjb_A",
+   "holo": "6jqr_A",
+   "n": 298,
+   "n_map": 289,
+   "cryptic": false,
+   "rmsd_all": 0.7642065903959455,
+   "rmsd_site": 0.6590710400199729,
+   "n_site": 16,
+   "apo": {
+    "hit3": true,
+    "dmin": 1.2180168701857077
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 1.2180816624342765
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 1.7949606906822209
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 1.7952977180403267
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 1.7991237647310576
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 1.218422332852219
+   }
+  },
+  {
+   "key": "1rtc_A",
+   "holo": "4q2v_A",
+   "n": 268,
+   "n_map": 259,
+   "cryptic": false,
+   "rmsd_all": 0.697856651033535,
+   "rmsd_site": 0.6638367740470347,
+   "n_site": 6,
+   "apo": {
+    "hit3": false,
+    "dmin": 13.518328633499392
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 17.05573875130147
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 12.984157544091621
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 16.966479109637913
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 16.831828400207623
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 17.38390951049809
+   }
+  },
+  {
+   "key": "1se8_A",
+   "holo": "3udg_C",
+   "n": 213,
+   "n_map": 206,
+   "cryptic": false,
+   "rmsd_all": 0.9250761704573557,
+   "rmsd_site": 0.7949499868700736,
+   "n_site": 3,
+   "apo": {
+    "hit3": false,
+    "dmin": 8.720973285198841
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 11.729767434513043
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 8.383112787330253
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 11.90687570434807
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 11.327029402129439
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 10.679816209181052
+   }
+  },
+  {
+   "key": "1uka_A",
+   "holo": "1iup_A",
+   "n": 271,
+   "n_map": 271,
+   "cryptic": false,
+   "rmsd_all": 0.18783610192846692,
+   "rmsd_site": 0.6187080104108406,
+   "n_site": 6,
+   "apo": {
+    "hit3": false,
+    "dmin": 8.479199674948578
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 8.034971808977373
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 7.137324054481738
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.642152538043794
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.65372781867948
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 8.45689981650818
+   }
+  },
+  {
+   "key": "1vsn_A",
+   "holo": "6pxf_A",
+   "n": 215,
+   "n_map": 201,
+   "cryptic": false,
+   "rmsd_all": 0.33192199003172734,
+   "rmsd_site": 0.37160426426348314,
+   "n_site": 5,
+   "apo": {
+    "hit3": false,
+    "dmin": 17.591067401171813
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 23.563580524698065
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 17.802704077904508
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 18.572871733954326
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 18.57512630137174
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 17.61264157901337
+   }
+  },
+  {
+   "key": "1x2g_C",
+   "holo": "4tvy_B",
+   "n": 337,
+   "n_map": 318,
+   "cryptic": false,
+   "rmsd_all": 1.1361947504768417,
+   "rmsd_site": 0.7202645636150641,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.8465737400689326
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.633796773970411
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.336063568398563
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.1080012318309524
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.127024986053083
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.8392999347257044
+   }
+  },
+  {
+   "key": "1xgd_A",
+   "holo": "2pdf_A",
+   "n": 315,
+   "n_map": 311,
+   "cryptic": false,
+   "rmsd_all": 2.3241511373133634,
+   "rmsd_site": 3.7563863769607426,
+   "n_site": 51,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.08524682071455
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.98571458348122
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.6758980540819697
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.117274256667455
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.109802531595988
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.5649184541029943
+   }
+  },
+  {
+   "key": "1xjf_A",
+   "holo": "1xjj_B",
+   "n": 619,
+   "n_map": 609,
+   "cryptic": false,
+   "rmsd_all": 0.6794501781079534,
+   "rmsd_site": 1.45547428178088,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.450175643491689
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.53733344159441
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.687022666719078
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.438839261611654
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.417059911173058
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.631754104777751
+   }
+  },
+  {
+   "key": "1xqv_A",
+   "holo": "1xro_A",
+   "n": 290,
+   "n_map": 288,
+   "cryptic": false,
+   "rmsd_all": 1.94001385667013,
+   "rmsd_site": 2.049729646388274,
+   "n_site": 22,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.001095886655731
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.5435245527466486
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 1.243835942075167
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 1.5088188901604311
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.124994951345451
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.0477526861137694
+   }
+  },
+  {
+   "key": "1xtc_A",
+   "holo": "2a5f_B",
+   "n": 192,
+   "n_map": 180,
+   "cryptic": false,
+   "rmsd_all": 3.020605829365915,
+   "rmsd_site": 2.4398478966960293,
+   "n_site": 18,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.638738591952921
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.9061765115140235
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.286290083699066
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.250700864792003
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.252176297533363
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.626369190456014
+   }
+  },
+  {
+   "key": "1zm0_A",
+   "holo": "2i5c_B",
+   "n": 96,
+   "n_map": 94,
+   "cryptic": false,
+   "rmsd_all": 0.896088406556134,
+   "rmsd_site": 0.8725616651465548,
+   "n_site": 11,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.044469199862773
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.968624451227097
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.6384114696653755
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.554472288570232
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.4512838824067553
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.0374875875149145
+   }
+  },
+  {
+   "key": "2aka_A",
+   "holo": "1lvk_A",
+   "n": 764,
+   "n_map": 731,
+   "cryptic": false,
+   "rmsd_all": 3.532112236105773,
+   "rmsd_site": 4.478776992419245,
+   "n_site": 32,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.3166228069030472
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 1.9979641186604196
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.393942170071538
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.783226805986866
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.780945802184617
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.3137810559051832
+   }
+  },
+  {
+   "key": "2d05_A",
+   "holo": "5hwa_A",
+   "n": 259,
+   "n_map": 257,
+   "cryptic": false,
+   "rmsd_all": 2.133411863604668,
+   "rmsd_site": 2.7567804264971882,
+   "n_site": 22,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.264203297438972
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.542487810100716
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.033158616444261
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.258422626915516
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.900282276607999
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.38873078807153
+   }
+  },
+  {
+   "key": "2dfp_A",
+   "holo": "6fqn_A",
+   "n": 533,
+   "n_map": 531,
+   "cryptic": false,
+   "rmsd_all": 0.47734909527336133,
+   "rmsd_site": 1.800455258037727,
+   "n_site": 35,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.335495917672622
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.3116173784507135
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.693446933733528
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.663059675514992
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.538819407670858
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.326782932880208
+   }
+  },
+  {
+   "key": "2fem_A",
+   "holo": "1kdp_B",
+   "n": 212,
+   "n_map": 210,
+   "cryptic": false,
+   "rmsd_all": 2.9428204924022032,
+   "rmsd_site": 2.4031709324088917,
+   "n_site": 18,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.183993247500231
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.704339208405751
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.986808253183772
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.359576804041519
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.362310373420601
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.1811867388541755
+   }
+  },
+  {
+   "key": "2fhz_B",
+   "holo": "2djh_A",
+   "n": 93,
+   "n_map": 92,
+   "cryptic": false,
+   "rmsd_all": 1.5932843045183627,
+   "rmsd_site": 1.8487068540964224,
+   "n_site": 14,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.49131735127015
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.768115147977916
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.894770777288946
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.1470508826205235
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.2014204417284
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.512498059887203
+   }
+  },
+  {
+   "key": "2h7s_A",
+   "holo": "4jx1_F",
+   "n": 405,
+   "n_map": 399,
+   "cryptic": false,
+   "rmsd_all": 1.6239274272797768,
+   "rmsd_site": 3.160055031584185,
+   "n_site": 11,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.244829136145581
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.79260661027983
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.527557428900665
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 8.783305714272316
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 7.453533068060065
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.430852861116828
+   }
+  },
+  {
+   "key": "2i3a_D",
+   "holo": "7nnr_B",
+   "n": 347,
+   "n_map": 344,
+   "cryptic": false,
+   "rmsd_all": 0.710758794129516,
+   "rmsd_site": 1.768189495714764,
+   "n_site": 11,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.6238782295716625
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 10.302124786161142
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.637445298119746
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.347528077738758
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 10.592931556188253
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.626560842923765
+   }
+  },
+  {
+   "key": "2i3r_A",
+   "holo": "2i4g_A",
+   "n": 286,
+   "n_map": 282,
+   "cryptic": false,
+   "rmsd_all": 0.8997740746093285,
+   "rmsd_site": 1.7340227992391557,
+   "n_site": 22,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.923702247246606
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.958715960910139
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.9947613036875658
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.8935115745602586
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.908040321730335
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.896687790642849
+   }
+  },
+  {
+   "key": "2iyt_A",
+   "holo": "3baf_A",
+   "n": 175,
+   "n_map": 165,
+   "cryptic": false,
+   "rmsd_all": 3.86979423740925,
+   "rmsd_site": 4.754763178700877,
+   "n_site": 19,
+   "apo": {
+    "hit3": true,
+    "dmin": 0.19349349349532532
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 0.8349501839779463
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.716834401190784
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.608919192452321
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.61931430556059
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 0.24247840372246077
+   }
+  },
+  {
+   "key": "2phz_A",
+   "holo": "2xuz_A",
+   "n": 277,
+   "n_map": 275,
+   "cryptic": false,
+   "rmsd_all": 2.2938479329235273,
+   "rmsd_site": 2.8950600690997716,
+   "n_site": 17,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.047434066304473
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.383764909984268
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.269949843463756
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.323293588483754
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.332893516357524
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 7.0740601818439695
+   }
+  },
+  {
+   "key": "2pkf_A",
+   "holo": "2pkk_A",
+   "n": 332,
+   "n_map": 331,
+   "cryptic": false,
+   "rmsd_all": 5.133623560975874,
+   "rmsd_site": 2.879032390505123,
+   "n_site": 18,
+   "apo": {
+    "hit3": false,
+    "dmin": 8.140335928123244
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 8.625001616774966
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.519511246790361
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.602479244033038
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.632905580487069
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 8.122526555103919
+   }
+  },
+  {
+   "key": "2pwz_G",
+   "holo": "1ib6_A",
+   "n": 312,
+   "n_map": 310,
+   "cryptic": false,
+   "rmsd_all": 1.5665207260591294,
+   "rmsd_site": 1.2151807595129431,
+   "n_site": 31,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.8985934237264455
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.87746238895504
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.2042997675085925
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.109830862729647
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.108182599843363
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.899368434102663
+   }
+  },
+  {
+   "key": "2qbv_A",
+   "holo": "2w1a_C",
+   "n": 73,
+   "n_map": 73,
+   "cryptic": false,
+   "rmsd_all": 1.2412767247116863,
+   "rmsd_site": 2.1676126704043446,
+   "n_site": 14,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.775442926012421
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.4787795015202723
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.2404012155430415
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.804254926311177
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.980569740693708
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.778521652980913
+   }
+  },
+  {
+   "key": "2rfj_B",
+   "holo": "7bjy_A",
+   "n": 106,
+   "n_map": 104,
+   "cryptic": true,
+   "rmsd_all": 3.2736269928867237,
+   "rmsd_site": 4.4893132284307615,
+   "n_site": 12,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.3092428368505735
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.413812092320403
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.811470712880767
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.655599668943053
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.82288547794871
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.9838637529670424
+   }
+  },
+  {
+   "key": "2v6m_D",
+   "holo": "2xxj_D",
+   "n": 303,
+   "n_map": 298,
+   "cryptic": false,
+   "rmsd_all": 1.5932819356522614,
+   "rmsd_site": 2.4624791205293537,
+   "n_site": 34,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.631567257083435
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.868015024912027
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.8530832292508888
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.099580728773375
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.100900759969763
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.687231367988235
+   }
+  },
+  {
+   "key": "2vl2_C",
+   "holo": "4k7n_C",
+   "n": 161,
+   "n_map": 161,
+   "cryptic": false,
+   "rmsd_all": 2.3027573593362978,
+   "rmsd_site": 3.5114246250614647,
+   "n_site": 10,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.672536738825674
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.001350210324118
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.2278645659940373
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.458101021927484
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.0752226259237974
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.625760187305855
+   }
+  },
+  {
+   "key": "2vqz_F",
+   "holo": "4nce_A",
+   "n": 160,
+   "n_map": 160,
+   "cryptic": false,
+   "rmsd_all": 1.3761929738620604,
+   "rmsd_site": 3.454674901793669,
+   "n_site": 7,
+   "apo": {
+    "hit3": false,
+    "dmin": 9.21747166819472
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 8.616930935800294
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 9.11350891840853
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 8.779389761887854
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 7.754411115238259
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 10.351826540962064
+   }
+  },
+  {
+   "key": "2w8n_A",
+   "holo": "2w8q_A",
+   "n": 480,
+   "n_map": 479,
+   "cryptic": true,
+   "rmsd_all": 1.110034215375845,
+   "rmsd_site": 3.1214927599583517,
+   "n_site": 11,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.92092711352487
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.397096062866194
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.615028915782627
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.762021060434437
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.7453782208743887
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.035334007617587
+   }
+  },
+  {
+   "key": "2x47_A",
+   "holo": "6lh4_D",
+   "n": 229,
+   "n_map": 229,
+   "cryptic": false,
+   "rmsd_all": 1.605569500114854,
+   "rmsd_site": 1.8318218403594713,
+   "n_site": 26,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.8250800178185766
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.5405033762713445
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.7687865437541967
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.393678271916248
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 1.859116236865965
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.528976213317784
+   }
+  },
+  {
+   "key": "2xsa_A",
+   "holo": "2xsb_A",
+   "n": 443,
+   "n_map": 424,
+   "cryptic": false,
+   "rmsd_all": 0.6800365104606204,
+   "rmsd_site": 1.670628007141049,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.0174898917183475
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.9967869369505853
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.5327175733312295
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.529458980685957
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.519198201962728
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.038165122667817
+   }
+  },
+  {
+   "key": "2zj7_A",
+   "holo": "3a70_C",
+   "n": 616,
+   "n_map": 615,
+   "cryptic": false,
+   "rmsd_all": 3.6049844048204043,
+   "rmsd_site": 4.216775196232423,
+   "n_site": 8,
+   "apo": {
+    "hit3": false,
+    "dmin": 11.072487837311682
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.6857711903944
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 7.580064907784775
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 10.326429853698414
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 10.231906589222737
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 10.448534113776649
+   }
+  },
+  {
+   "key": "3a0x_A",
+   "holo": "3a0t_A",
+   "n": 149,
+   "n_map": 149,
+   "cryptic": false,
+   "rmsd_all": 1.4778758352211636,
+   "rmsd_site": 3.270425313551446,
+   "n_site": 21,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.170709829584715
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.688612357084958
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.529922681169813
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.586657401293363
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.955853581800696
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.1607829109490027
+   }
+  },
+  {
+   "key": "3bjp_A",
+   "holo": "4n9v_A",
+   "n": 295,
+   "n_map": 295,
+   "cryptic": false,
+   "rmsd_all": 0.17238610630047002,
+   "rmsd_site": 0.17230567280522516,
+   "n_site": 5,
+   "apo": {
+    "hit3": false,
+    "dmin": 12.502039843909177
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 12.494337882197032
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 12.1980391763935
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 12.192866755814771
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 12.197086545796608
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 12.495533143924074
+   }
+  },
+  {
+   "key": "3f4k_A",
+   "holo": "3t0i_A",
+   "n": 254,
+   "n_map": 245,
+   "cryptic": false,
+   "rmsd_all": 1.035212437020995,
+   "rmsd_site": 1.8523423626209354,
+   "n_site": 19,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.618758448899795
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.146737822735686
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.110872673695245
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.7099284264741277
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.7164662040516694
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.161830593678444
+   }
+  },
+  {
+   "key": "3flg_A",
+   "holo": "5nv0_B",
+   "n": 135,
+   "n_map": 131,
+   "cryptic": false,
+   "rmsd_all": 0.6802429470309433,
+   "rmsd_site": 1.8076136735139074,
+   "n_site": 9,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.787433112057372
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.713264164008385
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.969652135411996
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.846792036833531
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.969666357072272
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.669008339094723
+   }
+  },
+  {
+   "key": "3fzo_A",
+   "holo": "3fzt_A",
+   "n": 262,
+   "n_map": 257,
+   "cryptic": false,
+   "rmsd_all": 1.1857894435055432,
+   "rmsd_site": 1.8164037457699498,
+   "n_site": 34,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.767361588467153
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.51407123494755
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.441355948194033
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.036753616411323
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.823688416215631
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.547137209117817
+   }
+  },
+  {
+   "key": "3gdg_B",
+   "holo": "7krg_A",
+   "n": 267,
+   "n_map": 266,
+   "cryptic": false,
+   "rmsd_all": 1.0222260203275075,
+   "rmsd_site": 1.9148051130715285,
+   "n_site": 32,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.833415440695601
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.8686029355873357
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.0744802199980983
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 1.8482832640373488
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 1.8507331259037556
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.6434757406100573
+   }
+  },
+  {
+   "key": "3h8a_B",
+   "holo": "6bfy_A",
+   "n": 430,
+   "n_map": 430,
+   "cryptic": false,
+   "rmsd_all": 1.4936780320874945,
+   "rmsd_site": 3.6731694502950423,
+   "n_site": 18,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.240159835220865
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.949464281406443
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.007982602295664
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.284020834635347
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.72789522537834
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.23769818485842
+   }
+  },
+  {
+   "key": "3i8s_B",
+   "holo": "3i8x_A",
+   "n": 261,
+   "n_map": 258,
+   "cryptic": false,
+   "rmsd_all": 1.3849744552656298,
+   "rmsd_site": 2.872569777608415,
+   "n_site": 16,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.744030076042571
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.4976945418707857
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.7693794075777767
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.8046727747086218
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.7611238878945716
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.240200862674445
+   }
+  },
+  {
+   "key": "3idh_A",
+   "holo": "4no7_A",
+   "n": 453,
+   "n_map": 445,
+   "cryptic": false,
+   "rmsd_all": 0.715590795005169,
+   "rmsd_site": 2.353200016196387,
+   "n_site": 22,
+   "apo": {
+    "hit3": false,
+    "dmin": 19.68051116862693
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 21.091227856471676
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 19.097249205079493
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 21.056168498885647
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 21.05904148004288
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 19.69665047835344
+   }
+  },
+  {
+   "key": "3jzg_A",
+   "holo": "7qk4_A",
+   "n": 359,
+   "n_map": 346,
+   "cryptic": true,
+   "rmsd_all": 0.7090578205666122,
+   "rmsd_site": 0.43144452923653487,
+   "n_site": 12,
+   "apo": {
+    "hit3": false,
+    "dmin": 8.212136402493796
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.094121763390167
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 8.600876238135745
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.464949305155511
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.586216368397593
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 7.726372531284073
+   }
+  },
+  {
+   "key": "3k01_A",
+   "holo": "3k02_A",
+   "n": 391,
+   "n_map": 388,
+   "cryptic": false,
+   "rmsd_all": 3.1486584537174442,
+   "rmsd_site": 3.113556817673357,
+   "n_site": 28,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.439448062702531
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.035552368306398
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.1929754984244543
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.038327033304713
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.64598477132422
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.457910449608921
+   }
+  },
+  {
+   "key": "3ly8_A",
+   "holo": "3lya_A",
+   "n": 323,
+   "n_map": 317,
+   "cryptic": true,
+   "rmsd_all": 1.2459457835940142,
+   "rmsd_site": 3.5612810697024635,
+   "n_site": 5,
+   "apo": {
+    "hit3": false,
+    "dmin": 29.101134700904343
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 38.675094455477854
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 29.276744097373935
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 38.29566218795132
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 38.22901097808393
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 30.064538824689116
+   }
+  },
+  {
+   "key": "3mwg_B",
+   "holo": "3mwf_A",
+   "n": 274,
+   "n_map": 274,
+   "cryptic": false,
+   "rmsd_all": 1.4748718684792028,
+   "rmsd_site": 3.916163001221201,
+   "n_site": 16,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.3492039104217035
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.157712547870888
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.405793125232762
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.525099594186481
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.556024069814932
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.349380376474527
+   }
+  },
+  {
+   "key": "3n4u_A",
+   "holo": "6cd7_B",
+   "n": 301,
+   "n_map": 297,
+   "cryptic": false,
+   "rmsd_all": 2.4019711138122393,
+   "rmsd_site": 3.3997247909354433,
+   "n_site": 20,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.391181960020599
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.341752999581635
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 7.944939318028519
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 8.347141299103923
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 8.338432831661436
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 7.394475613417526
+   }
+  },
+  {
+   "key": "3nx1_B",
+   "holo": "3nx2_A",
+   "n": 165,
+   "n_map": 162,
+   "cryptic": true,
+   "rmsd_all": 0.9931855792536178,
+   "rmsd_site": 2.248115103409428,
+   "n_site": 10,
+   "apo": {
+    "hit3": true,
+    "dmin": 1.1609711151531599
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 1.3436685386285312
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.3246501034002733
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.5792709049045186
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.5684420335348768
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 1.1226594192979937
+   }
+  },
+  {
+   "key": "3pbf_A",
+   "holo": "4wux_A",
+   "n": 145,
+   "n_map": 136,
+   "cryptic": true,
+   "rmsd_all": 0.8045399696197149,
+   "rmsd_site": 1.879874461564409,
+   "n_site": 7,
+   "apo": {
+    "hit3": false,
+    "dmin": 11.784769324958003
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 12.0433705838026
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 12.09312818209293
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 12.348501934758687
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 12.34048935668237
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 11.76746333547653
+   }
+  },
+  {
+   "key": "3rwv_A",
+   "holo": "2evl_A",
+   "n": 205,
+   "n_map": 204,
+   "cryptic": false,
+   "rmsd_all": 1.2550255112195712,
+   "rmsd_site": 1.5542337223266747,
+   "n_site": 18,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.244625999449404
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.6025677925551483
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.46869862178775
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.550859455455111
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.314685244516297
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.087372769765399
+   }
+  },
+  {
+   "key": "3st6_C",
+   "holo": "3rv6_B",
+   "n": 424,
+   "n_map": 411,
+   "cryptic": false,
+   "rmsd_all": 1.7076330152959143,
+   "rmsd_site": 2.4335458705763258,
+   "n_site": 30,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.984864786657974
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.323986870768996
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 8.746497809915315
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.778341125872779
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.769000469797918
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 7.960858829365748
+   }
+  },
+  {
+   "key": "3t8b_A",
+   "holo": "3t8a_B",
+   "n": 235,
+   "n_map": 232,
+   "cryptic": false,
+   "rmsd_all": 2.3983341269371783,
+   "rmsd_site": 2.250209345764045,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.364483610597785
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.538434766930777
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.5207505135804107
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 7.613876851439655
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 7.770380375040564
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.4953901895267485
+   }
+  },
+  {
+   "key": "3tpo_A",
+   "holo": "4u54_A",
+   "n": 438,
+   "n_map": 421,
+   "cryptic": false,
+   "rmsd_all": 0.3941365262051846,
+   "rmsd_site": 0.2611408334842899,
+   "n_site": 8,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.655451619527421
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.311443199369561
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.96911860631043
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.367119080704533
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.3552380751704183
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.66400394580889
+   }
+  },
+  {
+   "key": "3ugk_A",
+   "holo": "3uh1_A",
+   "n": 372,
+   "n_map": 367,
+   "cryptic": false,
+   "rmsd_all": 3.184240128906672,
+   "rmsd_site": 2.7392871023075007,
+   "n_site": 38,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.325297778176544
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.1955635878987785
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.3488062797989224
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.150520767499701
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.832952036706459
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.69772962054811
+   }
+  },
+  {
+   "key": "3uyi_A",
+   "holo": "3v0s_A",
+   "n": 312,
+   "n_map": 280,
+   "cryptic": false,
+   "rmsd_all": 9.439469890624329,
+   "rmsd_site": 5.295523003507352,
+   "n_site": 18,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.550931343311936
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.551404547590304
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 7.57422019564649
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.346508507469742
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.338867251791423
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.551104635570373
+   }
+  },
+  {
+   "key": "3v55_A",
+   "holo": "7ak0_A",
+   "n": 368,
+   "n_map": 352,
+   "cryptic": false,
+   "rmsd_all": 1.627441054071535,
+   "rmsd_site": 2.0133221674953825,
+   "n_site": 29,
+   "apo": {
+    "hit3": false,
+    "dmin": 23.44546331617308
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.449723705786933
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 24.94298873477939
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.726901481603587
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.0345307547455835
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 24.29548700099103
+   }
+  },
+  {
+   "key": "3vgm_A",
+   "holo": "3vgl_A",
+   "n": 312,
+   "n_map": 312,
+   "cryptic": false,
+   "rmsd_all": 1.7098180892479407,
+   "rmsd_site": 2.6111749963105932,
+   "n_site": 19,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.965911225328713
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.586988945687821
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.3851549197887247
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.416518423693594
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.426616555828845
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.480944671535262
+   }
+  },
+  {
+   "key": "3w90_A",
+   "holo": "7ckj_A",
+   "n": 198,
+   "n_map": 196,
+   "cryptic": false,
+   "rmsd_all": 4.204250327868245,
+   "rmsd_site": 3.841191066477513,
+   "n_site": 19,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.989246479437367
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.102345070204593
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 1.0690491392078956
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.346033948629269
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.326677225848863
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.301040500575625
+   }
+  },
+  {
+   "key": "3wb9_C",
+   "holo": "3wbf_A",
+   "n": 297,
+   "n_map": 297,
+   "cryptic": false,
+   "rmsd_all": 1.9723386842586506,
+   "rmsd_site": 2.0746407898846124,
+   "n_site": 28,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.216148130330515
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.924787826395605
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.802163757064201
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.577897920345076
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.967904313617899
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.235834168529549
+   }
+  },
+  {
+   "key": "4aem_A",
+   "holo": "4afd_A",
+   "n": 126,
+   "n_map": 126,
+   "cryptic": false,
+   "rmsd_all": 1.0091705278247258,
+   "rmsd_site": 3.791780652378367,
+   "n_site": 6,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.105843871907839
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.2028131099074395
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.296422308948651
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.449009134150967
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.423177089038369
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.100600656081453
+   }
+  },
+  {
+   "key": "4amv_B",
+   "holo": "2j6h_A",
+   "n": 608,
+   "n_map": 607,
+   "cryptic": false,
+   "rmsd_all": 3.362938958068971,
+   "rmsd_site": 2.5581234925854366,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.137649960611148
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.3211787061673386
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 1.3339833499093814
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 1.3488091877538333
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 1.5839142663164698
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.128142767593344
+   }
+  },
+  {
+   "key": "4bg8_A",
+   "holo": "4bgb_A",
+   "n": 314,
+   "n_map": 314,
+   "cryptic": false,
+   "rmsd_all": 0.6586543326939305,
+   "rmsd_site": 1.9622031436685996,
+   "n_site": 16,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.9054302424405347
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.804056366495882
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.5578746267396135
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.823536781273911
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.122003012459313
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.37712128844519
+   }
+  },
+  {
+   "key": "4cmw_B",
+   "holo": "3wqm_A",
+   "n": 286,
+   "n_map": 283,
+   "cryptic": false,
+   "rmsd_all": 1.0613710219964019,
+   "rmsd_site": 1.3721337487186391,
+   "n_site": 19,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.603805933043736
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.604940526491536
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.247451097266097
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.4178719470693104
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.8426212779135214
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 7.549246972363736
+   }
+  },
+  {
+   "key": "4dnc_B",
+   "holo": "6oin_A",
+   "n": 267,
+   "n_map": 261,
+   "cryptic": false,
+   "rmsd_all": 1.167186448007695,
+   "rmsd_site": 2.058528690873986,
+   "n_site": 26,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.560661732785624
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.508153295011579
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.4853640663668815
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.431294807484923
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.4626591849948785
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.503233245421256
+   }
+  },
+  {
+   "key": "4e1y_A",
+   "holo": "4f10_A",
+   "n": 353,
+   "n_map": 352,
+   "cryptic": false,
+   "rmsd_all": 2.111500322694207,
+   "rmsd_site": 2.8650614155507657,
+   "n_site": 5,
+   "apo": {
+    "hit3": false,
+    "dmin": 9.510791822742075
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 9.780406778944544
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 8.737404902980364
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 8.902534791669757
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 8.945502145267994
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 9.483572951887787
+   }
+  },
+  {
+   "key": "4fkm_B",
+   "holo": "4fil_A",
+   "n": 213,
+   "n_map": 201,
+   "cryptic": false,
+   "rmsd_all": 1.732385473979182,
+   "rmsd_site": 1.8719776561700199,
+   "n_site": 16,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.1009724758015125
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.387269046319558
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.579044336466435
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.111936104965543
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.128483503090307
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.189485709371835
+   }
+  },
+  {
+   "key": "4gpi_C",
+   "holo": "5y2i_B",
+   "n": 235,
+   "n_map": 233,
+   "cryptic": false,
+   "rmsd_all": 1.2247039140230347,
+   "rmsd_site": 3.324031115988454,
+   "n_site": 24,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.4213960887694945
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.99726278199888
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 8.545249167822377
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 8.35137170949822
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.8604951542229475
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.561575303493436
+   }
+  },
+  {
+   "key": "4gv9_A",
+   "holo": "7v38_B",
+   "n": 198,
+   "n_map": 197,
+   "cryptic": false,
+   "rmsd_all": 2.427677690431439,
+   "rmsd_site": 0.5821046792262531,
+   "n_site": 5,
+   "apo": {
+    "hit3": false,
+    "dmin": 21.99338373716965
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 20.62125666530313
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 22.577802002788456
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 21.29128909718912
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 22.833860023687688
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 20.614821960510355
+   }
+  },
+  {
+   "key": "4hye_A",
+   "holo": "4zms_A",
+   "n": 200,
+   "n_map": 200,
+   "cryptic": false,
+   "rmsd_all": 11.355398969976395,
+   "rmsd_site": 10.257570554718363,
+   "n_site": 4,
+   "apo": {
+    "hit3": false,
+    "dmin": 10.76485112131397
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 10.992912586347762
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 11.880619638107275
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 12.381316515899535
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 12.204885158568938
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 11.210082989882952
+   }
+  },
+  {
+   "key": "4ikv_A",
+   "holo": "4ikz_A",
+   "n": 492,
+   "n_map": 483,
+   "cryptic": false,
+   "rmsd_all": 0.8400810836100685,
+   "rmsd_site": 0.6504322293569677,
+   "n_site": 10,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.927585783652919
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.505171057973262
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.448776283057993
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.350705347811106
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.738085829286652
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.2509556912335515
+   }
+  },
+  {
+   "key": "4ilg_A",
+   "holo": "7fmw_B",
+   "n": 321,
+   "n_map": 300,
+   "cryptic": false,
+   "rmsd_all": 1.278808197231713,
+   "rmsd_site": 2.9341712798497177,
+   "n_site": 42,
+   "apo": {
+    "hit3": false,
+    "dmin": 9.856270503331194
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 9.534707401609374
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 9.952001990427528
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 9.622034891354053
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 9.767696125180766
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 9.899085042724298
+   }
+  },
+  {
+   "key": "4j4e_F",
+   "holo": "2pys_A",
+   "n": 101,
+   "n_map": 96,
+   "cryptic": false,
+   "rmsd_all": 23.39931985782804,
+   "rmsd_site": 11.633171392153457,
+   "n_site": 10,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.628281983682486
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.124801432428774
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.27701233905961
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.721729978867159
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.072549829987067
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.640950951165451
+   }
+  },
+  {
+   "key": "4jax_F",
+   "holo": "3o8m_A",
+   "n": 459,
+   "n_map": 459,
+   "cryptic": false,
+   "rmsd_all": 2.3885794518382593,
+   "rmsd_site": 2.8553520692154586,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.083876371838649
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.197671188158863
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.926205036326276
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.790557935792372
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.855951565599352
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.179335265604017
+   }
+  },
+  {
+   "key": "4jfr_C",
+   "holo": "4jhx_A",
+   "n": 334,
+   "n_map": 334,
+   "cryptic": false,
+   "rmsd_all": 1.2376352022665609,
+   "rmsd_site": 2.1774467930810575,
+   "n_site": 14,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.628980569184343
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.222296437761959
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.294728438686976
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.6638014477722134
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.662086492650977
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 7.632751569640183
+   }
+  },
+  {
+   "key": "4kmy_A",
+   "holo": "4kn0_A",
+   "n": 207,
+   "n_map": 205,
+   "cryptic": false,
+   "rmsd_all": 1.2368499061434153,
+   "rmsd_site": 1.5776450189899571,
+   "n_site": 20,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.471150309852917
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.152226829439862
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.598923311754865
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.047957760046073
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.137399262810904
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.433224078211889
+   }
+  },
+  {
+   "key": "4mwi_A",
+   "holo": "6o5z_B",
+   "n": 266,
+   "n_map": 252,
+   "cryptic": false,
+   "rmsd_all": 2.1645598177483674,
+   "rmsd_site": 1.8620623573942978,
+   "n_site": 29,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.760211890125077
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.0276969927521
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.872738024598478
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.2482829581274535
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.248924938333932
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.105464124436361
+   }
+  },
+  {
+   "key": "4oqo_B",
+   "holo": "2e0s_A",
+   "n": 348,
+   "n_map": 341,
+   "cryptic": false,
+   "rmsd_all": 6.642060908772529,
+   "rmsd_site": 3.388024938253068,
+   "n_site": 19,
+   "apo": {
+    "hit3": false,
+    "dmin": 11.692681976471425
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 11.387919278712333
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 7.849655600868815
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 14.6955591740051
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 14.613631531180273
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 12.399644038298637
+   }
+  },
+  {
+   "key": "4p2f_A",
+   "holo": "7yz9_A",
+   "n": 189,
+   "n_map": 175,
+   "cryptic": false,
+   "rmsd_all": 2.2089968903462314,
+   "rmsd_site": 2.8000891391747733,
+   "n_site": 10,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.256655127909137
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.475316004102605
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.26075198222719
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.4890881386550205
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.0347264984569815
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.325513454994805
+   }
+  },
+  {
+   "key": "4qvk_B",
+   "holo": "4ymg_A",
+   "n": 235,
+   "n_map": 234,
+   "cryptic": false,
+   "rmsd_all": 0.7951025384660843,
+   "rmsd_site": 1.5016753197498602,
+   "n_site": 25,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.278342326509937
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.202291223091494
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.46693682998642
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.26421957760448
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.276525683125448
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.415250230954243
+   }
+  },
+  {
+   "key": "4r0x_A",
+   "holo": "7b9y_A",
+   "n": 122,
+   "n_map": 118,
+   "cryptic": false,
+   "rmsd_all": 1.2567261508905676,
+   "rmsd_site": 1.454227905497918,
+   "n_site": 29,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.462055217016742
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.238639102067086
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.8876716508905185
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.451636053668673
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.4306174485183
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.555788585545909
+   }
+  },
+  {
+   "key": "4rvt_B",
+   "holo": "5w5q_A",
+   "n": 297,
+   "n_map": 291,
+   "cryptic": false,
+   "rmsd_all": 3.1449941506151604,
+   "rmsd_site": 4.930814255234254,
+   "n_site": 31,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.316477178018717
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.386773848123294
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.724100613536956
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.520472922080616
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.523102391864154
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.303669522922674
+   }
+  },
+  {
+   "key": "4ttp_A",
+   "holo": "4ttq_A",
+   "n": 201,
+   "n_map": 201,
+   "cryptic": false,
+   "rmsd_all": 1.3689882055174705,
+   "rmsd_site": 1.4532216850070097,
+   "n_site": 16,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.841548137263716
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.552501761967326
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.295612176994901
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.8883647347909935
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.238478259888146
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.8691671609534275
+   }
+  },
+  {
+   "key": "4uc8_A",
+   "holo": "4uc9_D",
+   "n": 223,
+   "n_map": 213,
+   "cryptic": false,
+   "rmsd_all": 0.7556897161314536,
+   "rmsd_site": 0.5380092775601897,
+   "n_site": 3,
+   "apo": {
+    "hit3": false,
+    "dmin": 21.323499809714065
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 18.09854425042103
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 20.399350447230372
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 16.669258768502807
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 10.040361081067909
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 12.889136714975848
+   }
+  },
+  {
+   "key": "4uum_A",
+   "holo": "5a1t_B",
+   "n": 334,
+   "n_map": 328,
+   "cryptic": false,
+   "rmsd_all": 1.5340605944828516,
+   "rmsd_site": 1.884086276706152,
+   "n_site": 34,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.334658598842656
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.82223605511289
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.9416367969953456
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.223889837726372
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.1089519131990926
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.333201716130083
+   }
+  },
+  {
+   "key": "4zm7_A",
+   "holo": "5kjq_A",
+   "n": 180,
+   "n_map": 179,
+   "cryptic": false,
+   "rmsd_all": 0.7479277873161028,
+   "rmsd_site": 2.7696975295657156,
+   "n_site": 7,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.0170150533250157
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.1081439622680223
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 1.2994760813289779
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 1.3019542941732578
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 1.3381738357302295
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.042653614157067
+   }
+  },
+  {
+   "key": "4zoe_B",
+   "holo": "4zoa_A",
+   "n": 724,
+   "n_map": 716,
+   "cryptic": false,
+   "rmsd_all": 1.286056190385563,
+   "rmsd_site": 4.258988205615031,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.3834336990405283
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.3928333532766835
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 1.8849193479603918
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.6140046078735533
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.25711730353784
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.6954396542098484
+   }
+  },
+  {
+   "key": "5acv_B",
+   "holo": "6kxo_A",
+   "n": 232,
+   "n_map": 230,
+   "cryptic": false,
+   "rmsd_all": 0.5244972712726325,
+   "rmsd_site": 1.247234237033548,
+   "n_site": 4,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.978208942173147
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.162799685589719
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.6757471400822914
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.7920971140068755
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.8686614929138905
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.252154785255454
+   }
+  },
+  {
+   "key": "5b0e_B",
+   "holo": "5b09_A",
+   "n": 104,
+   "n_map": 95,
+   "cryptic": true,
+   "rmsd_all": 2.348818707102484,
+   "rmsd_site": 2.7045716265865845,
+   "n_site": 13,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.422038410031785
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.1929188161801716
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.3698971810182865
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.4305927226884805
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.427430793436639
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.42014908194037
+   }
+  },
+  {
+   "key": "5caz_A",
+   "holo": "5cb7_B",
+   "n": 161,
+   "n_map": 160,
+   "cryptic": false,
+   "rmsd_all": 1.1430744116005411,
+   "rmsd_site": 2.650550708571626,
+   "n_site": 3,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.471890725104182
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 8.339767047063688
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 8.679094398439371
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 11.186844897590268
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 11.025181713322926
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.328205340603897
+   }
+  },
+  {
+   "key": "5e0v_A",
+   "holo": "3vkx_A",
+   "n": 249,
+   "n_map": 246,
+   "cryptic": true,
+   "rmsd_all": 1.0946663431816988,
+   "rmsd_site": 1.762592220101126,
+   "n_site": 15,
+   "apo": {
+    "hit3": false,
+    "dmin": 8.156112120025826
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.563722991480313
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 7.464724466334948
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.642992890600464
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.666670763733052
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 7.595943863523367
+   }
+  },
+  {
+   "key": "5ey7_B",
+   "holo": "5f0z_A",
+   "n": 291,
+   "n_map": 291,
+   "cryptic": false,
+   "rmsd_all": 3.0658182856995047,
+   "rmsd_site": 5.683973114312018,
+   "n_site": 26,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.583714365704552
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.929921446306031
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.356886867972895
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.7670903786326755
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.220078980580441
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.618386481717953
+   }
+  },
+  {
+   "key": "5hij_A",
+   "holo": "5h02_A",
+   "n": 240,
+   "n_map": 236,
+   "cryptic": false,
+   "rmsd_all": 0.8237873223535975,
+   "rmsd_site": 2.3885340285784937,
+   "n_site": 21,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.67842524840706
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.688743089728503
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.4180222536285503
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.637039645805804
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.6334004207728032
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.682557888571778
+   }
+  },
+  {
+   "key": "5hto_E",
+   "holo": "2aa3_C",
+   "n": 305,
+   "n_map": 305,
+   "cryptic": false,
+   "rmsd_all": 0.7460063756517757,
+   "rmsd_site": 1.2087937946789271,
+   "n_site": 33,
+   "apo": {
+    "hit3": true,
+    "dmin": 1.626341681446446
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.7290836864742882
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 1.7435230992471087
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.166975639761284
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.999832546775823
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 1.6340591136127165
+   }
+  },
+  {
+   "key": "5i3t_E",
+   "holo": "5g1w_A",
+   "n": 363,
+   "n_map": 362,
+   "cryptic": false,
+   "rmsd_all": 0.29319037745134574,
+   "rmsd_site": 0.2535832007754004,
+   "n_site": 4,
+   "apo": {
+    "hit3": false,
+    "dmin": 25.254542994222593
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 24.895816379634116
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 25.342427956219968
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 24.99076760433207
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 24.984410523535406
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 25.25806189619845
+   }
+  },
+  {
+   "key": "5igh_A",
+   "holo": "5igi_A",
+   "n": 301,
+   "n_map": 300,
+   "cryptic": false,
+   "rmsd_all": 2.0122561992040477,
+   "rmsd_site": 3.5573829894512143,
+   "n_site": 24,
+   "apo": {
+    "hit3": false,
+    "dmin": 12.822681100441825
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 9.711284811723184
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 13.027346031349529
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 7.893211675148238
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 7.9007586990512655
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 12.707556474871094
+   }
+  },
+  {
+   "key": "5kcg_B",
+   "holo": "5kcy_A",
+   "n": 397,
+   "n_map": 380,
+   "cryptic": false,
+   "rmsd_all": 0.6332070302007335,
+   "rmsd_site": 1.7608309898861663,
+   "n_site": 17,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.214064617730024
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.362893488589882
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.849118162390865
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.86377041546617
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.858766264786824
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.214180118084011
+   }
+  },
+  {
+   "key": "5loc_A",
+   "holo": "1dap_B",
+   "n": 320,
+   "n_map": 314,
+   "cryptic": false,
+   "rmsd_all": 3.553139230069602,
+   "rmsd_site": 3.725596639390088,
+   "n_site": 36,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.906710592346936
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.500569080437117
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.8909535189881055
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.9821494423540225
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 7.332015450978606
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.132523083233495
+   }
+  },
+  {
+   "key": "5o8b_A",
+   "holo": "6ir7_A",
+   "n": 243,
+   "n_map": 224,
+   "cryptic": false,
+   "rmsd_all": 0.8418200877400254,
+   "rmsd_site": 3.189850748006677,
+   "n_site": 4,
+   "apo": {
+    "hit3": false,
+    "dmin": 23.984202537223727
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 29.698065077678702
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 31.641694912550783
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 29.446118788255895
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 29.272228220778572
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 23.987223387466145
+   }
+  },
+  {
+   "key": "5sc2_A",
+   "holo": "2jcr_A",
+   "n": 150,
+   "n_map": 150,
+   "cryptic": false,
+   "rmsd_all": 0.43138775099175525,
+   "rmsd_site": 0.9248669232204242,
+   "n_site": 5,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.246395184903707
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.704395107067314
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 1.9377422891148819
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.2928190531025523
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.6171339833014953
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.3039512778949858
+   }
+  },
+  {
+   "key": "5tc0_B",
+   "holo": "7aw1_A",
+   "n": 250,
+   "n_map": 240,
+   "cryptic": false,
+   "rmsd_all": 1.3258736364076158,
+   "rmsd_site": 1.8653425222702575,
+   "n_site": 28,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.191929183695401
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.092351510690966
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.6344551244542735
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.872464779686773
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.875296909825237
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.183130339565238
+   }
+  },
+  {
+   "key": "5tvi_V",
+   "holo": "7w9a_A",
+   "n": 90,
+   "n_map": 90,
+   "cryptic": true,
+   "rmsd_all": 1.562951930886426,
+   "rmsd_site": 2.6170454384996433,
+   "n_site": 16,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.73781369580067
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.731429768949891
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 7.117284875105652
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.174228108692735
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.224038973224615
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.733369157296074
+   }
+  },
+  {
+   "key": "5uxa_A",
+   "holo": "5igz_A",
+   "n": 301,
+   "n_map": 298,
+   "cryptic": false,
+   "rmsd_all": 3.519107305073115,
+   "rmsd_site": 3.9449074923323493,
+   "n_site": 25,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.537372364095669
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.589271263446167
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.224278958106688
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.613428873191777
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.869149555160079
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.310857724799047
+   }
+  },
+  {
+   "key": "5wbm_B",
+   "holo": "6ul7_A",
+   "n": 302,
+   "n_map": 294,
+   "cryptic": false,
+   "rmsd_all": 2.2259187072122475,
+   "rmsd_site": 2.085290990901073,
+   "n_site": 13,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.6964411418048515
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.736414700465638
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.625130518905249
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.9738342008324667
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.950909354357675
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.621561063423436
+   }
+  },
+  {
+   "key": "5yhb_A",
+   "holo": "5exy_A",
+   "n": 178,
+   "n_map": 178,
+   "cryptic": false,
+   "rmsd_all": 1.551640184805445,
+   "rmsd_site": 3.9566076256392,
+   "n_site": 5,
+   "apo": {
+    "hit3": false,
+    "dmin": 10.089666769144872
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.41134393920684
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 18.513224219158932
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 10.121223794501738
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 9.581361515634477
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 9.58949032174013
+   }
+  },
+  {
+   "key": "5yj2_C",
+   "holo": "7cuc_A",
+   "n": 302,
+   "n_map": 300,
+   "cryptic": true,
+   "rmsd_all": 0.2973466038693799,
+   "rmsd_site": 0.22240671534285558,
+   "n_site": 7,
+   "apo": {
+    "hit3": false,
+    "dmin": 11.961851939581647
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 12.113736237857955
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 11.966779536732634
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 12.156164793460713
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 12.163553870951525
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 11.970542049244559
+   }
+  },
+  {
+   "key": "5yqp_A",
+   "holo": "6bym_A",
+   "n": 185,
+   "n_map": 185,
+   "cryptic": false,
+   "rmsd_all": 1.3863852318891623,
+   "rmsd_site": 2.163399793961734,
+   "n_site": 25,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.400805176214303
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.9726029850277
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.9197888216746737
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.454043721232174
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.4359792034225642
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.412664937340178
+   }
+  },
+  {
+   "key": "5ysb_B",
+   "holo": "5yse_A",
+   "n": 385,
+   "n_map": 385,
+   "cryptic": false,
+   "rmsd_all": 3.21122407727915,
+   "rmsd_site": 3.0567375240821613,
+   "n_site": 14,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.311114584019555
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.758058014694459
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.108258232259663
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.282731850766935
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.284035924053419
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.85859975289159
+   }
+  },
+  {
+   "key": "5z18_C",
+   "holo": "6jz7_B",
+   "n": 588,
+   "n_map": 569,
+   "cryptic": false,
+   "rmsd_all": 0.867779668833909,
+   "rmsd_site": 2.230710195614259,
+   "n_site": 14,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.89710167077647
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 2.601815261047565
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.6206472426798344
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 1.5565658112146956
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 1.539006471000419
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.9095185870579856
+   }
+  },
+  {
+   "key": "5zj4_D",
+   "holo": "5zj5_A",
+   "n": 160,
+   "n_map": 160,
+   "cryptic": false,
+   "rmsd_all": 0.5270448242294357,
+   "rmsd_site": 1.3328162738178522,
+   "n_site": 11,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.4409425167942205
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.3486432304918585
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.8402843534125943
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.8945287206795673
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.8708403086350125
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.362414971151622
+   }
+  },
+  {
+   "key": "6a98_C",
+   "holo": "6a99_A",
+   "n": 201,
+   "n_map": 200,
+   "cryptic": false,
+   "rmsd_all": 0.830363358385846,
+   "rmsd_site": 2.2093701162932837,
+   "n_site": 13,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.327036222352813
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.382374784174405
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.446052230008019
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.678652742005151
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.631053637791972
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.74894640134498
+   }
+  },
+  {
+   "key": "6bty_B",
+   "holo": "6bu0_C",
+   "n": 128,
+   "n_map": 126,
+   "cryptic": false,
+   "rmsd_all": 1.8604128664081496,
+   "rmsd_site": 2.3908710873584584,
+   "n_site": 9,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.961535343208814
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.951935932846008
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 7.021262134814029
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.172169147395235
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.626991522557087
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 7.938779760830592
+   }
+  },
+  {
+   "key": "6cqe_B",
+   "holo": "7siu_A",
+   "n": 287,
+   "n_map": 282,
+   "cryptic": false,
+   "rmsd_all": 2.569513165509476,
+   "rmsd_site": 2.1262159082219196,
+   "n_site": 26,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.062939217066193
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.059124272426019
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.3625369021832903
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.356425066266519
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.356384085012772
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.063260258272444
+   }
+  },
+  {
+   "key": "6du4_A",
+   "holo": "2h00_A",
+   "n": 287,
+   "n_map": 215,
+   "cryptic": false,
+   "rmsd_all": 2.929358301893673,
+   "rmsd_site": 1.908962307282699,
+   "n_site": 26,
+   "apo": {
+    "hit3": false,
+    "dmin": 9.975498785676752
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.766379076432032
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 10.387200691278135
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.3599231174481594
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.750221228941967
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 9.66601506634323
+   }
+  },
+  {
+   "key": "6eqj_A",
+   "holo": "3u2u_A",
+   "n": 245,
+   "n_map": 245,
+   "cryptic": false,
+   "rmsd_all": 4.493781388902646,
+   "rmsd_site": 2.7160196927003812,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.189940381571052
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.226955670905307
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.445728210748129
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.496632589437261
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.491842249322785
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.19325745569509
+   }
+  },
+  {
+   "key": "6f52_A",
+   "holo": "5mx8_A",
+   "n": 233,
+   "n_map": 229,
+   "cryptic": false,
+   "rmsd_all": 1.3817308840832812,
+   "rmsd_site": 1.8066976324625397,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.629975860182738
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.606350881700545
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.812833820113653
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.924765585707551
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.949500859242417
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.404627869878202
+   }
+  },
+  {
+   "key": "6fc2_C",
+   "holo": "6fc1_A",
+   "n": 177,
+   "n_map": 171,
+   "cryptic": false,
+   "rmsd_all": 0.8582834505653593,
+   "rmsd_site": 0.6339581369309133,
+   "n_site": 12,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.95656814880566
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.73048536056233
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.373067098053215
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.111556322066381
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.164602908202119
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.922469640716925
+   }
+  },
+  {
+   "key": "6fgj_B",
+   "holo": "6ewz_B",
+   "n": 197,
+   "n_map": 197,
+   "cryptic": false,
+   "rmsd_all": 1.1262768883723508,
+   "rmsd_site": 0.9608187695971346,
+   "n_site": 17,
+   "apo": {
+    "hit3": true,
+    "dmin": 1.3326921251387702
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.813172018532658
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.2404140089939912
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.63943698479441
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.631299719498997
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 1.726532038474874
+   }
+  },
+  {
+   "key": "6g6y_A",
+   "holo": "3zcw_A",
+   "n": 319,
+   "n_map": 313,
+   "cryptic": false,
+   "rmsd_all": 3.6896210414997297,
+   "rmsd_site": 3.158222052251273,
+   "n_site": 22,
+   "apo": {
+    "hit3": false,
+    "dmin": 10.808340134314292
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.835928689251115
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 10.784098236776895
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.7967423594196363
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.975041682934116
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 10.802435940299505
+   }
+  },
+  {
+   "key": "6hei_A",
+   "holo": "7tuo_A",
+   "n": 346,
+   "n_map": 314,
+   "cryptic": false,
+   "rmsd_all": 1.5505526267965777,
+   "rmsd_site": 1.9012913313149,
+   "n_site": 26,
+   "apo": {
+    "hit3": false,
+    "dmin": 9.526614515388108
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.319420051142453
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 9.683510866526538
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.166760769859687
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.82292742148781
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 7.093788329176295
+   }
+  },
+  {
+   "key": "6isu_A",
+   "holo": "7yv4_A",
+   "n": 227,
+   "n_map": 202,
+   "cryptic": false,
+   "rmsd_all": 1.2120133319361344,
+   "rmsd_site": 1.737798715441271,
+   "n_site": 20,
+   "apo": {
+    "hit3": false,
+    "dmin": 8.291485832277367
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.551019924659788
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.93414167545456
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.269997553513178
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.818805839657364
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 9.947348436545512
+   }
+  },
+  {
+   "key": "6jq9_B",
+   "holo": "6byt_A",
+   "n": 483,
+   "n_map": 479,
+   "cryptic": false,
+   "rmsd_all": 0.6246221710198147,
+   "rmsd_site": 0.7580256425199335,
+   "n_site": 7,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.111721868577547
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.22902568649287
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.4773071326155787
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.7188221964994614
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.441463761884027
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.096520002744158
+   }
+  },
+  {
+   "key": "6ksc_A",
+   "holo": "6lw8_A",
+   "n": 321,
+   "n_map": 319,
+   "cryptic": false,
+   "rmsd_all": 0.7615051988150393,
+   "rmsd_site": 1.3965332955405327,
+   "n_site": 10,
+   "apo": {
+    "hit3": false,
+    "dmin": 30.988049224680292
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 30.972584729382163
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 29.263894298338318
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 29.287878123286244
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 29.289665929057744
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 30.99663787738853
+   }
+  },
+  {
+   "key": "6n5j_B",
+   "holo": "6fqd_A",
+   "n": 301,
+   "n_map": 268,
+   "cryptic": true,
+   "rmsd_all": 1.8495032229049548,
+   "rmsd_site": 2.0756683844081167,
+   "n_site": 18,
+   "apo": {
+    "hit3": true,
+    "dmin": 1.6777383881350416
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 1.7363611818880478
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.328919580162498
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.0880057000788574
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.115168672467174
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 1.9014097111729495
+   }
+  },
+  {
+   "key": "6nei_B",
+   "holo": "6nej_B",
+   "n": 339,
+   "n_map": 334,
+   "cryptic": false,
+   "rmsd_all": 2.974456326863439,
+   "rmsd_site": 3.797786301524447,
+   "n_site": 23,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.6242428657124908
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.625124846668936
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.880104059954356
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.479822240940203
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.967933529369112
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.4821363919552257
+   }
+  },
+  {
+   "key": "6o4f_H",
+   "holo": "4x0u_D",
+   "n": 509,
+   "n_map": 486,
+   "cryptic": false,
+   "rmsd_all": 2.4407164159831116,
+   "rmsd_site": 6.50753571260716,
+   "n_site": 11,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.343777249352115
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.619956118318492
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.060831904201469
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.526344789444934
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.266121988412292
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.58999904220743
+   }
+  },
+  {
+   "key": "6tx0_B",
+   "holo": "6dwk_D",
+   "n": 479,
+   "n_map": 474,
+   "cryptic": true,
+   "rmsd_all": 0.5980866462594358,
+   "rmsd_site": 3.3357867911624806,
+   "n_site": 4,
+   "apo": {
+    "hit3": false,
+    "dmin": 37.51499527373784
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 37.06714842589598
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 36.869444886337874
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 36.42497441329927
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 36.43388196794281
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 34.45630649542391
+   }
+  },
+  {
+   "key": "6vle_A",
+   "holo": "6x5h_C",
+   "n": 460,
+   "n_map": 449,
+   "cryptic": false,
+   "rmsd_all": 0.7799564721156934,
+   "rmsd_site": 1.6407668795461419,
+   "n_site": 19,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.481651417964838
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 7.168307408713295
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.464299453460484
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.495439883812316
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.40684119070941
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.481635114177084
+   }
+  },
+  {
+   "key": "6w10_A",
+   "holo": "8hch_A",
+   "n": 223,
+   "n_map": 216,
+   "cryptic": false,
+   "rmsd_all": 0.7093877874163497,
+   "rmsd_site": 1.5685531873628498,
+   "n_site": 13,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.2789058606420656
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.872560059388794
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.9329547096458986
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.65204090469678
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.502320550255812
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.6498384618301785
+   }
+  },
+  {
+   "key": "7c48_A",
+   "holo": "8xhr_C",
+   "n": 288,
+   "n_map": 286,
+   "cryptic": false,
+   "rmsd_all": 1.3348764697017672,
+   "rmsd_site": 2.323856163400164,
+   "n_site": 22,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.031021060395757
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.179463771736093
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.3808562306055885
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.651021441183515
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.641794232691623
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.034860239605031
+   }
+  },
+  {
+   "key": "7c63_A",
+   "holo": "7c67_A",
+   "n": 416,
+   "n_map": 415,
+   "cryptic": false,
+   "rmsd_all": 2.1713692415228256,
+   "rmsd_site": 2.745862984148136,
+   "n_site": 14,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.403422201235425
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.623039932029959
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.3935981584104535
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.986340491227662
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.015958806405869
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.520371043759965
+   }
+  },
+  {
+   "key": "7de1_A",
+   "holo": "7uxz_AAA",
+   "n": 108,
+   "n_map": 108,
+   "cryptic": false,
+   "rmsd_all": 0.567927506469065,
+   "rmsd_site": 1.2228785799894482,
+   "n_site": 8,
+   "apo": {
+    "hit3": false,
+    "dmin": 11.36215492167142
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 11.336491766721174
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 11.092421914895697
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 11.073977429237464
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 11.054897623280173
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 11.384981036249863
+   }
+  },
+  {
+   "key": "7e5q_B",
+   "holo": "6kmm_C",
+   "n": 352,
+   "n_map": 351,
+   "cryptic": false,
+   "rmsd_all": 0.5977196029852387,
+   "rmsd_site": 0.36129012084314993,
+   "n_site": 6,
+   "apo": {
+    "hit3": false,
+    "dmin": 13.039366734947949
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 12.212868640065128
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 12.998125014610787
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 12.129924440188375
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 12.478756720142886
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 13.022162946596923
+   }
+  },
+  {
+   "key": "7f2m_B",
+   "holo": "6feb_A",
+   "n": 323,
+   "n_map": 323,
+   "cryptic": true,
+   "rmsd_all": 1.1914174858156825,
+   "rmsd_site": 0.734802977691584,
+   "n_site": 7,
+   "apo": {
+    "hit3": false,
+    "dmin": 26.648488509979263
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 26.641573783672328
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 27.099921763843646
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 27.093030014439318
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 27.08689929903542
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 26.653156096421295
+   }
+  },
+  {
+   "key": "7f4y_B",
+   "holo": "3si6_A",
+   "n": 901,
+   "n_map": 898,
+   "cryptic": false,
+   "rmsd_all": 5.832756314259983,
+   "rmsd_site": 2.722559375514146,
+   "n_site": 17,
+   "apo": {
+    "hit3": true,
+    "dmin": 2.671250557311687
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.439456630186662
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 2.4538769803884053
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.657408574369245
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.3028801405773422
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 2.69721245562278
+   }
+  },
+  {
+   "key": "7kay_A",
+   "holo": "7kaw_B",
+   "n": 583,
+   "n_map": 581,
+   "cryptic": false,
+   "rmsd_all": 0.5155428805408486,
+   "rmsd_site": 1.0781085517038036,
+   "n_site": 36,
+   "apo": {
+    "hit3": true,
+    "dmin": 0.8750391332315518
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 1.2104458820919834
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 1.0188010235697382
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 1.7052931497755812
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 1.918408044817108
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 0.8833070547906149
+   }
+  },
+  {
+   "key": "7nc8_D",
+   "holo": "7nc5_D",
+   "n": 237,
+   "n_map": 236,
+   "cryptic": false,
+   "rmsd_all": 3.234643061073964,
+   "rmsd_site": 2.690095123415035,
+   "n_site": 11,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.169185732892191
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.1081371030157765
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.1624985734999034
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.4373942720722974
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.4300326640637766
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.3465208493969274
+   }
+  },
+  {
+   "key": "7ndl_B",
+   "holo": "6svm_A",
+   "n": 655,
+   "n_map": 654,
+   "cryptic": false,
+   "rmsd_all": 3.090246061842249,
+   "rmsd_site": 2.2400177028477337,
+   "n_site": 19,
+   "apo": {
+    "hit3": false,
+    "dmin": 14.90456279500658
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 14.607556500406606
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 14.029256537532923
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 13.598982674276138
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 13.604170218340627
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 14.901742963500581
+   }
+  },
+  {
+   "key": "7nlx_A",
+   "holo": "7nln_B",
+   "n": 290,
+   "n_map": 289,
+   "cryptic": false,
+   "rmsd_all": 1.0028311359268856,
+   "rmsd_site": 2.6937087411907217,
+   "n_site": 15,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.6610721806038224
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.681640916639702
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.725958350420593
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.487984532928384
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.471931572889914
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.671432016857549
+   }
+  },
+  {
+   "key": "7o1i_A",
+   "holo": "8oqp_A",
+   "n": 726,
+   "n_map": 723,
+   "cryptic": true,
+   "rmsd_all": 0.6648677298417419,
+   "rmsd_site": 1.4479678109711955,
+   "n_site": 3,
+   "apo": {
+    "hit3": false,
+    "dmin": 31.108427447503445
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 33.84898617805004
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 29.851264785050503
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 33.81835910642126
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 33.79303878357593
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 31.001803893959273
+   }
+  },
+  {
+   "key": "7qoq_A",
+   "holo": "7pho_B",
+   "n": 302,
+   "n_map": 293,
+   "cryptic": false,
+   "rmsd_all": 1.7045423899590928,
+   "rmsd_site": 2.713225294620023,
+   "n_site": 10,
+   "apo": {
+    "hit3": false,
+    "dmin": 18.796752579579852
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 18.651137512325306
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 17.620179129866667
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 17.79112615896635
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 17.739106722596798
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 19.5199014722607
+   }
+  },
+  {
+   "key": "7qzr_D",
+   "holo": "7z53_P",
+   "n": 463,
+   "n_map": 463,
+   "cryptic": false,
+   "rmsd_all": 0.39156580864239243,
+   "rmsd_site": 0.30264000895235393,
+   "n_site": 3,
+   "apo": {
+    "hit3": false,
+    "dmin": 23.5147642046579
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 24.018624814161676
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 22.74395614322624
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 23.313157860947978
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 23.09135601851142
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 23.538952720573327
+   }
+  },
+  {
+   "key": "7v8k_B",
+   "holo": "7f9r_A",
+   "n": 475,
+   "n_map": 475,
+   "cryptic": false,
+   "rmsd_all": 1.6311490375442979,
+   "rmsd_site": 2.7731152264184966,
+   "n_site": 5,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.763925997839913
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 8.74969684076945
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.338723001333712
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 6.280657097839597
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 6.293539631775705
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 7.7601133027759515
+   }
+  },
+  {
+   "key": "7w19_A",
+   "holo": "7w15_A",
+   "n": 293,
+   "n_map": 293,
+   "cryptic": false,
+   "rmsd_all": 2.0388383883757797,
+   "rmsd_site": 2.641842870721303,
+   "n_site": 23,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.336654219230567
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 6.050300960343099
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.722412724627183
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.3043070509179415
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.30608968579045
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.345468379715161
+   }
+  },
+  {
+   "key": "7x0f_A",
+   "holo": "7x0e_A",
+   "n": 446,
+   "n_map": 378,
+   "cryptic": true,
+   "rmsd_all": 0.5256265076739818,
+   "rmsd_site": 1.183645618092685,
+   "n_site": 13,
+   "apo": {
+    "hit3": false,
+    "dmin": 16.450019392976348
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 16.381902163551693
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 18.84298723061418
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 16.606187221486753
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 16.610751306256663
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 16.44693103851195
+   }
+  },
+  {
+   "key": "7x0g_B",
+   "holo": "7x0h_A",
+   "n": 287,
+   "n_map": 287,
+   "cryptic": false,
+   "rmsd_all": 3.7579245808665926,
+   "rmsd_site": 3.5005199631448964,
+   "n_site": 18,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.6026528978072285
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.247689238121531
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.0179671278229754
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.6680669873167586
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.7331149953684784
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.202334692352669
+   }
+  },
+  {
+   "key": "7x0i_B",
+   "holo": "7x0n_B",
+   "n": 406,
+   "n_map": 406,
+   "cryptic": false,
+   "rmsd_all": 1.9404114863921844,
+   "rmsd_site": 2.766955102160937,
+   "n_site": 32,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.148696892630502
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.5096002353897386
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.0932890384728604
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.547955835450341
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.563789209209595
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.949712862179896
+   }
+  },
+  {
+   "key": "7xgf_E",
+   "holo": "6vwc_A",
+   "n": 151,
+   "n_map": 133,
+   "cryptic": false,
+   "rmsd_all": 2.3256553906296284,
+   "rmsd_site": 3.8721098501559115,
+   "n_site": 46,
+   "apo": {
+    "hit3": false,
+    "dmin": 8.350957691683563
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 9.034066358278961
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 7.58598325492338
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.190092518256261
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.189982714630112
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 8.951042749597645
+   }
+  },
+  {
+   "key": "7yjc_A",
+   "holo": "5la7_A",
+   "n": 381,
+   "n_map": 381,
+   "cryptic": false,
+   "rmsd_all": 0.5613584185469424,
+   "rmsd_site": 1.2509426245281683,
+   "n_site": 6,
+   "apo": {
+    "hit3": false,
+    "dmin": 29.5556544333798
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 29.483463686707164
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 29.176516942363147
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 30.0486151816509
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 29.756822814627437
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 32.31871395634653
+   }
+  },
+  {
+   "key": "8aeq_A",
+   "holo": "8a8t_A",
+   "n": 624,
+   "n_map": 622,
+   "cryptic": false,
+   "rmsd_all": 0.7143001035708749,
+   "rmsd_site": 3.0959078264894457,
+   "n_site": 8,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.206839331160048
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.5668565729642685
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.921103513119193
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 2.912906586682389
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 2.2766589856703097
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.927268898619969
+   }
+  },
+  {
+   "key": "8aqi_B",
+   "holo": "7snw_B",
+   "n": 172,
+   "n_map": 170,
+   "cryptic": false,
+   "rmsd_all": 2.8313487509675856,
+   "rmsd_site": 3.422428853190376,
+   "n_site": 14,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.135252348168155
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.9769910205666585
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.724011379654519
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 7.35153505033643
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.407233497236222
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.142167438735907
+   }
+  },
+  {
+   "key": "8b9p_A",
+   "holo": "8tos_A",
+   "n": 596,
+   "n_map": 591,
+   "cryptic": false,
+   "rmsd_all": 1.8067322924375047,
+   "rmsd_site": 3.7908694347616456,
+   "n_site": 5,
+   "apo": {
+    "hit3": false,
+    "dmin": 19.82869211374467
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 19.45899547419775
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 22.53925328565019
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 22.157054104388997
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 22.519129581438786
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 18.27447968212149
+   }
+  },
+  {
+   "key": "8bre_B",
+   "holo": "4mo4_C",
+   "n": 351,
+   "n_map": 350,
+   "cryptic": false,
+   "rmsd_all": 3.930185126533386,
+   "rmsd_site": 3.712340222470758,
+   "n_site": 17,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.390691243790164
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.87844205213775
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.3623105968326525
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.952886592762252
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.950954678577635
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.70828567364154
+   }
+  },
+  {
+   "key": "8h27_A",
+   "holo": "8h1b_B",
+   "n": 181,
+   "n_map": 181,
+   "cryptic": false,
+   "rmsd_all": 2.7738605569376302,
+   "rmsd_site": 4.850785966034895,
+   "n_site": 27,
+   "apo": {
+    "hit3": true,
+    "dmin": 3.613830820902478
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 3.4802013967097496
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 5.4116557354281305
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.576291332250253
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.332248182757443
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 3.8085868106690595
+   }
+  },
+  {
+   "key": "8i84_B",
+   "holo": "8i8h_A",
+   "n": 285,
+   "n_map": 279,
+   "cryptic": false,
+   "rmsd_all": 2.438670328327139,
+   "rmsd_site": 2.0065610124894833,
+   "n_site": 19,
+   "apo": {
+    "hit3": true,
+    "dmin": 5.055062236705922
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.447981233344592
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 6.061515999488236
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 5.589488515053933
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.5890653243861665
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 5.058372640454668
+   }
+  },
+  {
+   "key": "8ias_B",
+   "holo": "8iat_C",
+   "n": 501,
+   "n_map": 501,
+   "cryptic": false,
+   "rmsd_all": 1.7625830218684149,
+   "rmsd_site": 3.276620364875538,
+   "n_site": 18,
+   "apo": {
+    "hit3": false,
+    "dmin": 32.23716609461834
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 32.55089453217594
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 33.128627209723696
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 33.58572617895953
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 33.37851867307436
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 32.584809211691244
+   }
+  },
+  {
+   "key": "8j11_X",
+   "holo": "3o7s_A",
+   "n": 173,
+   "n_map": 173,
+   "cryptic": false,
+   "rmsd_all": 0.6678638127538865,
+   "rmsd_site": 1.8553273037918234,
+   "n_site": 3,
+   "apo": {
+    "hit3": false,
+    "dmin": 9.12033932320852
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 9.461691331479663
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 9.742964628527682
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 9.403020398377949
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 9.360922870376529
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 9.331693912781896
+   }
+  },
+  {
+   "key": "8onn_E",
+   "holo": "8aie_A",
+   "n": 268,
+   "n_map": 267,
+   "cryptic": false,
+   "rmsd_all": 3.341728693533528,
+   "rmsd_site": 3.7129456888929013,
+   "n_site": 22,
+   "apo": {
+    "hit3": true,
+    "dmin": 4.4849125703142585
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.343437418671177
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 3.3663264725669673
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 3.18448947946461
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 3.184267002638559
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 4.483716902857982
+   }
+  },
+  {
+   "key": "8u3n_A",
+   "holo": "8u2m_B",
+   "n": 377,
+   "n_map": 376,
+   "cryptic": false,
+   "rmsd_all": 0.5545423703888809,
+   "rmsd_site": 0.7715912722038474,
+   "n_site": 8,
+   "apo": {
+    "hit3": false,
+    "dmin": 24.994756598422928
+   },
+   "holo_probs": {
+    "hit3": false,
+    "dmin": 24.62952037034789
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 24.5871218493406
+   },
+   "holo_both": {
+    "hit3": false,
+    "dmin": 24.179716391271832
+   },
+   "holo_struct": {
+    "hit3": false,
+    "dmin": 24.180049399592136
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 24.995222710267903
+   }
+  },
+  {
+   "key": "8vxu_B",
+   "holo": "6wk9_E",
+   "n": 104,
+   "n_map": 103,
+   "cryptic": false,
+   "rmsd_all": 3.8177962130179695,
+   "rmsd_site": 5.570304779398518,
+   "n_site": 8,
+   "apo": {
+    "hit3": true,
+    "dmin": 7.858740329854165
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 4.362419597355628
+   },
+   "holo_frame": {
+    "hit3": false,
+    "dmin": 10.954884928931135
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.7284021204167495
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 5.914068561898384
+   },
+   "holo_3di": {
+    "hit3": false,
+    "dmin": 8.679433199281464
+   }
+  },
+  {
+   "key": "9atc_A",
+   "holo": "2h3e_A",
+   "n": 310,
+   "n_map": 309,
+   "cryptic": false,
+   "rmsd_all": 2.6682335868149982,
+   "rmsd_site": 2.5812614372834837,
+   "n_site": 21,
+   "apo": {
+    "hit3": true,
+    "dmin": 6.200248935618591
+   },
+   "holo_probs": {
+    "hit3": true,
+    "dmin": 5.522672477217244
+   },
+   "holo_frame": {
+    "hit3": true,
+    "dmin": 4.962089699234471
+   },
+   "holo_both": {
+    "hit3": true,
+    "dmin": 4.642324531043681
+   },
+   "holo_struct": {
+    "hit3": true,
+    "dmin": 4.619947724556284
+   },
+   "holo_3di": {
+    "hit3": true,
+    "dmin": 6.259220937824767
+   }
+  }
+ ],
+ "gate": {
+  "bar": 0.05,
+  "P1_lower": 0.0,
+  "P2_lower": -0.037383177570093455,
+  "control_delta": 0.07407407407407407,
+  "opened": false
+ }
+}
