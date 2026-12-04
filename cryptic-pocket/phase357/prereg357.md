@@ -21,9 +21,38 @@ fraction is 1.0 by construction. All 13 were classified interfacial, and they ar
 on. The 2 interfacial chains measured correctly are `1nd7_A` at 0.5 and `6ace_A` at 0.25, both misses.
 
 So Phase 340's powered claim, "the deficit is real" at -0.378 with the interval excluding zero, **is withdrawn**. It was computed
-on 13 artifact rows and 2 real ones. The direction may well survive a correct recount, since the 13 are harder than average
-(top-3 success 5 of 13 against 0.711 overall) and a record whose site spans two holo chains is a plausible interface, but their
-interfacial status is undetermined rather than refuted, and nothing may be claimed from them until they are recounted.
+on 13 artifact rows and 2 real ones.
+
+**Stage 0b has now recounted all 13** (`recount357.py`), resolving the labelled apo chain to a holo chain by sequence identity
+and recounting contacts against it. The result is not ambiguous:
+
+| reading | still interfacial | corrected count in the 940 |
+|---|---|---|
+| resolved single chain | 2 of 13 (`3h11_B`, `6dau_E`) | **4 of 940, 0.43%** |
+| the label's own chain set | 0 of 13 | 2 of 940, 0.21% |
+
+Eleven of the thirteen come out at an external fraction between 0.000 and 0.188, and under the label-set reading every one of
+the thirteen is 0.000, meaning the ligand touches only chains the record itself names. Two of the four survivors are shaky in
+their own right: `3h11_B` resolves at only 0.43 identity, and `6dau_E` resolves to a chain the ligand does not touch at all,
+which is the same class of mismatch. So the corrected CryptoBench interfacial share is between 0.2% and 0.4%, four to eight
+times smaller than reported, and on 2 to 4 chains **the interfacial deficit is not measurable on CryptoBench at all**.
+
+Three consequences, recorded before this phase uses any of them:
+
+1. **Phase 340's "first confirmed mechanism behind the project's misses" is downgraded.** The only remaining evidence is the
+   prospective measurement, 0.333 against 0.623, difference -0.289 with an interval of -0.577 to +0.017, which includes zero. The
+   weakness is consistent in sign and size across two independent instruments and it is not established.
+2. **The benchmark-bias finding is strengthened, not weakened.** 18.5% of the prospective set against 0.43% of CryptoBench is a
+   difference of +0.180, interval +0.174 to +0.294, Fisher p = 2.9e-12, against the +0.169 and p = 1.6e-08 reported. A factor of
+   forty rather than twelve.
+3. **Phase 340's decision not to build for CryptoBench is reinforced.** The cap there falls from +0.006 to about +0.002.
+
+The released tool's README stated the withdrawn numbers and **has been corrected** in this phase's commits. The public Kaggle
+copy of the dataset is now behind the repository until it is republished.
+
+**This weakens the motivation for the present phase and does not undermine its design.** Phase 357 does not test the group-level
+deficit; it tests directly whether assembly-aware grouping converts 6 named misses, and those 6 are misses whatever the group
+comparison says.
 
 Three things this does not touch:
 

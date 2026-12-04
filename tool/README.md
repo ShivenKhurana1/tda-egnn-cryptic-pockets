@@ -110,16 +110,22 @@ P2Rank did not separate the two (AUC 0.61), so the tool has no standalone open/c
 
 ### A known weak point: sites between two chains
 
-The model scores one chain. When a pocket is formed partly by a neighbouring chain, the missing half is not in its input, and it
-shows. On the labelled chains whose site has at least a quarter of its ligand contacts on another chain, a top-3 candidate pocket
-finds the site for 0.33 of them against 0.71 for the rest, and per-protein AUC falls from 0.87 to 0.73 (Phase 340; both intervals
-exclude zero). The prospective set behaves the same way, 0.33 against 0.62.
+The model scores one chain. When a pocket is formed partly by a neighbouring chain, the missing half is not in its input. On the
+65 prospective chains, the 12 whose site has at least a quarter of its ligand contacts on another chain are found in the top 3
+for 0.33 of them against 0.62 for the rest, a difference of -0.289 with an interval of -0.577 to +0.017. **That interval includes
+zero**: with 12 such chains the weakness is consistent in sign and size but it is not established, and an earlier version of this
+section overstated it (Phase 357 found a chain-matching bug in the Phase 340 count that had manufactured 13 of its 15 interfacial
+chains; see the correction note in that phase).
 
-This matters more in practice than the benchmark suggests. Only 1.6% of the labelled set has such a site, and none of the 16
-strict test chains does, but 18.5% of a set built straight from the PDB by the same site rule does (difference +0.169, interval
-+0.078 to +0.266). If your target binds its ligand in a cleft between subunits, treat the output as weak evidence: run each chain
-of the assembly separately, look at where the high-probability residues sit relative to the interface, and do not expect the
-candidate pockets to span it, since the grouping cannot place a pocket on residues it never saw.
+The labelled benchmark cannot settle it either way, because it barely contains the case: 4 of 940 labelled chains, 0.4%, and none
+of the 16 strict test chains. That is itself the more useful finding here, since 18.5% of a set built straight from the PDB by the
+same site rule is interfacial (difference +0.180, interval +0.174 to +0.294, Fisher p = 3e-12). The benchmark differs from the PDB
+on this axis by a factor of forty.
+
+So if your target binds its ligand in a cleft between subunits, treat the output as weak evidence, and note that the evidence
+about how weak is itself thin: run each chain of the assembly separately, look at where the high-probability residues sit relative
+to the interface, and do not expect the candidate pockets to span it, since the grouping cannot place a pocket on residues it
+never saw.
 
 ## Options
 

@@ -1,0 +1,320 @@
+{
+ "cut": 4.5,
+ "split": 0.25,
+ "rows": [
+  {
+   "key": "2vyr_A",
+   "holo": "6q9q",
+   "label": "B-C",
+   "resolved_chain": "A",
+   "identity": 0.871,
+   "ligand": "HUE",
+   "hit3": true,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 13,
+    "other": 3,
+    "external_fraction": 0.188,
+    "partner_chains": [
+     "B"
+    ]
+   },
+   "label_set": {
+    "own": 14,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "4nzv_B",
+   "holo": "4o43",
+   "label": "A-B",
+   "resolved_chain": "A",
+   "identity": 0.931,
+   "ligand": "2PW",
+   "hit3": false,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 11,
+    "other": 1,
+    "external_fraction": 0.083,
+    "partner_chains": [
+     "B"
+    ]
+   },
+   "label_set": {
+    "own": 17,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "1naw_B",
+   "holo": "3swa",
+   "label": "A-B",
+   "resolved_chain": "A",
+   "identity": 0.969,
+   "ligand": "UD1",
+   "hit3": true,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 24,
+    "other": 1,
+    "external_fraction": 0.04,
+    "partner_chains": [
+     "B"
+    ]
+   },
+   "label_set": {
+    "own": 25,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "1tpl_B",
+   "holo": "2yct",
+   "label": "A-B",
+   "resolved_chain": "A",
+   "identity": 0.87,
+   "ligand": "9PO",
+   "hit3": false,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 9,
+    "other": 1,
+    "external_fraction": 0.1,
+    "partner_chains": [
+     "B"
+    ]
+   },
+   "label_set": {
+    "own": 10,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "1xt3_B",
+   "holo": "2bhi",
+   "label": "A-B",
+   "resolved_chain": "A",
+   "identity": 1.0,
+   "ligand": "SFT",
+   "hit3": false,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 12,
+    "other": 2,
+    "external_fraction": 0.143,
+    "partner_chains": [
+     "B"
+    ]
+   },
+   "label_set": {
+    "own": 14,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "2c3v_A",
+   "holo": "2c3w",
+   "label": "B-C",
+   "resolved_chain": "A",
+   "identity": 0.755,
+   "ligand": "GLC",
+   "hit3": true,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 6,
+    "other": 1,
+    "external_fraction": 0.143,
+    "partner_chains": [
+     "D"
+    ]
+   },
+   "label_set": {
+    "own": 8,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "3g56_B",
+   "holo": "3frq",
+   "label": "A-B",
+   "resolved_chain": "B",
+   "identity": 0.88,
+   "ligand": "ERY",
+   "hit3": true,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 21,
+    "other": 1,
+    "external_fraction": 0.045,
+    "partner_chains": [
+     "A"
+    ]
+   },
+   "label_set": {
+    "own": 23,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "3h11_B",
+   "holo": "3kjq",
+   "label": "A-B",
+   "resolved_chain": "A",
+   "identity": 0.428,
+   "ligand": "B94",
+   "hit3": false,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 11,
+    "other": 6,
+    "external_fraction": 0.353,
+    "partner_chains": [
+     "B"
+    ]
+   },
+   "label_set": {
+    "own": 17,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "3l28_F",
+   "holo": "4ibk",
+   "label": "A-B",
+   "resolved_chain": "B",
+   "identity": 0.896,
+   "ligand": "1DE",
+   "hit3": false,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 14,
+    "other": 1,
+    "external_fraction": 0.067,
+    "partner_chains": [
+     "A"
+    ]
+   },
+   "label_set": {
+    "own": 15,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "5eo7_A",
+   "holo": "5h47",
+   "label": "B-D",
+   "resolved_chain": "A",
+   "identity": 1.0,
+   "ligand": "FSW",
+   "hit3": false,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 12,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   },
+   "label_set": {
+    "own": 13,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "5hi5_B",
+   "holo": "8dyg",
+   "label": "A-B",
+   "resolved_chain": "A",
+   "identity": 0.626,
+   "ligand": "U5Q",
+   "hit3": false,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 8,
+    "other": 1,
+    "external_fraction": 0.111,
+    "partner_chains": [
+     "B"
+    ]
+   },
+   "label_set": {
+    "own": 11,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "6dau_E",
+   "holo": "6e1x",
+   "label": "A-E",
+   "resolved_chain": "C",
+   "identity": 0.843,
+   "ligand": "SP5",
+   "hit3": true,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 0,
+    "other": 14,
+    "external_fraction": 1.0,
+    "partner_chains": [
+     "A",
+     "E"
+    ]
+   },
+   "label_set": {
+    "own": 14,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  },
+  {
+   "key": "6eif_B",
+   "holo": "7zh8",
+   "label": "A-C",
+   "resolved_chain": "D",
+   "identity": 0.875,
+   "ligand": "IWU",
+   "hit3": false,
+   "p340_external_fraction": 1.0,
+   "resolved": {
+    "own": 12,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   },
+   "label_set": {
+    "own": 12,
+    "other": 0,
+    "external_fraction": 0.0,
+    "partner_chains": []
+   }
+  }
+ ],
+ "n_clean_interfacial": 2,
+ "clean_interfacial": [
+  "1nd7_A",
+  "6ace_A"
+ ]
+}
