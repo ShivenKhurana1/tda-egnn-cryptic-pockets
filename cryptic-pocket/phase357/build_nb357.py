@@ -136,8 +136,10 @@ print(f"saved phase357_partner_preds.pt | chains {len(OUT)}, example {ex}: p {OU
 print("no metric and no grouping in this kernel; analyze357.py is the first read of these predictions")
 ''')
 
-src = cells[2]["source"]
-cells[2]["source"] = f"PARTNERS_JSON = r'''{json.dumps([list(p) for p in PART])}'''\n" + src
+# inject into the CODE cell that reads it, found by content: indexing by position put it in a markdown cell on version 1
+tgt = [i for i, c in enumerate(cells) if c["cell_type"] == "code" and "PARTNERS_JSON" in c["source"]]
+assert len(tgt) == 1, tgt
+cells[tgt[0]]["source"] = f"PARTNERS_JSON = r'''{json.dumps([list(p) for p in PART])}'''\n" + cells[tgt[0]]["source"]
 
 nb = dict(cells=cells, metadata=dict(kernelspec=dict(display_name="Python 3", language="python", name="python3"),
                                      language_info=dict(name="python")), nbformat=4, nbformat_minor=5)
