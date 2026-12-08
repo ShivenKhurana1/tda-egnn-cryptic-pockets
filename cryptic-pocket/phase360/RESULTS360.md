@@ -12,6 +12,14 @@ numbers or a re-scored dump.
 > below replaces the earlier one. The alpha-detector numbers are kept as a detector-ablation row, not
 > as a comparator.
 
+> **Second correction, 2026-12-08 (Phase 361).** The `ECLIPSE (grow)` column below is **miscalibrated
+> and understates ECLIPSE by about 7 points at k=1**. Its pockets are 28 residues against Phase 327's
+> median of 8. The reproduction check in the next section passed against the wrong chain population
+> (see below). Corrected, ECLIPSE reads 0.577 / 0.764 / 0.819 / 0.852 and the "ties at every k" verdict
+> becomes: ECLIPSE ahead at low k on DCC (clean only at k=3), lacuna holding the Jaccard tail at
+> k >= 5. See `../phase361/RESULTS361.md` for the corrected head-to-head; the tables below are left as
+> published.
+
 ## Setup
 
 - **lacuna** v1.5.0, cloned from `mooreneural/lacuna` (MIT, 122 stars, bioRxiv preprint), run from the
@@ -42,6 +50,13 @@ Phase 327 reports top-pocket 0.50 strict / 0.57 test other and success@3 0.693 s
 other. The reimplementation here gives **DCC@1 0.500 and DCC@3 0.709** over all 182 test chains —
 inside that range on both. The absolute numbers still should not be quoted as Phase 327's, but the
 grouping behaves like it.
+
+> **This check was a false positive (Phase 361).** 0.500 / 0.693 is the *strict* group — 114 chains,
+> 98 of them from the benchmark set. The population scored here is the 182 CryptoBench **test** chains,
+> whose correct comparison is *test other*, **0.572 / 0.777**. Against the right group the
+> reimplementation was 7 points low at k=1, and its 28-residue pockets against Phase 327's median of 8
+> were conclusive on their own. Matching a range without naming the chain population it belongs to is
+> what let this pass.
 
 ### A frame bug caught before it produced numbers
 
