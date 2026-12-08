@@ -1,0 +1,184 @@
+{
+ "n_chains": 942,
+ "n_ok": 942,
+ "n_error": 0,
+ "errors": [],
+ "cofactor": {
+  "chains_with_group_near_chain": 208,
+  "pct": 22.1,
+  "chains_with_buried_group": 191,
+  "pct_buried": 20.3,
+  "chains_with_group_at_label": 33,
+  "pct_at_label": 3.5
+ },
+ "glycan": {
+  "chains_with_group_near_chain": 35,
+  "pct": 3.7,
+  "chains_with_buried_group": 33,
+  "pct_buried": 3.5,
+  "chains_with_group_at_label": 5,
+  "pct_at_label": 0.5
+ },
+ "modres": {
+  "chains_with_group_near_chain": 45,
+  "pct": 4.8,
+  "chains_with_buried_group": 45,
+  "pct_buried": 4.8,
+  "chains_with_group_at_label": 25,
+  "pct_at_label": 2.7
+ },
+ "additive": {
+  "chains_with_group_near_chain": 58,
+  "pct": 6.2,
+  "chains_with_buried_group": 49,
+  "pct_buried": 5.2,
+  "chains_with_group_at_label": 3,
+  "pct_at_label": 0.3
+ },
+ "own_ligand_present": {
+  "chains": 44,
+  "pct": 4.7,
+  "chains_at_label": 5,
+  "pct_at_label": 0.5,
+  "keys": [
+   "1esw_A",
+   "2by3_A",
+   "5t7t_A",
+   "6m9a_A",
+   "8a74_A"
+  ]
+ },
+ "label_enrichment_near_buried_cofactor": {
+  "n_chains": 191,
+  "mean_ratio": 0.599,
+  "median_ratio": 0.0,
+  "ci95": [
+   0.345,
+   0.915
+  ],
+  "pooled_rate_near": 0.0366,
+  "pooled_base_rate": 0.0489
+ },
+ "top_cofactors": [
+  [
+   "HEM",
+   12
+  ],
+  [
+   "OLA",
+   8
+  ],
+  [
+   "OCT",
+   7
+  ],
+  [
+   "ADP",
+   6
+  ],
+  [
+   "ATP",
+   5
+  ],
+  [
+   "GDP",
+   5
+  ],
+  [
+   "SFU",
+   5
+  ],
+  [
+   "FAD",
+   4
+  ],
+  [
+   "HEC",
+   4
+  ],
+  [
+   "FMN",
+   4
+  ],
+  [
+   "NAD",
+   3
+  ],
+  [
+   "AMP",
+   3
+  ],
+  [
+   "PC",
+   3
+  ],
+  [
+   "SAH",
+   3
+  ],
+  [
+   "RET",
+   2
+  ],
+  [
+   "TRD",
+   2
+  ],
+  [
+   "ONL",
+   2
+  ],
+  [
+   "A3P",
+   2
+  ],
+  [
+   "AC1",
+   2
+  ],
+  [
+   "GSH",
+   2
+  ],
+  [
+   "PLP",
+   2
+  ],
+  [
+   "TYI",
+   2
+  ],
+  [
+   "BES",
+   2
+  ],
+  [
+   "MLE",
+   2
+  ],
+  [
+   "NDP",
+   2
+  ],
+  [
+   "TAM",
+   2
+  ],
+  [
+   "H4B",
+   2
+  ],
+  [
+   "SLL",
+   2
+  ],
+  [
+   "GTP",
+   2
+  ],
+  [
+   "1PS",
+   2
+  ]
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "n_chains": 35,
+ "rows": [
+  {
+   "key": "1bzj_A",
+   "resnames": [
+    "PIC"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 15,
+   "n_lining_neg": 15,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 9,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 56,
+   "n_y": 10,
+   "n_res": 297
+  },
+  {
+   "key": "1cwq_A",
+   "resnames": [
+    "OCT",
+    "RET",
+    "TRD"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 40,
+   "n_lining_neg": 40,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 16,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 6,
+   "n_y": 6,
+   "n_res": 238
+  },
+  {
+   "key": "1evy_A",
+   "resnames": [
+    "MYS"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 21,
+   "n_lining_neg": 21,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 0,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 33,
+   "n_y": 32,
+   "n_res": 346
+  },
+  {
+   "key": "1vsn_A",
+   "resnames": [
+    "NFT"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 21,
+   "n_lining_neg": 21,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 16,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 5,
+   "n_y": 5,
+   "n_res": 215
+  },
+  {
+   "key": "1xjf_A",
+   "resnames": [
+    "DTP"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 17,
+   "n_lining_neg": 17,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 0,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 15,
+   "n_y": 15,
+   "n_res": 619
+  },
+  {
+   "key": "2dfp_A",
+   "resnames": [
+    "MIS"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 20,
+   "n_lining_neg": 19,
+   "n_lining_neg_in_union": 7,
+   "n_lining_fp_top": 10,
+   "n_lining_fp_top_in_union": 7,
+   "n_union": 35,
+   "n_y": 11,
+   "n_res": 533
+  },
+  {
+   "key": "2h7s_A",
+   "resnames": [
+    "HEC"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 38,
+   "n_lining_neg": 38,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 13,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 11,
+   "n_y": 8,
+   "n_res": 405
+  },
+  {
+   "key": "2vqz_F",
+   "resnames": [
+    "MGT"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 16,
+   "n_lining_neg": 16,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 3,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 7,
+   "n_y": 7,
+   "n_res": 160
+  },
+  {
+   "key": "3bjp_A",
+   "resnames": [
+    "URC"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 9,
+   "n_lining_neg": 9,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 8,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 5,
+   "n_y": 5,
+   "n_res": 295
+  },
+  {
+   "key": "4amv_B",
+   "resnames": [
+    "F6R"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 21,
+   "n_lining_neg": 21,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 4,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 15,
+   "n_y": 15,
+   "n_res": 608
+  },
+  {
+   "key": "4ikv_A",
+   "resnames": [
+    "OLA",
+    "OLB"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 49,
+   "n_lining_neg": 49,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 0,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 10,
+   "n_y": 10,
+   "n_res": 492
+  },
+  {
+   "key": "4mwi_A",
+   "resnames": [
+    "PXN"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 10,
+   "n_lining_neg": 10,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 0,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 29,
+   "n_y": 25,
+   "n_res": 266
+  },
+  {
+   "key": "5hij_A",
+   "resnames": [
+    "BET"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 7,
+   "n_lining_neg": 7,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 0,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 21,
+   "n_y": 21,
+   "n_res": 240
+  },
+  {
+   "key": "5o8b_A",
+   "resnames": [
+    "PIA"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 26,
+   "n_lining_neg": 26,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 14,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 4,
+   "n_y": 4,
+   "n_res": 243
+  },
+  {
+   "key": "5sc2_A",
+   "resnames": [
+    "8D8"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 12,
+   "n_lining_neg": 12,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 1,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 5,
+   "n_y": 5,
+   "n_res": 150
+  },
+  {
+   "key": "5tvi_V",
+   "resnames": [
+    "MYR"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 7,
+   "n_lining_neg": 7,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 0,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 16,
+   "n_y": 16,
+   "n_res": 90
+  },
+  {
+   "key": "5wbm_B",
+   "resnames": [
+    "A4G"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 26,
+   "n_lining_neg": 26,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 7,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 13,
+   "n_y": 13,
+   "n_res": 302
+  },
+  {
+   "key": "5yj2_C",
+   "resnames": [
+    "AZA"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 14,
+   "n_lining_neg": 14,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 6,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 8,
+   "n_y": 7,
+   "n_res": 302
+  },
+  {
+   "key": "6bty_B",
+   "resnames": [
+    "O4B"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 8,
+   "n_lining_neg": 8,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 0,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 9,
+   "n_y": 9,
+   "n_res": 128
+  },
+  {
+   "key": "6g6y_A",
+   "resnames": [
+    "ADP",
+    "EOK"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 33,
+   "n_lining_neg": 33,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 10,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 22,
+   "n_y": 22,
+   "n_res": 319
+  },
+  {
+   "key": "6ksc_A",
+   "resnames": [
+    "AMP"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 14,
+   "n_lining_neg": 14,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 10,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 10,
+   "n_y": 10,
+   "n_res": 321
+  },
+  {
+   "key": "6tx0_B",
+   "resnames": [
+    "CZF",
+    "DZ4"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 36,
+   "n_lining_neg": 36,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 10,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 4,
+   "n_y": 4,
+   "n_res": 479
+  },
+  {
+   "key": "7e5q_B",
+   "resnames": [
+    "HEM"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 28,
+   "n_lining_neg": 28,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 15,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 6,
+   "n_y": 6,
+   "n_res": 352
+  },
+  {
+   "key": "7f2m_B",
+   "resnames": [
+    "1GF"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 25,
+   "n_lining_neg": 25,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 16,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 7,
+   "n_y": 7,
+   "n_res": 323
+  },
+  {
+   "key": "7f4y_B",
+   "resnames": [
+    "5GP"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 19,
+   "n_lining_neg": 19,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 0,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 17,
+   "n_y": 13,
+   "n_res": 901
+  },
+  {
+   "key": "7kay_A",
+   "resnames": [
+    "OLA"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 25,
+   "n_lining_neg": 23,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 7,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 36,
+   "n_y": 36,
+   "n_res": 583
+  },
+  {
+   "key": "7ndl_B",
+   "resnames": [
+    "G6Q"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 20,
+   "n_lining_neg": 20,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 4,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 19,
+   "n_y": 19,
+   "n_res": 655
+  },
+  {
+   "key": "7nlx_A",
+   "resnames": [
+    "97W"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 9,
+   "n_lining_neg": 9,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 0,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 15,
+   "n_y": 15,
+   "n_res": 290
+  },
+  {
+   "key": "7qoq_A",
+   "resnames": [
+    "U5P"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 14,
+   "n_lining_neg": 14,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 10,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 10,
+   "n_y": 10,
+   "n_res": 302
+  },
+  {
+   "key": "7qzr_D",
+   "resnames": [
+    "HEC"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 21,
+   "n_lining_neg": 21,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 9,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 3,
+   "n_y": 3,
+   "n_res": 463
+  },
+  {
+   "key": "7x0f_A",
+   "resnames": [
+    "PNS"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 17,
+   "n_lining_neg": 17,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 9,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 13,
+   "n_y": 13,
+   "n_res": 446
+  },
+  {
+   "key": "7yjc_A",
+   "resnames": [
+    "IVO"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 12,
+   "n_lining_neg": 12,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 6,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 6,
+   "n_y": 6,
+   "n_res": 381
+  },
+  {
+   "key": "8aqi_B",
+   "resnames": [
+    "CEI"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 11,
+   "n_lining_neg": 11,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 0,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 14,
+   "n_y": 13,
+   "n_res": 172
+  },
+  {
+   "key": "8u3n_A",
+   "resnames": [
+    "HEM"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 33,
+   "n_lining_neg": 33,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 16,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 8,
+   "n_y": 8,
+   "n_res": 377
+  },
+  {
+   "key": "8vxu_B",
+   "resnames": [
+    "16A"
+   ],
+   "group_is_cryptic_ligand": false,
+   "n_lining": 7,
+   "n_lining_neg": 7,
+   "n_lining_neg_in_union": 0,
+   "n_lining_fp_top": 7,
+   "n_lining_fp_top_in_union": 0,
+   "n_union": 8,
+   "n_y": 8,
+   "n_res": 104
+  }
+ ],
+ "lining_neg_in_union": 7,
+ "lining_neg": 698,
+ "rate_lining_neg_in_union": 0.01002865329512894,
+ "lining_fp_top_in_union": 7,
+ "lining_fp_top": 236,
+ "rate_fp_top_in_union": 0.029661016949152543,
+ "chains_where_group_is_cryptic_ligand": []
+}

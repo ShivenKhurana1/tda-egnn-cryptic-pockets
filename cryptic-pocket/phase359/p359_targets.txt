@@ -1,0 +1,13 @@
+TEST chains with buried stripped cofactor: 35
+1bzj_A 1cwq_A 1evy_A 1vsn_A 1xjf_A 2dfp_A 2h7s_A 2vqz_F 3bjp_A 4amv_B 4ikv_A 4mwi_A 5hij_A 5o8b_A 5sc2_A 5tvi_V 5wbm_B 5yj2_C 6bty_B 6g6y_A 6ksc_A 6tx0_B 7e5q_B 7f2m_B 7f4y_B 7kay_A 7ndl_B 7nlx_A 7qoq_A 7qzr_D 7x0f_A 7yjc_A 8aqi_B 8u3n_A 8vxu_B
+
+TEST chains with cofactor AT a label:
+  2dfp_A n_label=35 [('MIS', 88.5, 8)]
+  7kay_A n_label=36 [('OLA', 88.6, 2)]
+
+TEST chains with a modified residue at a label:
+  3jzg_A n_res=359 n_label=12 [('M3L', 6)]
+  4dnc_B n_res=267 n_label=26 [('ALY', 1)]
+  4fkm_B n_res=213 n_label=16 [('MLY', 1), ('MLY', 1), ('MLY', 1), ('MLY', 5), ('MLY', 1), ('MLY', 3), ('MLY', 1)]
+  5yj2_C n_res=302 n_label=8 [('OCS', 1)]
+  7c48_A n_res=288 n_label=22 [('SEP', 7)]

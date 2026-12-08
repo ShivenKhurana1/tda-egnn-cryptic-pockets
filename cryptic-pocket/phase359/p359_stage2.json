@@ -1,0 +1,1100 @@
+{
+ "n_test_chains": 182,
+ "arms": [
+  "full",
+  "base",
+  "global_attn"
+ ],
+ "probes": {
+  "cofactor_buried": {
+   "consensus": {
+    "n_chains_affected": 35,
+    "n_chains_scored": 35,
+    "mean_delta_matched": 0.3098762163237432,
+    "ci_delta_matched": [
+     0.22527140394557416,
+     0.39438007405954434
+    ],
+    "mean_delta_unmatched": 0.3188123813257139,
+    "ci_delta_unmatched": [
+     0.23395630680927518,
+     0.4011504693868775
+    ],
+    "median_delta_matched": 0.3670583206220662,
+    "n_positive": 29,
+    "rows": [
+     {
+      "key": "1bzj_A",
+      "n_cav": 15,
+      "n_oth": 272,
+      "n_pairs": 15,
+      "burial_cav": 94.13333333333334,
+      "burial_matched": 94.13333333333334,
+      "burial_oth": 87.59191176470588,
+      "delta_matched": 0.3715593728182992,
+      "delta_unmatched": 0.40256540863404333,
+      "resnames": [
+       "PIC"
+      ]
+     },
+     {
+      "key": "1cwq_A",
+      "n_cav": 40,
+      "n_oth": 192,
+      "n_pairs": 40,
+      "burial_cav": 89.55,
+      "burial_matched": 89.475,
+      "burial_oth": 82.18229166666667,
+      "delta_matched": 0.2876631853735604,
+      "delta_unmatched": 0.27914829329952096,
+      "resnames": [
+       "OCT",
+       "RET",
+       "TRD"
+      ]
+     },
+     {
+      "key": "1evy_A",
+      "n_cav": 21,
+      "n_oth": 293,
+      "n_pairs": 21,
+      "burial_cav": 80.23809523809524,
+      "burial_matched": 80.28571428571429,
+      "burial_oth": 83.53242320819113,
+      "delta_matched": 0.15092148080935253,
+      "delta_unmatched": 0.13122601873414702,
+      "resnames": [
+       "MYS"
+      ]
+     },
+     {
+      "key": "1vsn_A",
+      "n_cav": 21,
+      "n_oth": 189,
+      "n_pairs": 21,
+      "burial_cav": 82.71428571428571,
+      "burial_matched": 82.66666666666667,
+      "burial_oth": 84.06878306878306,
+      "delta_matched": 0.6489291441937909,
+      "delta_unmatched": 0.5782740440343594,
+      "resnames": [
+       "NFT"
+      ]
+     },
+     {
+      "key": "1xjf_A",
+      "n_cav": 17,
+      "n_oth": 587,
+      "n_pairs": 17,
+      "burial_cav": 68.58823529411765,
+      "burial_matched": 68.6470588235294,
+      "burial_oth": 89.56047700170357,
+      "delta_matched": 0.30566218246530313,
+      "delta_unmatched": 0.26966017683753285,
+      "resnames": [
+       "DTP"
+      ]
+     },
+     {
+      "key": "2dfp_A",
+      "n_cav": 19,
+      "n_oth": 503,
+      "n_pairs": 19,
+      "burial_cav": 105.63157894736842,
+      "burial_matched": 105.52631578947368,
+      "burial_oth": 89.26441351888668,
+      "delta_matched": 0.5236129394938074,
+      "delta_unmatched": 0.512803707125416,
+      "resnames": [
+       "MIS"
+      ]
+     },
+     {
+      "key": "2h7s_A",
+      "n_cav": 38,
+      "n_oth": 359,
+      "n_pairs": 38,
+      "burial_cav": 95.47368421052632,
+      "burial_matched": 95.44736842105263,
+      "burial_oth": 85.64345403899722,
+      "delta_matched": 0.5810833404607683,
+      "delta_unmatched": 0.5776890097337806,
+      "resnames": [
+       "HEC"
+      ]
+     },
+     {
+      "key": "2vqz_F",
+      "n_cav": 16,
+      "n_oth": 137,
+      "n_pairs": 16,
+      "burial_cav": 83.6875,
+      "burial_matched": 83.6875,
+      "burial_oth": 80.86131386861314,
+      "delta_matched": 0.006766311529759039,
+      "delta_unmatched": 0.08063082492861567,
+      "resnames": [
+       "MGT"
+      ]
+     },
+     {
+      "key": "3bjp_A",
+      "n_cav": 9,
+      "n_oth": 281,
+      "n_pairs": 9,
+      "burial_cav": 82.88888888888889,
+      "burial_matched": 82.88888888888889,
+      "burial_oth": 79.27402135231317,
+      "delta_matched": 0.4965453091946681,
+      "delta_unmatched": 0.5383036040772994,
+      "resnames": [
+       "URC"
+      ]
+     },
+     {
+      "key": "4amv_B",
+      "n_cav": 21,
+      "n_oth": 572,
+      "n_pairs": 21,
+      "burial_cav": 93.52380952380952,
+      "burial_matched": 93.57142857142857,
+      "burial_oth": 79.74475524475524,
+      "delta_matched": 0.32605489958063305,
+      "delta_unmatched": 0.44611826966298973,
+      "resnames": [
+       "F6R"
+      ]
+     },
+     {
+      "key": "4ikv_A",
+      "n_cav": 49,
+      "n_oth": 433,
+      "n_pairs": 49,
+      "burial_cav": 77.95918367346938,
+      "burial_matched": 78.0,
+      "burial_oth": 86.18013856812934,
+      "delta_matched": -0.09631578820393102,
+      "delta_unmatched": -0.06871007410341007,
+      "resnames": [
+       "OLA",
+       "OLB"
+      ]
+     },
+     {
+      "key": "4mwi_A",
+      "n_cav": 10,
+      "n_oth": 231,
+      "n_pairs": 10,
+      "burial_cav": 83.1,
+      "burial_matched": 83.1,
+      "burial_oth": 82.66233766233766,
+      "delta_matched": 0.02438838269395094,
+      "delta_unmatched": 0.03508466968305693,
+      "resnames": [
+       "PXN"
+      ]
+     },
+     {
+      "key": "5hij_A",
+      "n_cav": 7,
+      "n_oth": 212,
+      "n_pairs": 7,
+      "burial_cav": 79.57142857142857,
+      "burial_matched": 79.57142857142857,
+      "burial_oth": 84.27358490566037,
+      "delta_matched": 0.119373037400681,
+      "delta_unmatched": 0.1494057819607716,
+      "resnames": [
+       "BET"
+      ]
+     },
+     {
+      "key": "5o8b_A",
+      "n_cav": 26,
+      "n_oth": 213,
+      "n_pairs": 26,
+      "burial_cav": 109.96153846153847,
+      "burial_matched": 108.84615384615384,
+      "burial_oth": 84.34272300469483,
+      "delta_matched": 0.2922133285273169,
+      "delta_unmatched": 0.36794293275502526,
+      "resnames": [
+       "PIA"
+      ]
+     },
+     {
+      "key": "5sc2_A",
+      "n_cav": 12,
+      "n_oth": 133,
+      "n_pairs": 12,
+      "burial_cav": 87.0,
+      "burial_matched": 86.75,
+      "burial_oth": 87.93233082706767,
+      "delta_matched": 0.09400833157594152,
+      "delta_unmatched": 0.06650945904784888,
+      "resnames": [
+       "8D8"
+      ]
+     },
+     {
+      "key": "5tvi_V",
+      "n_cav": 7,
+      "n_oth": 67,
+      "n_pairs": 7,
+      "burial_cav": 66.57142857142857,
+      "burial_matched": 66.57142857142857,
+      "burial_oth": 72.14925373134328,
+      "delta_matched": -0.10817484508619857,
+      "delta_unmatched": -0.08473072939457976,
+      "resnames": [
+       "MYR"
+      ]
+     },
+     {
+      "key": "5wbm_B",
+      "n_cav": 26,
+      "n_oth": 263,
+      "n_pairs": 26,
+      "burial_cav": 74.8076923076923,
+      "burial_matched": 74.92307692307692,
+      "burial_oth": 81.29657794676807,
+      "delta_matched": 0.2746960864943555,
+      "delta_unmatched": 0.27548228330979907,
+      "resnames": [
+       "A4G"
+      ]
+     },
+     {
+      "key": "5yj2_C",
+      "n_cav": 14,
+      "n_oth": 281,
+      "n_pairs": 14,
+      "burial_cav": 78.14285714285714,
+      "burial_matched": 78.07142857142857,
+      "burial_oth": 80.37366548042705,
+      "delta_matched": 0.37999086059607,
+      "delta_unmatched": 0.37820757408279826,
+      "resnames": [
+       "AZA"
+      ]
+     },
+     {
+      "key": "6bty_B",
+      "n_cav": 8,
+      "n_oth": 111,
+      "n_pairs": 8,
+      "burial_cav": 74.5,
+      "burial_matched": 74.625,
+      "burial_oth": 82.22522522522523,
+      "delta_matched": -0.08480454953786419,
+      "delta_unmatched": -0.12465476010670148,
+      "resnames": [
+       "O4B"
+      ]
+     },
+     {
+      "key": "6g6y_A",
+      "n_cav": 33,
+      "n_oth": 264,
+      "n_pairs": 33,
+      "burial_cav": 89.87878787878788,
+      "burial_matched": 89.87878787878788,
+      "burial_oth": 82.68939393939394,
+      "delta_matched": 0.371764965350038,
+      "delta_unmatched": 0.35200044828010324,
+      "resnames": [
+       "ADP",
+       "EOK"
+      ]
+     },
+     {
+      "key": "6ksc_A",
+      "n_cav": 14,
+      "n_oth": 297,
+      "n_pairs": 14,
+      "burial_cav": 85.57142857142857,
+      "burial_matched": 85.64285714285714,
+      "burial_oth": 78.15488215488216,
+      "delta_matched": 0.6046960159945423,
+      "delta_unmatched": 0.6109212641583968,
+      "resnames": [
+       "AMP"
+      ]
+     },
+     {
+      "key": "6tx0_B",
+      "n_cav": 36,
+      "n_oth": 439,
+      "n_pairs": 36,
+      "burial_cav": 89.97222222222223,
+      "burial_matched": 89.97222222222223,
+      "burial_oth": 82.68337129840546,
+      "delta_matched": 0.3614215814276116,
+      "delta_unmatched": 0.3508228054511544,
+      "resnames": [
+       "CZF",
+       "DZ4"
+      ]
+     },
+     {
+      "key": "7e5q_B",
+      "n_cav": 28,
+      "n_oth": 318,
+      "n_pairs": 28,
+      "burial_cav": 90.60714285714286,
+      "burial_matched": 90.60714285714286,
+      "burial_oth": 83.06918238993711,
+      "delta_matched": 0.591499168531419,
+      "delta_unmatched": 0.5493846456536324,
+      "resnames": [
+       "HEM"
+      ]
+     },
+     {
+      "key": "7f2m_B",
+      "n_cav": 25,
+      "n_oth": 291,
+      "n_pairs": 25,
+      "burial_cav": 93.4,
+      "burial_matched": 93.4,
+      "burial_oth": 85.51890034364261,
+      "delta_matched": 0.685586180676649,
+      "delta_unmatched": 0.6497721466655446,
+      "resnames": [
+       "1GF"
+      ]
+     },
+     {
+      "key": "7f4y_B",
+      "n_cav": 19,
+      "n_oth": 869,
+      "n_pairs": 19,
+      "burial_cav": 91.63157894736842,
+      "burial_matched": 91.63157894736842,
+      "burial_oth": 86.30494821634062,
+      "delta_matched": -0.10176891323282546,
+      "delta_unmatched": -0.0723970297131539,
+      "resnames": [
+       "5GP"
+      ]
+     },
+     {
+      "key": "7kay_A",
+      "n_cav": 23,
+      "n_oth": 524,
+      "n_pairs": 23,
+      "burial_cav": 92.08695652173913,
+      "burial_matched": 92.08695652173913,
+      "burial_oth": 87.37977099236642,
+      "delta_matched": 0.5309951054727657,
+      "delta_unmatched": 0.5213871635509685,
+      "resnames": [
+       "OLA"
+      ]
+     },
+     {
+      "key": "7ndl_B",
+      "n_cav": 20,
+      "n_oth": 616,
+      "n_pairs": 20,
+      "burial_cav": 92.75,
+      "burial_matched": 92.75,
+      "burial_oth": 86.16558441558442,
+      "delta_matched": 0.4687035978202061,
+      "delta_unmatched": 0.5552216657968859,
+      "resnames": [
+       "G6Q"
+      ]
+     },
+     {
+      "key": "7nlx_A",
+      "n_cav": 9,
+      "n_oth": 266,
+      "n_pairs": 9,
+      "burial_cav": 77.22222222222223,
+      "burial_matched": 77.22222222222223,
+      "burial_oth": 79.72932330827068,
+      "delta_matched": -0.15361106338904124,
+      "delta_unmatched": -0.1664445993928545,
+      "resnames": [
+       "97W"
+      ]
+     },
+     {
+      "key": "7qoq_A",
+      "n_cav": 14,
+      "n_oth": 278,
+      "n_pairs": 14,
+      "burial_cav": 86.92857142857143,
+      "burial_matched": 87.0,
+      "burial_oth": 80.97122302158273,
+      "delta_matched": 0.7732483689421715,
+      "delta_unmatched": 0.6501580061229149,
+      "resnames": [
+       "U5P"
+      ]
+     },
+     {
+      "key": "7qzr_D",
+      "n_cav": 21,
+      "n_oth": 439,
+      "n_pairs": 21,
+      "burial_cav": 91.47619047619048,
+      "burial_matched": 91.47619047619048,
+      "burial_oth": 81.20728929384966,
+      "delta_matched": 0.3670583206220662,
+      "delta_unmatched": 0.5172838850882707,
+      "resnames": [
+       "HEC"
+      ]
+     },
+     {
+      "key": "7x0f_A",
+      "n_cav": 17,
+      "n_oth": 416,
+      "n_pairs": 17,
+      "burial_cav": 85.05882352941177,
+      "burial_matched": 85.05882352941177,
+      "burial_oth": 80.36538461538461,
+      "delta_matched": 0.4458408393058349,
+      "delta_unmatched": 0.5587145861695922,
+      "resnames": [
+       "PNS"
+      ]
+     },
+     {
+      "key": "7yjc_A",
+      "n_cav": 12,
+      "n_oth": 363,
+      "n_pairs": 12,
+      "burial_cav": 91.75,
+      "burial_matched": 91.75,
+      "burial_oth": 81.73002754820936,
+      "delta_matched": 0.411321801483123,
+      "delta_unmatched": 0.4464156862547657,
+      "resnames": [
+       "IVO"
+      ]
+     },
+     {
+      "key": "8aqi_B",
+      "n_cav": 11,
+      "n_oth": 148,
+      "n_pairs": 11,
+      "burial_cav": 69.0909090909091,
+      "burial_matched": 70.54545454545455,
+      "burial_oth": 78.54054054054055,
+      "delta_matched": -0.12330365626357753,
+      "delta_unmatched": -0.17100595226975573,
+      "resnames": [
+       "CEI"
+      ]
+     },
+     {
+      "key": "8u3n_A",
+      "n_cav": 33,
+      "n_oth": 336,
+      "n_pairs": 33,
+      "burial_cav": 86.12121212121212,
+      "burial_matched": 86.12121212121212,
+      "burial_oth": 82.60119047619048,
+      "delta_matched": 0.5983462325249057,
+      "delta_unmatched": 0.5583580922620693,
+      "resnames": [
+       "HEM"
+      ]
+     },
+     {
+      "key": "8vxu_B",
+      "n_cav": 7,
+      "n_oth": 89,
+      "n_pairs": 7,
+      "burial_cav": 88.85714285714286,
+      "burial_matched": 89.0,
+      "burial_oth": 74.08988764044943,
+      "delta_matched": 0.41969601568485976,
+      "delta_unmatched": 0.43688403801913783,
+      "resnames": [
+       "16A"
+      ]
+     }
+    ]
+   },
+   "full": {
+    "n_chains_affected": 35,
+    "n_chains_scored": 35,
+    "mean_delta_matched": 0.36130641881513065,
+    "ci_delta_matched": [
+     0.26752735365301683,
+     0.45354815609105587
+    ],
+    "mean_delta_unmatched": 0.3670043743946693,
+    "ci_delta_unmatched": [
+     0.2726363177533953,
+     0.45787470215563886
+    ],
+    "median_delta_matched": 0.4117784124689587,
+    "n_positive": 29,
+    "rows": null
+   },
+   "base": {
+    "n_chains_affected": 35,
+    "n_chains_scored": 35,
+    "mean_delta_matched": 0.2876211869341647,
+    "ci_delta_matched": [
+     0.2054950018947887,
+     0.3694905523597376
+    ],
+    "mean_delta_unmatched": 0.2971594190184395,
+    "ci_delta_unmatched": [
+     0.21394890347119622,
+     0.37842313699402086
+    ],
+    "median_delta_matched": 0.3069283963918375,
+    "n_positive": 29,
+    "rows": null
+   },
+   "global_attn": {
+    "n_chains_affected": 35,
+    "n_chains_scored": 35,
+    "mean_delta_matched": 0.28070104322193423,
+    "ci_delta_matched": [
+     0.1930680709617566,
+     0.36798969211415256
+    ],
+    "mean_delta_unmatched": 0.2922733505640328,
+    "ci_delta_unmatched": [
+     0.20620746013140784,
+     0.3779640784047161
+    ],
+    "median_delta_matched": 0.3063905526069789,
+    "n_positive": 27,
+    "rows": null
+   }
+  },
+  "additive_any": {
+   "consensus": {
+    "n_chains_affected": 12,
+    "n_chains_scored": 12,
+    "mean_delta_matched": -0.00011693300839576402,
+    "ci_delta_matched": [
+     -0.09427586378515662,
+     0.11247762043253154
+    ],
+    "mean_delta_unmatched": 0.009962453989457975,
+    "ci_delta_unmatched": [
+     -0.05327870514069358,
+     0.09909489143987092
+    ],
+    "median_delta_matched": -0.00112167724500975,
+    "n_positive": 6,
+    "rows": [
+     {
+      "key": "1pu5_C",
+      "n_cav": 7,
+      "n_oth": 143,
+      "n_pairs": 7,
+      "burial_cav": 74.57142857142857,
+      "burial_matched": 74.57142857142857,
+      "burial_oth": 73.0909090909091,
+      "delta_matched": -0.11408722482972378,
+      "delta_unmatched": -0.06120879166301252,
+      "resnames": [
+       "EPE"
+      ]
+     },
+     {
+      "key": "2dfp_A",
+      "n_cav": 12,
+      "n_oth": 510,
+      "n_pairs": 12,
+      "burial_cav": 86.25,
+      "burial_matched": 86.25,
+      "burial_oth": 89.94509803921568,
+      "delta_matched": 0.024743489425064713,
+      "delta_unmatched": -0.0154372854051201,
+      "resnames": [
+       "MES"
+      ]
+     },
+     {
+      "key": "2i3a_D",
+      "n_cav": 9,
+      "n_oth": 328,
+      "n_pairs": 9,
+      "burial_cav": 76.22222222222223,
+      "burial_matched": 76.22222222222223,
+      "burial_oth": 83.375,
+      "delta_matched": -0.2996241265700856,
+      "delta_unmatched": -0.15528245894478132,
+      "resnames": [
+       "BTB"
+      ]
+     },
+     {
+      "key": "2v6m_D",
+      "n_cav": 8,
+      "n_oth": 263,
+      "n_pairs": 8,
+      "burial_cav": 76.125,
+      "burial_matched": 76.125,
+      "burial_oth": 84.06463878326996,
+      "delta_matched": -0.15957469247984102,
+      "delta_unmatched": -0.04393291553370221,
+      "resnames": [
+       "MES"
+      ]
+     },
+     {
+      "key": "4cmw_B",
+      "n_cav": 3,
+      "n_oth": 264,
+      "n_pairs": 3,
+      "burial_cav": 48.0,
+      "burial_matched": 48.333333333333336,
+      "burial_oth": 79.64393939393939,
+      "delta_matched": -0.010244456237059107,
+      "delta_unmatched": 0.010272513428379204,
+      "resnames": [
+       "CIT"
+      ]
+     },
+     {
+      "key": "4ikv_A",
+      "n_cav": 8,
+      "n_oth": 474,
+      "n_pairs": 8,
+      "burial_cav": 82.75,
+      "burial_matched": 82.75,
+      "burial_oth": 85.38818565400844,
+      "delta_matched": 0.04034522431097304,
+      "delta_unmatched": -0.04780755451748969,
+      "resnames": [
+       "PG4"
+      ]
+     },
+     {
+      "key": "4zoe_B",
+      "n_cav": 11,
+      "n_oth": 698,
+      "n_pairs": 11,
+      "burial_cav": 79.9090909090909,
+      "burial_matched": 79.9090909090909,
+      "burial_oth": 89.24928366762178,
+      "delta_matched": 0.09142265050762477,
+      "delta_unmatched": 0.061308232731817194,
+      "resnames": [
+       "GOL"
+      ]
+     },
+     {
+      "key": "6du4_A",
+      "n_cav": 7,
+      "n_oth": 254,
+      "n_pairs": 7,
+      "burial_cav": 72.71428571428571,
+      "burial_matched": 72.71428571428571,
+      "burial_oth": 83.48031496062993,
+      "delta_matched": -0.07424950874012992,
+      "delta_unmatched": 0.02063994986202311,
+      "resnames": [
+       "TRS"
+      ]
+     },
+     {
+      "key": "6fgj_B",
+      "n_cav": 9,
+      "n_oth": 172,
+      "n_pairs": 9,
+      "burial_cav": 86.88888888888889,
+      "burial_matched": 87.0,
+      "burial_oth": 79.70348837209302,
+      "delta_matched": 0.5127129670434073,
+      "delta_unmatched": 0.41665090907222246,
+      "resnames": [
+       "PGE"
+      ]
+     },
+     {
+      "key": "7e5q_B",
+      "n_cav": 9,
+      "n_oth": 337,
+      "n_pairs": 9,
+      "burial_cav": 73.66666666666667,
+      "burial_matched": 73.77777777777777,
+      "burial_oth": 83.94658753709199,
+      "delta_matched": 0.008001101747039607,
+      "delta_unmatched": -0.01909105921626761,
+      "resnames": [
+       "CIT"
+      ]
+     },
+     {
+      "key": "8aqi_B",
+      "n_cav": 9,
+      "n_oth": 150,
+      "n_pairs": 9,
+      "burial_cav": 82.33333333333333,
+      "burial_matched": 82.44444444444444,
+      "burial_oth": 77.62,
+      "delta_matched": -0.058741515664291144,
+      "delta_unmatched": 0.03783153402845424,
+      "resnames": [
+       "PG4"
+      ]
+     },
+     {
+      "key": "8ias_B",
+      "n_cav": 6,
+      "n_oth": 484,
+      "n_pairs": 6,
+      "burial_cav": 71.5,
+      "burial_matched": 71.5,
+      "burial_oth": 85.69421487603306,
+      "delta_matched": 0.037892895386271955,
+      "delta_unmatched": -0.08439362596902708,
+      "resnames": [
+       "CIT"
+      ]
+     }
+    ]
+   },
+   "full": {
+    "n_chains_affected": 12,
+    "n_chains_scored": 12,
+    "mean_delta_matched": 0.03590676269004528,
+    "ci_delta_matched": [
+     -0.06966610450363338,
+     0.158866638639328
+    ],
+    "mean_delta_unmatched": 0.04393019639936178,
+    "ci_delta_unmatched": [
+     -0.029006571885922174,
+     0.14084487808082027
+    ],
+    "median_delta_matched": 0.025280415118383352,
+    "n_positive": 7,
+    "rows": null
+   },
+   "base": {
+    "n_chains_affected": 12,
+    "n_chains_scored": 12,
+    "mean_delta_matched": -0.007318098625736371,
+    "ci_delta_matched": [
+     -0.09519546987454122,
+     0.0958788320878627
+    ],
+    "mean_delta_unmatched": 0.0004958712416970254,
+    "ci_delta_unmatched": [
+     -0.060953824721815104,
+     0.08154411188836773
+    ],
+    "median_delta_matched": -0.03471443897970382,
+    "n_positive": 4,
+    "rows": null
+   },
+   "global_attn": {
+    "n_chains_affected": 12,
+    "n_chains_scored": 12,
+    "mean_delta_matched": -0.028939463089496242,
+    "ci_delta_matched": [
+     -0.1270081444294086,
+     0.09073352018527187
+    ],
+    "mean_delta_unmatched": -0.01453870567268492,
+    "ci_delta_unmatched": [
+     -0.08003435233595456,
+     0.08015762022094604
+    ],
+    "median_delta_matched": -0.03562118954505423,
+    "n_positive": 4,
+    "rows": null
+   }
+  }
+ },
+ "top20": {
+  "n_chains": 35,
+  "mean_ratio": 6.2251106658886455,
+  "ci_ratio": [
+   4.483430161616818,
+   7.958530666137706
+  ],
+  "pooled_share_top": 0.3751445314968093,
+  "pooled_base": 0.06584887576968632,
+  "rows": [
+   {
+    "key": "1bzj_A",
+    "n_fp_top": 20,
+    "share_top": 0.45,
+    "base": 0.05226480836236934,
+    "n_lining_fp_top": 9
+   },
+   {
+    "key": "1cwq_A",
+    "n_fp_top": 20,
+    "share_top": 0.8,
+    "base": 0.1724137931034483,
+    "n_lining_fp_top": 16
+   },
+   {
+    "key": "1evy_A",
+    "n_fp_top": 2,
+    "share_top": 0.0,
+    "base": 0.06687898089171974,
+    "n_lining_fp_top": 0
+   },
+   {
+    "key": "1vsn_A",
+    "n_fp_top": 20,
+    "share_top": 0.8,
+    "base": 0.1,
+    "n_lining_fp_top": 16
+   },
+   {
+    "key": "1xjf_A",
+    "n_fp_top": 11,
+    "share_top": 0.0,
+    "base": 0.028145695364238412,
+    "n_lining_fp_top": 0
+   },
+   {
+    "key": "2dfp_A",
+    "n_fp_top": 17,
+    "share_top": 0.5882352941176471,
+    "base": 0.03639846743295019,
+    "n_lining_fp_top": 10
+   },
+   {
+    "key": "2h7s_A",
+    "n_fp_top": 15,
+    "share_top": 0.8666666666666667,
+    "base": 0.09571788413098237,
+    "n_lining_fp_top": 13
+   },
+   {
+    "key": "2vqz_F",
+    "n_fp_top": 19,
+    "share_top": 0.15789473684210525,
+    "base": 0.10457516339869281,
+    "n_lining_fp_top": 3
+   },
+   {
+    "key": "3bjp_A",
+    "n_fp_top": 20,
+    "share_top": 0.4,
+    "base": 0.03103448275862069,
+    "n_lining_fp_top": 8
+   },
+   {
+    "key": "4amv_B",
+    "n_fp_top": 7,
+    "share_top": 0.5714285714285714,
+    "base": 0.03541315345699832,
+    "n_lining_fp_top": 4
+   },
+   {
+    "key": "4ikv_A",
+    "n_fp_top": 13,
+    "share_top": 0.0,
+    "base": 0.1016597510373444,
+    "n_lining_fp_top": 0
+   },
+   {
+    "key": "4mwi_A",
+    "n_fp_top": 3,
+    "share_top": 0.0,
+    "base": 0.04149377593360996,
+    "n_lining_fp_top": 0
+   },
+   {
+    "key": "5hij_A",
+    "n_fp_top": 5,
+    "share_top": 0.0,
+    "base": 0.0319634703196347,
+    "n_lining_fp_top": 0
+   },
+   {
+    "key": "5o8b_A",
+    "n_fp_top": 20,
+    "share_top": 0.7,
+    "base": 0.1087866108786611,
+    "n_lining_fp_top": 14
+   },
+   {
+    "key": "5sc2_A",
+    "n_fp_top": 16,
+    "share_top": 0.0625,
+    "base": 0.08275862068965517,
+    "n_lining_fp_top": 1
+   },
+   {
+    "key": "5tvi_V",
+    "n_fp_top": 16,
+    "share_top": 0.0,
+    "base": 0.0945945945945946,
+    "n_lining_fp_top": 0
+   },
+   {
+    "key": "5wbm_B",
+    "n_fp_top": 14,
+    "share_top": 0.5,
+    "base": 0.08996539792387544,
+    "n_lining_fp_top": 7
+   },
+   {
+    "key": "5yj2_C",
+    "n_fp_top": 20,
+    "share_top": 0.3,
+    "base": 0.04745762711864407,
+    "n_lining_fp_top": 6
+   },
+   {
+    "key": "6bty_B",
+    "n_fp_top": 11,
+    "share_top": 0.0,
+    "base": 0.06722689075630252,
+    "n_lining_fp_top": 0
+   },
+   {
+    "key": "6g6y_A",
+    "n_fp_top": 18,
+    "share_top": 0.5555555555555556,
+    "base": 0.1111111111111111,
+    "n_lining_fp_top": 10
+   },
+   {
+    "key": "6ksc_A",
+    "n_fp_top": 20,
+    "share_top": 0.5,
+    "base": 0.04501607717041801,
+    "n_lining_fp_top": 10
+   },
+   {
+    "key": "6tx0_B",
+    "n_fp_top": 20,
+    "share_top": 0.5,
+    "base": 0.07578947368421053,
+    "n_lining_fp_top": 10
+   },
+   {
+    "key": "7e5q_B",
+    "n_fp_top": 20,
+    "share_top": 0.75,
+    "base": 0.08092485549132948,
+    "n_lining_fp_top": 15
+   },
+   {
+    "key": "7f2m_B",
+    "n_fp_top": 20,
+    "share_top": 0.8,
+    "base": 0.07911392405063292,
+    "n_lining_fp_top": 16
+   },
+   {
+    "key": "7f4y_B",
+    "n_fp_top": 11,
+    "share_top": 0.0,
+    "base": 0.021396396396396396,
+    "n_lining_fp_top": 0
+   },
+   {
+    "key": "7kay_A",
+    "n_fp_top": 9,
+    "share_top": 0.7777777777777778,
+    "base": 0.04204753199268738,
+    "n_lining_fp_top": 7
+   },
+   {
+    "key": "7ndl_B",
+    "n_fp_top": 20,
+    "share_top": 0.2,
+    "base": 0.031446540880503145,
+    "n_lining_fp_top": 4
+   },
+   {
+    "key": "7nlx_A",
+    "n_fp_top": 12,
+    "share_top": 0.0,
+    "base": 0.03272727272727273,
+    "n_lining_fp_top": 0
+   },
+   {
+    "key": "7qoq_A",
+    "n_fp_top": 20,
+    "share_top": 0.5,
+    "base": 0.04794520547945205,
+    "n_lining_fp_top": 10
+   },
+   {
+    "key": "7qzr_D",
+    "n_fp_top": 20,
+    "share_top": 0.45,
+    "base": 0.04565217391304348,
+    "n_lining_fp_top": 9
+   },
+   {
+    "key": "7x0f_A",
+    "n_fp_top": 20,
+    "share_top": 0.45,
+    "base": 0.03926096997690531,
+    "n_lining_fp_top": 9
+   },
+   {
+    "key": "7yjc_A",
+    "n_fp_top": 20,
+    "share_top": 0.3,
+    "base": 0.032,
+    "n_lining_fp_top": 6
+   },
+   {
+    "key": "8aqi_B",
+    "n_fp_top": 16,
+    "share_top": 0.0,
+    "base": 0.06918238993710692,
+    "n_lining_fp_top": 0
+   },
+   {
+    "key": "8u3n_A",
+    "n_fp_top": 20,
+    "share_top": 0.8,
+    "base": 0.08943089430894309,
+    "n_lining_fp_top": 16
+   },
+   {
+    "key": "8vxu_B",
+    "n_fp_top": 20,
+    "share_top": 0.35,
+    "base": 0.07291666666666667,
+    "n_lining_fp_top": 7
+   }
+  ]
+ },
+ "per_chain": {
+  "affected": {
+   "n": 35,
+   "mean_ap": 0.25507004970298774,
+   "mean_auc": 0.7101787484099772,
+   "ci_ap": [
+    0.1654871338879454,
+    0.3489963298949699
+   ],
+   "ci_auc": [
+    0.6298045114463351,
+    0.7894414995011645
+   ]
+  },
+  "unaffected": {
+   "n": 147,
+   "mean_ap": 0.5241336041988772,
+   "mean_auc": 0.8957664902599429,
+   "ci_ap": [
+    0.47948182430482195,
+    0.5669665277777762
+   ],
+   "ci_auc": [
+    0.8696820864385613,
+    0.9192163546540316
+   ]
+  }
+ }
+}
