@@ -14,8 +14,9 @@ from scipy.spatial import cKDTree
 from . import embed, fetch
 from .model import load_seed
 from .pockets import P2RANK_OPEN, calibrate, group_pockets, p2rank_probabilities
+from . import structure as _structure
 from .structure import (AA_ALPHABET, AA_TO_IDX, MAX_RES, MIN_RES, TopoScaler, chain_parse, graph_of, hetero_atoms, map_onto,
-                        topo_for_chain, load_structure)
+                        set_residue_map, topo_for_chain, load_structure)
 from .weights import find_weights, load_assets
 
 MAX_SIB = 8
@@ -95,6 +96,10 @@ def predict(structure_path, chain, weights=None, *, pdb_id=None, uniprot=None, s
     wdir = find_weights(weights, log=log)
     A = load_assets(wdir)
     n_pre, topo_dim, geom_dim = A["n_pre"], A["topo_dim"], A["geom_dim"]
+    # The parser's residue alphabet is the one the weights were trained with, never a newer one
+    # (Phase 359 stage 3): manifests written before the alphabet was versioned mean version 1.
+    rmv = set_residue_map(A.get("residue_map_version", 1))
+    log(f"residue map v{_structure.RESIDUE_MAP_VERSION} ({len(rmv)} residue names)")
     apo = chain_parse(structure_path, chain)
     n = len(apo["seq"])
     if not MIN_RES <= n <= MAX_RES:

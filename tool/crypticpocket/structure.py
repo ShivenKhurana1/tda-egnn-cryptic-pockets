@@ -11,9 +11,93 @@ from scipy.spatial import cKDTree
 from Bio.PDB import MMCIFParser, PDBParser, PPBuilder
 from Bio import Align
 
-AA1 = {"ALA": "A", "ARG": "R", "ASN": "N", "ASP": "D", "CYS": "C", "GLN": "Q", "GLU": "E", "GLY": "G", "HIS": "H", "ILE": "I",
-       "LEU": "L", "LYS": "K", "MET": "M", "PHE": "F", "PRO": "P", "SER": "S", "THR": "T", "TRP": "W", "TYR": "Y", "VAL": "V",
-       "MSE": "M"}
+# Residue map version 1: the alphabet the released stack3 weights were trained on -- the 20 standard
+# amino acids plus selenomethionine, and nothing else.
+AA1_V1 = {"ALA": "A", "ARG": "R", "ASN": "N", "ASP": "D", "CYS": "C", "GLN": "Q", "GLU": "E", "GLY": "G", "HIS": "H", "ILE": "I",
+          "LEU": "L", "LYS": "K", "MET": "M", "PHE": "F", "PRO": "P", "SER": "S", "THR": "T", "TRP": "W", "TYR": "Y", "VAL": "V",
+          "MSE": "M"}
+
+# Modified residues that version 1 silently deletes. The filter drops the WHOLE residue, backbone
+# included, so a labelled site residue carrying one of these names is absent from the graph, from the
+# features and from the label vector at once -- invisible to prediction and to ground truth alike
+# (Phase 359 stage 3). Each maps to its parent amino acid, which is the residue the one-hot, the
+# sequence fed to the language models and the sibling alignment should all see.
+AA1_MODIFIED = {
+    "MLY": "K", "MLZ": "K", "M3L": "K", "ALY": "K", "KCX": "K", "LLP": "K", "KPI": "K", "DM0": "K",
+    "SEP": "S", "TPO": "T", "PTR": "Y", "TYS": "Y", "TYI": "Y", "DSN": "S", "SAC": "S",
+    "CSO": "C", "CSD": "C", "OCS": "C", "CME": "C", "CAS": "C", "CSX": "C", "CSS": "C", "YCM": "C",
+    "SNC": "C", "SMC": "C", "CAF": "C", "CSW": "C", "SEC": "C",
+    "HIC": "H", "MHS": "H", "NEP": "H", "HYP": "P", "AAR": "R", "MEN": "N", "SNN": "N",
+    "DGL": "E", "CGU": "E", "PCA": "Q", "MLE": "L", "MVA": "V", "DAL": "A", "NLE": "L", "ABA": "A",
+    "FME": "M", "AME": "M", "OMT": "M", "TRQ": "W", "TRO": "W", "PYL": "K", "ASJ": "D",
+}
+
+# Residue map version 2: version 1 plus the modified residues above.
+AA1_V2 = {**AA1_V1, **AA1_MODIFIED}
+
+RESIDUE_MAPS = {1: AA1_V1, 2: AA1_V2}
+RESIDUE_MAP_VERSION = 1        # default: match the released weights
+
+# `AA1` stays the name the rest of the package and the phase scripts use. It is rebound by
+# set_residue_map(), which the pipeline calls with the version recorded in the weights' asset
+# manifest, so the parser can never disagree with the model that was trained on it.
+AA1 = RESIDUE_MAPS[RESIDUE_MAP_VERSION]
+
+
+def mod_residue_parents(path):
+    """{modified resname: parent resname} from the structure's OWN records -- `_pdbx_struct_mod_residue`
+    in mmCIF, `MODRES` in PDB. Authoritative and per-structure, where AA1_MODIFIED is a static guess,
+    and it naturally excludes free cofactors (SAM, SAH, BET and the like never appear in these records
+    even though their atom naming can pass a backbone test). Empty dict when the file carries none."""
+    out = {}
+    try:
+        with _open_text(path) as fh:
+            text = fh.read()
+    except Exception:
+        return out
+    if "_pdbx_struct_mod_residue" in text:
+        cols, rows, in_loop = [], [], False
+        for line in text.splitlines():
+            s = line.strip()
+            if s.startswith("_pdbx_struct_mod_residue."):
+                cols.append(s.split(".", 1)[1].split()[0]); in_loop = True; continue
+            if in_loop:
+                if not s or s.startswith(("#", "_", "loop_")):
+                    break
+                rows.append(s)
+        try:
+            ci, pi = cols.index("label_comp_id"), cols.index("parent_comp_id")
+        except ValueError:
+            return out
+        for r in rows:
+            f = r.split()
+            if len(f) > max(ci, pi):
+                name, parent = f[ci].strip().upper(), f[pi].strip().upper()
+                if name and parent and parent != "?":
+                    out[name] = parent
+    else:
+        for line in text.splitlines():
+            if line.startswith("MODRES"):
+                name, parent = line[12:15].strip().upper(), line[24:27].strip().upper()
+                if name and parent:
+                    out[name] = parent
+    return out
+
+
+def set_residue_map(version):
+    """Select the residue alphabet. Called with the weights' `residue_map_version` (absent -> 1).
+
+    Note for callers: `from .structure import AA1` captures a snapshot of whichever map was active at
+    import time and does NOT follow a later switch. Code that must follow the active map should read
+    `RESIDUE_MAPS[RESIDUE_MAP_VERSION]`, as `chain_parse` does. Code that deliberately wants the
+    trained-on alphabet should name `AA1_V1`.
+    """
+    global AA1, RESIDUE_MAP_VERSION
+    if version not in RESIDUE_MAPS:
+        raise ValueError(f"unknown residue_map_version {version!r}; known: {sorted(RESIDUE_MAPS)}")
+    RESIDUE_MAP_VERSION = int(version)
+    AA1 = RESIDUE_MAPS[RESIDUE_MAP_VERSION]
+    return AA1
 AA_ALPHABET = "ACDEFGHIKLMNPQRSTVWYX"
 AA_TO_IDX = {a: i for i, a in enumerate(AA_ALPHABET)}
 MIN_RES, MAX_RES = 30, 1500
@@ -40,15 +124,21 @@ def chain_ids(path):
 
 
 def chain_parse(path, cid):
-    """First model, one chain: the 20 standard amino acids plus MSE, residues with a CA, heavy atoms only.
+    """First model, one chain: the residues of the active residue map (see RESIDUE_MAP_VERSION), with a CA, heavy atoms only.
     Returns seq, CA coordinates, per-residue heavy atoms, dihedral features [sin phi, cos phi, sin psi, cos psi, mask phi, mask psi]
     and residue identifiers."""
     model = next(load_structure(path).get_models())
     if cid not in model:
         raise KeyError(f"chain {cid!r} not in {Path(path).name}; chains: {[c.id for c in model]}")
     ch = model[cid]
-    res = [r for r in ch if r.get_resname().strip().upper() in AA1 and "CA" in r]
-    seq = "".join(AA1[r.get_resname().strip().upper()] for r in res)
+    amap = RESIDUE_MAPS[RESIDUE_MAP_VERSION]
+    if RESIDUE_MAP_VERSION >= 2:
+        amap = dict(amap)
+        for name, parent in mod_residue_parents(path).items():
+            if name not in AA1_V1 and parent in AA1_V1:
+                amap[name] = AA1_V1[parent]        # the file's own parent wins over the static map
+    res = [r for r in ch if r.get_resname().strip().upper() in amap and "CA" in r]
+    seq = "".join(amap[r.get_resname().strip().upper()] for r in res)
     ca = np.asarray([r["CA"].coord for r in res], dtype=np.float32).reshape(-1, 3)
     per = [np.asarray([a.coord for a in r.get_unpacked_list() if a.element not in ("H", "D")], dtype=np.float32).reshape(-1, 3)
            for r in res]

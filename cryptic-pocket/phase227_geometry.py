@@ -16,9 +16,87 @@ from scipy.spatial import cKDTree, ConvexHull
 from Bio.PDB import MMCIFParser, PDBParser
 from Bio.PDB.SASA import ShrakeRupley
 
-AA3 = {"MSE": "M", "ALA": "A", "ARG": "R", "ASN": "N", "ASP": "D", "CYS": "C", "GLN": "Q", "GLU": "E", "GLY": "G",
-       "HIS": "H", "ILE": "I", "LEU": "L", "LYS": "K", "MET": "M", "PHE": "F", "PRO": "P", "SER": "S",
-       "THR": "T", "TRP": "W", "TYR": "Y", "VAL": "V"}
+AA3_V1 = {"MSE": "M", "ALA": "A", "ARG": "R", "ASN": "N", "ASP": "D", "CYS": "C", "GLN": "Q", "GLU": "E", "GLY": "G",
+          "HIS": "H", "ILE": "I", "LEU": "L", "LYS": "K", "MET": "M", "PHE": "F", "PRO": "P", "SER": "S",
+          "THR": "T", "TRP": "W", "TYR": "Y", "VAL": "V"}
+
+# Modified residues version 1 deletes outright, backbone included (Phase 359 stage 3). Kept in step
+# with crypticpocket.structure.AA1_MODIFIED -- the two must not drift apart.
+AA3_MODIFIED = {
+    "MLY": "K", "MLZ": "K", "M3L": "K", "ALY": "K", "KCX": "K", "LLP": "K", "KPI": "K", "DM0": "K",
+    "SEP": "S", "TPO": "T", "PTR": "Y", "TYS": "Y", "TYI": "Y", "DSN": "S", "SAC": "S",
+    "CSO": "C", "CSD": "C", "OCS": "C", "CME": "C", "CAS": "C", "CSX": "C", "CSS": "C", "YCM": "C",
+    "SNC": "C", "SMC": "C", "CAF": "C", "CSW": "C", "SEC": "C",
+    "HIC": "H", "MHS": "H", "NEP": "H", "HYP": "P", "AAR": "R", "MEN": "N", "SNN": "N",
+    "DGL": "E", "CGU": "E", "PCA": "Q", "MLE": "L", "MVA": "V", "DAL": "A", "NLE": "L", "ABA": "A",
+    "FME": "M", "AME": "M", "OMT": "M", "TRQ": "W", "TRO": "W", "PYL": "K", "ASJ": "D",
+}
+AA3_V2 = {**AA3_V1, **AA3_MODIFIED}
+RESIDUE_MAPS = {1: AA3_V1, 2: AA3_V2}
+RESIDUE_MAP_VERSION = 1        # must equal the version the graphs being featurised were built with
+AA3 = RESIDUE_MAPS[RESIDUE_MAP_VERSION]
+
+ONE_TO_THREE = {"A": "ALA", "R": "ARG", "N": "ASN", "D": "ASP", "C": "CYS", "Q": "GLN", "E": "GLU",
+                "G": "GLY", "H": "HIS", "I": "ILE", "L": "LEU", "K": "LYS", "M": "MET", "F": "PHE",
+                "P": "PRO", "S": "SER", "T": "THR", "W": "TRP", "Y": "TYR", "V": "VAL"}
+
+
+def parent3(resname, amap=None):
+    """Standard three-letter parent of a (possibly modified) residue name, for MAX_ASA lookup."""
+    return ONE_TO_THREE[(amap or AA3)[resname]]
+
+
+def mod_residue_parents(path):
+    """{modified resname: parent resname} from the structure's own records: `_pdbx_struct_mod_residue`
+    in mmCIF, `MODRES` in PDB. Kept byte-for-byte in step with
+    crypticpocket.structure.mod_residue_parents -- if the two ever disagree the parsers disagree about
+    which residues exist, which is the defect Phase 359 found in the first place."""
+    out = {}
+    op = gzip.open if str(path).endswith(".gz") else open
+    try:
+        with op(path, "rt") as fh:
+            text = fh.read()
+    except Exception:
+        return out
+    if "_pdbx_struct_mod_residue" in text:
+        cols, rows, in_loop = [], [], False
+        for line in text.splitlines():
+            s = line.strip()
+            if s.startswith("_pdbx_struct_mod_residue."):
+                cols.append(s.split(".", 1)[1].split()[0]); in_loop = True; continue
+            if in_loop:
+                if not s or s.startswith(("#", "_", "loop_")):
+                    break
+                rows.append(s)
+        try:
+            ci, pi = cols.index("label_comp_id"), cols.index("parent_comp_id")
+        except ValueError:
+            return out
+        for r in rows:
+            f = r.split()
+            if len(f) > max(ci, pi):
+                name, parent = f[ci].strip().upper(), f[pi].strip().upper()
+                if name and parent and parent != "?":
+                    out[name] = parent
+    else:
+        for line in text.splitlines():
+            if line.startswith("MODRES"):
+                name, parent = line[12:15].strip().upper(), line[24:27].strip().upper()
+                if name and parent:
+                    out[name] = parent
+    return out
+
+
+def active_map(path):
+    """The residue map for one structure: the static map for the active version, plus the parents the
+    file itself declares (which win, and which keep free cofactors out)."""
+    amap = RESIDUE_MAPS[RESIDUE_MAP_VERSION]
+    if RESIDUE_MAP_VERSION >= 2:
+        amap = dict(amap)
+        for name, parent in mod_residue_parents(path).items():
+            if name not in AA3_V1 and parent in AA3_V1:
+                amap[name] = AA3_V1[parent]
+    return amap
 # Tien et al. 2013 theoretical maximum residue ASA (A^2), used to make SASA relative
 MAX_ASA = {"ALA": 129, "ARG": 274, "ASN": 195, "ASP": 193, "CYS": 167, "GLN": 225, "GLU": 223, "GLY": 104,
            "HIS": 224, "ILE": 197, "LEU": 201, "LYS": 236, "MET": 224, "PHE": 240, "PRO": 159, "SER": 155,
@@ -73,10 +151,12 @@ def load_chain(path, chain_id, pid="x"):
     with op(path, "rt") as fh:
         model = next(parser.get_structure(pid, fh).get_models())
     chain = model[chain_id]
+    amap = active_map(path)
+    chain.xtra["lacuna_amap"] = amap        # geometry_for_chain needs it for the MAX_ASA parent
     for r in list(chain):
         # same residue filter as the ingestion: resname in AA3_TO_1 (which includes selenomethionine,
         # a HETATM record) and a CA atom -- no hetero-flag test, or MSE residues would be dropped
-        if r.get_resname().strip().upper() not in AA3 or "CA" not in r:
+        if r.get_resname().strip().upper() not in amap or "CA" not in r:
             chain.detach_child(r.id)
     for r in chain:
         for a in list(r):
@@ -101,7 +181,8 @@ def geometry_for_chain(chain):
     ShrakeRupley(n_points=SASA_POINTS).compute(chain, level="A")
     atom_sasa = np.array([a.sasa for r in residues for a in r], float)
     res_sasa = np.bincount(owner, weights=atom_sasa, minlength=n)
-    rel_sasa = np.array([min(res_sasa[i] / MAX_ASA["MET" if residues[i].get_resname().strip().upper() == "MSE" else residues[i].get_resname().strip().upper()], 1.5)
+    _am = chain.xtra.get("lacuna_amap") if hasattr(chain, "xtra") else None
+    rel_sasa = np.array([min(res_sasa[i] / MAX_ASA[parent3(residues[i].get_resname().strip().upper(), _am)], 1.5)
                          for i in range(n)])
     exposed_tree = cKDTree(atoms[atom_sasa > EXPOSED_ATOM_MIN_SASA]) if (atom_sasa > EXPOSED_ATOM_MIN_SASA).any() else None
 
