@@ -1,15 +1,31 @@
 # Phase 360 — lacuna as a comparator row on ECLIPSE's own test split
 
-Date 2026-12-07. First external cryptic-pocket tool actually executed against this project's
-benchmark; every prior comparator (P2Rank, PocketMiner, Seq2Pocket) came in as published numbers or a
-re-scored dump.
+Date 2026-12-07, **revised 2026-12-08**. First external cryptic-pocket tool actually executed against
+this project's benchmark; every prior comparator (P2Rank, PocketMiner, Seq2Pocket) came in as published
+numbers or a re-scored dump.
+
+> **Correction, 2026-12-08.** The first version of this file concluded "ECLIPSE beats lacuna on both
+> criteria once pocket extent is held fixed." **That conclusion was wrong**, and the cause was named in
+> its own caveat 1: lacuna had been run without `transformers`, so its `surface-fusion` detector was
+> unavailable and it ran in its weakest useful configuration. Re-run with the ESM-2 650M sequence pass,
+> lacuna ties ECLIPSE on DCC at every k and beats it on size-matched Jaccard at k >= 5. The verdict
+> below replaces the earlier one. The alpha-detector numbers are kept as a detector-ablation row, not
+> as a comparator.
 
 ## Setup
 
 - **lacuna** v1.5.0, cloned from `mooreneural/lacuna` (MIT, 122 stars, bioRxiv preprint), run from the
-  clone with no installation. `--backend nma --detector alpha --rank-by learned --conformers 20
-  --top 10`, i.e. the out-of-box default, which is the configuration its own paper table reports.
-  182/182 chains completed, zero errors, 8.7 s per chain.
+  clone with no installation. Two configurations, both `--backend nma --rank-by learned --conformers 20
+  --top 10`:
+  - `--detector alpha` — no PLM. 8.7 s per chain.
+  - `--detector surface-fusion` — alpha spheres + surface detector fused with an ESM-2 650M pass.
+    ~130 s per chain, 182/182 chains, zero errors. **This is the configuration its paper reports** and
+    the one that should be cited as lacuna's result.
+- **Verifying the PLM actually ran.** lacuna degrades silently: if `import transformers` fails it falls
+  back and still prints `ranked_by: learned-fused`. The first attempt did exactly this (`regex` missing
+  from the venv, masked by `python -s`), so the label alone is not evidence. Accepted here only because
+  all 182 stderr logs carry the `EsmModel` weight-initialisation warning, which transformers emits only
+  when the model is constructed, and `models--facebook--esm2_t33_650M_UR50D` appeared in the HF cache.
 - **Identical input to both tools.** Each test chain was written as a single-chain PDB holding exactly
   what `chain_parse` at residue map v1 gives ECLIPSE: one chain, the 20 standard residues plus MSE,
   residues with a CA, heavy atoms, no waters and no hetero groups. Every file was round-trip verified
@@ -37,63 +53,77 @@ the raw `tc`, lacuna would have registered near zero and the result would have b
 
 ## Result 1 — DCC <= 8 A, the Phase 327 criterion
 
-| k | lacuna | ECLIPSE (grow) | lacuna − ECLIPSE |
-|--:|---|---|---|
-| 1 | 0.374 | **0.500** | −0.126 [−0.220, −0.033] |
-| 3 | 0.538 | **0.709** | −0.170 [−0.253, −0.088] |
-| 5 | 0.621 | **0.758** | −0.137 [−0.209, −0.060] |
-| 10 | 0.720 | **0.830** | −0.110 [−0.187, −0.038] |
+| k | lacuna alpha | lacuna surface-fusion | ECLIPSE (grow) | sf − ECLIPSE |
+|--:|---|---|---|---|
+| 1 | 0.374 | 0.495 | 0.500 | −0.005 [−0.093, +0.082] |
+| 3 | 0.538 | 0.698 | 0.709 | −0.011 [−0.077, +0.060] |
+| 5 | 0.621 | **0.769** | 0.758 | +0.011 [−0.055, +0.077] |
+| 10 | 0.720 | 0.808 | 0.830 | −0.022 [−0.088, +0.044] |
 
-ECLIPSE's localization head alone reaches **@1 0.610**, median centre error **5.73 A**; against it
-lacuna@1 is −0.236 [−0.313, −0.165]. ECLIPSE wins at every k, every interval excluding zero.
+**Statistical ties at every k**, all four intervals containing zero. The sequence pass is worth +0.12
+to +0.16 to lacuna and erases the entire 11-to-17-point ECLIPSE margin the alpha row showed.
 
-## Result 2 — the other criterion flipped the verdict, and it was my artifact
+**The one ECLIPSE win that survives on this criterion is the localization head**, not the grouping
+pipeline: **0.610 @1**, median centre error **5.73 A**, against lacuna@1 0.495 —
+**−0.115 [−0.187, −0.038]**, interval excluding zero.
 
-Scored by lacuna's own criterion (Jaccard >= 0.25 on lining residues) the sign reverses: lacuna
-+0.093 at k=1 rising to +0.242 at k=10, all intervals excluding zero. That disagreement is not a
-finding about either method. Pocket sizes:
+## Result 2 — Jaccard >= 0.25, lacuna's criterion, with extent controlled
+
+Raw Jaccard is uninterpretable as a method comparison, for the same reason as in the first version:
+it penalises extent mismatch through the union, and the three pocket sizes are far apart.
 
 | | median residues |
 |---|--:|
 | labelled site | 14 |
-| lacuna pocket | 20 |
+| lacuna surface-fusion pocket | 11 |
+| lacuna alpha pocket | 20 |
 | my grow pocket | 28 |
 | Phase 327's own grouping (reported) | 10 |
 
-Jaccard punishes an oversized set through its union, and my 12 A ball is 40% larger than lacuna's
-pockets and twice Phase 327's. So the Jaccard row was measuring my grouping rule's extent
-calibration, not ECLIPSE. Keeping each grown pocket's N highest-probability residues, N matched per
-chain to lacuna's own median pocket size (localization untouched):
+Keeping each grown pocket's N highest-probability residues, N matched per chain to lacuna's own median
+pocket size (localization untouched), and an extent oracle at the true site size:
 
-| k | lacuna | ECL raw | ECL size-matched | lacuna − ECL size-matched |
-|--:|---|---|---|---|
-| 1 | 0.363 | 0.269 | **0.467** | −0.104 [−0.187, −0.016] |
-| 3 | 0.495 | 0.352 | **0.604** | −0.110 [−0.187, −0.033] |
-| 5 | 0.566 | 0.379 | **0.632** | −0.066 [−0.143, +0.011] |
-| 10 | 0.654 | 0.412 | **0.665** | −0.011 [−0.088, +0.060] |
+| k | lacuna sf | ECL raw | ECL size-matched | sf − ECL size-matched | sf − ECL extent-oracle |
+|--:|---|---|---|---|---|
+| 1 | 0.451 | 0.269 | **0.505** | −0.055 [−0.137, +0.027] | −0.044 [−0.126, +0.038] |
+| 3 | 0.665 | 0.352 | 0.643 | +0.022 [−0.044, +0.093] | +0.016 [−0.055, +0.088] |
+| 5 | **0.753** | 0.379 | 0.665 | **+0.088 [+0.027, +0.154]** | **+0.066 [+0.005, +0.126]** |
+| 10 | **0.791** | 0.412 | 0.698 | **+0.093 [+0.027, +0.159]** | **+0.066 [+0.000, +0.132]** |
 
-With extent controlled, ECLIPSE wins at k=1 and k=3 and ties at k=5 and k=10. An extent oracle
-(N matched to the true site size) gives −0.132 / −0.154 / −0.121 / −0.071.
+Ties at k=1 and k=3; **lacuna wins at k=5 and k=10 with intervals excluding zero**. The extent oracle
+reproduces the same pattern, so unlike the first version's Jaccard row this is *not* an artifact of my
+grouping rule — giving ECLIPSE the true site size does not recover the tail.
 
-**Conclusion: ECLIPSE beats lacuna on both criteria once pocket extent is held fixed.** The margin is
-11 to 17 points at k <= 3 and converges to nothing by k=10 — lacuna's broader candidate generation
-catches up in the tail, which is the same existence-versus-conversion split its own paper reports
-(its oracle 0.736 and conversion@5 0.901 against this project's existence 0.930 and conversion 0.745).
+## Verdict
 
-## Caveats, both of which cut against the headline
+**ECLIPSE and lacuna-with-surface-fusion are not separated at low k; lacuna is ahead in the tail.**
 
-1. **lacuna ran in its weakest useful configuration.** Its `surface-fusion` detector needs
-   `transformers` for the ESM-2 pass, which could not be installed here. Its own documentation claims
-   fusion takes CryptoBench coverage from 68.5% to 86.4% and top-five recovery from 57.1% to 73.9%.
-   If that holds, these numbers are a **floor for lacuna, not its ceiling**, and the k>=5 ties could
-   become losses. This row should be re-run with the `plm` extra before it is published.
-2. **ECLIPSE was not at its best either.** The dumps are phase286/287 arms, not the stack3 8-seed
-   headline ensemble, and inference here is single-structure with no sibling averaging.
-3. Both tools received hetero-stripped chains. That is the correct controlled comparison, but it is
-   not how lacuna would be used in practice, and Phase 359 stage 2 showed stripped cofactors leave
+- DCC, all k: tie.
+- Jaccard size-matched, k <= 3: tie. k >= 5: lacuna by 9 points.
+- ECLIPSE's **localization head** beats lacuna's top-ranked pocket on DCC@1 by 11.5 points. This is the
+  architecture's own contribution and it holds up; what does not hold up is the grouping pipeline built
+  on top of it.
+
+The shape is the existence-versus-conversion split both projects report: lacuna's conformer ensemble
+generates a broader candidate set (its oracle 0.736, conversion@5 0.901) against this project's
+existence 0.930 and conversion 0.745. ECLIPSE finds the right region more often and more precisely;
+lacuna's ranked list covers more ground by k=5.
+
+## What this row does and does not license
+
+1. **It does not establish that ECLIPSE loses.** The dumps are phase286/287 arms scored
+   single-structure with no sibling averaging, not the stack3 8-seed headline ensemble. The matched
+   comparison needs `phase322e_all_preds.pt` / `phase322b_cv_preds.pt`, still blocked on the Kaggle 401.
+   Until then the correct claim is "unresolved", not a result in either direction.
+2. **It does establish that the published alpha-detector row was misleading** and should not be cited.
+   A comparator run below its documented configuration is not a comparator.
+3. Both tools received hetero-stripped chains. That is the correct controlled comparison, but it is not
+   how lacuna would be used in practice, and Phase 359 stage 2 showed stripped cofactors leave
    pocket-shaped voids — which an ensemble-based detector may chase more readily than ECLIPSE does.
+   This plausibly flatters lacuna and is not controlled for here.
 
 ## Files
 
 `build_inputs360.py` (inputs, round-trip verified), `score360.py` (both criteria),
-`sizematch360.py` (the extent control), `p360_scores.json`, `p360_sizematch.json`.
+`sizematch360.py` (the extent control). Alpha detector: `p360_scores.json`, `p360_sizematch.json`.
+Surface-fusion: `p360sf_scores.json`, `p360sf_sizematch.json`.
