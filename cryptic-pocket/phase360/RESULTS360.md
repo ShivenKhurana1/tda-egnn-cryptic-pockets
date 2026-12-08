@@ -142,3 +142,12 @@ lacuna's ranked list covers more ground by k=5.
 `build_inputs360.py` (inputs, round-trip verified), `score360.py` (both criteria),
 `sizematch360.py` (the extent control). Alpha detector: `p360_scores.json`, `p360_sizematch.json`.
 Surface-fusion: `p360sf_scores.json`, `p360sf_sizematch.json`.
+
+## Raw lacuna reports
+
+`lacuna_reports.tar.gz` (739 KB, force-added past `.gitignore`'s `*.tar.gz`) holds all 364
+`pocket_report.json` files: `out360/` for the alpha detector and `out360sf/` for surface-fusion,
+182 chains each. Kept because lacuna's NMA ensemble is not seeded identically run to run, so these
+reports cannot be reproduced bit-for-bit and the rows above would otherwise be unverifiable. Their
+`protein` field holds a scratchpad path that no longer exists; the inputs regenerate from
+`../phase360/build_inputs360.py`.
