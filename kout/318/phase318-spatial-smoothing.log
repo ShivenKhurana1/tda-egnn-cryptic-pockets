@@ -1,0 +1,31 @@
+[{"stream_name":"stderr","time":8.508478429,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.509025047,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.858081432,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.85813189,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.858138306,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.858142075,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.724760627,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.72479703,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.724803187,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.72480715,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":75.659109111,"data":"seeds [0, 1, 2, 3, 4, 5, 6, 7]; chains 760, residues 232,816; folds 0: 181, 1: 193, 2: 191, 3: 195\n"}
+,{"stream_name":"stdout","time":90.664943959,"data":"neighbour means [15s]\n"}
+,{"stream_name":"stdout","time":101.220603912,"data":" ens: chosen (sigma, alpha) per fold {0: (2.0, 1.0), 1: (2.0, 1.0), 2: (3.0, 0.9), 3: (2.0, 1.0)}; inner gain over raw +0.0000, +0.0000, +0.0000, +0.0000 [11s]\n"}
+,{"stream_name":"stdout","time":111.894077128,"data":"   0: chosen (sigma, alpha) per fold {0: (4.0, 0.9), 1: (2.0, 1.0), 2: (2.0, 1.0), 3: (2.0, 1.0)}; inner gain over raw +0.0008, +0.0000, +0.0000, +0.0000 [21s]\n"}
+,{"stream_name":"stdout","time":123.257548855,"data":"   1: chosen (sigma, alpha) per fold {0: (2.0, 1.0), 1: (2.0, 1.0), 2: (2.0, 1.0), 3: (2.0, 1.0)}; inner gain over raw +0.0000, +0.0000, +0.0000, +0.0000 [33s]\n"}
+,{"stream_name":"stdout","time":134.20245895,"data":"   2: chosen (sigma, alpha) per fold {0: (5.0, 0.9), 1: (2.0, 1.0), 2: (2.0, 1.0), 3: (2.0, 1.0)}; inner gain over raw +0.0030, +0.0000, +0.0000, +0.0000 [44s]\n"}
+,{"stream_name":"stdout","time":145.452200159,"data":"   3: chosen (sigma, alpha) per fold {0: (4.0, 0.9), 1: (2.0, 1.0), 2: (2.0, 1.0), 3: (2.0, 1.0)}; inner gain over raw +0.0015, +0.0000, +0.0000, +0.0000 [55s]\n"}
+,{"stream_name":"stdout","time":156.517926618,"data":"   4: chosen (sigma, alpha) per fold {0: (5.0, 0.9), 1: (5.0, 0.9), 2: (4.0, 0.9), 3: (2.0, 1.0)}; inner gain over raw +0.0015, +0.0025, +0.0068, +0.0000 [66s]\n"}
+,{"stream_name":"stdout","time":167.679336807,"data":"   5: chosen (sigma, alpha) per fold {0: (2.0, 1.0), 1: (2.0, 1.0), 2: (2.0, 1.0), 3: (2.0, 1.0)}; inner gain over raw +0.0000, +0.0000, +0.0000, +0.0000 [77s]\n"}
+,{"stream_name":"stdout","time":179.016198532,"data":"   6: chosen (sigma, alpha) per fold {0: (2.0, 1.0), 1: (2.0, 1.0), 2: (4.0, 0.9), 3: (2.0, 1.0)}; inner gain over raw +0.0000, +0.0000, +0.0063, +0.0000 [89s]\n"}
+,{"stream_name":"stdout","time":190.209169177,"data":"   7: chosen (sigma, alpha) per fold {0: (4.0, 0.9), 1: (4.0, 0.9), 2: (3.0, 0.9), 3: (2.0, 1.0)}; inner gain over raw +0.0204, +0.0150, +0.0119, +0.0000 [100s]\n"}
+,{"stream_name":"stdout","time":190.433633401,"data":"saved phase318_smoothed.pt\n"}
+,{"stream_name":"stderr","time":196.523717639,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":196.523786909,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":196.782992417,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":196.783026846,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":197.847910975,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":197.992638017,"data":"[NbConvertApp] Writing 8840 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":201.604207323,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":202.470338846,"data":"[NbConvertApp] Writing 304554 bytes to __results__.html\n"}
+]

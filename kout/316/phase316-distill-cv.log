@@ -1,0 +1,135 @@
+[{"stream_name":"stderr","time":6.395933909,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.395989242,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.289865972,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.289898656,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.289902266,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.28990498,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.886688664,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.886716926,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.8867215999999996,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.886725549,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.311143562,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":17.919996786,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":18.224552326,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":31.902061179,"data":"  Building wheel for biopython (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":95.70166566,"data":"GPU: Tesla T4 (probe PASS)\n"}
+,{"stream_name":"stdout","time":95.701706491,"data":"device cuda | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182\n"}
+,{"stream_name":"stdout","time":97.58748768,"data":"pool geometry stats loaded; pretrain n_train 7004\n"}
+,{"stream_name":"stdout","time":98.068662543,"data":"node dim 2638 = 2587 + 34 + 17; splits {'train': 700, 'val': 60, 'test': 182}\n"}
+,{"stream_name":"stdout","time":123.795138545,"data":"fetched 942/942 structures\n"}
+,{"stream_name":"stdout","time":473.081915287,"data":"all 942 chains reproduce the stored main labels exactly\n"}
+,{"stream_name":"stdout","time":473.081965144,"data":"positives main 13,246 -\u003e official 16,450 (+24.2%); chains changed 441\n"}
+,{"stream_name":"stdout","time":473.081972159,"data":"  train 700 chains: positives 9,803 -\u003e 12,095\n"}
+,{"stream_name":"stdout","time":473.081977239,"data":"  val   60 chains: positives 846 -\u003e 1,220\n"}
+,{"stream_name":"stdout","time":473.081982328,"data":"  test  182 chains: positives 2,597 -\u003e 3,135\n"}
+,{"stream_name":"stdout","time":473.081986718,"data":"POS_WEIGHT 20.728 -\u003e 16.496\n"}
+,{"stream_name":"stdout","time":475.321185504,"data":"  fold 0: 181 chains, 54,241 residues, 3,113 positives\n"}
+,{"stream_name":"stdout","time":475.321220469,"data":"  fold 1: 193 chains, 61,761 residues, 3,510 positives\n"}
+,{"stream_name":"stdout","time":475.321238402,"data":"  fold 2: 191 chains, 58,010 residues, 3,395 positives\n"}
+,{"stream_name":"stdout","time":475.321249728,"data":"  fold 3: 195 chains, 58,804 residues, 3,297 positives\n"}
+,{"stream_name":"stdout","time":526.576830581,"data":"extra CryptoBank chains: 632, residues 188,175, positives 7,447\n"}
+,{"stream_name":"stderr","time":529.980334709,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":529.980365005,"data":"\n"}
+,{"stream_name":"stderr","time":529.980368863,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":554.67575164,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":554.675791391,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":554.675797092,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":554.6758014,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":554.67580549,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":554.675809677,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":554.675813701,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":554.675817791,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":554.675821833,"data":"\n"}
+,{"stream_name":"stderr","time":554.675825763,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":554.675829794,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":554.675837506,"data":"\n"}
+,{"stream_name":"stderr","time":554.67584041,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":554.675843439,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":554.67584634,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":554.675849201,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":554.675852058,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":554.675855033,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":554.675857819,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":554.675860545,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":554.675863288,"data":"\n"}
+,{"stream_name":"stderr","time":554.675866072,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":554.675868819,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1247.568086822,"data":"frozen 650M embeddings for 1574 chains [11.5m]\n"}
+,{"stream_name":"stdout","time":2133.432255522,"data":"ProtT5 embeddings for 1574 chains [14.3m]\n"}
+,{"stream_name":"stdout","time":2136.488846471,"data":"foldseek avx2\n"}
+,{"stream_name":"stdout","time":2447.05630749,"data":"PDB write failed (chain gets '#' tokens): 6two AAA PDBIOException\n"}
+,{"stream_name":"stdout","time":2456.438264847,"data":"PDB write failed (chain gets '#' tokens): 7av9 AAA PDBIOException\n"}
+,{"stream_name":"stdout","time":2457.521255964,"data":"PDB write failed (chain gets '#' tokens): 7bn2 BBB PDBIOException\n"}
+,{"stream_name":"stdout","time":2475.601750842,"data":"PDB write failed (chain gets '#' tokens): 7oap EEE PDBIOException\n"}
+,{"stream_name":"stdout","time":2479.383129822,"data":"PDB write failed (chain gets '#' tokens): 7p75 AAA PDBIOException\n"}
+,{"stream_name":"stdout","time":2481.262292512,"data":"PDB write failed (chain gets '#' tokens): 7qni AAA PDBIOException\n"}
+,{"stream_name":"stdout","time":2482.895799125,"data":"PDB write failed (chain gets '#' tokens): 7r00 AAA PDBIOException\n"}
+,{"stream_name":"stdout","time":2505.792182843,"data":"PDB write failed (chain gets '#' tokens): 8bp9 BBB PDBIOException\n"}
+,{"stream_name":"stdout","time":2595.151560259,"data":"PDB write failed (chain gets '#' tokens): 7nfv AAA PDBIOException\n"}
+,{"stream_name":"stdout","time":2618.399954522,"data":"PDB write failed (chain gets '#' tokens): 6y8k AAA PDBIOException\n"}
+,{"stream_name":"stdout","time":2633.902970245,"data":"PDB write failed (chain gets '#' tokens): 8qnz CCC PDBIOException\n"}
+,{"stream_name":"stdout","time":2674.354089588,"data":"PDB write failed (chain gets '#' tokens): 7os5 AAA PDBIOException\n"}
+,{"stream_name":"stdout","time":2678.171360933,"data":"PDB write failed (chain gets '#' tokens): 7nyo BBB PDBIOException\n"}
+,{"stream_name":"stdout","time":2688.794462635,"data":"PDB write failed (chain gets '#' tokens): 7kv6 AAA PDBIOException\n"}
+,{"stream_name":"stdout","time":2707.314026777,"data":"PDB write failed (chain gets '#' tokens): 7qw3 AAA PDBIOException\n"}
+,{"stream_name":"stdout","time":2774.063611708,"data":"PDB write failed (chain gets '#' tokens): 7pzy AQ PDBIOException\n"}
+,{"stream_name":"stdout","time":3396.570684682,"data":"3Di: 1558/1574 chains exact, residues without structure token 4055/475983\n"}
+,{"stream_name":"stderr","time":3416.287033312,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: westlake-repl/SaProt_650M_PDB\n"}
+,{"stream_name":"stderr","time":3416.287071115,"data":"Key                            | Status     | \n"}
+,{"stream_name":"stderr","time":3416.287076872,"data":"-------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":3416.287081417,"data":"lm_head.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.287085974,"data":"lm_head.bias                   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.287092335,"data":"lm_head.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.287101025,"data":"lm_head.layer_norm.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.287104093,"data":"lm_head.layer_norm.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.287107078,"data":"lm_head.decoder.weight         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.287110099,"data":"contact_head.regression.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":3416.287113078,"data":"contact_head.regression.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":3416.287116171,"data":"\n"}
+,{"stream_name":"stderr","time":3416.287119054,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3416.28712536,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3416.287128768,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":3416.287131956,"data":"\n"}
+,{"stream_name":"stderr","time":3416.28713556,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: westlake-repl/SaProt_650M_PDB\n"}
+,{"stream_name":"stderr","time":3416.287158212,"data":"Key                            | Status     | \n"}
+,{"stream_name":"stderr","time":3416.287177756,"data":"-------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":3416.287182021,"data":"lm_head.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.287185468,"data":"lm_head.bias                   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.287188845,"data":"lm_head.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.28719235,"data":"lm_head.layer_norm.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.287195699,"data":"lm_head.layer_norm.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.287199298,"data":"lm_head.decoder.weight         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3416.28720438,"data":"contact_head.regression.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":3416.287211427,"data":"contact_head.regression.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":3416.287213852,"data":"\n"}
+,{"stream_name":"stderr","time":3416.287216179,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3416.287218554,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3416.287221174,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":3515.110521369,"data":"SaProt embeddings [1.6m]\n"}
+,{"stream_name":"stdout","time":3702.297321515,"data":"  seed 0 [stack3] held-out PR 0.3935  epochs [10, 15, 15, 11]  [3.1m]\n"}
+,{"stream_name":"stdout","time":3899.11885873,"data":"  seed 1 [stack3] held-out PR 0.3871  epochs [10, 15, 16, 13]  [6.4m]\n"}
+,{"stream_name":"stdout","time":4075.300944894,"data":"  seed 2 [stack3] held-out PR 0.3655  epochs [11, 10, 16, 10]  [9.3m]\n"}
+,{"stream_name":"stdout","time":4243.988074115,"data":"  seed 3 [stack3] held-out PR 0.3896  epochs [11, 9, 13, 11]  [12.1m]\n"}
+,{"stream_name":"stdout","time":4411.942191945,"data":"  seed 4 [stack3] held-out PR 0.3664  epochs [10, 12, 10, 12]  [14.9m]\n"}
+,{"stream_name":"stdout","time":4589.976005655,"data":"  seed 5 [stack3] held-out PR 0.3889  epochs [13, 14, 10, 10]  [17.9m]\n"}
+,{"stream_name":"stdout","time":4763.202093067,"data":"  seed 6 [stack3] held-out PR 0.3914  epochs [11, 10, 10, 14]  [20.8m]\n"}
+,{"stream_name":"stdout","time":4957.724376656,"data":"  seed 7 [stack3] held-out PR 0.3875  epochs [9, 12, 15, 14]  [24.0m]\n"}
+,{"stream_name":"stdout","time":4957.897004352,"data":"teacher (fold-0 ensemble of 8) on 632 extra chains: mean p 0.204, share \u003e 0.5 0.127, AUC vs CryptoBank labels 0.785; fold-teacher correlation with fold 0 [1.0, 0.939, 0.926, 0.938]\n"}
+,{"stream_name":"stdout","time":5365.993920401,"data":"  seed 0 [stack3_kd] held-out PR 0.3907  epochs [14, 16, 17, 11]  [30.8m]\n"}
+,{"stream_name":"stdout","time":5780.150017599,"data":"  seed 1 [stack3_kd] held-out PR 0.3717  epochs [12, 10, 22, 15]  [37.7m]\n"}
+,{"stream_name":"stdout","time":6227.237040829,"data":"  seed 2 [stack3_kd] held-out PR 0.4000  epochs [13, 18, 17, 16]  [45.2m]\n"}
+,{"stream_name":"stdout","time":6564.660846333,"data":"  seed 3 [stack3_kd] held-out PR 0.4034  epochs [12, 9, 16, 11]  [50.8m]\n"}
+,{"stream_name":"stdout","time":6959.576740121,"data":"  seed 4 [stack3_kd] held-out PR 0.4017  epochs [18, 14, 10, 14]  [57.4m]\n"}
+,{"stream_name":"stdout","time":7382.862054301,"data":"  seed 5 [stack3_kd] held-out PR 0.3796  epochs [14, 13, 21, 12]  [64.5m]\n"}
+,{"stream_name":"stdout","time":7792.662628705,"data":"  seed 6 [stack3_kd] held-out PR 0.3936  epochs [17, 11, 16, 14]  [71.3m]\n"}
+,{"stream_name":"stdout","time":8245.797538666,"data":"  seed 7 [stack3_kd] held-out PR 0.4042  epochs [17, 15, 17, 15]  [78.8m]\n"}
+,{"stream_name":"stdout","time":8245.798633295,"data":"done\n"}
+,{"stream_name":"stderr","time":8252.689511559,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8252.689541355,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8252.939204907,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8252.939229871,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8253.926300315,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":8254.054936994,"data":"[NbConvertApp] Writing 338051 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":8256.71448801,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8257.562434582,"data":"[NbConvertApp] Writing 711671 bytes to __results__.html\n"}
+]

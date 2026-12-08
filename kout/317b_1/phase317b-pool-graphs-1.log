@@ -1,0 +1,1315 @@
+[{"stream_name":"stderr","time":12.743210953,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":12.743321899,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":14.561422922,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":14.56148007,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":14.561485777,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":14.561489739,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":15.661287774,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":15.661340905,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":15.66134542,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":15.661348224,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":26.814992644,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":27.784865475,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":28.245626352,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":48.485631449,"data":"  Building wheel for biopython (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":109.976345979,"data":"chunk 1/3: 3,380 of 10,141 candidate clusters\n"}
+,{"stream_name":"stderr","time":203.5145603,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":203.514614161,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":203.7287553,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":203.728791882,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":203.728797543,"data":"\n"}
+,{"stream_name":"stderr","time":203.728802533,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":203.728807708,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":220.560901539,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":220.560949743,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":220.765357743,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":220.765400548,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":220.765406573,"data":"\n"}
+,{"stream_name":"stderr","time":220.768520795,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":220.768771291,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":224.235575329,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":224.235639377,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":224.440850275,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":224.440930361,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":224.440935686,"data":"\n"}
+,{"stream_name":"stderr","time":224.440939557,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":224.440961967,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":226.482619146,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":226.482666422,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":226.687064415,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":226.68710864,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":226.687113886,"data":"\n"}
+,{"stream_name":"stderr","time":226.687117729,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":226.687122299,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":238.820400189,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":238.820460884,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":239.035378389,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":239.035435064,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":239.035442696,"data":"\n"}
+,{"stream_name":"stderr","time":239.03866235,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":239.038708741,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":241.629626171,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":241.629680068,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":241.834267999,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":241.834311074,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":241.834317036,"data":"\n"}
+,{"stream_name":"stderr","time":241.834322413,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":241.834327852,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":263.440876564,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":263.441001737,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":263.651297028,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":263.651378932,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":263.651385979,"data":"\n"}
+,{"stream_name":"stderr","time":263.651391138,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":263.651397014,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":280.820468194,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":280.820524358,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":281.033287407,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":281.033314725,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":281.033320576,"data":"\n"}
+,{"stream_name":"stderr","time":281.033325481,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":281.033330935,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":293.64656919,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue ALQ is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":293.64661494,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":293.850995981,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue ALQ is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":293.851059705,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":293.851067238,"data":"\n"}
+,{"stream_name":"stderr","time":293.851072463,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue ALQ is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":293.851077662,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":300.032203181,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":300.032271804,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":300.238433611,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":300.238489392,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":300.238497331,"data":"\n"}
+,{"stream_name":"stderr","time":300.24155111,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":300.241629041,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":310.577593424,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":310.577639832,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":310.780989679,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":310.781073675,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":310.781080377,"data":"\n"}
+,{"stream_name":"stderr","time":310.781084216,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":310.781088261,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":319.401685455,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":319.401757258,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":319.615781884,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":319.61588202,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":319.615888635,"data":"\n"}
+,{"stream_name":"stderr","time":319.61589332,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":319.615898885,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":327.356171296,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":327.356239566,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":327.561974833,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":327.562015936,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":327.562022479,"data":"\n"}
+,{"stream_name":"stderr","time":327.56202752,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":327.562033063,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":330.156854653,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":330.156949847,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":330.360967499,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":330.361006086,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":330.361021844,"data":"\n"}
+,{"stream_name":"stderr","time":330.361027924,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":330.36103317,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":335.264355271,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":335.264395896,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":335.468312216,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":335.46837299,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":335.468380553,"data":"\n"}
+,{"stream_name":"stderr","time":335.470538012,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":335.470647609,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":377.722849099,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":377.722928907,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":377.938874435,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":377.938908383,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":377.938914399,"data":"\n"}
+,{"stream_name":"stderr","time":377.938918699,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":377.93892379,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":380.17109279,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":380.171150875,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":380.378444132,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":380.378483596,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":380.378490015,"data":"\n"}
+,{"stream_name":"stderr","time":380.378494867,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":380.378500148,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":398.653768767,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":398.653850467,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":398.859290008,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":398.859351686,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":398.859357721,"data":"\n"}
+,{"stream_name":"stderr","time":398.86254812,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":398.862595345,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":400.339520893,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":400.339564121,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":400.544597435,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":400.544678933,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":400.54468534,"data":"\n"}
+,{"stream_name":"stderr","time":400.54651512,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":400.546567783,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":436.190966147,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":436.191036387,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":436.408260506,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":436.408293257,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":436.40829833,"data":"\n"}
+,{"stream_name":"stderr","time":436.410460677,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":436.41049018,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":437.626756455,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":437.626820758,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":437.831400362,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":437.83146758,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":437.831474449,"data":"\n"}
+,{"stream_name":"stderr","time":437.833555824,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":437.833591676,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":444.311023014,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":444.311128448,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":444.517071451,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":444.517113492,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":444.517118314,"data":"\n"}
+,{"stream_name":"stderr","time":444.51956177,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":444.519612696,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":469.163322918,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":469.163371076,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":469.378030639,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":469.3780701,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":469.378076595,"data":"\n"}
+,{"stream_name":"stderr","time":469.378183409,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":469.378195426,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":470.32528575,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":470.325327744,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":470.531835281,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":470.531895701,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":470.531901412,"data":"\n"}
+,{"stream_name":"stderr","time":470.531905422,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":470.531909657,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":480.465154504,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue YMP is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":480.465207512,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":480.668767566,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue YMP is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":480.668835381,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":480.668841001,"data":"\n"}
+,{"stream_name":"stderr","time":480.671203132,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue YMP is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":480.67124252,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":483.187112063,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":483.187179975,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":483.390687364,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":483.390747798,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":483.39075281,"data":"\n"}
+,{"stream_name":"stderr","time":483.393562393,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":483.393649469,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":506.432781007,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":506.432866825,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":506.663672418,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":506.663730667,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":506.663737897,"data":"\n"}
+,{"stream_name":"stderr","time":506.663742421,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":506.663747595,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":534.779610498,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":534.779657386,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":534.984404667,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":534.984466846,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":534.984474665,"data":"\n"}
+,{"stream_name":"stderr","time":534.984481661,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":534.984518468,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":566.357735475,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":566.357814921,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":566.574058394,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":566.574108091,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":566.574114455,"data":"\n"}
+,{"stream_name":"stderr","time":566.574119337,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":566.574124619,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":582.962063524,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":582.962134598,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":583.167694086,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":583.167752635,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":583.167760772,"data":"\n"}
+,{"stream_name":"stderr","time":583.169527791,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":583.169601707,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":583.296546881,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":583.296601155,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":583.502295066,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":583.502385869,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":583.502394004,"data":"\n"}
+,{"stream_name":"stderr","time":583.504595771,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":583.504645999,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":602.651093524,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":602.651178544,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":602.870713515,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":602.87076499,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":602.870771389,"data":"\n"}
+,{"stream_name":"stderr","time":602.870790335,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":602.870796379,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":607.266622416,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":607.266712097,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":607.470762953,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":607.470819161,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":607.470825664,"data":"\n"}
+,{"stream_name":"stderr","time":607.470830795,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":607.470836215,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":615.033904523,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":615.033972355,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":615.23754273,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":615.23759091,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":615.23759565,"data":"\n"}
+,{"stream_name":"stderr","time":615.237599576,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":615.237603959,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":616.180624781,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":616.180665825,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":616.3846962,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":616.384754402,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":616.384759985,"data":"\n"}
+,{"stream_name":"stderr","time":616.384763586,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":616.384767715,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":619.016645631,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":619.016686741,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":619.220957661,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":619.221018012,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":619.221023594,"data":"\n"}
+,{"stream_name":"stderr","time":619.221027466,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":619.221032324,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":619.809801679,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":619.809841644,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":620.014640977,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":620.014834908,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":620.014854342,"data":"\n"}
+,{"stream_name":"stderr","time":620.016571232,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":620.016601727,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":624.166419167,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":624.166493856,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":624.369585511,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":624.369650194,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":624.369656584,"data":"\n"}
+,{"stream_name":"stderr","time":624.371455334,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":624.37147733,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":644.968978306,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":644.96906881,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":645.1873275,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":645.187391345,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":645.187397241,"data":"\n"}
+,{"stream_name":"stderr","time":645.187401436,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":645.18740609,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":650.26208711,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SFG is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":650.262137179,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":650.466419276,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SFG is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":650.46646153,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":650.46646745,"data":"\n"}
+,{"stream_name":"stderr","time":650.466472638,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SFG is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":650.46647912,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":666.326761477,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":666.326819752,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":666.532170308,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":666.532219796,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":666.532263708,"data":"\n"}
+,{"stream_name":"stderr","time":666.532304854,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":666.532309529,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":676.18755724,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":676.187600453,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":676.40669928,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":676.406726187,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":676.406732306,"data":"\n"}
+,{"stream_name":"stderr","time":676.406943939,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":676.406988928,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":687.515605491,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":687.51567773,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":687.720988998,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":687.72104685,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":687.721054814,"data":"\n"}
+,{"stream_name":"stderr","time":687.723551883,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":687.723612418,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":697.229084195,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SRO is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":697.229161762,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":697.433838554,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SRO is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":697.433893211,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":697.433901619,"data":"\n"}
+,{"stream_name":"stderr","time":697.436566459,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SRO is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":697.436636,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":702.023414594,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":702.02348752,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":702.230404063,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":702.230470085,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":702.232045051,"data":"\n"}
+,{"stream_name":"stderr","time":702.23359828,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":702.233634134,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":710.723011488,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":710.723081093,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":710.938497384,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":710.938540149,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":710.938547582,"data":"\n"}
+,{"stream_name":"stderr","time":710.941639781,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":710.941689506,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":740.469206758,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":740.469270425,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":740.672932439,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":740.672978661,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":740.672984287,"data":"\n"}
+,{"stream_name":"stderr","time":740.672988592,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":740.672993485,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":751.341690626,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":751.341737456,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":751.567689469,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":751.567725165,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":751.5677313,"data":"\n"}
+,{"stream_name":"stderr","time":751.570547713,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":751.570586838,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":755.010054554,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":755.010126797,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":755.216984077,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":755.217025002,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":755.217030824,"data":"\n"}
+,{"stream_name":"stderr","time":755.217035358,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":755.217040984,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":757.726988084,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":757.727030472,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":757.931544335,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":757.93171398,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":757.931730204,"data":"\n"}
+,{"stream_name":"stderr","time":757.934580986,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":757.934622318,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":766.875014989,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":766.875076145,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":767.081511538,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":767.081561993,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":767.081567709,"data":"\n"}
+,{"stream_name":"stderr","time":767.081571443,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":767.081575775,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":783.383962228,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":783.384041776,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":783.606332093,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":783.60637701,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":783.606383518,"data":"\n"}
+,{"stream_name":"stderr","time":783.609601317,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":783.609795591,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":819.707102369,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":819.707189275,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":819.927151288,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":819.927198297,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":819.927204319,"data":"\n"}
+,{"stream_name":"stderr","time":819.927209011,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":819.927214112,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.402977992,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":833.403025521,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.608929998,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":833.608990603,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.60899779,"data":"\n"}
+,{"stream_name":"stderr","time":833.609033223,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":833.609038065,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":836.789229369,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":836.789279592,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":836.993342114,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":836.99337716,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":836.993382115,"data":"\n"}
+,{"stream_name":"stderr","time":836.993386024,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":836.993390755,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":863.248349244,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":863.248431384,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":863.478277664,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":863.478341618,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":863.47834914,"data":"\n"}
+,{"stream_name":"stderr","time":863.478496306,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":863.478507136,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":872.564642015,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":872.564696765,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":872.76619582,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":872.766295516,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":872.766304607,"data":"\n"}
+,{"stream_name":"stderr","time":872.766309349,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":872.766314839,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":874.333440435,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":874.333487946,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":874.543907529,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":874.543966009,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":874.543971569,"data":"\n"}
+,{"stream_name":"stderr","time":874.543976717,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":874.543982097,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":878.358731931,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PYR is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":878.358804676,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":878.390700012,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":878.390750038,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":878.565601533,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PYR is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":878.565664628,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":878.565670142,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":878.565674111,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":878.56567743,"data":"\n"}
+,{"stream_name":"stderr","time":878.565681004,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PYR is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":878.565684941,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":878.565688098,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":878.565692566,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":893.270538259,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":893.27057903,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":893.474478139,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":893.474519568,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":893.474525222,"data":"\n"}
+,{"stream_name":"stderr","time":893.477577892,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":893.477615988,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":897.550348846,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":897.550398227,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":897.772230348,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":897.772642039,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":897.772663717,"data":"\n"}
+,{"stream_name":"stderr","time":897.772670252,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":897.772675717,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":926.959671345,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":926.959719315,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":927.163068373,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":927.163131372,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":927.163136783,"data":"\n"}
+,{"stream_name":"stderr","time":927.163140009,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":927.163143473,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":933.355827671,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":933.355893899,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":933.581790515,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":933.581847515,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":933.581854821,"data":"\n"}
+,{"stream_name":"stderr","time":933.581861544,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":933.581869552,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":960.661528894,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":960.661574902,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":960.861452626,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":960.861526783,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":960.861535476,"data":"\n"}
+,{"stream_name":"stderr","time":960.861540256,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":960.861545476,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":974.860458423,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":974.860532538,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":975.079698191,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":975.079735048,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":975.079741004,"data":"\n"}
+,{"stream_name":"stderr","time":975.079745702,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":975.079750837,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":994.724022414,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":994.72408609,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":994.927398303,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":994.927441703,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":994.92744789,"data":"\n"}
+,{"stream_name":"stderr","time":994.929520665,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":994.929616591,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1005.143013948,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1005.143056294,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1005.364104956,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1005.364143199,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1005.364148251,"data":"\n"}
+,{"stream_name":"stderr","time":1005.364152078,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1005.36415644,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1028.294061239,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1028.294140272,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1028.497437329,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1028.497502761,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1028.497509742,"data":"\n"}
+,{"stream_name":"stderr","time":1028.500440355,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1028.500465052,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1032.356891683,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1032.356932056,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1032.560952445,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1032.561013123,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1032.561020085,"data":"\n"}
+,{"stream_name":"stderr","time":1032.563508688,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1032.563536349,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1064.059611193,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1064.059660013,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1064.278715031,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1064.278753239,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1064.278759619,"data":"\n"}
+,{"stream_name":"stderr","time":1064.278764444,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1064.27876977,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1081.887474953,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1081.887539479,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1082.091552519,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1082.091610279,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1082.091616325,"data":"\n"}
+,{"stream_name":"stderr","time":1082.091620265,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1082.091624851,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1099.231498383,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1099.231561852,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1099.454817838,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1099.454865654,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1099.454872516,"data":"\n"}
+,{"stream_name":"stderr","time":1099.454877287,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1099.454882765,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1106.700849255,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1106.700920675,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1106.904023302,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1106.904060719,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1106.904066556,"data":"\n"}
+,{"stream_name":"stderr","time":1106.904071177,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1106.904076483,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1108.105338911,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1108.105377957,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1108.308787992,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1108.308835962,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1108.308841829,"data":"\n"}
+,{"stream_name":"stderr","time":1108.308846347,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1108.30885151,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1114.323311508,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1114.323383236,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1114.529660951,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1114.529775831,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1114.529783627,"data":"\n"}
+,{"stream_name":"stderr","time":1114.529788444,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1114.529793505,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1128.122058441,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1128.122121599,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1128.324924958,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1128.324963076,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1128.324968021,"data":"\n"}
+,{"stream_name":"stderr","time":1128.327492892,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1128.327547052,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1131.980642697,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1131.980699658,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1132.207341693,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1132.207371416,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1132.20737772,"data":"\n"}
+,{"stream_name":"stderr","time":1132.207606094,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1132.207650693,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1136.834524654,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1136.834566268,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1137.035078666,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1137.035148069,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1137.035156127,"data":"\n"}
+,{"stream_name":"stderr","time":1137.035161288,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1137.035166709,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1151.050079601,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1151.050140031,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1151.253304543,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1151.253353169,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1151.253358856,"data":"\n"}
+,{"stream_name":"stderr","time":1151.254436766,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1151.254468088,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1154.412026054,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1154.412083023,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1154.617410117,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1154.617463741,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1154.617469162,"data":"\n"}
+,{"stream_name":"stderr","time":1154.620484069,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1154.62052868,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1163.886884609,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1163.886926986,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1164.107710042,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1164.107753934,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1164.107759659,"data":"\n"}
+,{"stream_name":"stderr","time":1164.107764335,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1164.107770287,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1171.055765129,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1171.055809925,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1171.259084021,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1171.259141096,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1171.259146809,"data":"\n"}
+,{"stream_name":"stderr","time":1171.259151453,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1171.259156515,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1179.376861223,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue THG is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1179.376909102,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1179.58021754,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue THG is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1179.580271917,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1179.580280057,"data":"\n"}
+,{"stream_name":"stderr","time":1179.583502633,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue THG is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1179.583537144,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1181.339763505,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1181.339823121,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1181.544134559,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1181.544187812,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1181.544193279,"data":"\n"}
+,{"stream_name":"stderr","time":1181.544197285,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1181.544201835,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1188.087190742,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1188.087277419,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1188.293277723,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1188.293326244,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1188.293331503,"data":"\n"}
+,{"stream_name":"stderr","time":1188.293335013,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1188.293339294,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1211.417735555,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1211.417808596,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1211.638530881,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1211.63856563,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1211.638571218,"data":"\n"}
+,{"stream_name":"stderr","time":1211.63857709,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1211.638582267,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1223.724645207,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1223.72478381,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1223.927601395,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1223.927662424,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1223.927668992,"data":"\n"}
+,{"stream_name":"stderr","time":1223.930499821,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1223.930560129,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1234.905638379,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1234.905685454,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1235.110693507,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1235.110775781,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1235.110781973,"data":"\n"}
+,{"stream_name":"stderr","time":1235.11078613,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1235.110790455,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1252.893083778,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1252.893148705,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1253.116783579,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1253.116812792,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1253.116818665,"data":"\n"}
+,{"stream_name":"stderr","time":1253.116823283,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1253.116827918,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1260.333274009,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1260.333327107,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1260.536163035,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1260.536202393,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1260.536207966,"data":"\n"}
+,{"stream_name":"stderr","time":1260.536212783,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1260.536217985,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1262.489476614,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1262.489522048,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1262.691324313,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1262.691387088,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1262.691394372,"data":"\n"}
+,{"stream_name":"stderr","time":1262.691399425,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1262.691404482,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1293.307959005,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1293.308037209,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1293.532160678,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1293.53219836,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1293.532204482,"data":"\n"}
+,{"stream_name":"stderr","time":1293.532222481,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1293.53222739,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1339.426111683,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue ROP is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1339.426168637,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1339.65174682,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue ROP is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1339.651790637,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1339.651796864,"data":"\n"}
+,{"stream_name":"stderr","time":1339.651801946,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue ROP is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1339.65180631,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1345.505236238,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1345.505313368,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1345.709212085,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1345.709286254,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1345.709294143,"data":"\n"}
+,{"stream_name":"stderr","time":1345.709299297,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1345.709304509,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1347.852047263,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1347.852121418,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1348.05615446,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1348.056208395,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1348.056214477,"data":"\n"}
+,{"stream_name":"stderr","time":1348.05851596,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1348.058571578,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1375.295622671,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1375.295746651,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1375.519085783,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1375.519122635,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1375.51912877,"data":"\n"}
+,{"stream_name":"stderr","time":1375.519133815,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1375.51913936,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1401.249304366,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1401.249357954,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1401.453160332,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1401.453223875,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1401.453229886,"data":"\n"}
+,{"stream_name":"stderr","time":1401.453233702,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1401.453238031,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1429.053225332,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1429.053300448,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1429.055862115,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue BET is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1429.055905575,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1429.278733237,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1429.278779773,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1429.27878723,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue BET is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1429.278792904,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1429.278797275,"data":"\n"}
+,{"stream_name":"stderr","time":1429.27880202,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1429.27880731,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1429.278813174,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue BET is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1429.278818471,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1456.303520619,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1456.303578823,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1456.504837432,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1456.504891289,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1456.504897363,"data":"\n"}
+,{"stream_name":"stderr","time":1456.507464835,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1456.507507857,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1461.38555685,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue DHL is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1461.385629062,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1461.608165035,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue DHL is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1461.608214239,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1461.608220074,"data":"\n"}
+,{"stream_name":"stderr","time":1461.610450548,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue DHL is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1461.610474752,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1463.784782849,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1463.784833556,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1463.988493709,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1463.988571201,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1463.988577147,"data":"\n"}
+,{"stream_name":"stderr","time":1463.99145414,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1463.991489718,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1467.747882864,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1467.747935565,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1467.951404793,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1467.951444358,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1467.951449341,"data":"\n"}
+,{"stream_name":"stderr","time":1467.95145346,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1467.951457754,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1531.271880208,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1531.271936554,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1531.494094528,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1531.4941262,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1531.49413177,"data":"\n"}
+,{"stream_name":"stderr","time":1531.494136669,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1531.494141734,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1553.822822575,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1553.822881324,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1554.02895397,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1554.029030413,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1554.029036724,"data":"\n"}
+,{"stream_name":"stderr","time":1554.029041368,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1554.029090391,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1565.209293579,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1565.209368202,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1565.432978169,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1565.433020751,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1565.433026393,"data":"\n"}
+,{"stream_name":"stderr","time":1565.433030946,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1565.433036649,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1582.591728084,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1582.591771486,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1582.796469832,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1582.796509571,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1582.796515773,"data":"\n"}
+,{"stream_name":"stderr","time":1582.796520638,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1582.796526136,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1602.302684308,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1602.302811087,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1602.526948924,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1602.526999921,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1602.527009035,"data":"\n"}
+,{"stream_name":"stderr","time":1602.529458619,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1602.529490665,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1612.840367032,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1612.840450599,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1613.04404141,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1613.044082397,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1613.044088391,"data":"\n"}
+,{"stream_name":"stderr","time":1613.044093202,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1613.044099724,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1625.929045796,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1625.929194277,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1626.135136641,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1626.1351749,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1626.13518,"data":"\n"}
+,{"stream_name":"stderr","time":1626.1351834,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1626.135186962,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1638.680301914,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1638.680352927,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1638.910873463,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1638.91091365,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1638.910919604,"data":"\n"}
+,{"stream_name":"stderr","time":1638.910924485,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1638.910929693,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1642.083983796,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1642.084025254,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1642.084031583,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1642.084036864,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1642.287225343,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1642.287268376,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1642.287274847,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1642.287280369,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1642.287284741,"data":"\n"}
+,{"stream_name":"stderr","time":1642.287289235,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1642.287294422,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1642.287299451,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1642.287304661,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1645.955584455,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1645.955626626,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1646.161441583,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1646.161521529,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1646.161527019,"data":"\n"}
+,{"stream_name":"stderr","time":1646.16451702,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1646.164555457,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1653.621076284,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1653.621128777,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1653.825340969,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1653.82539977,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1653.82540515,"data":"\n"}
+,{"stream_name":"stderr","time":1653.825409008,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1653.825412863,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1663.494481656,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1663.494535941,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1663.69651611,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1663.696556686,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1663.696561759,"data":"\n"}
+,{"stream_name":"stderr","time":1663.698633499,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1663.698675704,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1684.99103848,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1684.991101111,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1685.215216693,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1685.215326733,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1685.215336691,"data":"\n"}
+,{"stream_name":"stderr","time":1685.215341525,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1685.215347128,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1692.369386459,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1692.369451879,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1692.573436041,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1692.573476368,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1692.573482281,"data":"\n"}
+,{"stream_name":"stderr","time":1692.573487202,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1692.573514094,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1709.235070737,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PYR is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1709.235127342,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1709.440569961,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PYR is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1709.44061384,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1709.440618525,"data":"\n"}
+,{"stream_name":"stderr","time":1709.440622127,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PYR is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1709.440626103,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1711.856917148,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1711.856973037,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1712.062906857,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1712.062976359,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1712.062982713,"data":"\n"}
+,{"stream_name":"stderr","time":1712.062986569,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1712.062990572,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1716.090531478,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1716.090618216,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1716.313124388,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1716.313153338,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1716.313158421,"data":"\n"}
+,{"stream_name":"stderr","time":1716.313162797,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1716.313167487,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1755.543365679,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1755.543434129,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1755.769808168,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1755.769845798,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1755.769851888,"data":"\n"}
+,{"stream_name":"stderr","time":1755.769972204,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1755.769985832,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1783.03693241,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1783.037018162,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1783.240550805,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1783.240590494,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1783.240594957,"data":"\n"}
+,{"stream_name":"stderr","time":1783.240599056,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1783.240603429,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1793.271659652,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1793.271719803,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1793.497577386,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1793.497609686,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1793.497615641,"data":"\n"}
+,{"stream_name":"stderr","time":1793.497621028,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1793.49762664,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1830.427575141,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1830.427621657,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1830.654120073,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1830.654159692,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1830.654165892,"data":"\n"}
+,{"stream_name":"stderr","time":1830.654171189,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1830.654176435,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1845.054406608,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1845.054472902,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1845.260703437,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1845.260741769,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1845.260747607,"data":"\n"}
+,{"stream_name":"stderr","time":1845.260752342,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1845.260757472,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1979.257147924,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1979.25722929,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1979.4891779,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1979.489223558,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1979.489228867,"data":"\n"}
+,{"stream_name":"stderr","time":1979.489232764,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":1979.489236957,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2006.176514138,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2006.176557633,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2006.38657861,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2006.386639515,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2006.386646331,"data":"\n"}
+,{"stream_name":"stderr","time":2006.386649889,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2006.386653622,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2012.523475726,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2012.523548132,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2012.756808186,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2012.756841497,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2012.75684697,"data":"\n"}
+,{"stream_name":"stderr","time":2012.756851749,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2012.756868997,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2281.351449657,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2281.35150958,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2281.583406005,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2281.583480126,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2281.583488187,"data":"\n"}
+,{"stream_name":"stderr","time":2281.584475411,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2281.584641154,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2618.140488769,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2618.140641879,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2618.387139871,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2618.387196842,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2618.387202766,"data":"\n"}
+,{"stream_name":"stderr","time":2618.389541685,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2618.389607355,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2632.386373782,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2632.386437455,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2632.592142118,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2632.592198089,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2632.592204181,"data":"\n"}
+,{"stream_name":"stderr","time":2632.592208106,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2632.592212969,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2653.996446143,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2653.996501106,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2654.227961812,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2654.228026436,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2654.228033243,"data":"\n"}
+,{"stream_name":"stderr","time":2654.228038385,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":2654.228044253,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3382.281209737,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3382.284428018,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3382.5160384,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3382.516068606,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3382.51607493,"data":"\n"}
+,{"stream_name":"stderr","time":3382.516079667,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3382.51608484,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3387.13973713,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue TP7 is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3387.139777496,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3387.344223749,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue TP7 is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3387.344292814,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3387.344299287,"data":"\n"}
+,{"stream_name":"stderr","time":3387.344304237,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue TP7 is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3387.344309751,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3441.638256886,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3441.638318162,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3441.867865668,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3441.867894224,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3441.867899211,"data":"\n"}
+,{"stream_name":"stderr","time":3441.867921847,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3441.86792649,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3450.170961225,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3450.171035625,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3450.373841484,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3450.373878673,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3450.373883018,"data":"\n"}
+,{"stream_name":"stderr","time":3450.375466422,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3450.37549113,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3455.238505105,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3455.239477205,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3455.441692061,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3455.441726142,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3455.441731115,"data":"\n"}
+,{"stream_name":"stderr","time":3455.441735215,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3455.441739359,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3469.629885325,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3469.629925725,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3469.833169039,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3469.833204457,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3469.833209915,"data":"\n"}
+,{"stream_name":"stderr","time":3469.835420661,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3469.835457826,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3532.687138251,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3532.687180017,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3532.916171827,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3532.916211991,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3532.91621681,"data":"\n"}
+,{"stream_name":"stderr","time":3532.916220855,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3532.91622465,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3607.446725029,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3607.447006201,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3607.671213064,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3607.671240758,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3607.671259365,"data":"\n"}
+,{"stream_name":"stderr","time":3607.674459039,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3607.67448795,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3690.491423937,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3690.491546168,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3690.73181143,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3690.731869576,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3690.731877844,"data":"\n"}
+,{"stream_name":"stderr","time":3690.73188429,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3690.731891948,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3781.730108234,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3781.730159683,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3781.955890921,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3781.95592499,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3781.955932142,"data":"\n"}
+,{"stream_name":"stderr","time":3781.958538355,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":3781.958567314,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4027.274348889,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4027.274410518,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4027.502348579,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4027.502383674,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4027.502389439,"data":"\n"}
+,{"stream_name":"stderr","time":4027.502393876,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4027.502418228,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4066.579517015,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue 82U is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4066.579585574,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4066.807049537,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue 82U is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4066.807079984,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4066.807085542,"data":"\n"}
+,{"stream_name":"stderr","time":4066.809434254,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue 82U is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4066.809460858,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4082.094169152,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4082.094279308,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4082.303800029,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4082.303837336,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4082.303843045,"data":"\n"}
+,{"stream_name":"stderr","time":4082.303847377,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4082.303852121,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4094.897474813,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4094.897514978,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4095.100378841,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4095.100417391,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4095.100422908,"data":"\n"}
+,{"stream_name":"stderr","time":4095.100427422,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4095.100432425,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4441.738316092,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4441.738386464,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4441.968675046,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4441.968707866,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4441.968713036,"data":"\n"}
+,{"stream_name":"stderr","time":4441.968717106,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4441.968721804,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4476.96049331,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4476.960591795,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4477.187179694,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4477.187210784,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4477.187216083,"data":"\n"}
+,{"stream_name":"stderr","time":4477.187219688,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":4477.187223797,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5180.640381312,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5180.640526038,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5180.877901669,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5180.87796416,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5180.8779728,"data":"\n"}
+,{"stream_name":"stderr","time":5180.877979485,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5180.877986792,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5357.056997514,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5357.057053516,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5357.284111995,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5357.284144564,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5357.284149327,"data":"\n"}
+,{"stream_name":"stderr","time":5357.28415375,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5357.284158174,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5376.526711966,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5376.5267754,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5376.729787158,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5376.729844452,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5376.72985096,"data":"\n"}
+,{"stream_name":"stderr","time":5376.729856253,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5376.729861569,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5423.179750854,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5423.179802273,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5423.409632417,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5423.409682463,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5423.409687233,"data":"\n"}
+,{"stream_name":"stderr","time":5423.409691013,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PLM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5423.4096952,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5615.167652878,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5615.167707882,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5615.400655578,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5615.400692612,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5615.400698787,"data":"\n"}
+,{"stream_name":"stderr","time":5615.400703576,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5615.400708537,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5726.261502993,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5726.261574368,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5726.494047646,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5726.494081724,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5726.494087781,"data":"\n"}
+,{"stream_name":"stderr","time":5726.494092707,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":5726.494097962,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6226.48835923,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6226.488415598,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6226.721570043,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6226.721632818,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6226.721641442,"data":"\n"}
+,{"stream_name":"stderr","time":6226.721923372,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6226.721940568,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6405.000397755,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6405.000473729,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6405.236747533,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6405.236786115,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6405.236792165,"data":"\n"}
+,{"stream_name":"stderr","time":6405.236892482,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6405.236899718,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6527.508308637,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PGU is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6527.508359577,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6527.742617411,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PGU is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6527.742651452,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6527.742656792,"data":"\n"}
+,{"stream_name":"stderr","time":6527.742661119,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue PGU is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6527.742666258,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6596.70558626,"data":"  try 0: 3,380 chains, accepted 1,272; total 1,272/3,380; failures so far {'predicate': 2108, 'download': 0} [108.1m]\n"}
+,{"stream_name":"stderr","time":6676.708499681,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6676.708561656,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6676.944654422,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6676.944689953,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6676.944695276,"data":"\n"}
+,{"stream_name":"stderr","time":6676.944699716,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6676.944704228,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6681.862233919,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6681.862290247,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6682.065867945,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6682.065915617,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6682.06592338,"data":"\n"}
+,{"stream_name":"stderr","time":6682.067104943,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6682.067162849,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6718.503572269,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6718.503632719,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6718.73127889,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6718.731312691,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6718.731318241,"data":"\n"}
+,{"stream_name":"stderr","time":6718.731323583,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue SAM is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6718.731341001,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6723.891063786,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6723.891124217,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6724.095285539,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6724.095322069,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6724.095326828,"data":"\n"}
+,{"stream_name":"stderr","time":6724.095330666,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6724.095334588,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6733.63115308,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6733.631197753,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6733.834913358,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6733.834974599,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6733.834982224,"data":"\n"}
+,{"stream_name":"stderr","time":6733.83643442,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6733.836462694,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6745.822606249,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6745.822674295,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6746.026497655,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6746.026538946,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6746.026545085,"data":"\n"}
+,{"stream_name":"stderr","time":6746.028526181,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6746.028574214,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6759.031176238,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6759.031223509,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6759.262598746,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6759.262846795,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6759.262868532,"data":"\n"}
+,{"stream_name":"stderr","time":6759.262874127,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6759.262879056,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6806.692881286,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6806.692952533,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6806.915360555,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6806.915392059,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6806.915415211,"data":"\n"}
+,{"stream_name":"stderr","time":6806.918435247,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6806.918466146,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6898.784037478,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6898.784125924,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6899.012848598,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6899.012898761,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6899.012906166,"data":"\n"}
+,{"stream_name":"stderr","time":6899.012911168,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":6899.012916567,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7275.170135653,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7275.170197161,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7275.40384712,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7275.403881258,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7275.403887203,"data":"\n"}
+,{"stream_name":"stderr","time":7275.40389206,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7275.403897606,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7460.358068182,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7460.358130292,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7460.58766703,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7460.587707955,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7460.587713657,"data":"\n"}
+,{"stream_name":"stderr","time":7460.587718444,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7460.58772371,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7644.677712686,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7644.677782722,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7644.912110686,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7644.91215695,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7644.912161987,"data":"\n"}
+,{"stream_name":"stderr","time":7644.915456119,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7644.915482939,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":7851.822544579,"data":"  try 1: 1,608 chains, accepted 106; total 1,378/3,380; failures so far {'predicate': 3610, 'download': 0} [129.0m]\n"}
+,{"stream_name":"stderr","time":7874.957397098,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7874.957482845,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7875.161219505,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7875.161280357,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7875.161288278,"data":"\n"}
+,{"stream_name":"stderr","time":7875.163473687,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7875.163501617,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7922.781574711,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7922.781646512,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7923.013127437,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7923.013156215,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7923.013161552,"data":"\n"}
+,{"stream_name":"stderr","time":7923.01316646,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue UNK is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7923.013171828,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7943.340600706,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue 6NA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7943.34065356,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7943.546190639,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue 6NA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7943.546277831,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7943.546287131,"data":"\n"}
+,{"stream_name":"stderr","time":7943.546295578,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue 6NA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7943.546300994,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7974.2065765,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7974.206626571,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7974.432877219,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7974.432912605,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7974.432931191,"data":"\n"}
+,{"stream_name":"stderr","time":7974.432938623,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":7974.432943228,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8034.25125862,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8034.251309181,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8034.482875279,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8034.482905072,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8034.482910736,"data":"\n"}
+,{"stream_name":"stderr","time":8034.482915615,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8034.482921047,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8039.538572094,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8039.538614366,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8039.741306858,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8039.741344376,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8039.74135075,"data":"\n"}
+,{"stream_name":"stderr","time":8039.741355484,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8039.741360676,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8120.830391021,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue BAL is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8120.830476687,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8121.064280023,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue BAL is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8121.064309656,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8121.064315113,"data":"\n"}
+,{"stream_name":"stderr","time":8121.066453238,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue BAL is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8121.066480062,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8350.637759059,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8350.637812191,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8350.868968516,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8350.869006187,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8350.869013582,"data":"\n"}
+,{"stream_name":"stderr","time":8350.869020458,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8350.869044557,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8436.270643092,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8436.270726301,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8436.500863345,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8436.500894599,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8436.50091955,"data":"\n"}
+,{"stream_name":"stderr","time":8436.500924574,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8436.500929901,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8484.629228007,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8484.629300175,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8484.868853906,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8484.868915303,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8484.868922105,"data":"\n"}
+,{"stream_name":"stderr","time":8484.868927342,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8484.868933012,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":8900.002766125,"data":"  try 2: 987 chains, accepted 77; total 1,455/3,380; failures so far {'predicate': 4520, 'download': 0} [146.5m]\n"}
+,{"stream_name":"stderr","time":8986.415989344,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8986.41604055,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8986.65004485,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8986.650088058,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8986.650095015,"data":"\n"}
+,{"stream_name":"stderr","time":8986.65009995,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8986.650105425,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8996.758498351,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8996.761277595,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8996.961720225,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8996.961756867,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8996.961762801,"data":"\n"}
+,{"stream_name":"stderr","time":8996.961767193,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue CA is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":8996.961772983,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9049.904972292,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":9049.905045385,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9050.140475504,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":9050.140505754,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9050.140510555,"data":"\n"}
+,{"stream_name":"stderr","time":9050.14051412,"data":"/usr/local/lib/python3.13/dist-packages/Bio/PDB/Polypeptide.py:322: UserWarning: Assuming residue FLC is an unknown modified amino acid\n"}
+,{"stream_name":"stderr","time":9050.140518344,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":9705.908185055,"data":"  try 3: 773 chains, accepted 34; total 1,489/3,380; failures so far {'predicate': 5259, 'download': 0} [159.9m]\n"}
+,{"stream_name":"stdout","time":9717.886795349,"data":"new pool chains 1,489: residues 410,834 (median 231), positives 6.78%; \u003c= 2.5 A entries 873\n"}
+,{"stream_name":"stdout","time":9719.548907694,"data":"saved phase317b_graphs_chunk1.pt\n"}
+,{"stream_name":"stderr","time":9725.984165576,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":9725.984208281,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":9726.244792078,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":9726.244822486,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":9727.125796839,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":9727.254039318,"data":"[NbConvertApp] Writing 63881 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":9730.348234557,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":9731.159532899,"data":"[NbConvertApp] Writing 433190 bytes to __results__.html\n"}
+]

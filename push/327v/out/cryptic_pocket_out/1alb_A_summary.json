@@ -1,0 +1,173 @@
+{
+ "structure": "/root/.cache/cryptic-pocket/pdb/1alb.cif.gz",
+ "chain": "A",
+ "pdb_id": "1ALB",
+ "uniprot": "P04117",
+ "n_residues": 131,
+ "threshold": 0.7499999999999999,
+ "n_above_threshold": 14,
+ "seeds": 8,
+ "device": "cpu",
+ "seconds": 238.8,
+ "predicted_pocket_centre": [
+  9.45,
+  -9.94,
+  90.45
+ ],
+ "structures": [
+  {
+   "kind": "input",
+   "name": "1alb.cif.gz"
+  },
+  {
+   "kind": "pdb",
+   "name": "1g7n_A",
+   "n_map": 128,
+   "rmsd": 0.5263043177558668,
+   "resolution": 1.5
+  },
+  {
+   "kind": "pdb",
+   "name": "5c0n_A",
+   "n_map": 131,
+   "rmsd": 0.6598883420292107,
+   "resolution": 3.0
+  },
+  {
+   "kind": "pdb",
+   "name": "1ab0_A",
+   "n_map": 128,
+   "rmsd": 0.6187325046490519,
+   "resolution": 1.9
+  },
+  {
+   "kind": "pdb",
+   "name": "5d8j_A",
+   "n_map": 131,
+   "rmsd": 0.746948643417869,
+   "resolution": 3.0
+  },
+  {
+   "kind": "pdb",
+   "name": "7fwt_A",
+   "n_map": 131,
+   "rmsd": 0.4826923805440894,
+   "resolution": 1.54
+  },
+  {
+   "kind": "pdb",
+   "name": "1lib_A",
+   "n_map": 131,
+   "rmsd": 0.5310927852771121,
+   "resolution": 1.7
+  },
+  {
+   "kind": "alphafold",
+   "name": "AF-P04117-F1",
+   "n_map": 131,
+   "rmsd": 0.5776791814259885,
+   "plddt_mapped": 96.43687438964844
+  }
+ ],
+ "top": [
+  "ARG106",
+  "ILE51",
+  "VAL115",
+  "ILE104",
+  "SER53",
+  "MET40",
+  "ARG126",
+  "CYS117",
+  "ALA75",
+  "ARG78",
+  "PHE16",
+  "THR74",
+  "ASP76",
+  "ALA36",
+  "PRO38",
+  "GLN93",
+  "PHE57",
+  "TYR19",
+  "LEU91",
+  "GLN95"
+ ],
+ "pockets": [
+  {
+   "pocket": 1,
+   "n_residues": 13,
+   "score": 10.115,
+   "confidence": 0.448,
+   "mean_probability": 0.778,
+   "centre": [
+    7.74,
+    -9.1,
+    88.43
+   ],
+   "residues": [
+    "ARG106",
+    "ILE51",
+    "VAL115",
+    "ILE104",
+    "MET40",
+    "ARG126",
+    "CYS117",
+    "GLN93",
+    "LEU91",
+    "TYR128",
+    "PHE4",
+    "ILE62",
+    "LEU113"
+   ],
+   "p2rank_mean": 0.478,
+   "state": "open"
+  },
+  {
+   "pocket": 2,
+   "n_residues": 9,
+   "score": 6.598,
+   "confidence": 0.298,
+   "mean_probability": 0.733,
+   "centre": [
+    17.55,
+    -6.6,
+    94.82
+   ],
+   "residues": [
+    "SER53",
+    "ALA75",
+    "THR74",
+    "ALA36",
+    "PRO38",
+    "PHE57",
+    "LYS58",
+    "LYS37",
+    "THR60"
+   ],
+   "p2rank_mean": 0.446,
+   "state": "open"
+  },
+  {
+   "pocket": 3,
+   "n_residues": 6,
+   "score": 4.375,
+   "confidence": 0.229,
+   "mean_probability": 0.729,
+   "centre": [
+    9.73,
+    -10.85,
+    100.79
+   ],
+   "residues": [
+    "ARG78",
+    "ASP76",
+    "TYR19",
+    "GLN95",
+    "MET20",
+    "GLU72"
+   ],
+   "p2rank_mean": 0.687,
+   "state": "open"
+  }
+ ],
+ "p2rank_open_threshold": 0.063
+}

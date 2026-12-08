@@ -1,0 +1,28 @@
+[{"stream_name":"stderr","time":8.536447578,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.53649709,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.910146873,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.910186616,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.910192388,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.910196817,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.746941522,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.746979386,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.746985142,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.746989161,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":25.045981945,"data":"entries (resolution \u003c= 3.0 A, \u003e= 1 ligand, no entry-size cap): 169,707 today, 145,289 released before 2024-05-08, 121,235 of them at \u003c= 2.5 A (Phase 49 sampled 60,000 at \u003c= 2.5 A with \u003c= 1,500 deposited residues)\n"}
+,{"stream_name":"stdout","time":32.391399388,"data":"protein chains 50-1500 aa in those entries: 398,413; unique sequences 87,345 [7s]\n"}
+,{"stream_name":"stdout","time":184.854710276,"data":"old pool chains 7,513 (7,417 entries, 6,578 of them in the new entry set); CryptoBench 942; prospective 48\n"}
+,{"stream_name":"stdout","time":241.647261621,"data":"clusters 18,971 [0.9m]; containing old-pool 7,183, CryptoBench 862, prospective 47; new clusters 11,635 (27,708 unique sequences)\n"}
+,{"stream_name":"stdout","time":405.213745944,"data":"e \u003c 1e-3 hits to CryptoBench/prospective: 4,185 sequences; new clusters dropped 1,494; kept 10,141 [2.7m]\n"}
+,{"stream_name":"stdout","time":405.662637867,"data":"kept clusters 10,141: chains per cluster median 3, max 1811, singletons 2,332; entries 21,855\n"}
+,{"stream_name":"stdout","time":405.662682818,"data":"longest member seqres length: median 210, \u003c= 1000 for 98.4%\n"}
+,{"stream_name":"stdout","time":405.662689753,"data":"expected new pool chains if Phase 49's pass rate holds (7,513 reps from 60,000 sampled entries): see 317b; candidate clusters are 1.45x the current 7,004\n"}
+,{"stream_name":"stdout","time":408.200714811,"data":"saved phase317a_candidates.json.gz\n"}
+,{"stream_name":"stderr","time":414.835511881,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":414.835554303,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":415.114636083,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":415.114677265,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":416.070483755,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":416.164615323,"data":"[NbConvertApp] Writing 13901 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":419.387669936,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":420.081253614,"data":"[NbConvertApp] Writing 327391 bytes to __results__.html\n"}
+]

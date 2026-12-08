@@ -1,0 +1,41 @@
+[{"stream_name":"stderr","time":9.989175507,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.989390844999999,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.509353371,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.509382151,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.509385668,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.509388397,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.331493424,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.331532026,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.331537469,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.331541725,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":24.099703706,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":24.09974615,"data":"overlay         8.0T  7.0T  1.1T  88% /\n"}
+,{"stream_name":"stdout","time":24.099751142,"data":"/dev/loop2       20G  132K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":24.099754631,"data":"overlay         8.0T  7.0T  1.1T  88% /\n"}
+,{"stream_name":"stdout","time":24.099758232,"data":"4\n"}
+,{"stream_name":"stdout","time":24.099761615,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":24.099765218,"data":"Mem:              31           1          26           0           4          30\n"}
+,{"stream_name":"stdout","time":24.099769033,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":24.099772546,"data":"\n"}
+,{"stream_name":"stdout","time":80.06167121,"data":"CryptoBench chains 942 {'train': 700, 'val': 60, 'test': 182}\n"}
+,{"stream_name":"stdout","time":85.521153559,"data":"chains 990, unique sequences 989, residues 303,408; non-standard letters 0\n"}
+,{"stream_name":"stdout","time":89.22194743,"data":"21fbeafa3eaed712b82b5743b78f1a36690e7d51\n"}
+,{"stream_name":"stdout","time":89.221984734,"data":"\n"}
+,{"stream_name":"stdout","time":569.630881561,"data":"UniRef50 database: 38,840,027 sequences [8.0m]\n"}
+,{"stream_name":"stdout","time":569.825411082,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":569.825449878,"data":"overlay         8.0T  7.0T  1.1T  88% /\n"}
+,{"stream_name":"stdout","time":569.825455402,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":569.825460429,"data":"Mem:              31           4           7           0          20          26\n"}
+,{"stream_name":"stdout","time":569.825465165,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":569.825470094,"data":"\n"}
+,{"stream_name":"stdout","time":9390.180888977,"data":"search + convertalis [147.0m]\n"}
+,{"stream_name":"stdout","time":9542.068878866,"data":"features for 990 chains [148s]; hits per chain median 1226, zero-hit chains 0, \u003c50 hits 72\n"}
+,{"stream_name":"stderr","time":9550.220020422,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":9550.220066144,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":9550.822926964,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":9550.822967868,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":9553.265612566,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":9553.362903158,"data":"[NbConvertApp] Writing 12403 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":9556.546927985,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":9557.829210819,"data":"[NbConvertApp] Writing 324321 bytes to __results__.html\n"}
+]
