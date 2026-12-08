@@ -1,0 +1,17 @@
+{
+  "id": "blackpearls1/phase314a-conservation",
+  "title": "Phase314a Conservation",
+  "code_file": "phase314a_conservation.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "blackpearls1/tda-egnn-phase48-cryptobench-esm3b",
+    "blackpearls1/phase313b-prospective-graphs"
+  ]
+}

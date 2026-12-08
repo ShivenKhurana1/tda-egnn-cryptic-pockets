@@ -1,0 +1,25 @@
+{
+  "id": "blackpearls1/phase317c-pretrain-big",
+  "title": "Phase317c Pretrain Big",
+  "code_file": "phase317c_pretrain_big.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "blackpearls1/tda-egnn-phase96-esm-dihedral-esm3b-v3",
+    "blackpearls1/phase251-clean-centers",
+    "blackpearls1/phase250a-geometry-scale3",
+    "blackpearls1/phase250b-geometry-scale3",
+    "blackpearls1/phase250c-geometry-scale3",
+    "blackpearls1/phase266a-pool-exclusions",
+    "blackpearls1/phase317b-pool-graphs-0",
+    "blackpearls1/phase317b-pool-graphs-1",
+    "blackpearls1/phase317b-pool-graphs-2"
+  ]
+}

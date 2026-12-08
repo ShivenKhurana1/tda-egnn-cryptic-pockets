@@ -1,0 +1,20 @@
+{
+  "id": "blackpearls1/phase322d-afdb-external",
+  "title": "Phase322d Afdb External",
+  "code_file": "phase322d_afdb_external.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "blackpearls1/tda-egnn-phase48-cryptobench-esm3b",
+    "blackpearls1/phase277a-pocketminer-featurize",
+    "blackpearls1/phase277b-csb-cryptic-featurize",
+    "blackpearls1/phase313b-prospective-graphs",
+    "blackpearls1/phase321e-siblings-external"
+  ]
+}

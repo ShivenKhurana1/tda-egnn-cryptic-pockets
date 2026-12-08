@@ -1,0 +1,17 @@
+{
+  "id": "blackpearls1/phase317b-pool-graphs-2",
+  "title": "Phase317b Pool Graphs 2",
+  "code_file": "phase317b_pool_graphs_2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "blackpearls1/phase317a-pool-candidates",
+    "blackpearls1/tda-egnn-phase51-topology-scale3"
+  ]
+}
