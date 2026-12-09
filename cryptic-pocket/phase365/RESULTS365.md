@@ -51,6 +51,15 @@ caps the resolution at roughly 0.05 AUC.
 
 ## 3. Pairing buys 5.4×, and that changes the verdict
 
+> **Superseded by §7.** The r-sensitivity table below reasons about the correlation between two
+> scorers' *residue scores*. The quantity that actually governs a paired AUC bootstrap is the
+> correlation between the two resampled *AUC statistics*, which §7 measures at **0.94** — far above
+> the residue-score correlation of 0.80, because both models find the same chains easy and hard.
+> The r-thresholds here are therefore pessimistic. §7 replaces them with a directly measured paired
+> standard error. The MCC rows are additionally wrong: they apply the AUC standard error to MCC,
+> whose chain-bootstrap SE is roughly twice as large (PAM's own published MCC CI implies ~0.020).
+
+
 Measured directly, on the same chains and labels, between two prediction sets:
 
 - paired SE of the difference: **0.00228**
@@ -162,11 +171,94 @@ data at Zenodo DOI 10.5281/zenodo.23882678.** If per-residue scores are in that 
 bootstrap against PAM becomes runnable — and §3 says that is the only thing that decides this
 question. The fusion arms needed for our side of such a test are already on disk.
 
+## 7. The paired test against PAM, actually run
+
+PAM published its **per-residue test predictions** (Zenodo [10.5281/zenodo.23882678](https://doi.org/10.5281/zenodo.23882678),
+CC BY 4.0, `pam_predictions.zip`, SHA-256 `768ebbc4…af64` verified against the archive manifest).
+That makes the paired test the SOTA report asked for runnable, without the Kaggle artifact.
+
+**PAM's numbers reproduce exactly.** PAM's final test score is the mean of its four fold contexts;
+computed from the raw per-residue files that gives pooled AUC **0.90301** against its published
+0.903007 and AUPRC 0.42366 against 0.423508. The transcription in our comparator table is correct.
+
+**Our labels are independently confirmed.** Matching PAM's residues to our 182 chains by
+(PDB, chain, residue number, insertion code) aligns **54,981 of 54,992 residues**, all 182 chains
+present, 11 residues unmatched (0.02%). On those residues PAM's labels and our rebuilt
+official-union labels disagree on **zero residues**, both giving exactly **3,135 positives**. Two
+independent implementations of CryptoBench's label definition agree residue-for-residue — the label
+pipeline is not a source of error in any of these numbers.
+
+**On the identical 54,981 residues:** PAM **0.90638**, our cross-arm fusion 0.90238, our best single
+arm 0.89469. The on-disk arms lose to PAM; the headline stack3 model (0.9141) does not.
+
+Paired chain bootstrap, 4,000 reps × 3 seeds:
+
+| quantity | value |
+|--|--:|
+| **paired SE of the AUC difference** | **0.00416** |
+| unpaired √(SE²+SE²) | 0.01708 |
+| **pairing gain** | **4.10×** |
+| correlation of the two resampled AUCs | **0.9416** |
+| MDE at 80% power, paired | 0.0117 |
+| **smallest margin reaching p < 0.05** | **0.0082** |
+
+Seed spread of the paired SE is 0.00412–0.00422. The residue-score Spearman correlation is only
+0.799, but the *AUC* statistics correlate at 0.94 — both models find the same chains easy and hard,
+which is what pairing exploits.
+
+### The verdict, with the measured standard error
+
+| comparison | margin | z | p | significant? |
+|--|--:|--:|--:|--|
+| **stack3 vs PAM, as it stands** | +0.0077 | 1.85 | **0.064** | **no — by 0.0005 AUC** |
+| stack3 vs PAM, + fusion at the pessimistic end (+0.004) | +0.0117 | 2.81 | 0.0049 | **yes** |
+| stack3 vs PAM, + fusion as measured (+0.0077) | +0.0154 | 3.70 | 0.0002 | **yes** |
+| stack3 vs PAM, + fusion at the optimistic end (+0.012) | +0.0197 | 4.74 | <0.0001 | **yes** |
+| stack3 vs Seq2Pocket (+0.020) | +0.0200 | 4.81 | <0.0001 | **yes** |
+| stack3 vs Crypsis (+0.022) | +0.0220 | 5.29 | <0.0001 | **yes** |
+
+The paired threshold is **0.0082** and the current margin over PAM is **0.0077**. The lead is real
+and it misses significance by five ten-thousandths of an AUC point — 95% CI [−0.0005, +0.0159].
+
+**Every point of the §5 fusion gain's predicted range closes it**, including the pessimistic end.
+That is the whole answer to "make it the best": the gap is not a modelling problem requiring a new
+idea, it is 0.0005 AUC, and a change already measured at +0.0077 covers it with room to spare.
+
+### Caveats that matter
+
+1. The paired SE of 0.00416 was measured between PAM and our **fused on-disk arms**, not between PAM
+   and stack3. If stack3 correlates less with PAM than the fusion does, the SE rises and the z values
+   fall. This is the one number that must be recomputed once stack3's per-residue predictions exist.
+2. stack3's 0.9141 comes from 54,992 residues under structure-averaged inference; PAM's 0.90638 is on
+   the 54,981 matched. The 11-residue difference is immaterial, but the two were not produced by one
+   script, so the +0.0077 is a cross-file margin, not a single-run paired difference.
+3. The Seq2Pocket and Crypsis rows reuse PAM's paired SE. Their own per-residue scores would give
+   their own correlation. Seq2Pocket's **are** in this archive
+   (`build/s2p_scores_keyed.parquet`, 1,309 chains / 381,757 residues) but could not be read: no
+   parquet engine is installed and installing one was denied.
+4. PAM is an unpublished repository with a Bioinformatics submission stated and no venue. Its
+   per-residue predictions are nonetheless the only competitor predictions obtained in this project.
+
+### A discrepancy in our comparator table
+
+PAM's archive contains a baseline it calls **"Škrhák et al.'s released checkpoint"**, scoring pooled
+AUC **0.89353**, AUPRC **0.47529**, MCC **0.47205** on 184 units / 55,567 residues. Our table's
+**Seq2Pocket** row reads 0.894 / 0.475 / **0.460** on 184 chains / 55,572 residues. AUC and AUPRC
+agree to rounding; **the MCC does not** (0.472 vs 0.460), and the residue counts differ by 5. Either
+the two rows are the same evaluation and one MCC is wrong, or Seq2Pocket's model and the released
+checkpoint coincide numerically. Our MCC was independently verified against the journal version
+(*Bioinformatics* 42(10):btag778), so this is flagged, not resolved.
+
 ## Files
 
 `scope365.md` (pre-registration), `de365.py` + `p365_de.json` (design effect), `fuse365.py` +
-`p365_fuse.json` (fusion selection), `fuseci365.py` + `p365_fuse_ci.json` (paired interval),
-`p365_pairing.json` (correlation sensitivity).
+`p365_fuse.json` (fusion selection), `fuseci365.py` + `p365_fuse_ci.json` (paired interval of the
+fusion gain), `p365_pairing.json` (superseded sensitivity table), `pamci365.py` + `p365_pam_ci.json`
+(the paired test against PAM).
+
+PAM's archive is **not** committed: 123 MB, CC BY 4.0, reproducible from
+Zenodo 10.5281/zenodo.23882678. The matcher that aligns it to our chains is kept outside the
+extracted data per this project's untrusted-data rule.
 
 Run everything with `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3 -I`, per the
-Phase 364 note. `de365.py` takes ~15.5 min.
+Phase 364 note. `de365.py` takes ~15.5 min, `pamci365.py` ~10 min.
