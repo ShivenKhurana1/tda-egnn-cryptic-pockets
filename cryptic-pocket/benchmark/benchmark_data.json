@@ -1,4 +1,10 @@
 {
+ "caption": {
+  "denominators": "Every row states its denominator (`unit`) and averaging convention (`avg`). Rows with different denominators or conventions are not directly comparable; PAM's pooled-minus-macro gap is ~0.03 ROC-AUC, pooled higher.",
+  "uncertainty": "The measured design effect for pooled residue-level AUC on this benchmark is 7.66\u201314.28 (ICC 0.022\u20130.044), so the unpaired minimum detectable effect is 0.043\u20130.058 ROC-AUC. No margin in this table is establishable without a paired test on shared residues.",
+  "unpublished": "PAM and Crypsis are included deliberately although both state 'manuscript in preparation' with no venue. They are the strongest counter-evidence to an unqualified state-of-the-art claim and are not omitted for being unpublished; their status is marked in each row.",
+  "labels": "Three distinct label regimes appear below. Only the CryptoBench rows (including Seq2Pocket, UniPocket, ACF, PAM and Crypsis) share CryptoBench's union-of-pockets labels. PocketMiner and ProMoSite use a simulation-derived definition and the cryptic-site-benchmark a relabelling; those numbers must never be read in the same column as a CryptoBench number."
+ },
  "cryptic": {
   "n": 16,
   "proteins": [
@@ -51,7 +57,7 @@
    {
     "model": "P2Rank 2.5",
     "color": "c3",
-    "role": "published tool",
+    "role": "published tool; the version label cannot be verified from the data file, which carries no method or version string",
     "auc": 0.608,
     "ci": [
      0.523,
@@ -92,6 +98,8 @@
    }
   ],
   "preformed_ours": 0.945,
+  "exclusion": "This 16-protein subset is the source repository's 17 cryptic proteins minus P09889 (1ute_A). The repository's README never defines a 16-protein subset: it states 17 cryptic proteins and separately mentions '8 of 16'. The exclusion arises automatically from intersecting the models that scored every protein, and is uniform across methods, but it is not neutral \u2014 dropping P09889 widens the ESM-free-over-P2Rank gap from +0.016 to +0.035, because P2Rank scores 0.754 on it against the ESM-free model's 0.465. Any quotation of 0.643 vs 0.608 must state this.",
+  "relabelling": "On this benchmark's own relabelling of the CryptoBench test split, pooled ROC-AUC is 0.831 (ESM-2) and 0.801 (cavity features) but falls to 0.539 and 0.514 on the genuinely cryptic residues \u2014 near chance. No method here, ours included, demonstrably beats chance on strictly cryptic sites.",
   "paired_vs_p2rank": {
    "p20": {
     "d": 0.159,
@@ -145,16 +153,20 @@
  "pooled": [
   {
    "m": "TDA-EGNN, final model, 8-seed ensemble, structure-averaged (this work)",
-   "set": "182 chains \u00b7 54,992 residues \u00b7 5.70% positive",
+   "set": "182 chains \u00b7 54,992 residues \u00b7 5.70% positive \u00b7 pooled",
+   "unit": 182,
+   "avg": "pooled",
    "auc": 0.914,
    "pr": 0.495,
    "mcc": 0.507,
    "ours": true,
-   "note": "ESM2-3B input plus ESM2-650M, ProtT5 and SaProt branches; at prediction time the structure inputs are also run through each ligand-free X-ray sibling of the protein (Phase 321, 126 of 182 chains have one) and its AlphaFold DB model (Phase 322, 176 of 182) and the probabilities averaged; CryptoBench's released union-of-pockets labels; threshold tuned on validation"
+   "note": "ESM2-3B input plus ESM2-650M, ProtT5 and SaProt branches; at prediction time the structure inputs are also run through each ligand-free X-ray sibling of the protein (Phase 321, 126 of 182 chains have one) and its AlphaFold DB model (Phase 322, 176 of 182) and the probabilities averaged; CryptoBench's released union-of-pockets labels; threshold tuned on validation. Labels independently confirmed: PAM's and the released checkpoint's per-residue label vectors agree with ours on all 54,981 jointly covered residues, 3,135 positives on every side (Phase 365)."
   },
   {
    "m": "TDA-EGNN, final model, 8-seed ensemble, apo structure only (this work)",
-   "set": "same 182 chains",
+   "set": "same 182 chains \u00b7 pooled",
+   "unit": 182,
+   "avg": "pooled",
    "auc": 0.908,
    "pr": 0.483,
    "mcc": 0.492,
@@ -163,7 +175,9 @@
   },
   {
    "m": "TDA-EGNN, final model, single model (this work)",
-   "set": "same 182 chains",
+   "set": "same 182 chains \u00b7 pooled",
+   "unit": 182,
+   "avg": "pooled",
    "auc": 0.904,
    "pr": 0.459,
    "mcc": 0.47,
@@ -171,26 +185,70 @@
    "note": "mean of the 8 single seeds, structure-averaged, same labels"
   },
   {
-   "m": "Seq2Pocket (bioRxiv preprint, May 2026)",
-   "set": "184 chains \u00b7 55,572 residues \u00b7 5.68% positive",
+   "m": "PAM (TabICLv2 + fine-tuned ESM2-3B PCs)",
+   "set": "CB-P2RANK-apo \u00b7 184 single-chain structures \u00b7 55,567 residues \u00b7 5.68% positive \u00b7 pooled",
+   "unit": 184,
+   "avg": "pooled",
+   "auc": 0.906,
+   "pr": 0.488,
+   "mcc": 0.483,
+   "status": "repository; manuscript in preparation, no venue stated",
+   "paired": "paired p=0.064 (Phase 365, CI -0.0005 to +0.0159) \u2014 not significant",
+   "note": "Publication status: repository; manuscript in preparation, no venue stated. Against this work: paired p=0.064 (Phase 365, CI -0.0005 to +0.0159) \u2014 not significant. zero-shot in-context tabular scoring of 53 structural features plus 64 principal components of a cross-fitted fine-tuned ESM2-3B; threshold frozen on training folds. The highest pooled ROC-AUC located for any CryptoBench evaluation other than ours. Its published numbers were reproduced exactly from its released per-residue predictions (pooled AUC 0.90301 against its stated 0.903007 on CB-records) and it scores 0.9064 on our own 182 chains, giving a +0.0077 margin that a paired chain bootstrap cannot separate from zero. Also reports 0.903 pooled on CB-full (231 records / 222 structures / 76,753 residues) and 0.895 on the 47-structure multi-chain subset.",
+   "src": "pam"
+  },
+  {
+   "m": "\u0160krh\u00e1k et al. fine-tuned ESM2-3B (ACM-BCB 2025), as re-scored by PAM",
+   "set": "CB-P2RANK-apo \u00b7 184 structures \u00b7 pooled",
+   "unit": 184,
+   "avg": "pooled",
+   "auc": 0.893,
+   "pr": 0.475,
+   "mcc": 0.472,
+   "paired": "paired p=0.0003 (Phase 365, CI +0.0090 to +0.0302)",
+   "note": "Against this work: paired p=0.0003 (Phase 365, CI +0.0090 to +0.0302). peer-reviewed, and distinct from both the CryptoBench pLM-NN baseline and UniPocket. Its released checkpoint's AUC and AUPRC coincide with the Seq2Pocket row below to three decimals; Phase 365 matched its per-residue predictions to our chains and found zero label disagreements, so the two rows are one model scored twice. The MCC differs (0.472 here against Seq2Pocket's independently verified 0.460) and only the threshold-dependent metric differs, which points to a preprint-to-journal revision; unresolved without the preprint PDF. PAM also reports it at 0.882 pooled on CB-full.",
+   "src": "pam"
+  },
+  {
+   "m": "Seq2Pocket (Bioinformatics 42(10):btag778, 2026-10-16)",
+   "set": "184 chains \u00b7 55,572 residues \u00b7 5.68% positive \u00b7 pooled",
+   "unit": 184,
+   "avg": "pooled",
    "auc": 0.894,
    "pr": 0.475,
    "mcc": 0.46,
-   "note": "single fine-tuned ESM2-3B model; MCC 0.473 without its smoothing step; same label definition and near-identical positive rate as ours",
+   "paired": "paired p=0.0003 (Phase 365, CI +0.0090 to +0.0302)",
+   "note": "Against this work: paired p=0.0003 (Phase 365, CI +0.0090 to +0.0302). single fine-tuned ESM2-3B model; MCC 0.473 without its smoothing step; same label definition and near-identical positive rate as ours. Cites the peer-reviewed version of record, not the superseded bioRxiv preprint. On our own 182 chains its released predictions score 0.89448 AUC / 0.47744 AUPRC, and our +0.0196 margin over it IS significant under a paired chain bootstrap \u2014 the one established win in this table. See the row above on its identity.",
    "src": "seq2pocket"
   },
   {
-   "m": "CryptoBench model, re-evaluated by Seq2Pocket",
-   "set": "same 184 chains",
+   "m": "Crypsis 0.3 hybrid (elastic-network motions + buried-pocket grid + ESM2-650M)",
+   "set": "222 structures \u00b7 pooled",
+   "unit": 222,
+   "avg": "pooled",
+   "auc": 0.892,
+   "pr": 0.396,
+   "mcc": null,
+   "status": "repository; manuscript in preparation, no preprint or venue",
+   "note": "Publication status: repository; manuscript in preparation, no preprint or venue. ROC-AUC 0.892 (95% CI 0.874\u20130.907), AUPRC 0.396 (0.351\u20130.442). Its headline 0.928 is a MEDIAN per-protein AUC and must never be ranked against a macro mean. MCC and F1 are not reported anywhere for Crypsis. Publishes no per-residue predictions, so no paired test against it is possible \u2014 its +0.022 nominal margin is untestable rather than unproven.",
+   "src": "crypsis"
+  },
+  {
+   "m": "CryptoBench baseline, recomputed on Seq2Pocket\u2019s 184-chain single-chain subset",
+   "set": "same 184 chains \u00b7 pooled",
+   "unit": 184,
+   "avg": "pooled",
    "auc": 0.871,
    "pr": 0.382,
    "mcc": 0.395,
-   "note": "the CryptoBench baseline as scored in Seq2Pocket\u2019s own evaluation",
+   "note": "Seq2Pocket's table credits these to the prior work without stating that they are a recomputation, but they cannot be CryptoBench's published values, which are 0.86/0.36/0.39 on 222 structures \u2014 so the row must have been rescored on Seq2Pocket's own subset",
    "src": "seq2pocket"
   },
   {
    "m": "CryptoBench model, as published (CB-full)",
-   "set": "CryptoBench full test split",
+   "set": "CryptoBench full test split \u00b7 222 structures \u00b7 pooled",
+   "unit": 222,
+   "avg": "pooled",
    "auc": 0.86,
    "pr": 0.36,
    "mcc": 0.39,
@@ -199,7 +257,9 @@
   },
   {
    "m": "P2Rank on apo structures (CB-P2RANK-apo)",
-   "set": "single-chain apo subset",
+   "set": "single-chain apo subset \u00b7 pooled",
+   "unit": 184,
+   "avg": "pooled",
    "auc": 0.81,
    "pr": 0.21,
    "mcc": 0.27,
@@ -208,16 +268,20 @@
   },
   {
    "m": "PocketMiner (CB-PM)",
-   "set": "subset; 60 structures could not be scored",
+   "set": "subset; 60 structures could not be scored \u00b7 pooled",
+   "unit": 162,
+   "avg": "pooled",
    "auc": 0.76,
    "pr": 0.19,
    "mcc": 0.22,
-   "note": "structure-based cryptic-site model",
+   "note": "structure-based cryptic-site model. Transfers badly in the other direction too: 0.87 on its own test set against 0.499 reported on a CryptoBench-derived evaluation.",
    "src": "cryptobench"
   },
   {
    "m": "P2Rank on holo structures (CB-P2RANK-holo)",
-   "set": "ligand-bound structures",
+   "set": "ligand-bound structures \u00b7 pooled",
+   "unit": 184,
+   "avg": "pooled",
    "auc": 0.89,
    "pr": 0.34,
    "mcc": 0.38,
@@ -228,7 +292,9 @@
  "macro": [
   {
    "m": "TDA-EGNN, final model (this work)",
-   "set": "182 proteins",
+   "set": "182 proteins \u00b7 macro-mean",
+   "unit": 182,
+   "avg": "macro-mean",
    "auc": 0.8789023932241424,
    "pr": 0.5353636791290627,
    "mcc": 0.4488134383561234,
@@ -237,47 +303,96 @@
    "note": "structure-averaged; official labels; threshold tuned on validation"
   },
   {
+   "m": "PAM (TabICLv2 + fine-tuned ESM2-3B PCs)",
+   "set": "CB-P2RANK-apo \u00b7 184 structures \u00b7 macro-mean",
+   "unit": 184,
+   "avg": "macro-mean",
+   "auc": 0.874,
+   "pr": 0.52,
+   "mcc": 0.426,
+   "f1": null,
+   "status": "repository; manuscript in preparation",
+   "note": "Publication status: repository; manuscript in preparation. the per-protein convention of the same run as the pooled PAM row; our macro margins over it are +0.005 ROC-AUC and +0.015 AUPRC, both well inside what this benchmark can resolve. PAM's weighted F1 of 0.930 spans both classes and is not comparable to our positive-class F1.",
+   "src": "pam"
+  },
+  {
    "m": "UniPocket (ACM-BCB 2026)",
-   "set": "193 proteins",
+   "set": "193 proteins \u00b7 macro-mean",
+   "unit": 193,
+   "avg": "macro-mean",
    "auc": 0.816,
    "pr": 0.41,
    "mcc": null,
    "f1": null,
-   "note": "AUC re-confirmed as macro-averaged; AUPRC as cited in the paper draft",
+   "note": "AUC re-confirmed as macro-averaged; the 0.410 is an average precision, macro-averaged across the 193 proteins \u2014 the paper never writes 'AUPRC'",
    "src": "unipocket"
   },
   {
    "m": "Algebraic Counting Field (arXiv, Oct 2026)",
-   "set": "192 units",
+   "set": "192 units \u2014 EVALUATION SPLIT UNVERIFIED \u00b7 macro-mean",
+   "unit": 192,
+   "avg": "macro-mean",
    "auc": 0.799,
    "pr": 0.376,
    "mcc": 0.304,
    "f1": 0.333,
-   "note": "per-unit average; accepted to PSB 2027",
+   "flag": "unverified split",
+   "note": "[UNVERIFIED SPLIT] accepted at Pacific Symposium on Biocomputing 2027 and explicitly macro-averaged, both primary-verified. But two independent readings of the paper disagree, unresolved, over whether these values come from the designated CryptoBench test split or from halvings of the training fold. Its own Table 1 contains both partitions and the residue count for the 192-unit test subset is printed as a dash, which makes the confusion plausible in either direction. Do not rank this row until a human confirms the partition.",
    "src": "acf"
   },
   {
    "m": "P2Rank 2.5, same protocol as above",
-   "set": "192 units",
+   "set": "192 units \u00b7 macro-mean",
+   "unit": 192,
+   "avg": "macro-mean",
    "auc": 0.793,
    "pr": 0.358,
    "mcc": 0.285,
    "f1": 0.302,
-   "note": "reported in the same paper",
+   "flag": "unverified split",
+   "note": "[UNVERIFIED SPLIT] reported in the same paper, so it carries the same split caveat",
    "src": "acf"
+  },
+  {
+   "m": "CryptoBench pLM-NN, reconstructed by ACF on its 192 units",
+   "set": "192 units \u00b7 macro-mean",
+   "unit": 192,
+   "avg": "macro-mean",
+   "auc": 0.8235,
+   "pr": null,
+   "mcc": null,
+   "f1": null,
+   "note": "the best available anchor for what a CryptoBench-style pLM baseline scores under macro-averaging, and a better comparison for the macro rows than any transcribed pooled figure. ACF reconstructs PocketMiner at 0.7523 on the same units.",
+   "src": "acf"
+  },
+  {
+   "m": "ENSEMBITS descriptive ESM2-3B probe (arXiv:2605.13789 v3)",
+   "set": "222 apo test entries \u00b7 macro-mean",
+   "unit": 222,
+   "avg": "macro-mean",
+   "auc": 0.828,
+   "pr": 0.409,
+   "mcc": null,
+   "f1": null,
+   "note": "NOT a predictor \u2014 the paper explicitly disclaims being one, and states the probe deviates from CryptoBench's pLM-NN protocol in training folds, epoch selection, regularisation, batch size and standardisation. Included because a plain embedding probe at 0.828 already exceeds several dedicated predictors, which bounds how much of this table's spread is method rather than representation. Its own best tokenizer manages 0.644/0.165.",
+   "src": "ensembits"
   }
  ],
  "pocketminer": [
   {
    "m": "PocketMiner",
-   "set": "its own test set, 35 proteins",
+   "set": "its own test set, 24 + 4 + 7 = 35 proteins \u00b7 pooled",
+   "unit": 35,
+   "avg": "pooled",
    "auc": "0.87",
    "pr": "-",
-   "note": "value as reported in its paper"
+   "note": "value as reported in its paper. The paper never prints the total 35: it is the sum of 24 apo structures forming ligand-binding cryptic pockets, 4 hyper-rigid proteins and 7 extensively screened proteins. The '35 proteins' that does appear in its Discussion refers to the TRAINING set."
   },
   {
    "m": "TDA-EGNN, final model (this work)",
    "set": "same set, 34 usable proteins, pooled",
+   "unit": 34,
+   "avg": "pooled",
    "auc": "0.953",
    "pr": "0.936",
    "ours": true,
@@ -285,18 +400,22 @@
   },
   {
    "m": "ProMoSite",
-   "set": "19-pair filtered subset only",
+   "set": "full PocketMiner test set \u2014 '38 protein\u2013ligand binding pairs or rigid proteins' \u00b7 pooled",
+   "unit": 38,
+   "avg": "pooled",
    "auc": "0.91",
    "pr": "0.84",
-   "note": "different subset, so not comparable",
+   "note": "CORRECTED: these values are on the FULL PocketMiner test set, not a 19-pair subset, so ProMoSite is a valid comparator on this tier. The paper states 'For comparison with baselines that predict residue-level probabilities, we use the full PocketMiner test set.' The 19-pair NeuralPLexer-filtered subset is a separate DCA success-rate analysis (78.9% at 4.0 \u00c5) for which no AUC or PR-AUC is reported at all. Its PR-AUC of 0.84 sits far above every CryptoBench PR-AUC (0.19\u20130.49) almost certainly because this test set's positive rate is much higher than CryptoBench's 5.68%.",
    "src": "promosite"
   },
   {
    "m": "AE-PocketMiner (bioRxiv, May 2026)",
-   "set": "PocketMiner test set",
+   "set": "PocketMiner test set \u00b7 unknown",
+   "unit": null,
+   "avg": "unknown",
    "auc": "not retrieved",
    "pr": "not retrieved",
-   "note": "reported to beat PocketMiner; the numbers could not be read from the preprint",
+   "note": "reported to beat PocketMiner; its abstract contains no metric of any kind and the full text is licensed cc_no, so seven independent retrieval routes all failed. A human with the PDF is required; retrying will not help.",
    "src": "aepm"
   }
  ],
@@ -306,8 +425,16 @@
    "https://github.com/skrhakv/CryptoBench/"
   ],
   "seq2pocket": [
-   "Seq2Pocket, bioRxiv 2026 (Tables 1\u20133)",
-   "https://www.biorxiv.org/content/10.64898/2026.01.28.702257v2"
+   "Seq2Pocket, Bioinformatics 42(10):btag778, published 2026-10-16",
+   "https://doi.org/10.1093/bioinformatics/btag778"
+  ],
+  "pam": [
+   "PAM / PocketICL repository and Zenodo archive (per-residue predictions, CC BY 4.0)",
+   "https://doi.org/10.5281/zenodo.23882678"
+  ],
+  "crypsis": [
+   "Crypsis repository",
+   "https://github.com/juvenalyosa/crypsis"
   ],
   "crypticity": [
    "A benchmark selected for crypticity (preprint + results/ tables)",
@@ -321,12 +448,16 @@
    "Algebraic Counting Field, arXiv:2610.00988",
    "https://arxiv.org/abs/2610.00988"
   ],
+  "ensembits": [
+   "ENSEMBITS, arXiv:2605.13789 v3 (Table 28)",
+   "https://arxiv.org/abs/2605.13789"
+  ],
   "promosite": [
-   "ProMoSite (PMC)",
+   "ProMoSite, J Cheminform 2026;18:93, doi 10.1186/s13321-026-01227-0",
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13371367/"
   ],
   "aepm": [
-   "AE-PocketMiner, bioRxiv 2026",
+   "AE-PocketMiner, bioRxiv 2026 (full text not retrievable, cc_no)",
    "https://www.biorxiv.org/content/10.64898/2026.05.21.726899v1"
   ],
   "pocketminer": [

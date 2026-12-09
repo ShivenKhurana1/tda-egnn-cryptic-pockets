@@ -217,10 +217,10 @@
   document.getElementById("paired").innerHTML = "Paired over the same 16 proteins, TDA-EGNN against P2Rank: precision@20 +" + P.p20.d.toFixed(3) + " (95% interval +" + P.p20.ci[0].toFixed(3) + " to +" + P.p20.ci[1].toFixed(3) + ", paired t-test p=" + P.p20.t.toFixed(3) + ", Wilcoxon p=" + P.p20.w.toFixed(3) + "); AUC +" + P.auc.d.toFixed(3) + " (interval " + P.auc.ci[0].toFixed(3) + " to +" + P.auc.ci[1].toFixed(3) + ", p=" + P.auc.t.toFixed(2) + ", not significant). Against the benchmark authors&rsquo; model nothing separates (precision@20 +" + A.p20.d.toFixed(3) + ", p=" + A.p20.t.toFixed(2) + "; AUC " + (A.auc.d >= 0 ? "+" : "") + A.auc.d.toFixed(3) + ", p=" + A.auc.t.toFixed(2) + "). On the 111 pre-formed proteins the same per-protein AUC is " + C.preformed_ours.toFixed(3) + " for TDA-EGNN against 0.835 for P2Rank and 0.884&ndash;0.919 for the others in the benchmark paper.";
 
   table("t-pooled", [{ t: "Method" }, { t: "Test set" }, { t: "AUC", n: 1 }, { t: "AUPRC", n: 1 }, { t: "MCC", n: 1 }],
-    D.pooled.map(function (r) { return { ours: r.ours, cells: [name(r.m, esc(r.note), r.src), esc(r.set), f3(r.auc) + bar(r.auc), f3(r.pr), f3(r.mcc)] }; }));
+    D.pooled.map(function (r) { return { ours: r.ours, cells: [name(r.m, esc(r.note), r.src), esc(r.set), f3(r.auc) + bar(r.auc), d3(r.pr), d3(r.mcc)] }; }));
   function d3(x) { return x === null || x === undefined ? "&mdash;" : f3(x); }
   table("t-macro", [{ t: "Method" }, { t: "Evaluated on" }, { t: "AUC", n: 1 }, { t: "AUPRC", n: 1 }, { t: "MCC", n: 1 }, { t: "F1", n: 1 }],
-    D.macro.map(function (r) { return { ours: r.ours, cells: [name(r.m, esc(r.note), r.src), esc(r.set), f3(r.auc), f3(r.pr), d3(r.mcc), d3(r.f1)] }; }));
+    D.macro.map(function (r) { return { ours: r.ours, cells: [name(r.m, esc(r.note), r.src), esc(r.set), d3(r.auc), d3(r.pr), d3(r.mcc), d3(r.f1)] }; }));
   table("t-pm", [{ t: "Method" }, { t: "Evaluated on" }, { t: "ROC-AUC", n: 1 }, { t: "PR-AUC", n: 1 }],
     D.pocketminer.map(function (r) { return { ours: r.ours, cells: [name(r.m, esc(r.note), r.src), esc(r.set), r.auc, r.pr] }; }));
   document.getElementById("src").innerHTML = Object.keys(D.sources).map(function (k) { var s = D.sources[k]; return '<li><a href="' + s[1] + '" target="_blank" rel="noopener">' + esc(s[0]) + "</a></li>"; }).join("");
