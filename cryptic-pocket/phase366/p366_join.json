@@ -1,0 +1,43 @@
+{
+ "n_pairs": 2401,
+ "pair_labels": {
+  "preformed": 1635,
+  "neither": 667,
+  "cryptic": 99
+ },
+ "n_proteins": 2401,
+ "protein_labels": {
+  "preformed": 1635,
+  "neither": 667,
+  "cryptic": 99
+ },
+ "gate": {
+  "covered": 0,
+  "agree": 0,
+  "passed": false,
+  "cryptic_recovered": 0,
+  "cryptic_known": 17
+ },
+ "train": {
+  "chains": 885,
+  "covered": 30,
+  "counts": {
+   "preformed": 18,
+   "neither": 10,
+   "cryptic": 2
+  }
+ },
+ "test": {
+  "chains": 222,
+  "covered": 15,
+  "counts": {
+   "neither": 6,
+   "preformed": 8,
+   "cryptic": 1
+  }
+ },
+ "cryptic_pairs": {
+  "total": 99,
+  "on_cryptobench_test": 0
+ }
+}
