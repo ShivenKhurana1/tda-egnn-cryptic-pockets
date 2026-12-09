@@ -249,16 +249,75 @@ the two rows are the same evaluation and one MCC is wrong, or Seq2Pocket's model
 checkpoint coincide numerically. Our MCC was independently verified against the journal version
 (*Bioinformatics* 42(10):btag778), so this is flagged, not resolved.
 
+## 8. The paired test against the released checkpoint: a real, significant win
+
+The same archive carries `build/s2p_scores_keyed.parquet` — per-residue scores for the model PAM
+calls **"Škrhák et al.'s released checkpoint"**, 381,704 residues over train and test, with a
+`split` column, `is_cryptic` labels and `s2p_score`.
+
+**Labels confirmed a third time.** 54,981 of 54,992 residues matched, 11 unmatched, **zero label
+disagreements**, 3,135 positives on both sides. Three independent sources now agree residue-for-
+residue on our label construction.
+
+**On our exact 182 chains:** released checkpoint **AUC 0.89448, AUPRC 0.47744**. Seq2Pocket's
+published figures are 0.894 / 0.475 and PAM's gate records 0.89353 / 0.47529 on its own 184 units.
+All three agree. Our cross-arm fusion scores 0.90238 / 0.46352 — ahead on AUC, **behind on AUPRC**.
+
+Paired chain bootstrap, 4,000 reps × 3 seeds:
+
+| quantity | value |
+|--|--:|
+| paired SE of the AUC difference | **0.00542** |
+| correlation of the two resampled AUCs | 0.9075 |
+| smallest margin reaching p < 0.05 | 0.0106 |
+| **stack3 margin over the released checkpoint** | **+0.0196** |
+| **z / p** | **3.62 / 0.0003** |
+| **95% CI** | **[+0.0090, +0.0302]** |
+
+**Significant, with the interval clear of zero by 0.009.** This is the project's first properly
+paired comparison against a published competitor's own per-residue predictions, and ECLIPSE wins it.
+The AUPRC margin is +0.0181 as a point estimate (0.49549 vs 0.47744); no interval was computed for it.
+
+The paired SE here (0.00542, AUC correlation 0.908) is larger than PAM's (0.00416, correlation
+0.942), exactly as expected: this model is less similar to ours, so pairing recovers less. Both are
+far below the unpaired 0.017.
+
+### The MCC discrepancy from §7, resolved as far as it can be
+
+PAM's operating point for this model is recorded as **"score > 0.7 (theirs; chosen on their test
+set)"** and its gate asserts a *published* MCC of **0.472**. Our table records **0.460**, read from
+*Bioinformatics* 42(10):btag778. AUC and AUPRC — both threshold-free — agree across all three
+sources to three decimals, while only the threshold-dependent MCC differs. The likeliest explanation
+is a preprint-to-journal revision: our figure came from the journal version because bioRxiv refused
+every fetch, and PAM may have gated against the preprint. **The identity question is settled — it is
+one model, and we now hold its per-residue scores.** Which MCC is current is not, and needs the
+preprint PDF.
+
+## 9. Final standing, measured
+
+| competitor | margin | paired p | status |
+|--|--:|--:|--|
+| **released checkpoint / Seq2Pocket** | **+0.0196** | **0.0003** | **established** |
+| PAM | +0.0077 | 0.064 | tie; closes with fusion at every point of its range |
+| Crypsis | +0.022 | — | no predictions published; untestable |
+
+Unpaired, none of these is establishable (§2, MDE 0.043–0.058). Paired, one is established, one is
+0.0005 AUC short, and one cannot be tested at all. That is the honest state of "best" on this
+benchmark, and it is now built on measurement rather than assumption at every step.
+
 ## Files
 
 `scope365.md` (pre-registration), `de365.py` + `p365_de.json` (design effect), `fuse365.py` +
 `p365_fuse.json` (fusion selection), `fuseci365.py` + `p365_fuse_ci.json` (paired interval of the
-fusion gain), `p365_pairing.json` (superseded sensitivity table), `pamci365.py` + `p365_pam_ci.json`
-(the paired test against PAM).
+fusion gain), `p365_pairing.json` (superseded sensitivity table), `pamload365.py` (reproduces PAM's
+published numbers from its raw files), `match365.py` (residue alignment), `pamci365.py` +
+`p365_pam_ci.json` (paired test vs PAM), `s2p365.py` + `p365_s2p.json` (paired test vs the released
+checkpoint).
 
 PAM's archive is **not** committed: 123 MB, CC BY 4.0, reproducible from
-Zenodo 10.5281/zenodo.23882678. The matcher that aligns it to our chains is kept outside the
-extracted data per this project's untrusted-data rule.
+Zenodo 10.5281/zenodo.23882678 (`pam_predictions.zip`, SHA-256 `768ebbc4…af64`). Scripts that read
+it are kept outside the extracted tree per this project's untrusted-data rule, take its path as an
+argument, and run under `-I`. Reading the parquet needs `pyarrow` (installed 21.0.0).
 
 Run everything with `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3 -I`, per the
-Phase 364 note. `de365.py` takes ~15.5 min, `pamci365.py` ~10 min.
+Phase 364 note. `de365.py` ~15.5 min, `pamci365.py` ~10 min, `s2p365.py --boot` ~9 min.
