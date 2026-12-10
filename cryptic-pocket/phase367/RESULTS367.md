@@ -152,6 +152,29 @@ conformational ensembles or dynamics, not a better fit to the same static input.
 programme, not a tuning run. What changed here is that it is now **testable**: any such attempt can
 be scored against a continuous, validated crypticity axis instead of a 16-chain subset.
 
+> **Correction (added after §6 was written).** The paragraph above over-reads the 16-chain figure,
+> and the evidence against it was already in this repository. The 99 cryptic proteins of §2 are
+> **not** unscored: 98 of them are the `csb_cryptic` cohort of Phases 321–324, and the model scores
+> **pooled ROC-AUC 0.873 and per-protein ROC-AUC 0.856** there (paper weights, structure-averaged;
+> released weights 0.867 / 0.848), against 0.763 pooled on CryptoBench's 16 strict cryptic chains.
+>
+> The two cohorts are **indistinguishable in crypticity severity** by the benchmark's own published
+> voxel counts — apo_voxels median 3.0 (csb98) against 0.0 (CryptoBench-16), Mann–Whitney p = 0.231,
+> with 45% and 65% at exactly zero. So equal measured crypticity, a 0.11 pooled ROC gap. Restricting
+> csb98 to its 16 chains with no training homolog still gives 0.797 pooled / 0.760 per-protein.
+>
+> The §5 dose-response stands — it is measured within CryptoBench and is strong there. What does not
+> stand is the inference that cryptic sites are intrinsically a ~0.65 problem: the *level* on cryptic
+> sites is cohort-dependent, and on 98 independent, equally cryptic proteins it is 0.856. Given the
+> ~0.19 MDE on 16 chains, the 0.658 is not separable from 0.856, so the CryptoBench strict figure
+> should be read as one small, possibly idiosyncratic sample rather than the ceiling on cryptic
+> performance.
+>
+> What is genuinely missing is **per-chain** AUCs for csb98 — Phases 321–324 stored only aggregates,
+> so these 98 chains cannot yet be placed on the §5 crypticity axis and 0.856 carries no interval.
+> That needs inference re-run over the cohort, which is now possible locally: the weights and full
+> pipeline are in the Kaggle dataset `blackpearls1/cryptic-pocket-weights` and the credentials work.
+
 ## 7. Bugs found and fixed
 
 - **Multi-chain binding sites were silently dropped.** CryptoBench's `apo_chain` can name several
