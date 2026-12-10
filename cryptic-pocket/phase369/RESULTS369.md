@@ -90,6 +90,16 @@ hard" is not supported at 0.85 per protein on 98 of them. The useful open questi
 to fix cryptic prediction in general but **what is different about CryptoBench's strict cryptic
 chains**, which is now a well-posed question with per-chain data on both sides.
 
+> **Correction (Phase 370).** Section 6 over-reads the 0.849. **82 of these 98 chains have a
+> >=30%-identity training homolog**; only 16 do not. Within the cohort, clean chains score 0.738
+> against 0.870 for chains with a homolog, a difference of -0.133 [-0.226, -0.041] that survives
+> adjustment for label density, chain length and crypticity severity (+0.131 [+0.036, +0.230]).
+> Against CryptoBench's 16 the homology-clean csb chains differ by only +0.102 [-0.069, +0.275],
+> which is not established. So cryptic sites without a training homolog are hard after all, at
+> roughly 0.64-0.74, and the claim here that 0.85 refutes a cryptic ceiling does not stand.
+> Crypticity severity remains worth nothing (apo_voxels coefficient +0.0002). See
+> `../phase370/RESULTS370.md`.
+
 ## Files
 
 `kernel369.py` (the Kaggle script, v4), `analyse369.py`, `p369_csb98.json` (per-chain AUCs **and
