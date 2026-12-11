@@ -32,11 +32,17 @@ Two splits this file never had, now computed from the same dump:
 | `cryptobench_strict`, `roc_ens` | 0.7489 (16) | **0.7372 (12)** | 0.7685 (4) |
 | `cryptobench_test`, `roc_ens` | 0.9079 (182) | **0.9120 (156)** | 0.8838 (26) |
 
-A second defect, beyond the flags: `analyze311.py` joins PocketMiner flags with
+A second defect, beyond the flags: `analyze311.py` joined PocketMiner flags with
 `not hom["pm_leak"].get(k[0] + k[1], True)`, and 6 of the 35 `pm_leak` keys carry no chain letter, so 5
-of the 34 usable chains never matched and were counted as leaked. One of them, `4apeA`, is clean — which
-is why the rescored figure is on 9 chains. Note that `4apeA` contributes 102 evaluated residues and zero
-positives.
+of the 34 usable chains never matched and fell through to the default. That bug was **latent** under the
+Phase 277c flags — all 6 were flagged leaked, so the default agreed and the figures stored here are not
+wrong because of it — and bites only after Phase 376, when `4apeA` comes out clean. It is why the
+rescored figure is on 9 chains. Note that `4apeA` contributes 102 evaluated residues and zero positives.
+
+**Fixed:** `analyze311.py` now joins through `phase377/homflags.py`, which resolves keys explicitly,
+raises on an unflagged chain rather than calling it leaked, and defaults to the authoritative flags. It
+records flag provenance and any normalised keys in its own output, so rerunning it will not silently
+reproduce the stale figures above.
 
 Authoritative flags: `phase374/out/phase374_homology.json` (benchmark and CryptoBench test),
 `phase376/out/phase376_homology.json` (PocketMiner). See `phase375/RESULTS375.md` §7 and

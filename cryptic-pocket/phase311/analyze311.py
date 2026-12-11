@@ -1,16 +1,28 @@
 """Phase 311: final model (stack3) on the Phase 277 external sets. Same scoring as analyze277.py: PocketMiner pooled only, over its
 evaluated (non-masked) residues; cryptic-site benchmark pooled and per protein; each on all chains and on the homology-clean subset
-(Phase 277c). Reports the per-seed mean and the 8-model ensemble, plus CryptoBench's strictly cryptic test proteins (main-site labels)
+(Phases 374/376). Reports the per-seed mean and the 8-model ensemble, plus CryptoBench's strictly cryptic test proteins (main-site labels)
 from the same run, and checks that val/test reproduce Phase 310 seeds 0-7.
-usage: python3 analyze311.py <phase311_ext_preds.pt> <out.json> [phase310_test_preds.pt]"""
-import json, sys
+
+The flags originally used here were Phase 277c's, screened against 7,339 pool chains where the shipped checkpoints trained on 7,004; 21% of
+its leak calls were false positives. The join was also wrong: `.get(key, True)` turned a failed key match into a leak call, and 5 of the 34
+usable PocketMiner chains never matched because the flag map keys 6 of them with no chain letter. Both are fixed via phase377/homflags.py.
+
+usage: python3 analyze311.py <phase311_ext_preds.pt> <out.json> [phase310_test_preds.pt] [--flags auto|legacy|p1,p2]"""
+import json, os, sys
 from pathlib import Path
 import numpy as np, torch
 from sklearn.metrics import average_precision_score, roc_auc_score
 CP = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(CP / "phase377"))
+from homflags import load_flags, make_lookup, describe
 A = torch.load(sys.argv[1], map_location="cpu", weights_only=False)["stack3"]["seeds"]; seeds = sorted(A); assert seeds == list(range(8)), seeds
-hom = json.load(open(CP / "phase277" / "results" / "phase277c_homology.json"))
-clean = {"pocketminer": lambda k: not hom["pm_leak"].get(k[0] + k[1], True), "csb_cryptic": lambda k: not hom["csb_leak"].get(f"{k[0]}_{k[1]}", True)}
+_fa = sys.argv[sys.argv.index("--flags") + 1] if "--flags" in sys.argv else "auto"
+hom = load_flags(*([] if _fa == "auto" else _fa.split(",")))
+describe(hom)
+_leaked = {"pocketminer": make_lookup(hom["pm_leak"], label="pm_leak"),
+           "csb_cryptic": make_lookup(hom["csb_leak"], label="csb_leak")}
+_kf = {"pocketminer": lambda k: k[0] + k[1], "csb_cryptic": lambda k: f"{k[0]}_{k[1]}"}
+clean = {n: (lambda k, n=n: not _leaked[n](_kf[n](k))) for n in _leaked}
 L276 = json.load(open(CP / "phase276" / "phase276a_crypticity_labels.json"))
 out = {}
 def pooled(name, keys, p_of):
@@ -42,4 +54,8 @@ if len(sys.argv) > 3:
     B = torch.load(sys.argv[3], map_location="cpu", weights_only=False)["stack3"]["seeds"]
     dmax = max(float(np.abs(A[s]["test"][k]["p"] - B[s]["test"][k]["p"]).max()) for s in seeds for k in KT)
     print(f"max |p| difference vs Phase 310 on test: {dmax:.2e}")
+for _n, _l in _leaked.items():
+    _l.report()
+out["_flag_sources"] = hom["_sources"]
+out["_pm_keys_normalised"] = dict(_leaked["pocketminer"].normalised)
 json.dump(out, open(sys.argv[2], "w"), indent=1); print("wrote", sys.argv[2])

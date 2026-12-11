@@ -1,10 +1,17 @@
 """Phase 277: score the headline model (Phase 266c's exact recipe, verified node-format match: 2638 = 2587 + 34 + 17 on both sides) on two
 external test sets never seen in any form -- PocketMiner's 35-protein held-out set (Meller et al. 2023, Nat Commun; MD-simulation-derived
 labels) and 99 genuinely-cryptic entries from an independent, adversarially-designed benchmark (pmfran4252-afk/cryptic-site-benchmark).
-Stratifies by Phase 277c's homology check (29/35 PocketMiner, 82/98 cryptic-site-benchmark share a >=30%-identity homolog with our training
-pool or CryptoBench train split); results are reported for the full set AND the homology-clean subset.
+Stratifies by a homology check: a chain is leaked if it shares a >=30%-identity homolog with the pretraining pool or the CryptoBench train
+split. Results are reported for the full set AND the homology-clean subset.
 
-usage: python3 analyze277.py <phase277d_full_preds.pt> <phase277c_homology.json> <out_prefix>
+The flags this originally used (Phase 277c) screened against 7,339 pool chains where the shipped checkpoints trained on 7,004, so 21% of its
+leak calls were false positives; Phases 374 and 376 re-screened. The current counts are 26/35 PocketMiner (9 clean) and 73/98
+cryptic-site-benchmark (25 clean), against the 29/35 and 82/98 this script was first run with. The join itself was also wrong -- see
+phase377/homflags.py -- and is now done there.
+
+usage: python3 analyze277.py <phase277d_full_preds.pt> <flags> <out_prefix>
+  <flags>  "auto" for the authoritative Phase 374/376 files, "legacy" for the superseded Phase 277c file
+           (which reproduces this script's published numbers), or a comma-separated list of paths.
 
 IMPORTANT design note, discovered from the data itself (not assumed): PocketMiner's label scheme leaves ZERO of its 34 usable proteins with
 BOTH classes present among evaluated (non-masked) residues -- 24 proteins are "positive-only" annotated (their known cryptic-pocket residues
@@ -16,19 +23,28 @@ ways: pooled AND per-protein.
 
 Pre-specified primary metric: pooled ROC-AUC and PR-AUC on each set's homology-CLEAN subset (full-set numbers are secondary/context, since a
 training-pool homolog is a real advantage, not a fair test of generalization). Per-seed (8 seeds) mean and an 8-seed ensemble are both given."""
-import json, sys
+import json, os, sys
 import numpy as np, pandas as pd, torch
 from sklearn.metrics import average_precision_score, roc_auc_score
 
-d277d, hom_path, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "phase377"))
+from homflags import load_flags, make_lookup, describe
+
+d277d, hom_arg, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
 P = torch.load(d277d, map_location="cpu", weights_only=False)
-hom = json.load(open(hom_path))
 seeds = sorted(P["seeds"])
 
+# The join used to be `hom["pm_leak"].get(key, True)`: a failed key match became a leak call, and 5 of
+# the 34 usable PocketMiner chains never matched because the flag map keys 6 of them with no chain
+# letter. homflags resolves the key explicitly and raises rather than guessing. See phase377/homflags.py.
+hom = load_flags(*([] if hom_arg in ("auto", "-") else hom_arg.split(",")))
+describe(hom)
 pm_key = lambda k: k[0] + k[1]
 csb_key = lambda k: f"{k[0]}_{k[1]}"
-pm_clean = lambda k: not hom["pm_leak"].get(k, True)
-csb_clean = lambda k: not hom["csb_leak"].get(k, True)
+pm_leaked = make_lookup(hom["pm_leak"], label="pm_leak")
+csb_leaked = make_lookup(hom["csb_leak"], label="csb_leak")
+pm_clean = lambda k: not pm_leaked(k)
+csb_clean = lambda k: not csb_leaked(k)
 
 
 def pooled_by_seed(name, key_fn, clean_fn, use_mask):
@@ -57,6 +73,8 @@ def protein_level_by_seed(name, key_fn, clean_fn):
 
 
 print("########## PocketMiner (34 usable of 35; MD-simulation-derived labels; POOLED evaluation only -- see docstring) ##########")
+print("  NOTE: one clean chain, 4apeA, carries 102 evaluated residues and ZERO positives, so it moves pooled ROC and PR in opposite")
+print("  directions. It is in the clean group because the flags say so; see phase377/RESULTS377.md section 1.")
 pm_pooled = pooled_by_seed("pocketminer", pm_key, pm_clean, True)
 pm_pooled.to_csv(OUT + "_pocketminer_pooled_per_seed.csv", index=False)
 for subset in ("all", "clean"):
@@ -77,6 +95,8 @@ for subset in ("all", "clean"):
     print(f"  [{subset:4s}] {int(s.n_proteins.iloc[0])} proteins, {int(s.n_res.iloc[0])} residues, {int(s.n_pos.iloc[0])} positive | "
           f"pooled PR-AUC {s.pr.mean():.4f} +- {s.pr.std(ddof=0):.4f}  ROC-AUC {s.roc.mean():.4f} +- {s.roc.std(ddof=0):.4f}"
           + (f"  |  protein-level PR-AUC {prot_by_seed.pr.mean():.4f}  ROC-AUC {prot_by_seed.roc.mean():.4f}" if prot_by_seed is not None else ""))
+
+pm_leaked.report(); csb_leaked.report()
 
 print("\n8-seed ENSEMBLE (mean probability across seeds)")
 for name, key_fn, clean_fn, use_mask in [("pocketminer", pm_key, pm_clean, True), ("csb_cryptic", csb_key, csb_clean, False)]:

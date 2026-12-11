@@ -70,11 +70,17 @@ the tables above label which is which.
 chains with no chain letter — `1btp`, `2oss`, `3gz0`, `4ape`, `5uoj`, `5zn5` — because PocketMiner's own
 `test_apo_ids_with_chainids.npy` omits it, while the prediction dumps key them `2ossA`, `4apeA` and so on.
 Both `analyze277.py` and `analyze311.py` join with `.get(key, True)`, so **5 of the 34 usable chains never
-matched and were silently counted as leaked in every published PocketMiner `[clean]` figure.** Four of the
-five are genuinely leaked; `4ape` is not, and it is one of the three Phase 376 flipped clean. The key bug
-therefore costs exactly one chain from the clean group, which is why the corrected figure is on 9 and not
-8. A default of `True` on a failed join is the wrong default: it silently converts a missing flag into a
-leak call.
+matched and fell through to the default.**
+
+**The bug was latent, and I overstated it in the first version of this section.** Under the superseded
+Phase 277c flags all 6 short-keyed chains were flagged leaked, so the default agreed with the flag and the
+clean set was the same either way — **no published number was wrong because of the join.** It becomes
+consequential only after Phase 376, when `4ape` comes out clean and the broken join silently drops it.
+That is why the corrected figure is on 9 chains and not 8, and `phase377/test_homflags.py` checks both
+halves of this: 6 clean under legacy flags with either join, and 8 against 9 under the corrected ones.
+
+A default of `True` on a failed join is still the wrong default — it makes a missing flag and a positive
+flag indistinguishable, so a join that stops working looks like a dataset that got more leaked.
 
 **This also answers the question Phase 376 §3 left open.** `1btp` is the unusable 35th chain — absent from
 both dumps — so the corrected clean population is **9, definitively, not "8 or 9"**.
@@ -93,7 +99,27 @@ was overstated by 7 points and in the wrong direction; on the other, it was unde
 wrong for the same reason, and the net effect on the project's generalisation case is negative, because
 PocketMiner's 0.9469 was the strongest single number in it.
 
-## 6. Limits
+## 6. The join, fixed
+
+`phase377/homflags.py` replaces the one-line join in both scripts. It resolves the key explicitly —
+exact match first, then the 4-character PDB id for the chain-letterless PocketMiner keys — **raises** on
+a chain with no flag instead of calling it leaked, refuses to guess when a key matches more than one
+flag, and reports every normalised match so a run says out loud what it joined. `strict=False` restores
+the old default, for deliberately reproducing published numbers.
+
+It also fixes the flag source. Both scripts read the superseded Phase 277c file by path; they now default
+to the authoritative set — `csb_leak` and `cbtest_leak` from Phase 374, `pm_leak` from Phase 376 — with
+`legacy` as an explicit option, and they record the provenance of every flag set in their output.
+
+`phase377/test_homflags.py` tests the fix without needing either prediction dump, by replaying the 34
+PocketMiner keys Phase 377 observed. All checks pass: identical clean sets under legacy flags, 8 against
+9 under corrected flags with `4apeA` as the single recovered chain, a raise on an unflagged key, and
+`strict=False` still defaulting to leaked.
+
+`analyze277.py` also now prints a warning about `4apeA` carrying no positive label, since that chain
+moves pooled ROC and PR in opposite directions.
+
+## 7. Limits
 
 - 9 chains and 521 residues on the PocketMiner clean side, one of them without a positive label. No
   interval is quoted because the published figures were never bootstrapped over chains either, and a
