@@ -1,0 +1,17 @@
+{
+  "id": "blackpearls1/phase377-rescore-clean-figures",
+  "title": "Phase377 Rescore Clean Figures",
+  "code_file": "phase377_rescore.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "blackpearls1/phase277d-external-validation",
+    "blackpearls1/phase311-stack3-external"
+  ]
+}
