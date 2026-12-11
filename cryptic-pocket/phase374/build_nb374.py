@@ -85,7 +85,8 @@ assert len(ORDER) == 7178 and not (set(extra335) & _drop)
 print("GATE 1 PASSED: pool partition is 7,004 trained-on + 335 never trained on")
 ''')
 
-code('CB16 = %s\nCSB_APO = %s\nP372_CBTEST = %s\nP372_CSB = %s'
+# json.dumps writes true/false, which are not Python literals -- parse them at runtime instead
+code('CB16 = %s\nCSB_APO = %s\nP372_CBTEST = json.loads(r"""%s""")\nP372_CSB = json.loads(r"""%s""")'
      % (json.dumps(CB16), json.dumps(CSB), json.dumps(P372["cbtest_leak"]), json.dumps(P372["csb_leak"])))
 
 code(r'''
