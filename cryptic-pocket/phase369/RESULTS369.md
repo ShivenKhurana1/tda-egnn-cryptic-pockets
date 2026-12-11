@@ -99,6 +99,15 @@ chains**, which is now a well-posed question with per-chain data on both sides.
 > roughly 0.64-0.74, and the claim here that 0.85 refutes a cryptic ceiling does not stand.
 > Crypticity severity remains worth nothing (apo_voxels coefficient +0.0002). See
 > `../phase370/RESULTS370.md`.
+>
+> **Correction to the correction (Phase 375).** Those flags over-called leakage: they screened against
+> 7,339 pool chains where the checkpoints trained on 7,004. **73 of the 98 are leaked, not 82**, and 25
+> are clean, not 16. The clean chains score **0.790, not 0.738**, the within-cohort difference is
+> **-0.079 [-0.156, -0.004]** rather than -0.133, and the adjusted coefficient is **+0.071 [-0.014,
+> +0.156], which does NOT survive** — so "survives adjustment" above is withdrawn. Homolog-free cryptic
+> performance is **0.74-0.79 per protein, not 0.64-0.74**. This section's 0.849 was still an over-read,
+> and the gap between it and the homolog-free figure is now about half what Phase 370 claimed. See
+> `../phase375/RESULTS375.md` §3 and §5.
 
 ## Files
 

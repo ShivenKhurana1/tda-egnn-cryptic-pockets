@@ -1,0 +1,256 @@
+{
+ "flipped_benchmark": [
+  "1AZ5_A",
+  "1E4D_A",
+  "1GOU_A",
+  "1I9I_H",
+  "1J31_A",
+  "1LKF_A",
+  "1U73_A",
+  "1WUV_A",
+  "3OQ7_A"
+ ],
+ "n_old_leaked": 82,
+ "n_new_leaked": 73,
+ "A1": {
+  "roc": {
+   "all": {
+    "seed_mean": 0.8249126020046343,
+    "seed_sd": 0.019135254084318185,
+    "n_chains": 98
+   },
+   "clean_old": {
+    "seed_mean": 0.7402689548836079,
+    "seed_sd": 0.0318768187252017,
+    "n_chains": 16
+   },
+   "clean_new": {
+    "seed_mean": 0.777665740729646,
+    "seed_sd": 0.02651122958599165,
+    "n_chains": 25
+   },
+   "leaked_new": {
+    "seed_mean": 0.8410930339481235,
+    "seed_sd": 0.017112527781079925,
+    "n_chains": 73
+   },
+   "chain_bootstrap": {
+    "all": 0.8249126020046343,
+    "all_ci": [
+     0.7917871419901092,
+     0.8557857700934013
+    ],
+    "clean": 0.777665740729646,
+    "leaked": 0.8410930339481236,
+    "diff": -0.06342729321847762,
+    "diff_ci": [
+     -0.13376994604223516,
+     0.006449343860941677
+    ],
+    "verdict": "survives"
+   }
+  },
+  "pr": {
+   "all": {
+    "seed_mean": 0.4762630113896422,
+    "seed_sd": 0.028690809943671583,
+    "n_chains": 98
+   },
+   "clean_old": {
+    "seed_mean": 0.37436090101956115,
+    "seed_sd": 0.03019060481547826,
+    "n_chains": 16
+   },
+   "clean_new": {
+    "seed_mean": 0.3988940192457646,
+    "seed_sd": 0.03721992949295866,
+    "n_chains": 25
+   },
+   "leaked_new": {
+    "seed_mean": 0.5027592415759017,
+    "seed_sd": 0.02748274710237997,
+    "n_chains": 73
+   },
+   "chain_bootstrap": {
+    "all": 0.47626301138964217,
+    "all_ci": [
+     0.4224948421286944,
+     0.528304016920453
+    ],
+    "clean": 0.39889401924576456,
+    "leaked": 0.5027592415759016,
+    "diff": -0.10386522233013701,
+    "diff_ci": [
+     -0.21432867651421908,
+     0.009342941815100137
+    ],
+    "verdict": "not established"
+   }
+  }
+ },
+ "A2": {
+  "published_pooled_roc": 0.8669184079726215,
+  "published_per_protein_roc": 0.8487043379063034,
+  "published_per_protein_ci": [
+   0.8138043646988948,
+   0.8814282641309469
+  ],
+  "gate_passed": true,
+  "all": {
+   "n": 98,
+   "pooled_roc": 0.8669184079726215,
+   "pooled_pr": 0.412277361696577,
+   "per_protein_roc": 0.8487043379063031,
+   "per_protein_ci": [
+    0.8141449202866448,
+    0.8807160291037018
+   ],
+   "n_res": 21666,
+   "n_pos": 1523
+  },
+  "clean_old": {
+   "n": 16,
+   "pooled_roc": 0.7822691469750294,
+   "pooled_pr": 0.3554260406696864,
+   "per_protein_roc": 0.7376371607179377,
+   "per_protein_ci": [
+    0.6509176547759705,
+    0.8208705133494131
+   ],
+   "n_res": 3143,
+   "n_pos": 270
+  },
+  "clean_new": {
+   "n": 25,
+   "pooled_roc": 0.8126782725221828,
+   "pooled_pr": 0.3516013877389793,
+   "per_protein_roc": 0.7897960038271014,
+   "per_protein_ci": [
+    0.7218744365049057,
+    0.8542509645182284
+   ],
+   "n_res": 4821,
+   "n_pos": 379
+  },
+  "leaked_new": {
+   "n": 73,
+   "pooled_roc": 0.8828671328671329,
+   "pooled_pr": 0.43161938241220377,
+   "per_protein_roc": 0.8688784249197284,
+   "per_protein_ci": [
+    0.8287682363583435,
+    0.9040597172977022
+   ],
+   "n_res": 16845,
+   "n_pos": 1144
+  },
+  "difference": {
+   "clean": 0.7897960038271014,
+   "leaked": 0.8688784249197284,
+   "diff": -0.07908242109262709,
+   "diff_ci": [
+    -0.1555958274440842,
+    -0.0039941616387119475
+   ],
+   "mw_p": 0.014819187965527898,
+   "verdict": "leakage-driven"
+  }
+ },
+ "A3": {
+  "old": {
+   "n_clean": 16,
+   "n_leaked": 82,
+   "clean": 0.7599977468923629,
+   "leaked": 0.8746803345400118,
+   "diff": -0.11468258764764894,
+   "diff_ci": [
+    -0.20277245623133644,
+    -0.030505866602800212
+   ],
+   "mw_p": 0.006246260858865883
+  },
+  "new": {
+   "n_clean": 25,
+   "n_leaked": 73,
+   "clean": 0.8029992490197776,
+   "leaked": 0.874092741877594,
+   "diff": -0.07109349285781641,
+   "diff_ci": [
+    -0.14461694511536044,
+    6.304443892577847e-05
+   ],
+   "mw_p": 0.026090104675431762
+  }
+ },
+ "A4": {
+  "published": {
+   "n": 98,
+   "beta": {
+    "intercept": 0.20610605786353187,
+    "has training homolog": 0.13123042574718263,
+    "positive rate": 0.7227045461884617,
+    "log(chain length)": 0.0884002496711081,
+    "apo_voxels": 0.00023598539514199657
+   },
+   "homolog_ci": [
+    0.03569905808891146,
+    0.22961194232462545
+   ]
+  },
+  "old": {
+   "n": 98,
+   "n_homolog": 82,
+   "beta": {
+    "intercept": 0.20610605786353187,
+    "has training homolog": 0.13123042574718263,
+    "positive rate": 0.7227045461884617,
+    "log(chain length)": 0.0884002496711081,
+    "apo_voxels": 0.00023598539514199657
+   },
+   "homolog_effect": 0.13123042574718263,
+   "homolog_ci": [
+    0.03569905808891146,
+    0.22961194232462545
+   ],
+   "survives": true
+  },
+  "new": {
+   "n": 98,
+   "n_homolog": 73,
+   "beta": {
+    "intercept": 0.3166117161491561,
+    "has training homolog": 0.0710881844960925,
+    "positive rate": 0.6210999008415417,
+    "log(chain length)": 0.07931514502633574,
+    "apo_voxels": 0.0005737858251904648
+   },
+   "homolog_effect": 0.0710881844960925,
+   "homolog_ci": [
+    -0.014025169427801028,
+    0.15598933260917808
+   ],
+   "survives": false
+  }
+ },
+ "A5": {
+  "n_benchmark_rows": 98,
+  "n_now_wrong": 9,
+  "now_wrong": [
+   "1AZ5_A",
+   "1E4D_A",
+   "1GOU_A",
+   "1I9I_H",
+   "1J31_A",
+   "1LKF_A",
+   "1U73_A",
+   "1WUV_A",
+   "3OQ7_A"
+  ],
+  "note": "the stored clean field is the Phase 277c flag and is superseded for these rows; phase375/corrected_clean_flags.json carries the Phase 374 value for every chain of all three instruments, including the CryptoBench chains the field left as null"
+ },
+ "not_reread": {
+  "B1_phase277d_pooled": "phase277_csb_pooled_per_seed.csv reports pooled residue metrics over the clean subset; recomputing them needs Phase 277d's residue predictions, which are not on this machine. Its protein-level counterpart is re-read above as A1.",
+  "B2_phase311_summary": "phase311_summary.json stores csb_cryptic_clean and pocketminer_clean as aggregates; Phase 311's predictions are not on this machine.",
+  "B3_pm_leak": "the PocketMiner flags, 35 chains, 29 leaked / 6 clean, come from the same Phase 277c screen against the same 7,339-chain pool and have never been re-screened. Those 35 queries were not in the Phase 374 run. Direction is known -- the training side only shrinks, so pocketminer_clean can only grow from 6 -- but the size is not, and this phase does not guess it. Fixing it needs a kernel run."
+ }
+}

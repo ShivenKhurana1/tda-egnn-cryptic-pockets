@@ -1,0 +1,1406 @@
+{
+ "note": "Phase 374 homology flags, keyed as phase326/p326_rows.json and phase327/p327b.json key their rows. clean=True means no >=30% identity homolog in CryptoBench train or the 7,004-chain pool the shipped checkpoints trained on. Supersedes the clean field stored in p326_rows.json and the null clean field in p327b.json.",
+ "source": "phase374/out/phase374_homology.json",
+ "rows": {
+  "1arl_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1bk2_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1bzj_A": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "1cwq_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "1dq2_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1e6k_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1evy_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1g59_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1h13_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1i7n_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1k47_D": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1ksg_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1kx9_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1kxr_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1lbe_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1m5w_D": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1nd7_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1p4o_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "1p4v_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "1p9o_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1pu5_C": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1rjb_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "1rtc_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1se8_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1uka_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1vsn_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "1x2g_C": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1xgd_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1xjf_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1xqv_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1xtc_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "1zm0_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2aka_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2d05_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2dfp_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2fem_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2fhz_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2h7s_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2i3a_D": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2i3r_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "2iyt_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2phz_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2pkf_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2pwz_G": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2qbv_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2rfj_B": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "2v6m_D": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2vl2_C": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2vqz_F": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2vyr_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2w8n_A": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2x47_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2xsa_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "2zj7_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3a0x_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3bjp_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3f4k_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3flg_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3fzo_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "3gdg_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "3h8a_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3i8s_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3idh_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "3jzg_A": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3k01_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3ly8_A": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3mwg_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3n4u_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3nx1_B": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3pbf_A": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3rwv_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3st6_C": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3t8b_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "3tpo_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3ugk_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3uyi_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3v55_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3vgm_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "3w90_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "3wb9_C": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4aem_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4amv_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4bg8_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4cmw_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4dnc_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4e1y_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4fkm_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4gpi_C": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4gv9_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4hye_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4ikv_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4ilg_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4j4e_F": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4jax_F": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "4jfr_C": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4kmy_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4mwi_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4nzv_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4oqo_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4p2f_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "4qvk_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4r0x_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4rvt_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "4ttp_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4uc8_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4uum_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4zm7_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "4zoe_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5acv_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5b0e_B": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5caz_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5e0v_A": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5ey7_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5hij_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5hto_E": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5i3t_E": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5igh_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5kcg_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5loc_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5o8b_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "5sc2_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5tc0_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "5tvi_V": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5uxa_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5wbm_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5yhb_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5yj2_C": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5yqp_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5ysb_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5z18_C": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "5zj4_D": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6a98_C": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6bty_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6cqe_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "6du4_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6eqj_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6f52_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6fc2_C": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6fgj_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6g6y_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6hei_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6isu_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6jq9_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6ksc_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6n5j_B": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "6nei_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6o4f_H": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6tx0_B": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6vle_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "6w10_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "7c48_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7c63_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7de1_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7e5q_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "7f2m_B": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "7f4y_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7kay_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7nc8_D": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7ndl_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7nlx_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7o1i_A": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7qoq_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7qzr_D": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7v8k_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "7w19_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7x0f_A": {
+   "group": "strict",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7x0g_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7x0i_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7xgf_E": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "7yjc_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "8aeq_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "8aqi_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "8b9p_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "8bre_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "8h27_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "8i84_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "8ias_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "8j11_X": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "8onn_E": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "8u3n_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "8vxu_B": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": true
+  },
+  "9atc_A": {
+   "group": "test other",
+   "source": "CryptoBench test",
+   "clean": false
+  },
+  "1A2F_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1AF3_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1AHJ_B": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1AZ5_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1B6Z_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1BEO_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1BSR_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1E4D_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1EAM_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1G9F_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1GCA_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1GOU_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1I9I_H": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1IWM_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1J31_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1JG1_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1JPC_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1KJZ_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1KU8_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1KY8_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1KZ1_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1LKF_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1LM4_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1LXA_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1MHY_D": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1OXS_C": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1PP0_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1PPO_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1Q5V_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1QWY_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1R6K_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1RQP_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1T5I_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1TCD_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1TUI_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1TWS_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1U73_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1UM9_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1VDZ_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1VJG_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1WPN_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1WUV_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1XB7_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1Y5Y_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "1YH2_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1YWF_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "1ZZW_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2ASF_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2C9W_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2DQC_L": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2FYT_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2GAO_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2H9C_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2HUP_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2J80_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "2NL9_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2R4V_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2V24_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2W7S_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2WBF_X": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2XB1_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2XCD_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2Y78_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "2Z80_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "36AD_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3AQF_B": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3CPI_G": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3D9T_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3DC4_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "3DZ8_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3EO5_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3HG2_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3HHQ_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3HIB_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "3I5B_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3JXG_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3MOK_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3O8Y_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3OQ7_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "3UI4_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "3ZV8_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "4A21_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "4GGA_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "4HR7_B": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "4JM7_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "4KJD_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "4PED_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "4WXY_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "5HKL_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "5KAV_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "5OF2_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "5VVW_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "6E5D_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "6HWN_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "6KCO_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": true
+  },
+  "6X90_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "7WT1_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  },
+  "9TXC_A": {
+   "group": "strict",
+   "source": "benchmark set",
+   "clean": false
+  }
+ }
+}

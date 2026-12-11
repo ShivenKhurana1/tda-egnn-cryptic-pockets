@@ -47,6 +47,16 @@ else measurable (98 chains, no cohort confound):
 A training homolog is worth about **+0.13 ROC-AUC** on a cryptic chain. Crypticity severity is
 worth nothing: a coefficient of 0.0002 across the cryptic range.
 
+> **Withdrawn (Phase 375).** This table's flags screened 335 pool chains the checkpoints never trained
+> on. Refitting the identical model on the corrected flags — same 98 chains, same covariates, same seed,
+> same 20,000 resamples, only 73 rather than 82 coded as having a homolog — gives **+0.0711 [-0.0140,
+> +0.1560]**, which does **not** clear zero. So "survives adjustment for everything else measurable" and
+> "worth about +0.13 ROC-AUC" are both withdrawn, and neither should be quoted forward. What survives is
+> the *unadjusted* within-cohort effect, -0.079 [-0.156, -0.004] (clean 0.790 on 25 chains against 0.869
+> on 73). Once label density, chain length and severity are controlled for, the effect is no longer
+> demonstrable — at 25 against 73 the adjusted interval is ±0.085 wide, so this is a power statement, not
+> a zero. The apo_voxels row stands unchanged at +0.0002. See `../phase375/RESULTS375.md` §5.
+
 ## 2. What is NOT the difference, though it looked promising
 
 The cohorts really do differ on label density, and it really does not explain the gap:

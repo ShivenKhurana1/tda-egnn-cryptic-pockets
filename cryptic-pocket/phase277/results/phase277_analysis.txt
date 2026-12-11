@@ -11,3 +11,16 @@
   pocketminer  [clean] n=  6 proteins  pooled PR 0.9093  ROC 0.9367
   csb_cryptic  [all ] n= 98 proteins  pooled PR 0.4077  ROC 0.8570
   csb_cryptic  [clean] n= 16 proteins  pooled PR 0.3391  ROC 0.7813
+
+########## CORRECTION (Phase 375) ##########
+  Every [clean] row above was selected with the Phase 277c flags, which screened against 7,339 pool
+  chains where the shipped checkpoints trained on 7,004 (Phase 374). 9 of the 82 benchmark flags and
+  23 of the 49 CryptoBench-test flags were false positives.
+  csb_cryptic [clean] is 25 proteins, not 16. Protein-level ROC-AUC 0.7777 (was 0.7403), PR-AUC
+  0.3989 (was 0.3744); clean-minus-leaked ROC -0.063 [-0.134, +0.006], which no longer clears zero.
+  The pooled [clean] rows cannot be recomputed here -- Phase 277d's residue predictions are not on
+  this machine -- but they move in the same direction.
+  pocketminer [clean] (6 proteins) rests on pm_leak, which has NEVER been re-screened; those 35
+  queries were not in the Phase 374 run. The clean group can only grow from 6. Treat both PocketMiner
+  [clean] rows as unverified.
+  See phase375/RESULTS375.md and phase374/RESULTS374.md.
