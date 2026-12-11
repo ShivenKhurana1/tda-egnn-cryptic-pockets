@@ -40,6 +40,14 @@ The informative extension, stage 2, runs the same detector on structures that we
 ligand-free PDB siblings and the Phase 322a AlphaFold model, whose cavities carry no circularity with respect to the apo label.
 That is the version of the route that could actually work, and it costs structure downloads plus local P2Rank runs, CPU only.
 
+> **Correction (Phase 371).** The paragraph above is wrong on a fact. 0.06255 is the Youden cut of
+> Phase 327b's *openness flag*, not the rule that selected this set. 98 of the strict 114 are the
+> external benchmark's voxel-labelled cryptic chains, selected on apo and holo cavity voxels with no
+> reference to P2Rank, and only 49.1% of the strict 114 sit below the cut (CryptoBench 16: 68.8%;
+> benchmark 98: 45.9%). The self-declared circularity is real for the 16 and not for the other 98,
+> so stage 1 measures a fairer floor than this paragraph claims. See `phase371/RESULTS371.md` §7.
+
+
 ## Stages
 
 1. Union existence from the records alone. Grown pockets at K = 30 (the shipped configuration) and K = 100 (the ceiling),

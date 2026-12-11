@@ -104,6 +104,10 @@ which also explains why Phase 367's pRMSD proxy and voxel severity carried no si
 - The strict-114 instrument (test16 + csb98) used across Phases 325–358 mixes 82 leaked chains with
   32 clean ones. Any conclusion drawn on it is weighted toward leaked chains and is worth
   re-checking on the clean 32.
+  **Done, Phase 371:** top-3 success is 0.531 [0.344, 0.719] on the clean 32 against 0.693 on the
+  114; residue AUC 0.709 against 0.828; and the model's margin over apo P2Rank falls from +0.089
+  [+0.050, +0.128] to +0.015 [−0.053, +0.085], so it is not established on homology-clean cryptic
+  chains. The guard and the ENM openness premise are unaffected. See `phase371/RESULTS371.md`.
 - Enlarging the homology-clean cryptic set is now the binding constraint: 32 chains across both
   cohorts, with a ±0.17 interval at that size.
 

@@ -135,6 +135,13 @@ GATE PASSES as written: K1, oracle gain on CV +0.129 against a 0.02 bar; K2, 0.9
 | --- | --- | --- | --- | --- | --- |
 | cv | 760 | 0.695 | 0.142 | 0.163 | 0.824 |
 | strict | 114 | 0.693 | 0.167 | 0.140 | 0.816 |
+
+> **Correction (Phase 371).** These figures are a mixture: 82 of the 114 chains carry a >=30%
+> identity training homolog. On the 32 homology-clean chains the classes are 0.531 hit / 0.125 near
+> / 0.344 far, so the oracle ceiling is 0.656 [0.500, 0.813], *below* the 0.693 measured here, and a
+> third of clean chains are failures of detection rather than of ranking. The headroom this phase
+> sized at +0.123 is +0.125 on clean chains, but it is no longer the larger loss. See
+> `phase371/RESULTS371.md` §5.
 | test other | 166 | 0.777 | 0.090 | 0.133 | 0.861 |
 
 Correction. This scope claimed re-centring's ceiling is overlap@3, about 0.85 on strict. That is wrong. The measured ceiling with a
