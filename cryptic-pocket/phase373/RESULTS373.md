@@ -59,6 +59,13 @@ holds in all three groups.
 
 ## 4. T10 — the cryptic penalty is bigger than the repo says, not smaller
 
+> **Overstated, corrected in Phase 374.** On flags screened against the 7,004-chain pool the checkpoints
+> actually trained on, the clean groups are 144 and 37 rather than 123 and 26, and the top-3 gap is
+> **+0.163 [+0.0002, +0.333]** rather than +0.281 -- clearing zero by two ten-thousandths, which is no
+> margin at all. The residue AUC gap holds at **+0.138 [+0.063, +0.217]**. The margin-over-P2Rank gap
+> **stops clearing zero**: +0.030 [-0.043, +0.102]. The direction of this section stands -- the penalty is
+> larger than the published +0.084 -- but read it as +0.163 and knife-edge. See `phase374/RESULTS374.md` §4.
+
 Phases 360 and 361 treat the strict-vs-test-other gap as a fact about crypticity. Phase 370 showed one
 cohort gap to be homology in disguise, so this was the live worry. **It is the reverse: homology was
 masking the penalty.** With both sides screened the same way — clean 123 against Phase 372's clean 26:
@@ -134,6 +141,11 @@ Three instruments, all screened the same way:
 |---|---|---|---|---|
 | test other | 166 | 43 (26%) | 123 | 0.781 [0.707, 0.854] |
 | strict cryptic | 114 | 88 (77%) | 26 | 0.500 [0.308, 0.692] |
+
+> **Corrected (Phase 374).** Both rows rest on flags screened against 335 chains no checkpoint trained
+> on. Corrected: test other 22 leaked (13%), clean 144, **0.785 [0.715, 0.847]**; strict cryptic 77 leaked
+> (68%), clean 37, **0.622 [0.459, 0.784]**. This instrument survives the correction as it survived the
+> screen; the cryptic row moves up by 0.12.
 
 The general-difficulty number is real and well determined. The cryptic number is 0.500 on 26 chains, and
 **enlarging the homology-clean cryptic set remains the binding constraint** — unchanged by this phase,

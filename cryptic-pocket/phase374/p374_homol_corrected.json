@@ -1,0 +1,81 @@
+{
+ "flags_file": "/Users/shivenkhurana/bioproj/cryptic-pocket/phase374/out/phase374_homology.json",
+ "cb_measured": true,
+ "n_csb_clean": 25,
+ "n_csb_leaked": 73,
+ "cb_clean_keys": [
+  "2w8n_A",
+  "3jzg_A",
+  "3ly8_A",
+  "3nx1_B",
+  "3pbf_A",
+  "5b0e_B",
+  "5e0v_A",
+  "5tvi_V",
+  "5yj2_C",
+  "6tx0_B",
+  "7o1i_A",
+  "7x0f_A"
+ ],
+ "cb_leaked_keys": [
+  "1bzj_A",
+  "2rfj_B",
+  "6n5j_B",
+  "7f2m_B"
+ ],
+ "csb98_all_mean": 0.8487043379063034,
+ "cb16_all_mean": 0.63576404200365,
+ "within_csb_clean_vs_leaked": {
+  "diff": -0.07908242109262709,
+  "ci": [
+   -0.15616195156707427,
+   -0.0029919349949754366
+  ],
+  "p": 0.014819187965527898,
+  "n_a": 25,
+  "n_b": 73,
+  "mean_a": 0.7897960038271014,
+  "mean_b": 0.8688784249197284
+ },
+ "csb_all_vs_cb": {
+  "diff": 0.21151658191596723,
+  "ci": [
+   0.04560684449956897,
+   0.38576095791736087
+  ],
+  "p": 0.013920316142181416,
+  "n_a": 98,
+  "n_b": 12,
+  "mean_a": 0.8487043379063034,
+  "mean_b": 0.6371877559903362
+ },
+ "csb_clean_vs_cb": {
+  "diff": 0.1526082478367652,
+  "ci": [
+   -0.0255627419178659,
+   0.33776045868637666
+  ],
+  "p": 0.17816136877231215,
+  "n_a": 25,
+  "n_b": 12,
+  "mean_a": 0.7897960038271014,
+  "mean_b": 0.6371877559903362
+ },
+ "within_cb_clean_vs_leaked": {
+  "diff": 0.005694855946744459,
+  "ci": [
+   -0.35755099048133526,
+   0.3748789727796347
+  ],
+  "p": 0.9527472527472527,
+  "n_a": 12,
+  "n_b": 4,
+  "mean_a": 0.6371877559903362,
+  "mean_b": 0.6314929000435917
+ },
+ "both_clean_pooled": {
+  "mean": 0.7403014369611233,
+  "n": 37,
+  "note": "every cryptic chain with no measured training homolog, both cohorts pooled"
+ }
+}

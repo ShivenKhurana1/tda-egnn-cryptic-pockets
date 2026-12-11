@@ -62,6 +62,9 @@ grouping behaves like it.
 > a >=30% identity training homolog, but on the clean 123 the bar is 0.569 / 0.781 — within a fifth of a
 > point of the 0.572 / 0.777 used here. The correction above holds against a homology-clean comparator,
 > and the gap between the two groups is in fact wider than these figures show.
+>
+> **(Phase 374: those flags over-called leakage; corrected, 22 of the 166 are leaked and the clean 144
+> gives 0.576 / 0.785 — the bar still does not move.)**
 
 ### A frame bug caught before it produced numbers
 

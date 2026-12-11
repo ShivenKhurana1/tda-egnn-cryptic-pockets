@@ -104,7 +104,17 @@ which also explains why Phase 367's pRMSD proxy and voxel severity carried no si
 - The strict-114 instrument (test16 + csb98) used across Phases 325–358 mixes 82 leaked chains with
   32 clean ones. Any conclusion drawn on it is weighted toward leaked chains and is worth
   re-checking on the clean 32.
-  **Done, Phase 371:** top-3 success is 0.531 [0.344, 0.719] on the clean 32 against 0.693 on the
+  **Corrected, Phase 374:** this phase's flags came from `phase277c_homology.json`, screened against
+7,339 pool chains where the checkpoints trained on 7,004. Re-screened, 9 of the 82 benchmark flags were
+false positives and the csb98 clean group is 25 chains, not 16. The within-cohort homology effect
+**halves** to -0.079 [-0.156, -0.003] and stays clear of zero; inside the CryptoBench 16 it **vanishes**
+(clean 12 at 0.637 against leaked 4 at 0.632, p=0.95). Homology accounts for **28% of the cohort gap, not
+52%**, and the residual is +0.153 [-0.026, +0.338]. This phase's conclusion -- the two cryptic cohorts are
+not distinguishable once homology is matched -- survives, but now rests more on low power than on homology
+having explained the gap. Pooled homolog-free cryptic AUC is **0.740 across 37 chains**. See
+`phase374/RESULTS374.md` §5.
+
+**Done, Phase 371:** top-3 success is 0.531 [0.344, 0.719] on the clean 32 against 0.693 on the
   114; residue AUC 0.709 against 0.828; and the model's margin over apo P2Rank falls from +0.089
   [+0.050, +0.128] to +0.015 [−0.053, +0.085], so it is not established on homology-clean cryptic
   chains. The guard and the ENM openness premise are unaffected. See `phase371/RESULTS371.md`.

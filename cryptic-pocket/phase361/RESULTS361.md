@@ -41,6 +41,12 @@ range of numbers from the same phase.
 > at top-3 on clean chains, where the published 166-vs-114 gap of +0.084 never cleared zero. The
 > "wrong subgroup" this phase identified was wrong by more than it could show at the time. See
 > `phase373/RESULTS373.md` §4-5.
+>
+> **Revised (Phase 374).** Those flags were screened against 335 chains no checkpoint trained on. On the
+> corrected split the comparator is **0.576 / 0.785** on 144 clean chains — this table's figures still
+> hold — and the gap is **+0.163 [+0.0002, +0.333]** at top-3, clearing zero by two ten-thousandths. Still
+> larger than the published +0.084, but not by the margin the line above claims. The residue AUC gap is
+> +0.138 [+0.063, +0.217]. See `phase374/RESULTS374.md` §4.
 
 ## Protocol
 

@@ -30,6 +30,15 @@ this is an argument from how the pool was made. It is the one assumption the pha
 about ±0.18. Nothing here refutes a conclusion. "Not established" means the interval is too wide,
 not that the two groups are alike.
 
+> **Corrected (Phase 374).** The pool both this phase's flags and Phase 372's were screened against,
+> 7,339 chains, included 335 chains that Phase 251 had already removed and that no checkpoint trained on.
+> Re-screened against the 7,004 the training log records, **23 of 49 CryptoBench flags and 9 of 82
+> benchmark flags were false positives**, so the clean group is **37 chains, not 32 or 26**. The headline
+> becomes **top-3 success 0.622 [0.459, 0.784]**, residue AUC **0.753**, margin over apo P2Rank **+0.060
+> [-0.006, +0.128]**. The clean-minus-leaked difference at top-3, reported below as -0.225 and in Phase
+> 372 as -0.250, is **-0.106 [-0.292, +0.080] and no longer clears zero**: top-3 success is not shown to
+> be leakage-driven. The residue-level effects do survive. See `phase374/RESULTS374.md` §3.
+
 ## 2. The headline instrument
 
 | conclusion | strict 114 | clean 32 | leaked 82 | clean − leaked | verdict |
@@ -173,6 +182,10 @@ Re-running the refuted arms on the clean 32 is the follow-up this phase does not
 
 1. **The project's primary cryptic number is 0.531 [0.344, 0.719] top-3 success, not 0.693.** The
    0.80 goal is 0.27 away and outside the clean interval.
+
+   **Retracted, Phase 374.** This was wrong, and wrong in the direction that flattered the finding. On
+   flags screened against the pool the training log records it is **0.622 [0.459, 0.784]** on 37 chains,
+   and the published 0.693 sits inside that interval. The 0.80 goal is 0.18 away.
 2. **The model is not shown to beat apo P2Rank on homology-clean cryptic chains** at ranking
    residues: +0.015 [−0.053, +0.085] pooled, −0.021 [−0.084, +0.045] within the benchmark cohort.
    The baseline is nearly homology-insensitive and the model is not, which is why the margin is a

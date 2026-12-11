@@ -141,6 +141,12 @@ GATE PASSES as written: K1, oracle gain on CV +0.129 against a 0.02 bar; K2, 0.9
 > / 0.344 far, so the oracle ceiling is 0.656 [0.500, 0.813], *below* the 0.693 measured here, and a
 > third of clean chains are failures of detection rather than of ranking. The headroom this phase
 > sized at +0.123 is +0.125 on clean chains, but it is no longer the larger loss. See
+>
+> **Corrected (Phase 374).** Those flags screened 335 chains no checkpoint trained on. On the corrected
+> 37 clean chains the classes are 0.622 hit / 0.108 near / 0.270 far and the pool ceiling is 0.730
+> [0.595, 0.865] -- still below this table's 0.860 hit-or-near on the 114, but above the 0.693 measured
+> here rather than below it. Detection is still the larger loss on clean chains (27% far against 14%),
+> and the headroom figure is +0.108.
 > `phase371/RESULTS371.md` §5.
 >
 > **Clarification (Phase 373).** That 0.656 is the **pool ceiling**, hit-or-near, so it belongs against
@@ -154,6 +160,9 @@ GATE PASSES as written: K1, oracle gain on CV +0.129 against a 0.02 bar; K2, 0.9
 > (Phase 372's measured flags). On the clean 123 the classes are 0.780 hit / 0.098 near / 0.122 far and
 > the pool ceiling is 0.878 [0.821, 0.935], against 0.868 on all 166 — a difference of +0.041 [-0.078,
 > +0.166]. This row is robust to the screen that hollowed out the strict row above. See
+>
+> **Corrected (Phase 374):** 22 leaked, not 43. On the clean 144 the classes are 0.785 hit / 0.097 near /
+> 0.118 far and the pool ceiling is 0.882 [0.826, 0.931]. The row is robust twice over.
 > `phase373/RESULTS373.md`.
 
 Correction. This scope claimed re-centring's ceiling is overlap@3, about 0.85 on strict. That is wrong. The measured ceiling with a

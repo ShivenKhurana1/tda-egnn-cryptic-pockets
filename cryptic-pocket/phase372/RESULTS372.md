@@ -40,6 +40,13 @@ this one, and this one is the criterion the project defines leakage by everywher
 
 ## 3. A caveat that cuts the other way, and is not resolved here
 
+> **Resolved, Phase 374, and it mattered more than this section allowed for.** The 335 chains are the
+> ones Phase 251 removed as COACH420-homologous; `phase266a_pool_exclusions.json` carries `n_pool: 7178`,
+> which settles that Phase 266a ran on the Phase 251 list and both later screens reached past it. A
+> quarter of every leak flag in the repository was a false positive. The direction stated below is right
+> -- the effects measured here were conservative -- but the size was not: half of this phase's headline
+> difference was those 335 chains.
+
 Both this run and Phase 277c screen against a pool of **7,339** chains, while Phase 266b reports the
 model actually trained on **7,004** ("dropped 174 of 7178 pool chains; 7004 remain"). The Phase 96
 blob minus the Phase 266a exclusion list is 335 chains larger than the set that was trained on. So
@@ -95,6 +102,12 @@ interval of [0.100, 0.700] and nothing should be read into the gap.
 
 1. **The clean cryptic set is 26 chains, not 32**, and the project's primary number on it is 0.500
    [0.308, 0.692] top-3 success. The 0.80 goal is 0.30 away.
+
+   **Corrected, Phase 374.** 37 chains and 0.622 [0.459, 0.784]. The caveat in §3 below turned out to
+   matter: 23 of the 49 CryptoBench flags and 9 of the 82 benchmark flags were false positives from
+   screening against 7,339 pool chains instead of 7,004. Of the 6 strict chains flagged here, **4 are
+   leaked and 2 were false positives** -- exactly the firm-4/flagged-6 split §3 predicted, since
+   `2w8n_A` and `5tvi_V` were the two resting on a POOL witness alone.
 2. **27% of the CryptoBench test split is leaked** under the project's own criterion. The "test
    other" instrument (166 chains) and the 760-chain CV instrument used across Phases 325–358 both
    live on that split, and neither has ever been screened this way. Whatever those instruments
