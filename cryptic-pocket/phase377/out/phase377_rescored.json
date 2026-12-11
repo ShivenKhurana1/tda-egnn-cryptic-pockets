@@ -1,0 +1,308 @@
+{
+ "phase277d": {
+  "pocketminer_all": {
+   "n_proteins": 34,
+   "n_res": 1735,
+   "n_pos": 563,
+   "roc_seed_mean": 0.9252064149273456,
+   "pr_seed_mean": 0.8967901118411064,
+   "roc_seed_sd": 0.01320790447374618,
+   "pr_seed_sd": 0.01684890147143115,
+   "roc_ens": 0.941829484902309,
+   "pr_ens": 0.9204577549296296
+  },
+  "pocketminer_clean_old": {
+   "n_proteins": 6,
+   "n_res": 365,
+   "n_pos": 104,
+   "roc_seed_mean": 0.9198441644562334,
+   "pr_seed_mean": 0.8869568868550939,
+   "roc_seed_sd": 0.027130144368068324,
+   "pr_seed_sd": 0.0564728361467685,
+   "roc_ens": 0.9367447686413204,
+   "pr_ens": 0.909309096810805
+  },
+  "pocketminer_clean_new": {
+   "n_proteins": 8,
+   "n_res": 419,
+   "n_pos": 158,
+   "roc_seed_mean": 0.8673250400116397,
+   "pr_seed_mean": 0.8616383392333059,
+   "roc_seed_sd": 0.04941945113643988,
+   "pr_seed_sd": 0.06207628930264382,
+   "roc_ens": 0.8955089965565741,
+   "pr_ens": 0.8863438742315244
+  },
+  "pocketminer_leaked_new": {
+   "n_proteins": 26,
+   "n_res": 1316,
+   "n_pos": 405,
+   "roc_seed_mean": 0.938992221273597,
+   "pr_seed_mean": 0.9097161321678484,
+   "roc_seed_sd": 0.008347595948359357,
+   "pr_seed_sd": 0.013159398426759719,
+   "roc_ens": 0.9523004160398965,
+   "pr_ens": 0.9328149561198681
+  },
+  "pocketminer_gates": {
+   "all_reproduced": true,
+   "clean_old_reproduced": true
+  },
+  "pm_keys_in_dump": [
+   "1ammA",
+   "1kmoA",
+   "1kx9B",
+   "1tvqA",
+   "1urpA",
+   "2alpA",
+   "2ceyA",
+   "2fd7A",
+   "2fjyA",
+   "2hq8B",
+   "2laoA",
+   "2ossA",
+   "2w9tA",
+   "2zkuB",
+   "3gz0A",
+   "3nx1A",
+   "3p53A",
+   "3qxwB",
+   "3ugkA",
+   "4apeA",
+   "4i92A",
+   "4r72A",
+   "4tqlA",
+   "4v38A",
+   "5g1mA",
+   "5h9aA",
+   "5niaA",
+   "5nzmA",
+   "5uojA",
+   "5x8ua",
+   "5za4A",
+   "5zn5A",
+   "6hb0A",
+   "6ypkA"
+  ],
+  "pm_keys_not_in_dump": [
+   "1btp",
+   "2oss",
+   "3gz0",
+   "4ape",
+   "5uoj",
+   "5zn5"
+  ],
+  "pm_newly_clean_in_dump": [
+   "2zkuB",
+   "4v38A"
+  ],
+  "csb_cryptic_all": {
+   "n_proteins": 98,
+   "n_res": 21666,
+   "n_pos": 1523,
+   "roc_seed_mean": 0.8325794579752798,
+   "pr_seed_mean": 0.3632529540888171,
+   "roc_seed_sd": 0.016581892673903666,
+   "pr_seed_sd": 0.023080226456300004,
+   "roc_ens": 0.8569780077697255,
+   "pr_ens": 0.4076833376844862,
+   "roc_prot": 0.8511360766616968,
+   "pr_prot": 0.5146973424575211,
+   "n_prot_scored": 98
+  },
+  "csb_cryptic_clean_old": {
+   "n_proteins": 16,
+   "n_res": 3143,
+   "n_pos": 270,
+   "roc_seed_mean": 0.757276559539003,
+   "pr_seed_mean": 0.3104635872883672,
+   "roc_seed_sd": 0.02605592013037182,
+   "pr_seed_sd": 0.023077184404770402,
+   "roc_ens": 0.7812868211058256,
+   "pr_ens": 0.339108463886913,
+   "roc_prot": 0.774358663084685,
+   "pr_prot": 0.4009067691575513,
+   "n_prot_scored": 16
+  },
+  "csb_cryptic_clean_new": {
+   "n_proteins": 25,
+   "n_res": 4821,
+   "n_pos": 379,
+   "roc_seed_mean": 0.7843873662176466,
+   "pr_seed_mean": 0.3105027337453912,
+   "roc_seed_sd": 0.02290631758811509,
+   "pr_seed_sd": 0.028623178157224986,
+   "roc_ens": 0.8083869611135729,
+   "pr_ens": 0.34013755606704094,
+   "roc_prot": 0.8082600944851087,
+   "pr_prot": 0.43070446190484757,
+   "n_prot_scored": 25
+  },
+  "csb_cryptic_leaked_new": {
+   "n_proteins": 73,
+   "n_res": 16845,
+   "n_pos": 1144,
+   "roc_seed_mean": 0.8466663811556254,
+   "pr_seed_mean": 0.3818700474870838,
+   "roc_seed_sd": 0.014924141440125951,
+   "pr_seed_sd": 0.025412346440555154,
+   "roc_ens": 0.8706378608017039,
+   "pr_ens": 0.42988295526368525,
+   "roc_prot": 0.865819632201624,
+   "pr_prot": 0.5434620275782998,
+   "n_prot_scored": 73
+  },
+  "csb_cryptic_gates": {
+   "all_reproduced": false,
+   "clean_old_reproduced": false
+  }
+ },
+ "phase311": {
+  "pocketminer_all": {
+   "n_proteins": 34,
+   "n_res": 1735,
+   "n_pos": 563,
+   "roc_seed_mean": 0.9261260563230862,
+   "pr_seed_mean": 0.9029879487241657,
+   "roc_seed_sd": 0.007295230123535671,
+   "pr_seed_sd": 0.005978556772212727,
+   "roc_ens": 0.9427509259876697,
+   "pr_ens": 0.9243176382762215
+  },
+  "pocketminer_clean_old": {
+   "n_proteins": 6,
+   "n_res": 365,
+   "n_pos": 104,
+   "roc_seed_mean": 0.946912761567934,
+   "pr_seed_mean": 0.9142516104498914,
+   "roc_seed_sd": 0.012558021098395305,
+   "pr_seed_sd": 0.013255327991588397,
+   "roc_ens": 0.9692012967875037,
+   "pr_ens": 0.9418048367704963
+  },
+  "pocketminer_clean_new": {
+   "n_proteins": 8,
+   "n_res": 419,
+   "n_pos": 158,
+   "roc_seed_mean": 0.8465826422231922,
+   "pr_seed_mean": 0.8509682033766652,
+   "roc_seed_sd": 0.03114617378737058,
+   "pr_seed_sd": 0.0193603590600424,
+   "roc_ens": 0.8681313351762937,
+   "pr_ens": 0.8715656485247454
+  },
+  "pocketminer_leaked_new": {
+   "n_proteins": 26,
+   "n_res": 1316,
+   "n_pos": 405,
+   "roc_seed_mean": 0.9465385345096284,
+   "pr_seed_mean": 0.9218371288932272,
+   "roc_seed_sd": 0.00529931377708157,
+   "pr_seed_sd": 0.00637598140432274,
+   "roc_ens": 0.9602336328278515,
+   "pr_ens": 0.9422718719849188
+  },
+  "pocketminer_gates": {
+   "all_reproduced": true,
+   "clean_old_reproduced": true
+  },
+  "csb_cryptic_all": {
+   "n_proteins": 98,
+   "n_res": 21666,
+   "n_pos": 1523,
+   "roc_seed_mean": 0.8484221862436045,
+   "pr_seed_mean": 0.37506133067849945,
+   "roc_seed_sd": 0.010315640846582977,
+   "pr_seed_sd": 0.014098756470026855,
+   "roc_ens": 0.863929910333499,
+   "pr_ens": 0.3982709915680747,
+   "roc_prot": 0.8481376907153887,
+   "pr_prot": 0.5118078634247393,
+   "n_prot_scored": 98
+  },
+  "csb_cryptic_clean_old": {
+   "n_proteins": 16,
+   "n_res": 3143,
+   "n_pos": 270,
+   "roc_seed_mean": 0.7729702466127806,
+   "pr_seed_mean": 0.3245640186612727,
+   "roc_seed_sd": 0.015040587625563009,
+   "pr_seed_sd": 0.009428260568488762,
+   "roc_ens": 0.7897564811591959,
+   "pr_ens": 0.3465876503964358,
+   "roc_prot": 0.7529232922147336,
+   "pr_prot": 0.38200863081295916,
+   "n_prot_scored": 16
+  },
+  "csb_cryptic_clean_new": {
+   "n_proteins": 25,
+   "n_res": 4821,
+   "n_pos": 379,
+   "roc_seed_mean": 0.8010768224634366,
+   "pr_seed_mean": 0.3297117384360324,
+   "roc_seed_sd": 0.014129234138594392,
+   "pr_seed_sd": 0.01681607719225234,
+   "roc_ens": 0.8183987340794693,
+   "pr_ens": 0.35171525225557715,
+   "roc_prot": 0.7975342287043138,
+   "pr_prot": 0.4257930139715491,
+   "n_prot_scored": 25
+  },
+  "csb_cryptic_leaked_new": {
+   "n_proteins": 73,
+   "n_res": 16845,
+   "n_pos": 1144,
+   "roc_seed_mean": 0.8630164662299359,
+   "pr_seed_mean": 0.3902271632310321,
+   "roc_seed_sd": 0.00960016967769271,
+   "pr_seed_sd": 0.015213863257366008,
+   "roc_ens": 0.8779168891741339,
+   "pr_ens": 0.4131776524021493,
+   "roc_prot": 0.8654676434589076,
+   "pr_prot": 0.5412650036484347,
+   "n_prot_scored": 73
+  },
+  "csb_cryptic_gates": {
+   "all_reproduced": true,
+   "clean_old_reproduced": true
+  },
+  "cryptobench_strict_all": {
+   "n_proteins": 16,
+   "roc_ens": 0.7489407713570053,
+   "pr_ens": 0.1507175990735048,
+   "roc_seed_mean": 0.7404674283951065
+  },
+  "cryptobench_strict_clean_new": {
+   "n_proteins": 12,
+   "roc_ens": 0.7372366921549887,
+   "pr_ens": 0.11431131863794944,
+   "roc_seed_mean": 0.7285470737445776
+  },
+  "cryptobench_strict_leaked_new": {
+   "n_proteins": 4,
+   "roc_ens": 0.768454190186713,
+   "pr_ens": 0.36655916656742005,
+   "roc_seed_mean": 0.7650835866261398
+  },
+  "cryptobench_strict_gate": true,
+  "cryptobench_test_all": {
+   "n_proteins": 182,
+   "roc_ens": 0.9078604734975544,
+   "pr_ens": 0.47621464804473923,
+   "roc_seed_mean": 0.8977518514985035
+  },
+  "cryptobench_test_clean_new": {
+   "n_proteins": 156,
+   "roc_ens": 0.9119996268676961,
+   "pr_ens": 0.47286870429314776,
+   "roc_seed_mean": 0.9018581377223793
+  },
+  "cryptobench_test_leaked_new": {
+   "n_proteins": 26,
+   "roc_ens": 0.8837851640208815,
+   "pr_ens": 0.49410879204005514,
+   "roc_seed_mean": 0.8743251328455655
+  },
+  "cryptobench_test_gate": true
+ }
+}

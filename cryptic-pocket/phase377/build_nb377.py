@@ -25,9 +25,9 @@ PUB277 = {
     "pocketminer_clean": dict(n_proteins=6, n_res=365, n_pos=104, pr_seed_mean=0.8870, roc_seed_mean=0.9198,
                               pr_ens=0.9093, roc_ens=0.9367),
     "csb_cryptic_all":   dict(n_proteins=98, n_res=21666, n_pos=1523, pr_seed_mean=0.3633, roc_seed_mean=0.8326,
-                              pr_prot=0.4763, roc_prot=0.8249, pr_ens=0.4077, roc_ens=0.8570),
+                              pr_prot_seed=0.4763, roc_prot_seed=0.8249, pr_ens=0.4077, roc_ens=0.8570),
     "csb_cryptic_clean": dict(n_proteins=16, n_res=3143, n_pos=270, pr_seed_mean=0.3105, roc_seed_mean=0.7573,
-                              pr_prot=0.3744, roc_prot=0.7403, pr_ens=0.3391, roc_ens=0.7813),
+                              pr_prot_seed=0.3744, roc_prot_seed=0.7403, pr_ens=0.3391, roc_ens=0.7813),
 }
 
 C = []
@@ -65,6 +65,17 @@ CRYPTIC = set(FLAGS["cryptic_labels"])
 def pm_key(k):   return k[0] + k[1] if isinstance(k, (tuple, list)) else str(k)
 def csb_key(k):  return "%s_%s" % (k[0], k[1]) if isinstance(k, (tuple, list)) else str(k)
 
+def pm_lookup(flags, key, normalise=False):
+    """The published path is flags.get(key, True): an absent key counts as leaked. 6 of the 35 flag
+    keys carry no chain letter (PocketMiner's own id list), so 5 dump chains never join and have been
+    counted as leaked in every published PocketMiner [clean] figure. normalise=True also tries the
+    4-character id, and returns None when the chain genuinely has no flag."""
+    if key in flags:
+        return flags[key]
+    if normalise and key[:4] in flags:
+        return flags[key[:4]]
+    return True if not normalise else None
+
 def pooled(d, keys, p_of):
     """ROC, PR, n, npos over the evaluated residues only -- analyze277/analyze311's rule."""
     ms = [d[k].get("eval_mask", np.ones(len(d[k]["y"]), bool)) for k in keys]
@@ -83,8 +94,16 @@ def score(byseed, name, keys, seeds, want_protein=False):
              roc_ens=roc_e, pr_ens=pr_e)
     if want_protein:
         kp = [k for k in keys if 0 < np.asarray(d0[k]["y"]).sum() < len(d0[k]["y"])]
-        r["roc_prot"] = float(np.mean([roc_auc_score(np.asarray(d0[k]["y"]), ens(k)) for k in kp]))
-        r["pr_prot"] = float(np.mean([average_precision_score(np.asarray(d0[k]["y"]), ens(k)) for k in kp]))
+        # analyze277.py's protein-level figure is the mean over seeds of the mean over chains of the
+        # per-chain AUC; analyze311.py's protein_roc_ens is the per-chain AUC of the ENSEMBLE
+        # probability. They are different estimators and differ by ~0.026 here, so both are reported
+        # and each is gated against the phase that published it.
+        r["roc_prot_seed"] = float(np.mean([[roc_auc_score(np.asarray(byseed[s][name][k]["y"]),
+                                                           byseed[s][name][k]["p"]) for k in kp] for s in seeds]))
+        r["pr_prot_seed"] = float(np.mean([[average_precision_score(np.asarray(byseed[s][name][k]["y"]),
+                                                                    byseed[s][name][k]["p"]) for k in kp] for s in seeds]))
+        r["roc_prot_ens"] = float(np.mean([roc_auc_score(np.asarray(d0[k]["y"]), ens(k)) for k in kp]))
+        r["pr_prot_ens"] = float(np.mean([average_precision_score(np.asarray(d0[k]["y"]), ens(k)) for k in kp]))
         r["n_prot_scored"] = len(kp)
     return r
 
@@ -117,10 +136,16 @@ for name, keyf, old, new, prot in (("pocketminer", pm_key, PM_OLD, PM_NEW, False
     print("\n  %s: %d chains in the dump" % (name, len(allk)))
     miss_old = [kk[k] for k in allk if kk[k] not in old]
     if miss_old: print("    keys absent from the old flag map:", miss_old)
+    isPM = name == "pocketminer"
+    L = (lambda f, k: pm_lookup(f, kk[k])) if isPM else (lambda f, k: f.get(kk[k], True))
+    LN = (lambda f, k: pm_lookup(f, kk[k], normalise=True)) if isPM else L
     groups = dict(all=allk,
-                  clean_old=[k for k in allk if not old.get(kk[k], True)],
-                  clean_new=[k for k in allk if not new.get(kk[k], True)],
-                  leaked_new=[k for k in allk if new.get(kk[k], True)])
+                  clean_old=[k for k in allk if not L(old, k)],
+                  clean_new=[k for k in allk if not L(new, k)],
+                  leaked_new=[k for k in allk if L(new, k)])
+    if isPM:
+        groups["clean_new_keyfix"] = [k for k in allk if LN(new, k) is False]
+        groups["unflagged"] = [k for k in allk if LN(new, k) is None]
     for g, ks in groups.items():
         if not ks:
             print("    %s: empty, skipped" % g); continue
@@ -129,8 +154,9 @@ for name, keyf, old, new, prot in (("pocketminer", pm_key, PM_OLD, PM_NEW, False
         print("    %-10s n=%3d  res=%6d  pos=%5d | per-seed ROC %.4f+-%.4f PR %.4f+-%.4f | ens ROC %.4f PR %.4f%s"
               % (g, r["n_proteins"], r["n_res"], r["n_pos"], r["roc_seed_mean"], r["roc_seed_sd"],
                  r["pr_seed_mean"], r["pr_seed_sd"], r["roc_ens"], r["pr_ens"],
-                 ("  | protein ROC %.4f PR %.4f" % (r["roc_prot"], r["pr_prot"])) if prot else ""))
-    f = ["n_proteins", "n_res", "n_pos", "roc_seed_mean", "pr_seed_mean", "roc_ens", "pr_ens"] + (["roc_prot", "pr_prot"] if prot else [])
+                 ("  | protein(seed) ROC %.4f PR %.4f  protein(ens) ROC %.4f" %
+                  (r["roc_prot_seed"], r["pr_prot_seed"], r["roc_prot_ens"])) if prot else ""))
+    f = ["n_proteins", "n_res", "n_pos", "roc_seed_mean", "pr_seed_mean", "roc_ens", "pr_ens"] + (["roc_prot_seed", "pr_prot_seed"] if prot else [])
     g1 = gate(name + " [all]", res277["%s_all" % name], FLAGS["pub277"]["%s_all" % name], f)
     g2 = gate(name + " [clean, old flags]", res277["%s_clean_old" % name], FLAGS["pub277"]["%s_clean" % name], f)
     res277["%s_gates" % name] = dict(all_reproduced=bool(g1), clean_old_reproduced=bool(g2))
@@ -158,10 +184,15 @@ for name, keyf, old, new, prot in (("pocketminer", pm_key, PM_OLD, PM_NEW, False
     allk = sorted(B[seeds[0]][name])
     kk = {k: keyf(k) for k in allk}
     print("\n  %s: %d chains in the dump" % (name, len(allk)))
+    isPM = name == "pocketminer"
+    L = (lambda f, k: pm_lookup(f, kk[k])) if isPM else (lambda f, k: f.get(kk[k], True))
+    LN = (lambda f, k: pm_lookup(f, kk[k], normalise=True)) if isPM else L
     groups = dict(all=allk,
-                  clean_old=[k for k in allk if not old.get(kk[k], True)],
-                  clean_new=[k for k in allk if not new.get(kk[k], True)],
-                  leaked_new=[k for k in allk if new.get(kk[k], True)])
+                  clean_old=[k for k in allk if not L(old, k)],
+                  clean_new=[k for k in allk if not L(new, k)],
+                  leaked_new=[k for k in allk if L(new, k)])
+    if isPM:
+        groups["clean_new_keyfix"] = [k for k in allk if LN(new, k) is False]
     for g, ks in groups.items():
         if not ks: continue
         r = score(B, name, ks, seeds, want_protein=prot)
@@ -169,8 +200,10 @@ for name, keyf, old, new, prot in (("pocketminer", pm_key, PM_OLD, PM_NEW, False
         print("    %-10s n=%3d  res=%6d  pos=%5d | per-seed ROC %.4f PR %.4f | ens ROC %.4f PR %.4f%s"
               % (g, r["n_proteins"], r["n_res"], r["n_pos"], r["roc_seed_mean"], r["pr_seed_mean"],
                  r["roc_ens"], r["pr_ens"],
-                 ("  | protein ROC %.4f" % r["roc_prot"]) if prot else ""))
-    f = ["n_proteins", "n_res", "n_pos", "roc_seed_mean", "pr_seed_mean", "roc_ens", "pr_ens"]
+                 ("  | protein(ens) ROC %.4f" % r["roc_prot_ens"]) if prot else ""))
+    f = ["n_proteins", "n_res", "n_pos", "roc_seed_mean", "pr_seed_mean", "roc_ens", "pr_ens"] + (["protein_roc_ens"] if prot else [])
+    for d_ in (res311["%s_all" % name], res311["%s_clean_old" % name]):
+        d_["protein_roc_ens"] = d_.get("roc_prot_ens")
     g1 = gate(name + " _all", res311["%s_all" % name], FLAGS["pub311"]["%s_all" % name], f)
     g2 = gate(name + " _clean (old flags)", res311["%s_clean_old" % name], FLAGS["pub311"]["%s_clean" % name], f)
     res311["%s_gates" % name] = dict(all_reproduced=bool(g1), clean_old_reproduced=bool(g2))
