@@ -1,73 +1,76 @@
-[{"stream_name":"stderr","time":9.538104052,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
-,{"stream_name":"stderr","time":9.538176721,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
-,{"stream_name":"stderr","time":10.934785685,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
-,{"stream_name":"stderr","time":10.934824871,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
-,{"stream_name":"stderr","time":10.934830879,"data":"0.00s - to python to disable frozen modules.\n"}
-,{"stream_name":"stderr","time":10.934835558,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
-,{"stream_name":"stderr","time":11.837645565,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
-,{"stream_name":"stderr","time":11.837686221,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
-,{"stream_name":"stderr","time":11.837695628,"data":"0.00s - to python to disable frozen modules.\n"}
-,{"stream_name":"stderr","time":11.837700287,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
-,{"stream_name":"stdout","time":24.891191224,"data":"inputs: ['phase277d_full_preds.pt', 'phase311_ext_preds.pt']\n"}
-,{"stream_name":"stdout","time":25.090637464,"data":"\n"}
-,{"stream_name":"stdout","time":25.090682085,"data":"########## Phase 277d (phase277d_full_preds.pt) ##########\n"}
-,{"stream_name":"stdout","time":25.64375111,"data":"seeds: [0, 1, 2, 3, 4, 5, 6, 7]  splits: ['csb_cryptic', 'pocketminer', 'test', 'val', 'val_pr']\n"}
-,{"stream_name":"stdout","time":25.643788594,"data":"\n"}
-,{"stream_name":"stdout","time":25.643793633,"data":"  pocketminer: 34 chains in the dump\n"}
-,{"stream_name":"stdout","time":25.64379823,"data":"    keys absent from the old flag map: ['2ossA', '3gz0A', '4apeA', '5uojA', '5zn5A']\n"}
-,{"stream_name":"stdout","time":25.643802666,"data":"    all        n= 34  res=  1735  pos=  563 | per-seed ROC 0.9252+-0.0132 PR 0.8968+-0.0168 | ens ROC 0.9418 PR 0.9205\n"}
-,{"stream_name":"stdout","time":25.64380716,"data":"    clean_old  n=  6  res=   365  pos=  104 | per-seed ROC 0.9198+-0.0271 PR 0.8870+-0.0565 | ens ROC 0.9367 PR 0.9093\n"}
-,{"stream_name":"stdout","time":25.643811536,"data":"    clean_new  n=  8  res=   419  pos=  158 | per-seed ROC 0.8673+-0.0494 PR 0.8616+-0.0621 | ens ROC 0.8955 PR 0.8863\n"}
-,{"stream_name":"stdout","time":25.643816012,"data":"    leaked_new n= 26  res=  1316  pos=  405 | per-seed ROC 0.9390+-0.0083 PR 0.9097+-0.0132 | ens ROC 0.9523 PR 0.9328\n"}
-,{"stream_name":"stdout","time":25.643820648,"data":"    GATE pocketminer [all]          PASSED\n"}
-,{"stream_name":"stdout","time":25.64382474,"data":"    GATE pocketminer [clean, old flags] PASSED\n"}
-,{"stream_name":"stdout","time":25.643828777,"data":"    chains in the flag map but NOT in the dump: ['1btp', '2oss', '3gz0', '4ape', '5uoj', '5zn5']\n"}
-,{"stream_name":"stdout","time":25.64383305,"data":"    newly clean chains present in the dump: ['2zkuB', '4v38A']\n"}
-,{"stream_name":"stdout","time":25.643837225,"data":"\n"}
-,{"stream_name":"stdout","time":25.643841113,"data":"  csb_cryptic: 98 chains in the dump\n"}
-,{"stream_name":"stdout","time":26.11877585,"data":"    all        n= 98  res= 21666  pos= 1523 | per-seed ROC 0.8326+-0.0166 PR 0.3633+-0.0231 | ens ROC 0.8570 PR 0.4077  | protein ROC 0.8511 PR 0.5147\n"}
-,{"stream_name":"stdout","time":26.118834322,"data":"    clean_old  n= 16  res=  3143  pos=  270 | per-seed ROC 0.7573+-0.0261 PR 0.3105+-0.0231 | ens ROC 0.7813 PR 0.3391  | protein ROC 0.7744 PR 0.4009\n"}
-,{"stream_name":"stdout","time":26.118840861,"data":"    clean_new  n= 25  res=  4821  pos=  379 | per-seed ROC 0.7844+-0.0229 PR 0.3105+-0.0286 | ens ROC 0.8084 PR 0.3401  | protein ROC 0.8083 PR 0.4307\n"}
-,{"stream_name":"stdout","time":26.35329401,"data":"    leaked_new n= 73  res= 16845  pos= 1144 | per-seed ROC 0.8467+-0.0149 PR 0.3819+-0.0254 | ens ROC 0.8706 PR 0.4299  | protein ROC 0.8658 PR 0.5435\n"}
-,{"stream_name":"stdout","time":26.353334894,"data":"    GATE csb_cryptic [all]          FAILED  roc_prot 0.8511 vs published 0.8249; pr_prot 0.5147 vs published 0.4763\n"}
-,{"stream_name":"stdout","time":26.353340672,"data":"    GATE csb_cryptic [clean, old flags] FAILED  roc_prot 0.7744 vs published 0.7403; pr_prot 0.4009 vs published 0.3744\n"}
-,{"stream_name":"stdout","time":26.554151143,"data":"\n"}
-,{"stream_name":"stdout","time":26.554192363,"data":"########## Phase 311 stack3 (phase311_ext_preds.pt) ##########\n"}
-,{"stream_name":"stdout","time":26.980847733,"data":"seeds: [0, 1, 2, 3, 4, 5, 6, 7]  splits: ['csb_cryptic', 'epochs', 'pocketminer', 'test', 'val', 'val_pr']\n"}
-,{"stream_name":"stdout","time":26.980887076,"data":"\n"}
-,{"stream_name":"stdout","time":26.98089299,"data":"  pocketminer: 34 chains in the dump\n"}
-,{"stream_name":"stdout","time":26.980897023,"data":"    all        n= 34  res=  1735  pos=  563 | per-seed ROC 0.9261 PR 0.9030 | ens ROC 0.9428 PR 0.9243\n"}
-,{"stream_name":"stdout","time":26.980901413,"data":"    clean_old  n=  6  res=   365  pos=  104 | per-seed ROC 0.9469 PR 0.9143 | ens ROC 0.9692 PR 0.9418\n"}
-,{"stream_name":"stdout","time":26.980906146,"data":"    clean_new  n=  8  res=   419  pos=  158 | per-seed ROC 0.8466 PR 0.8510 | ens ROC 0.8681 PR 0.8716\n"}
-,{"stream_name":"stdout","time":26.980910533,"data":"    leaked_new n= 26  res=  1316  pos=  405 | per-seed ROC 0.9465 PR 0.9218 | ens ROC 0.9602 PR 0.9423\n"}
-,{"stream_name":"stdout","time":26.980915069,"data":"    GATE pocketminer _all           PASSED\n"}
-,{"stream_name":"stdout","time":26.980919392,"data":"    GATE pocketminer _clean (old flags) PASSED\n"}
-,{"stream_name":"stdout","time":26.980923439,"data":"\n"}
-,{"stream_name":"stdout","time":26.980927277,"data":"  csb_cryptic: 98 chains in the dump\n"}
-,{"stream_name":"stdout","time":27.416387371,"data":"    all        n= 98  res= 21666  pos= 1523 | per-seed ROC 0.8484 PR 0.3751 | ens ROC 0.8639 PR 0.3983  | protein ROC 0.8481\n"}
-,{"stream_name":"stdout","time":27.416424161,"data":"    clean_old  n= 16  res=  3143  pos=  270 | per-seed ROC 0.7730 PR 0.3246 | ens ROC 0.7898 PR 0.3466  | protein ROC 0.7529\n"}
-,{"stream_name":"stdout","time":27.416430476,"data":"    clean_new  n= 25  res=  4821  pos=  379 | per-seed ROC 0.8011 PR 0.3297 | ens ROC 0.8184 PR 0.3517  | protein ROC 0.7975\n"}
-,{"stream_name":"stdout","time":27.846515503,"data":"    leaked_new n= 73  res= 16845  pos= 1144 | per-seed ROC 0.8630 PR 0.3902 | ens ROC 0.8779 PR 0.4132  | protein ROC 0.8655\n"}
-,{"stream_name":"stdout","time":27.846552486,"data":"    GATE csb_cryptic _all           PASSED\n"}
-,{"stream_name":"stdout","time":27.846607695,"data":"    GATE csb_cryptic _clean (old flags) PASSED\n"}
-,{"stream_name":"stdout","time":27.846615792,"data":"\n"}
-,{"stream_name":"stdout","time":27.846619966,"data":"  CryptoBench test and the strict cryptic subset, split by corrected cbtest_leak\n"}
-,{"stream_name":"stdout","time":27.84664296,"data":"    strict cryptic all         n=16  ens ROC 0.7489  per-seed 0.7405  ens PR 0.1507\n"}
-,{"stream_name":"stdout","time":27.846647287,"data":"    strict cryptic clean_new   n=12  ens ROC 0.7372  per-seed 0.7285  ens PR 0.1143\n"}
-,{"stream_name":"stdout","time":27.846651437,"data":"    strict cryptic leaked_new  n= 4  ens ROC 0.7685  per-seed 0.7651  ens PR 0.3666\n"}
-,{"stream_name":"stdout","time":27.84665553,"data":"    GATE strict cryptic [all] ens ROC 0.7489 vs published 0.7489 -\u003e PASSED\n"}
-,{"stream_name":"stdout","time":28.040176268,"data":"    test all                   n=182  ens ROC 0.9079  per-seed 0.8978  ens PR 0.4762\n"}
-,{"stream_name":"stdout","time":28.040213065,"data":"    test clean_new             n=156  ens ROC 0.9120  per-seed 0.9019  ens PR 0.4729\n"}
-,{"stream_name":"stdout","time":28.040218358,"data":"    test leaked_new            n= 26  ens ROC 0.8838  per-seed 0.8743  ens PR 0.4941\n"}
-,{"stream_name":"stdout","time":28.040222583,"data":"    GATE test [all] ens ROC 0.9079 vs published 0.9079 -\u003e PASSED\n"}
-,{"stream_name":"stdout","time":28.040227185,"data":"\n"}
-,{"stream_name":"stdout","time":28.040231021,"data":"saved -\u003e phase377_rescored.json\n"}
-,{"stream_name":"stderr","time":33.340314824000004,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":33.340358164,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":33.550553522,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":33.550605539,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":34.503513805,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
-,{"stream_name":"stderr","time":34.598195785,"data":"[NbConvertApp] Writing 31982 bytes to __notebook__.ipynb\n"}
-,{"stream_name":"stderr","time":38.016293814,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
-,{"stream_name":"stderr","time":38.746219461,"data":"[NbConvertApp] Writing 354056 bytes to __results__.html\n"}
+[{"stream_name":"stderr","time":7.640859211,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.640991494,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.74849938,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.748532749,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.748539297,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.748543536,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.508783053,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.508817363,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.508822767,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.508826641,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":20.813332661,"data":"inputs: ['phase277d_full_preds.pt', 'phase311_ext_preds.pt']\n"}
+,{"stream_name":"stdout","time":21.013974274,"data":"\n"}
+,{"stream_name":"stdout","time":21.014014336,"data":"########## Phase 277d (phase277d_full_preds.pt) ##########\n"}
+,{"stream_name":"stdout","time":21.354138105,"data":"seeds: [0, 1, 2, 3, 4, 5, 6, 7]  splits: ['csb_cryptic', 'pocketminer', 'test', 'val', 'val_pr']\n"}
+,{"stream_name":"stdout","time":21.354175369,"data":"\n"}
+,{"stream_name":"stdout","time":21.354179616,"data":"  pocketminer: 34 chains in the dump\n"}
+,{"stream_name":"stdout","time":21.35418247,"data":"    keys absent from the old flag map: ['2ossA', '3gz0A', '4apeA', '5uojA', '5zn5A']\n"}
+,{"stream_name":"stdout","time":21.354185213,"data":"    all        n= 34  res=  1735  pos=  563 | per-seed ROC 0.9252+-0.0132 PR 0.8968+-0.0168 | ens ROC 0.9418 PR 0.9205\n"}
+,{"stream_name":"stdout","time":21.354188813,"data":"    clean_old  n=  6  res=   365  pos=  104 | per-seed ROC 0.9198+-0.0271 PR 0.8870+-0.0565 | ens ROC 0.9367 PR 0.9093\n"}
+,{"stream_name":"stdout","time":21.354192777,"data":"    clean_new  n=  8  res=   419  pos=  158 | per-seed ROC 0.8673+-0.0494 PR 0.8616+-0.0621 | ens ROC 0.8955 PR 0.8863\n"}
+,{"stream_name":"stdout","time":21.354196553,"data":"    leaked_new n= 26  res=  1316  pos=  405 | per-seed ROC 0.9390+-0.0083 PR 0.9097+-0.0132 | ens ROC 0.9523 PR 0.9328\n"}
+,{"stream_name":"stdout","time":21.354200604,"data":"    clean_new_keyfix n=  9  res=   521  pos=  158 | per-seed ROC 0.8906+-0.0438 PR 0.8499+-0.0655 | ens ROC 0.9172 PR 0.8772\n"}
+,{"stream_name":"stdout","time":21.354204326,"data":"    unflagged: empty, skipped\n"}
+,{"stream_name":"stdout","time":21.354208151999998,"data":"    GATE pocketminer [all]          PASSED\n"}
+,{"stream_name":"stdout","time":21.354211963,"data":"    GATE pocketminer [clean, old flags] PASSED\n"}
+,{"stream_name":"stdout","time":21.354215821,"data":"    chains in the flag map but NOT in the dump: ['1btp', '2oss', '3gz0', '4ape', '5uoj', '5zn5']\n"}
+,{"stream_name":"stdout","time":21.354220519,"data":"    newly clean chains present in the dump: ['2zkuB', '4v38A']\n"}
+,{"stream_name":"stdout","time":21.354244202,"data":"\n"}
+,{"stream_name":"stdout","time":21.354248368,"data":"  csb_cryptic: 98 chains in the dump\n"}
+,{"stream_name":"stdout","time":23.467320381,"data":"    all        n= 98  res= 21666  pos= 1523 | per-seed ROC 0.8326+-0.0166 PR 0.3633+-0.0231 | ens ROC 0.8570 PR 0.4077  | protein(seed) ROC 0.8249 PR 0.4763  protein(ens) ROC 0.8511\n"}
+,{"stream_name":"stdout","time":23.794047853,"data":"    clean_old  n= 16  res=  3143  pos=  270 | per-seed ROC 0.7573+-0.0261 PR 0.3105+-0.0231 | ens ROC 0.7813 PR 0.3391  | protein(seed) ROC 0.7403 PR 0.3744  protein(ens) ROC 0.7744\n"}
+,{"stream_name":"stdout","time":24.307027582,"data":"    clean_new  n= 25  res=  4821  pos=  379 | per-seed ROC 0.7844+-0.0229 PR 0.3105+-0.0286 | ens ROC 0.8084 PR 0.3401  | protein(seed) ROC 0.7777 PR 0.3989  protein(ens) ROC 0.8083\n"}
+,{"stream_name":"stdout","time":25.540273206,"data":"    leaked_new n= 73  res= 16845  pos= 1144 | per-seed ROC 0.8467+-0.0149 PR 0.3819+-0.0254 | ens ROC 0.8706 PR 0.4299  | protein(seed) ROC 0.8411 PR 0.5028  protein(ens) ROC 0.8658\n"}
+,{"stream_name":"stdout","time":25.540314056,"data":"    GATE csb_cryptic [all]          PASSED\n"}
+,{"stream_name":"stdout","time":25.540320162,"data":"    GATE csb_cryptic [clean, old flags] PASSED\n"}
+,{"stream_name":"stdout","time":25.807354397,"data":"\n"}
+,{"stream_name":"stdout","time":25.80739023,"data":"########## Phase 311 stack3 (phase311_ext_preds.pt) ##########\n"}
+,{"stream_name":"stdout","time":26.017344824,"data":"seeds: [0, 1, 2, 3, 4, 5, 6, 7]  splits: ['csb_cryptic', 'epochs', 'pocketminer', 'test', 'val', 'val_pr']\n"}
+,{"stream_name":"stdout","time":26.017385513,"data":"\n"}
+,{"stream_name":"stdout","time":26.017390627,"data":"  pocketminer: 34 chains in the dump\n"}
+,{"stream_name":"stdout","time":26.017394614,"data":"    all        n= 34  res=  1735  pos=  563 | per-seed ROC 0.9261 PR 0.9030 | ens ROC 0.9428 PR 0.9243\n"}
+,{"stream_name":"stdout","time":26.017398631,"data":"    clean_old  n=  6  res=   365  pos=  104 | per-seed ROC 0.9469 PR 0.9143 | ens ROC 0.9692 PR 0.9418\n"}
+,{"stream_name":"stdout","time":26.017402082,"data":"    clean_new  n=  8  res=   419  pos=  158 | per-seed ROC 0.8466 PR 0.8510 | ens ROC 0.8681 PR 0.8716\n"}
+,{"stream_name":"stdout","time":26.017405812,"data":"    leaked_new n= 26  res=  1316  pos=  405 | per-seed ROC 0.9465 PR 0.9218 | ens ROC 0.9602 PR 0.9423\n"}
+,{"stream_name":"stdout","time":26.017409978,"data":"    clean_new_keyfix n=  9  res=   521  pos=  158 | per-seed ROC 0.8772 PR 0.8430 | ens ROC 0.8971 PR 0.8654\n"}
+,{"stream_name":"stdout","time":26.017418709,"data":"    GATE pocketminer _all           PASSED\n"}
+,{"stream_name":"stdout","time":26.017422557,"data":"    GATE pocketminer _clean (old flags) PASSED\n"}
+,{"stream_name":"stdout","time":26.017426242,"data":"\n"}
+,{"stream_name":"stdout","time":26.017429775,"data":"  csb_cryptic: 98 chains in the dump\n"}
+,{"stream_name":"stdout","time":28.085199927,"data":"    all        n= 98  res= 21666  pos= 1523 | per-seed ROC 0.8484 PR 0.3751 | ens ROC 0.8639 PR 0.3983  | protein(ens) ROC 0.8481\n"}
+,{"stream_name":"stdout","time":28.420809668,"data":"    clean_old  n= 16  res=  3143  pos=  270 | per-seed ROC 0.7730 PR 0.3246 | ens ROC 0.7898 PR 0.3466  | protein(ens) ROC 0.7529\n"}
+,{"stream_name":"stdout","time":28.916674511,"data":"    clean_new  n= 25  res=  4821  pos=  379 | per-seed ROC 0.8011 PR 0.3297 | ens ROC 0.8184 PR 0.3517  | protein(ens) ROC 0.7975\n"}
+,{"stream_name":"stdout","time":30.363121452,"data":"    leaked_new n= 73  res= 16845  pos= 1144 | per-seed ROC 0.8630 PR 0.3902 | ens ROC 0.8779 PR 0.4132  | protein(ens) ROC 0.8655\n"}
+,{"stream_name":"stdout","time":30.363179517,"data":"    GATE csb_cryptic _all           PASSED\n"}
+,{"stream_name":"stdout","time":30.363185335,"data":"    GATE csb_cryptic _clean (old flags) PASSED\n"}
+,{"stream_name":"stdout","time":30.363189241,"data":"\n"}
+,{"stream_name":"stdout","time":30.363192581,"data":"  CryptoBench test and the strict cryptic subset, split by corrected cbtest_leak\n"}
+,{"stream_name":"stdout","time":30.363195917,"data":"    strict cryptic all         n=16  ens ROC 0.7489  per-seed 0.7405  ens PR 0.1507\n"}
+,{"stream_name":"stdout","time":30.363199443,"data":"    strict cryptic clean_new   n=12  ens ROC 0.7372  per-seed 0.7285  ens PR 0.1143\n"}
+,{"stream_name":"stdout","time":30.363202914,"data":"    strict cryptic leaked_new  n= 4  ens ROC 0.7685  per-seed 0.7651  ens PR 0.3666\n"}
+,{"stream_name":"stdout","time":30.363206975,"data":"    GATE strict cryptic [all] ens ROC 0.7489 vs published 0.7489 -\u003e PASSED\n"}
+,{"stream_name":"stdout","time":30.534017366,"data":"    test all                   n=182  ens ROC 0.9079  per-seed 0.8978  ens PR 0.4762\n"}
+,{"stream_name":"stdout","time":30.53405278,"data":"    test clean_new             n=156  ens ROC 0.9120  per-seed 0.9019  ens PR 0.4729\n"}
+,{"stream_name":"stdout","time":30.534057467,"data":"    test leaked_new            n= 26  ens ROC 0.8838  per-seed 0.8743  ens PR 0.4941\n"}
+,{"stream_name":"stdout","time":30.53406174,"data":"    GATE test [all] ens ROC 0.9079 vs published 0.9079 -\u003e PASSED\n"}
+,{"stream_name":"stdout","time":30.534066366,"data":"\n"}
+,{"stream_name":"stdout","time":30.534069872,"data":"saved -\u003e phase377_rescored.json\n"}
+,{"stream_name":"stderr","time":34.698116685,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":34.698151505,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":34.88013438,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":34.880168336,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":35.790660078,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":35.886781493,"data":"[NbConvertApp] Writing 34871 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":39.288190776,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":40.03040075,"data":"[NbConvertApp] Writing 365070 bytes to __results__.html\n"}
 ]

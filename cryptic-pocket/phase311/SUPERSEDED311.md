@@ -12,10 +12,31 @@ those chains had already been removed by Phase 251 and no checkpoint ever saw th
 `pocketminer_all`, `csb_cryptic_all`, `cryptobench_strict` and `cryptobench_test` use no homology flag and
 are unaffected.
 
-The two `_clean` entries are pooled over the residues of the wrong chain sets. They **cannot** be
-recomputed from this machine: Phase 311's residue predictions are not here, and `analyze311.py` needs
-them. They have deliberately **not** been estimated from the corrected membership. Treat both as
-superseded until a scoring run replaces them.
+## Rescored (Phase 377)
+
+The scoring run has been done, on Kaggle against `phase311_ext_preds.pt`. All gates passed: every `_all`
+row and both old `_clean` rows reproduce from the dump.
+
+| key | as stored | **rescored** |
+|---|---|---|
+| `pocketminer_clean` | 6 chains, `roc_seed_mean` 0.9469, `pr_seed_mean` 0.9143, `roc_ens` 0.9692 | **9 chains, 0.8772 / 0.8430 / 0.8971** |
+| `csb_cryptic_clean` | 16 chains, 0.7730 / 0.3246 / 0.7898, `protein_roc_ens` 0.7529 | **25 chains, 0.8011 / 0.3297 / 0.8184, protein 0.7975** |
+
+`pocketminer_clean` falls 7 points and now sits **below** `pocketminer_all` (0.9261) rather than above it.
+`csb_cryptic_clean` rises by about 3 points.
+
+Two splits this file never had, now computed from the same dump:
+
+| | all | clean | leaked |
+|---|---|---|---|
+| `cryptobench_strict`, `roc_ens` | 0.7489 (16) | **0.7372 (12)** | 0.7685 (4) |
+| `cryptobench_test`, `roc_ens` | 0.9079 (182) | **0.9120 (156)** | 0.8838 (26) |
+
+A second defect, beyond the flags: `analyze311.py` joins PocketMiner flags with
+`not hom["pm_leak"].get(k[0] + k[1], True)`, and 6 of the 35 `pm_leak` keys carry no chain letter, so 5
+of the 34 usable chains never matched and were counted as leaked. One of them, `4apeA`, is clean — which
+is why the rescored figure is on 9 chains. Note that `4apeA` contributes 102 evaluated residues and zero
+positives.
 
 Authoritative flags: `phase374/out/phase374_homology.json` (benchmark and CryptoBench test),
 `phase376/out/phase376_homology.json` (PocketMiner). See `phase375/RESULTS375.md` §7 and

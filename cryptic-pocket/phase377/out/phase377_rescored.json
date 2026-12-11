@@ -44,6 +44,17 @@
    "roc_ens": 0.9523004160398965,
    "pr_ens": 0.9328149561198681
   },
+  "pocketminer_clean_new_keyfix": {
+   "n_proteins": 9,
+   "n_res": 521,
+   "n_pos": 158,
+   "roc_seed_mean": 0.8906266345852077,
+   "pr_seed_mean": 0.8498907349031074,
+   "roc_seed_sd": 0.043844563025443324,
+   "pr_seed_sd": 0.06554124920025252,
+   "roc_ens": 0.9172158872964397,
+   "pr_ens": 0.8771594631526737
+  },
   "pocketminer_gates": {
    "all_reproduced": true,
    "clean_old_reproduced": true
@@ -106,8 +117,10 @@
    "pr_seed_sd": 0.023080226456300004,
    "roc_ens": 0.8569780077697255,
    "pr_ens": 0.4076833376844862,
-   "roc_prot": 0.8511360766616968,
-   "pr_prot": 0.5146973424575211,
+   "roc_prot_seed": 0.8249126020046343,
+   "pr_prot_seed": 0.4762630113896423,
+   "roc_prot_ens": 0.8511360766616968,
+   "pr_prot_ens": 0.5146973424575211,
    "n_prot_scored": 98
   },
   "csb_cryptic_clean_old": {
@@ -120,8 +133,10 @@
    "pr_seed_sd": 0.023077184404770402,
    "roc_ens": 0.7812868211058256,
    "pr_ens": 0.339108463886913,
-   "roc_prot": 0.774358663084685,
-   "pr_prot": 0.4009067691575513,
+   "roc_prot_seed": 0.7402689548836079,
+   "pr_prot_seed": 0.37436090101956115,
+   "roc_prot_ens": 0.774358663084685,
+   "pr_prot_ens": 0.4009067691575513,
    "n_prot_scored": 16
   },
   "csb_cryptic_clean_new": {
@@ -134,8 +149,10 @@
    "pr_seed_sd": 0.028623178157224986,
    "roc_ens": 0.8083869611135729,
    "pr_ens": 0.34013755606704094,
-   "roc_prot": 0.8082600944851087,
-   "pr_prot": 0.43070446190484757,
+   "roc_prot_seed": 0.777665740729646,
+   "pr_prot_seed": 0.3988940192457646,
+   "roc_prot_ens": 0.8082600944851087,
+   "pr_prot_ens": 0.43070446190484757,
    "n_prot_scored": 25
   },
   "csb_cryptic_leaked_new": {
@@ -148,13 +165,15 @@
    "pr_seed_sd": 0.025412346440555154,
    "roc_ens": 0.8706378608017039,
    "pr_ens": 0.42988295526368525,
-   "roc_prot": 0.865819632201624,
-   "pr_prot": 0.5434620275782998,
+   "roc_prot_seed": 0.8410930339481235,
+   "pr_prot_seed": 0.5027592415759017,
+   "roc_prot_ens": 0.865819632201624,
+   "pr_prot_ens": 0.5434620275782998,
    "n_prot_scored": 73
   },
   "csb_cryptic_gates": {
-   "all_reproduced": false,
-   "clean_old_reproduced": false
+   "all_reproduced": true,
+   "clean_old_reproduced": true
   }
  },
  "phase311": {
@@ -167,7 +186,8 @@
    "roc_seed_sd": 0.007295230123535671,
    "pr_seed_sd": 0.005978556772212727,
    "roc_ens": 0.9427509259876697,
-   "pr_ens": 0.9243176382762215
+   "pr_ens": 0.9243176382762215,
+   "protein_roc_ens": null
   },
   "pocketminer_clean_old": {
    "n_proteins": 6,
@@ -178,7 +198,8 @@
    "roc_seed_sd": 0.012558021098395305,
    "pr_seed_sd": 0.013255327991588397,
    "roc_ens": 0.9692012967875037,
-   "pr_ens": 0.9418048367704963
+   "pr_ens": 0.9418048367704963,
+   "protein_roc_ens": null
   },
   "pocketminer_clean_new": {
    "n_proteins": 8,
@@ -202,6 +223,17 @@
    "roc_ens": 0.9602336328278515,
    "pr_ens": 0.9422718719849188
   },
+  "pocketminer_clean_new_keyfix": {
+   "n_proteins": 9,
+   "n_res": 521,
+   "n_pos": 158,
+   "roc_seed_mean": 0.8772099592007532,
+   "pr_seed_mean": 0.8429871603305437,
+   "roc_seed_sd": 0.0236167116554154,
+   "pr_seed_sd": 0.018269298070060506,
+   "roc_ens": 0.8971126686891935,
+   "pr_ens": 0.865406890281311
+  },
   "pocketminer_gates": {
    "all_reproduced": true,
    "clean_old_reproduced": true
@@ -216,9 +248,12 @@
    "pr_seed_sd": 0.014098756470026855,
    "roc_ens": 0.863929910333499,
    "pr_ens": 0.3982709915680747,
-   "roc_prot": 0.8481376907153887,
-   "pr_prot": 0.5118078634247393,
-   "n_prot_scored": 98
+   "roc_prot_seed": 0.8305793621961546,
+   "pr_prot_seed": 0.4822417478013063,
+   "roc_prot_ens": 0.8481376907153887,
+   "pr_prot_ens": 0.5118078634247393,
+   "n_prot_scored": 98,
+   "protein_roc_ens": 0.8481376907153887
   },
   "csb_cryptic_clean_old": {
    "n_proteins": 16,
@@ -230,9 +265,12 @@
    "pr_seed_sd": 0.009428260568488762,
    "roc_ens": 0.7897564811591959,
    "pr_ens": 0.3465876503964358,
-   "roc_prot": 0.7529232922147336,
-   "pr_prot": 0.38200863081295916,
-   "n_prot_scored": 16
+   "roc_prot_seed": 0.7328921947859941,
+   "pr_prot_seed": 0.36708167810692316,
+   "roc_prot_ens": 0.7529232922147336,
+   "pr_prot_ens": 0.38200863081295916,
+   "n_prot_scored": 16,
+   "protein_roc_ens": 0.7529232922147336
   },
   "csb_cryptic_clean_new": {
    "n_proteins": 25,
@@ -244,8 +282,10 @@
    "pr_seed_sd": 0.01681607719225234,
    "roc_ens": 0.8183987340794693,
    "pr_ens": 0.35171525225557715,
-   "roc_prot": 0.7975342287043138,
-   "pr_prot": 0.4257930139715491,
+   "roc_prot_seed": 0.7781780766746167,
+   "pr_prot_seed": 0.4067673628972485,
+   "roc_prot_ens": 0.7975342287043138,
+   "pr_prot_ens": 0.4257930139715491,
    "n_prot_scored": 25
   },
   "csb_cryptic_leaked_new": {
@@ -258,8 +298,10 @@
    "pr_seed_sd": 0.015213863257366008,
    "roc_ens": 0.8779168891741339,
    "pr_ens": 0.4131776524021493,
-   "roc_prot": 0.8654676434589076,
-   "pr_prot": 0.5412650036484347,
+   "roc_prot_seed": 0.8485250079227087,
+   "pr_prot_seed": 0.5080891398917371,
+   "roc_prot_ens": 0.8654676434589076,
+   "pr_prot_ens": 0.5412650036484347,
    "n_prot_scored": 73
   },
   "csb_cryptic_gates": {

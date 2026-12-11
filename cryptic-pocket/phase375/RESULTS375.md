@@ -82,6 +82,12 @@ including the CryptoBench chains whose field was left null. Anything reading `cl
 
 ## 7. What could not be re-read, and one real gap
 
+> **B1 and B2 closed, Phase 377.** The scoring run was done against both dumps. Phase 277d's pooled csb
+> `[clean]` is **0.7844 on 25 chains** (was 0.7573 on 16) and its protein ROC is **0.7777**, reproducing
+> this section's csv-derived value exactly from an independent route. Phase 311's `csb_cryptic_clean` is
+> **0.8011** (was 0.7730) and its `pocketminer_clean` **falls to 0.8772** (was 0.9469), below its own
+> all-chain 0.9261. See `phase377/RESULTS377.md`.
+
 - **B1, Phase 277d's pooled residue metrics on the clean subset** (`phase277_csb_pooled_per_seed.csv`,
   pooled ROC 0.7573 on 16 chains). Needs Phase 277d's residue predictions, which are off this machine.
   Its protein-level counterpart is §2 above, and it moved from 0.7403 to 0.7777, so the pooled figure

@@ -56,6 +56,14 @@ chains and its `[clean]` row has 6 proteins, so all 6 old-clean chains were usab
 unusable chain is among the 3 newly clean is not determinable from local artifacts, so the corrected
 metric population is **8 or 9**, not certainly 9. Whoever reruns the scoring should check that first.
 
+> **Resolved, Phase 377: it is 9.** `1btp` is the unusable 35th chain and is absent from both prediction
+> dumps; all 3 newly clean chains are present. That phase also found a second defect this one missed:
+> `pm_leak` keys 6 of its 35 chains with no chain letter, and both analysis scripts join with
+> `.get(key, True)`, so 5 of the 34 usable chains never matched and were counted as leaked. `4ape` — one
+> of the 3 flipped here — is among them, so the key bug alone cost one chain from the clean group.
+> Rescored, PocketMiner's homology-clean ROC is **0.8772 on 9 chains**, down from the published 0.9469 on
+> 6 and below its own all-chain figure. See `phase377/RESULTS377.md`.
+
 ## 4. Where the flag audit now stands
 
 Every flag set in the repository has been re-screened against the pool the training log records:
