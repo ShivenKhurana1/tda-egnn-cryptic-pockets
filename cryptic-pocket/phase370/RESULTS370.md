@@ -109,7 +109,9 @@ which also explains why Phase 367's pRMSD proxy and voxel severity carried no si
   [+0.050, +0.128] to +0.015 [−0.053, +0.085], so it is not established on homology-clean cryptic
   chains. The guard and the ENM openness premise are unaffected. See `phase371/RESULTS371.md`.
 - Enlarging the homology-clean cryptic set is now the binding constraint: 32 chains across both
-  cohorts, with a ±0.17 interval at that size.
+  cohorts, with a ±0.17 interval at that size. **Phase 372 revised this down to 26**: 6 of the 16
+  CryptoBench chains assumed clean by construction measure as leaked under this project's own
+  mmseqs2 criterion, 4 of them against CryptoBench train itself.
 
 ## Files
 

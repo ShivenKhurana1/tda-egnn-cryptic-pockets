@@ -7,6 +7,10 @@ import numpy as np
 CP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda p: json.load(open(os.path.join(CP, p)))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(CP, "phase371/p371_recheck.json")
+# Optional second argument: phase372_homology.json, which replaces the construction argument for the
+# 16 CryptoBench chains with a measured mmseqs2 flag. Without it the CryptoBench 16 are all clean,
+# which is what Phase 371 reported and Phase 372 then showed to be wrong for 6 of them.
+MEAS = json.load(open(sys.argv[2]))["cbtest_leak"] if len(sys.argv) > 2 else None
 
 # ---- the clean / leaked split ----------------------------------------------------------------
 # these keys are upper case, and so are the benchmark-set keys in p327b and p326_rows
@@ -18,20 +22,26 @@ GRP, SRC = {}, {}
 for r in P327:
     k = r["key"]; SRC[k] = r["source"]
     if r["source"] == "CryptoBench test":
-        GRP[k] = "clean"                       # clean by construction, see prereg371.md
+        if MEAS is None:
+            GRP[k] = "clean"                   # clean by construction, see prereg371.md
+        else:
+            assert k in MEAS, k
+            GRP[k] = "leaked" if MEAS[k] else "clean"
     else:
         assert k.upper() in HOM, k
         GRP[k] = "leaked" if HOM[k.upper()] else "clean"
 ALL = sorted(GRP)
 CLEAN = [k for k in ALL if GRP[k] == "clean"]
 LEAK = [k for k in ALL if GRP[k] == "leaked"]
-if len(CLEAN) != 32 or len(LEAK) != 82:
-    sys.exit("ABORT: clean %d / leaked %d, expected 32 / 82 -- the split is not what the prereg "
-             "describes, refusing to report" % (len(CLEAN), len(LEAK)))
+EXP = (26, 88) if MEAS is not None else (32, 82)
+if (len(CLEAN), len(LEAK)) != EXP:
+    sys.exit("ABORT: clean %d / leaked %d, expected %d / %d -- the split is not what the prereg "
+             "describes, refusing to report" % (len(CLEAN), len(LEAK), *EXP))
 CB16 = [k for k in CLEAN if SRC[k] == "CryptoBench test"]
 CSB16 = [k for k in CLEAN if SRC[k] == "benchmark set"]
 print("strict 114 = %d clean + %d leaked" % (len(CLEAN), len(LEAK)))
-print("  clean: %d CryptoBench test16 (by construction) + %d benchmark csb_leak False" % (len(CB16), len(CSB16)))
+print("  clean: %d of the CryptoBench test16 (%s) + %d benchmark chains with csb_leak False"
+      % (len(CB16), "measured, Phase 372" if MEAS is not None else "by construction", len(CSB16)))
 
 B = 10000
 IDX = {}                                        # one resample matrix per group, shared by every metric
@@ -71,8 +81,8 @@ def row(name, vals, den=None, agg="mean", keep=None):
         v = "survives"
     else:
         v = "not established"
-    out = dict(name=name, strict114=la, strict114_ci=[lo_a, hi_a], clean32=lc, clean32_ci=[lo_c, hi_c],
-               leaked82=ll, leaked82_ci=[lo_l, hi_l], diff=float(dp), diff_ci=[dlo, dhi],
+    out = dict(name=name, strict114=la, strict114_ci=[lo_a, hi_a], clean=lc, clean_ci=[lo_c, hi_c],
+               leaked=ll, leaked_ci=[lo_l, hi_l], diff=float(dp), diff_ci=[dlo, dhi],
                half_width=float(half), verdict=v)
     print("  %-30s strict %7.4f [%7.4f,%7.4f]  clean %7.4f [%7.4f,%7.4f]  leaked %7.4f  diff %+.4f [%+.4f,%+.4f]  %s"
           % (name, la, lo_a, hi_a, lc, lo_c, hi_c, ll, dp, dlo, dhi, v))
@@ -102,7 +112,7 @@ res["C3_top3_size"] = row("mean top-3 pocket size", size)
 res["C3_top3_precision"] = row("top-3 site precision", nsite, den=npok)
 res["C3_p20"] = row("top-20 residue precision", p20)
 res["C3_guard_holds"] = {}
-for g, ks in (("strict114", ALL), ("clean32", CLEAN), ("leaked82", LEAK)):
+for g, ks in (("strict114", ALL), ("clean", CLEAN), ("leaked", LEAK)):
     j = np.array([POS[k] for k in ks])
     res["C3_guard_holds"][g] = bool(size[j].mean() <= 25 and nsite[j].sum() / npok[j].sum() >= 0.8 * p20[j].mean())
 print("  guard holds:", res["C3_guard_holds"])
@@ -146,26 +156,27 @@ res["C9_median_rho"] = row("median ENM rho", rho, agg="median")
 res["C9_median_rho"]["n"] = [len(sub), len(CLEAN), len(LEAK)]
 res["C9_median_rho"]["premise_holds"] = dict(
     strict114=bool(res["C9_median_rho"]["strict114_ci"][1] < 0),
-    clean32=bool(res["C9_median_rho"]["clean32_ci"][1] < 0),
-    leaked82=bool(res["C9_median_rho"]["leaked82_ci"][1] < 0))
+    clean=bool(res["C9_median_rho"]["clean_ci"][1] < 0),
+    leaked=bool(res["C9_median_rho"]["leaked_ci"][1] < 0))
 print("  anti-correlation premise holds:", res["C9_median_rho"]["premise_holds"])
 POS, ALL, CLEAN, LEAK = _POS, ALL_, CLEAN_, LEAK_
 
 # ---- the two halves of the clean 32, for the record ------------------------------------------
-print("\nthe clean 32 split by cohort (16 CryptoBench, 16 benchmark), for the record:")
-res["clean32_by_cohort"] = {}
+print("\nthe clean group split by cohort, for the record:")
+res["clean_by_cohort"] = {}
 for nm, vals in (("success3", s3), ("success1", s1), ("auc", auc)):
     a = boot(CB16, vals)[:3]; b = boot(CSB16, vals)[:3]
-    res["clean32_by_cohort"][nm] = dict(cryptobench16=a[0], cryptobench16_ci=list(a[1:]),
-                                        csb_clean16=b[0], csb_clean16_ci=list(b[1:]))
-    print("  %-10s CryptoBench16 %.4f [%.4f, %.4f]   csb-clean16 %.4f [%.4f, %.4f]" % (nm, *a, *b))
+    res["clean_by_cohort"][nm] = dict(n=[len(CB16), len(CSB16)], cryptobench_clean=a[0],
+                                      cryptobench_clean_ci=list(a[1:]), csb_clean16=b[0], csb_clean16_ci=list(b[1:]))
+    print("  %-10s CryptoBench clean (n=%d) %.4f [%.4f, %.4f]   csb-clean (n=%d) %.4f [%.4f, %.4f]"
+          % (nm, len(CB16), *a, len(CSB16), *b))
 
 # ---- the confound control: clean vs leaked inside the benchmark cohort alone -----------------
-# the clean 32 is half CryptoBench, a cohort that differs from the benchmark set in annotation
+# the clean group is half CryptoBench, a cohort that differs from the benchmark set in annotation
 # convention (Phase 370: longer chains, half the positive rate, smaller sites, some multi-site).
 # Comparing the 16 clean benchmark chains with the 82 leaked ones holds the cohort fixed.
 hit20 = A(lambda k: P326[k]["hit20"]); far = A(lambda k: CLS[k] == "far")
-print("\nconfound control, within the benchmark cohort only (16 clean vs 82 leaked):")
+print("\nconfound control, within the benchmark cohort only (16 clean vs 82 leaked; unaffected by the\n  Phase 372 measurement, which touches only CryptoBench chains):")
 _ALL, _CLEAN = ALL, CLEAN
 ALL, CLEAN = CSB16 + LEAK, CSB16
 res["within_csb98"] = {}
@@ -181,12 +192,14 @@ sp2 = {k: P326[k]["site_p2r"] for k in sorted(GRP)}
 res["C6_threshold_breakdown"] = {g: dict(n=len(ks), mean=float(np.mean([sp2[k] for k in ks])),
                                          median=float(np.median([sp2[k] for k in ks])),
                                          share_below_0_06255=float(np.mean([sp2[k] < 0.06255 for k in ks])))
-                                 for g, ks in (("strict114", sorted(GRP)), ("cryptobench16", CB16),
+                                 for g, ks in (("strict114", sorted(GRP)), ("cryptobench_clean", CB16),
                                                ("benchmark98", [k for k in sorted(GRP) if SRC[k] == "benchmark set"]))}
 print("\nC6 footnote, share of chains below the Phase 327b flag threshold 0.06255:")
 for g, d in res["C6_threshold_breakdown"].items():
     print("  %-14s n=%3d  mean %.4f  median %.4f  share below %.3f" % (g, d["n"], d["mean"], d["median"], d["share_below_0_06255"]))
 
+res["split_source"] = ("measured: phase372 mmseqs2 flags for the CryptoBench 16" if MEAS is not None
+                       else "Phase 371 as reported: the CryptoBench 16 clean by construction")
 res["meta"] = dict(n_clean=len(CLEAN), n_leaked=len(LEAK), clean=CLEAN, leaked=LEAK,
                    cryptobench16=CB16, csb_clean16=CSB16, bootstrap=B, seed=0,
                    out_of_scope=("the arms refuted in Phases 331-358 were scored off this machine and only "

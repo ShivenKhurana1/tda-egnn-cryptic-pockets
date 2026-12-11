@@ -18,6 +18,14 @@ its own train split against test at 30% identity, and the checkpoints the deploy
 homologous to a CryptoBench val/test chain. mmseqs2 was never run on those 16 against the pool, so
 this is an argument from how the pool was made. It is the one assumption the phase does not test.
 
+> **Correction (Phase 372).** That measurement has now been made and the assumption is wrong for
+> **6 of the 16** (`1bzj_A`, `2rfj_B`, `2w8n_A`, `5tvi_V`, `6n5j_B`, `7f2m_B`), four of them
+> homologous to CryptoBench *train* chains. The clean group is **26**, not 32. Every verdict in this
+> phase is unchanged and every number moves slightly further against the model: top-3 success 0.500
+> [0.308, 0.692], residue AUC 0.700, margin over apo P2Rank +0.002 [−0.074, +0.079]. The §4 confound
+> control is untouched, since it uses no CryptoBench chain. See `phase372/RESULTS372.md`, and
+> `phase372/p372_recheck_measured.json` for every number recomputed.
+
 **Power, stated in the prereg before the numbers:** at n = 32 the minimum detectable difference is
 about ±0.18. Nothing here refutes a conclusion. "Not established" means the interval is too wide,
 not that the two groups are alike.
@@ -167,6 +175,13 @@ Re-running the refuted arms on the clean 32 is the follow-up this phase does not
    pool was built rather than by measurement. Enlarging the homology-clean cryptic set, and running
    mmseqs2 on the CryptoBench 16 against the Phase 266a pool to replace that argument with a
    number, are the two cheapest things that would make this phase firmer.
+
+   **Done, Phase 372:** the mmseqs2 run refuted the construction argument for 6 of the 16, so this
+   rests on 26 chains, and the headline is 0.500 [0.308, 0.692]. It also found that 49 of the 182
+   CryptoBench test chains (27%) are leaked under the project's own criterion, which puts the
+   "test other" and 760-chain CV instruments of Phases 325-358 in the same position this phase put
+   the strict 114. Enlarging the homology-clean cryptic set remains open and is now the only one of
+   the two left.
 
 ## Files
 

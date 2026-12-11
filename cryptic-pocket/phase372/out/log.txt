@@ -1,0 +1,31 @@
+[{"stream_name":"stderr","time":12.125131515,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":12.125202631,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":13.675682704,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.675720044,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.675726423,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.675729877,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":14.568566163,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":14.568600362,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":14.568606662,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":14.568611915,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":67.881775925,"data":"CryptoBench train chains: 700  test chains: 182\n"}
+,{"stream_name":"stdout","time":124.444431688,"data":"pretraining pool chains (post-266a exclusion): 7339\n"}
+,{"stream_name":"stdout","time":182.161291272,"data":"benchmark cryptic apo sequences: 98\n"}
+,{"stream_name":"stdout","time":208.273090894,"data":"\n"}
+,{"stream_name":"stdout","time":208.273144543,"data":"CryptoBench test split: 49/182 have a \u003e=30% identity homolog in CryptoBench-train or the Phase 266a pool\n"}
+,{"stream_name":"stdout","time":208.273153128,"data":"  of which the 16 strict cryptic chains of the strict 114: 6/16 leaked -\u003e ['1bzj_A', '2rfj_B', '2w8n_A', '5tvi_V', '6n5j_B', '7f2m_B']\n"}
+,{"stream_name":"stdout","time":208.273159344,"data":"  CB16 keys not found in the CryptoBench test split: []\n"}
+,{"stream_name":"stdout","time":208.273165761,"data":"\n"}
+,{"stream_name":"stdout","time":208.273171407,"data":"REPRODUCTION GATE, benchmark cryptic subset: 82/98 leaked (Phase 277c: 82/98)\n"}
+,{"stream_name":"stdout","time":208.273177694,"data":"\n"}
+,{"stream_name":"stdout","time":208.273183116,"data":"gate passed: True\n"}
+,{"stream_name":"stdout","time":208.273189368,"data":"saved -\u003e phase372_homology.json\n"}
+,{"stream_name":"stderr","time":214.543127748,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":214.543163276,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":214.781872303,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":214.78190283,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":215.705081822,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":215.803774507,"data":"[NbConvertApp] Writing 14181 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":218.978246419,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":219.705412785,"data":"[NbConvertApp] Writing 329170 bytes to __results__.html\n"}
+]
