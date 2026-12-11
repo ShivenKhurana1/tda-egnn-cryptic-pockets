@@ -87,6 +87,12 @@ including the CryptoBench chains whose field was left null. Anything reading `cl
   Its protein-level counterpart is §2 above, and it moved from 0.7403 to 0.7777, so the pooled figure
   will move similarly.
 - **B2, `phase311_summary.json`** stores `csb_cryptic_clean` and `pocketminer_clean` as aggregates only.
+> **B3 closed, Phase 376.** The re-screen ran: **26 of 35 leaked, not 29**, and the clean group is **9
+> chains, not 6** — `2zkuB`, `4ape` and `4v38A` flip, each leaked solely on a witness among the 335
+> removed chains. All three gates passed, including a cross-kernel check that reproduced Phase 374's
+> 73/98 exactly. The corrected *metrics* are still not available: Phase 277d's and Phase 311's residue
+> predictions are off this machine and were not estimated. See `phase376/RESULTS376.md`.
+
 - **B3, `pm_leak` — the PocketMiner flags, and this is the one real gap.** 35 chains, 29 leaked, 6 clean,
   produced by the same Phase 277c screen against the same 7,339-chain pool, and **never re-screened**:
   those queries were not in the Phase 374 run. Phase 277d reports `[clean] 6 proteins, pooled ROC 0.9198`

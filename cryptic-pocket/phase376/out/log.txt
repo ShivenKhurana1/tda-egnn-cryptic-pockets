@@ -1,0 +1,45 @@
+[{"stream_name":"stderr","time":8.85107838,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.851145834,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.113515811,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.113551879,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.11355776,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.113569292,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.921835821,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.921891014,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.921919941,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.921924424,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":62.004106922,"data":"CryptoBench train chains: 700\n"}
+,{"stream_name":"stdout","time":128.544607798,"data":"POOL7004 7004 + EXTRA335 335 = 7339 (Phase 277c screened 7339)\n"}
+,{"stream_name":"stdout","time":128.544646156,"data":"GATE 1 PASSED: pool partition is 7,004 trained-on + 335 never trained on\n"}
+,{"stream_name":"stdout","time":137.898629007,"data":"PocketMiner test sequences: 35\n"}
+,{"stream_name":"stdout","time":137.898674478,"data":"  keys in the stored pm_leak but not re-derived: []\n"}
+,{"stream_name":"stdout","time":137.898681046,"data":"  keys re-derived but not in the stored pm_leak: []\n"}
+,{"stream_name":"stdout","time":190.279831717,"data":"benchmark cryptic apo sequences: 98\n"}
+,{"stream_name":"stdout","time":192.944924824,"data":"clustering 8172 sequences\n"}
+,{"stream_name":"stdout","time":213.79005109,"data":"clusters: 7393\n"}
+,{"stream_name":"stdout","time":213.790096875,"data":"\n"}
+,{"stream_name":"stdout","time":213.790109198,"data":"GATE 2, reading (a) against the stored Phase 277c flags:\n"}
+,{"stream_name":"stdout","time":213.790113685,"data":"  PocketMiner: 29/35 leaked (stored: 29/35), mismatching chains: 0 []\n"}
+,{"stream_name":"stdout","time":213.790118131,"data":"  benchmark:   82/98 leaked (stored: 82/98), mismatching chains: 0 []\n"}
+,{"stream_name":"stdout","time":213.790123131,"data":"  GATE 2: PASSED\n"}
+,{"stream_name":"stdout","time":213.790155987,"data":"GATE 3, reading (b) against Phase 374's corrected benchmark flags:\n"}
+,{"stream_name":"stdout","time":213.790162876,"data":"  benchmark:   73/98 leaked (Phase 374: 73/98), mismatching chains: 0 []\n"}
+,{"stream_name":"stdout","time":213.790169503,"data":"  GATE 3: PASSED\n"}
+,{"stream_name":"stdout","time":213.790175676,"data":"\n"}
+,{"stream_name":"stdout","time":213.790181225,"data":"CORRECTED, screening only against the 7,004 chains the checkpoints trained on:\n"}
+,{"stream_name":"stdout","time":213.790327117,"data":"  PocketMiner: 26/35 leaked, down from 29 -- 3 flip to clean\n"}
+,{"stream_name":"stdout","time":213.7903427,"data":"  clean group: 9 chains, up from 6\n"}
+,{"stream_name":"stdout","time":213.79037432,"data":"  flipped: ['2zkuB', '4ape', '4v38A']\n"}
+,{"stream_name":"stdout","time":213.790379627,"data":"  clean under the corrected screen: ['1kx9B', '2fd7A', '2zkuB', '3nx1A', '3ugkA', '4ape', '4i92A', '4tqlA', '4v38A']\n"}
+,{"stream_name":"stdout","time":213.790384455,"data":"  of the still-leaked, 14 have a CryptoBench-train witness\n"}
+,{"stream_name":"stdout","time":213.790389013,"data":"\n"}
+,{"stream_name":"stdout","time":213.790393279,"data":"saved -\u003e phase376_homology.json\n"}
+,{"stream_name":"stderr","time":220.915642051,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":220.915677939,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":221.160973272,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":221.161010757,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":222.170812865,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":222.267728563,"data":"[NbConvertApp] Writing 25499 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":225.614558516,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":226.430554389,"data":"[NbConvertApp] Writing 362850 bytes to __results__.html\n"}
+]

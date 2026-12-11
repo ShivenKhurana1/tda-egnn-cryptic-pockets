@@ -20,7 +20,11 @@
   0.3989 (was 0.3744); clean-minus-leaked ROC -0.063 [-0.134, +0.006], which no longer clears zero.
   The pooled [clean] rows cannot be recomputed here -- Phase 277d's residue predictions are not on
   this machine -- but they move in the same direction.
-  pocketminer [clean] (6 proteins) rests on pm_leak, which has NEVER been re-screened; those 35
-  queries were not in the Phase 374 run. The clean group can only grow from 6. Treat both PocketMiner
-  [clean] rows as unverified.
+  pocketminer [clean] (6 proteins) rests on pm_leak, re-screened in Phase 376: 26 of 35 leaked, not
+  29, and the clean group is 9 chains -- 2zkuB, 4ape and 4v38A flip, each having been leaked solely on
+  a witness among the 335 chains Phase 251 removed. Both PocketMiner [clean] rows above are therefore
+  computed over the wrong 6 chains. They cannot be recomputed here (Phase 277d's residue predictions
+  are not on this machine) and are NOT estimated; read them as "6 of 35, superseded screen". Note also
+  that Phase 277d used 34 usable of 35, so the corrected clean population is 8 or 9 depending on which
+  chain was unusable -- check that before rescoring.
   See phase375/RESULTS375.md and phase374/RESULTS374.md.
