@@ -104,6 +104,16 @@ Two readings of this, and both belong in the record:
 | oracle top-3 (pool ceiling) | 0.860 [0.789, 0.921] | 0.656 [0.500, 0.813] | 0.939 | −0.283 [−0.458, −0.114] | differs |
 | oracle gain over top-3 | 0.167 | 0.125 | 0.183 | −0.058 [−0.194, +0.090] | not established |
 
+>
+> **Correction (Phase 373).** The "oracle top-3" row here, and the `near_recovered` note in
+> `recheck371.py`, are the **pool ceiling**: hit-or-near. Phase 335's published oracle is lower — it
+> applies a `near_recovered` that Phase 335 *measured* at 0.737 on strict (0.933 on test other), giving
+> 0.816 on the 114. That rate is not stored per chain, so the clean subsets' true oracle cannot be
+> measured from local data; carrying the published rate across gives about 0.613 on the clean 26. Both
+> columns above are the same definition, so the comparison and the conclusion below stand; what was wrong
+> was my note claiming `near_recovered` is 1.0 by construction, which is true only of the hit-or-near
+> definition and not of Phase 335's. See `phase373/RESULTS373.md` §6.
+
 "hit" is by definition the same event as top-3 success, so that row is not independent evidence.
 "Differs" here replaces the prereg's "leakage-driven" label where the sign makes that wording
 wrong: more clean chains are *far*, which is worse, not leakage-driven performance.
@@ -182,6 +192,14 @@ Re-running the refuted arms on the clean 32 is the follow-up this phase does not
    "test other" and 760-chain CV instruments of Phases 325-358 in the same position this phase put
    the strict 114. Enlarging the homology-clean cryptic set remains open and is now the only one of
    the two left.
+
+   **Done, Phase 373** for the "test other" instrument: 43 of its 166 chains are leaked, but unlike
+   here the screen barely moves it — top-3 success 0.777 to 0.781 [0.707, 0.854], residue AUC 0.894 to
+   0.884, the guard and the ENM premise intact, and the clean and leaked halves matched on the Phase 370
+   covariates. The margin over apo P2Rank is the one real shift, +0.131 leaked to +0.086 [+0.059,
+   +0.111] clean, and it stays clear of zero there while it does not here. Phase 373 also found, with
+   both sides screened, that the cryptic-minus-general gap is **larger** than the repo reports: +0.281
+   [+0.080, +0.483] at top-3 against a published +0.084 that never cleared zero.
 
 ## Files
 

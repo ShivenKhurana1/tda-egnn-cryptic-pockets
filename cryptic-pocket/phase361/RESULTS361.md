@@ -34,6 +34,14 @@ Matching the wrong subgroup is what let a miscalibrated reimplementation pass as
 `529c2a2`. A reproduction check has to name the chain population it is checking against, not just a
 range of numbers from the same phase.
 
+> **Confirmed against a homology-clean comparator (Phase 373).** Phase 372 found that 43 of the 166 "test
+> other" chains carry a >=30% identity training homolog. On the clean 123 the comparator is **0.569 /
+> 0.781**, against the 0.572 / 0.777 this table uses — the bar does not move. And with both groups
+> screened the same way, the strict-vs-test-other gap is **larger**, not smaller: +0.281 [+0.080, +0.483]
+> at top-3 on clean chains, where the published 166-vs-114 gap of +0.084 never cleared zero. The
+> "wrong subgroup" this phase identified was wrong by more than it could show at the time. See
+> `phase373/RESULTS373.md` §4-5.
+
 ## Protocol
 
 Fixed in `scope361.md` before any test number existed: tune on the 60-chain val split (disjoint from

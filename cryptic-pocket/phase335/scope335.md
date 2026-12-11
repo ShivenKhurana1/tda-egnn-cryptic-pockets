@@ -142,7 +142,19 @@ GATE PASSES as written: K1, oracle gain on CV +0.129 against a 0.02 bar; K2, 0.9
 > third of clean chains are failures of detection rather than of ranking. The headroom this phase
 > sized at +0.123 is +0.125 on clean chains, but it is no longer the larger loss. See
 > `phase371/RESULTS371.md` §5.
+>
+> **Clarification (Phase 373).** That 0.656 is the **pool ceiling**, hit-or-near, so it belongs against
+> this table's own pool ceiling of 0.860 on the 114, not against the 0.816 in the last column. The 0.816
+> applies the measured `near_recovered` of 0.737, which is not stored per chain and so cannot be split by
+> homology from local data. Carrying that rate across gives about 0.613 on the clean 26. The direction of
+> the correction above is unaffected under either definition. See `phase373/RESULTS373.md` §6.
 | test other | 166 | 0.777 | 0.090 | 0.133 | 0.861 |
+
+> **Checked and confirmed (Phase 373).** 43 of these 166 chains carry a >=30% identity training homolog
+> (Phase 372's measured flags). On the clean 123 the classes are 0.780 hit / 0.098 near / 0.122 far and
+> the pool ceiling is 0.878 [0.821, 0.935], against 0.868 on all 166 — a difference of +0.041 [-0.078,
+> +0.166]. This row is robust to the screen that hollowed out the strict row above. See
+> `phase373/RESULTS373.md`.
 
 Correction. This scope claimed re-centring's ceiling is overlap@3, about 0.85 on strict. That is wrong. The measured ceiling with a
 label-reading oracle is 0.816 on strict, because 0.263 of the strict near set cannot be brought under 8 A even by an oracle that picks

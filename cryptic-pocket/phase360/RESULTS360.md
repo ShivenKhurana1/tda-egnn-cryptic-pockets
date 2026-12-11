@@ -57,6 +57,11 @@ grouping behaves like it.
 > reimplementation was 7 points low at k=1, and its 28-residue pockets against Phase 327's median of 8
 > were conclusive on their own. Matching a range without naming the chain population it belongs to is
 > what let this pass.
+>
+> **The comparator itself has now been screened (Phase 373).** 43 of those 166 "test other" chains carry
+> a >=30% identity training homolog, but on the clean 123 the bar is 0.569 / 0.781 — within a fifth of a
+> point of the 0.572 / 0.777 used here. The correction above holds against a homology-clean comparator,
+> and the gap between the two groups is in fact wider than these figures show.
 
 ### A frame bug caught before it produced numbers
 

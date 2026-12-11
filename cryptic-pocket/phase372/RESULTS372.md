@@ -100,6 +100,11 @@ interval of [0.100, 0.700] and nothing should be read into the gap.
    live on that split, and neither has ever been screened this way. Whatever those instruments
    measure, it is not homology-clean generalisation for roughly a quarter of their chains. This is
    the larger finding here and it is not something Phase 371 anticipated.
+
+   **Done, Phase 373** for the "test other" 166: its clean 123 reproduces the published figures to
+   within half a point on every conclusion, so that instrument survives the screen the strict 114 failed.
+   The 760-chain CV instrument is still unscreened, and a pool-only screen is the only one that would
+   mean anything there, since those chains are CryptoBench train.
 3. **CryptoBench's published train/test split does not meet this project's leakage standard.** Any
    number quoted on CryptoBench test, by this project or by anyone comparing against it, carries
    that caveat.

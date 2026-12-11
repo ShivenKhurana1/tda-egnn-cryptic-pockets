@@ -1,0 +1,940 @@
+{
+ "T1_success3": {
+  "name": "top-3 success",
+  "published166": 0.7771084337349398,
+  "published166_ci": [
+   0.7108433734939759,
+   0.8373493975903614
+  ],
+  "clean": 0.7804878048780488,
+  "clean_ci": [
+   0.7073170731707317,
+   0.8536585365853658
+  ],
+  "leaked": 0.7674418604651163,
+  "leaked_ci": [
+   0.6505813953488377,
+   0.8837209302325582
+  ],
+  "diff": 0.013045944412932498,
+  "diff_ci": [
+   -0.12875779920589903,
+   0.15957647948572518
+  ],
+  "half_width": 0.1441671393458121,
+  "verdict": "not established"
+ },
+ "T2_success1": {
+  "name": "top-1 success",
+  "published166": 0.572289156626506,
+  "published166_ci": [
+   0.4939759036144578,
+   0.6445783132530121
+  ],
+  "clean": 0.5691056910569106,
+  "clean_ci": [
+   0.4796747967479675,
+   0.6585365853658537
+  ],
+  "leaked": 0.5813953488372093,
+  "leaked_ci": [
+   0.4418604651162791,
+   0.7209302325581395
+  ],
+  "diff": -0.01228965778029878,
+  "diff_ci": [
+   -0.1784836453015693,
+   0.1586311211949329
+  ],
+  "half_width": 0.1685573832482511,
+  "verdict": "not established"
+ },
+ "T3_top3_size": {
+  "name": "mean top-3 pocket size",
+  "published166": 10.03413654618474,
+  "published166_ci": [
+   9.682705823293174,
+   10.41566265060241
+  ],
+  "clean": 9.681571815718156,
+  "clean_ci": [
+   9.340108401084011,
+   10.028455284552846
+  ],
+  "leaked": 11.042635658914728,
+  "leaked_ci": [
+   10.170542635658915,
+   12.104748062015501
+  ],
+  "diff": -1.3610638431965718,
+  "diff_ci": [
+   -2.467703409592233,
+   -0.41688173567782166
+  ],
+  "half_width": 1.0254108369572057,
+  "verdict": "leakage-driven"
+ },
+ "T3_top3_precision": {
+  "name": "top-3 site precision",
+  "published166": 0.3766999093381686,
+  "published166_ci": [
+   0.3394430025002898,
+   0.41359212545070473
+  ],
+  "clean": 0.3696054254007398,
+  "clean_ci": [
+   0.32796007208511585,
+   0.41090407360065556
+  ],
+  "leaked": 0.3964041095890411,
+  "leaked_ci": [
+   0.3182531065005234,
+   0.4744737107936662
+  ],
+  "diff": -0.02679868418830128,
+  "diff_ci": [
+   -0.11370777413132434,
+   0.060192117022080285
+  ],
+  "half_width": 0.08694994557670231,
+  "verdict": "survives"
+ },
+ "T7_p20": {
+  "name": "top-20 residue precision",
+  "published166": 0.43343373493975906,
+  "published166_ci": [
+   0.3909638554216867,
+   0.4756024096385543
+  ],
+  "clean": 0.42357723577235773,
+  "clean_ci": [
+   0.37560975609756103,
+   0.4711483739837397
+  ],
+  "leaked": 0.4616279069767442,
+  "leaked_ci": [
+   0.3732558139534884,
+   0.5488372093023256
+  ],
+  "diff": -0.03805067120438649,
+  "diff_ci": [
+   -0.1388736055965211,
+   0.060950794100964115
+  ],
+  "half_width": 0.09991219984874261,
+  "verdict": "survives"
+ },
+ "T3_guard_holds": {
+  "published166": true,
+  "clean": true,
+  "leaked": true
+ },
+ "T4_auc": {
+  "name": "residue AUC",
+  "published166": 0.8942866655616535,
+  "published166_ci": [
+   0.8679681501103877,
+   0.9181005566809128
+  ],
+  "clean": 0.8840538830901198,
+  "clean_ci": [
+   0.8513321248705018,
+   0.9138189130479745
+  ],
+  "leaked": 0.9235571828639471,
+  "leaked_ci": [
+   0.8908679050683068,
+   0.9524076993286281
+  ],
+  "diff": -0.03950329977382727,
+  "diff_ci": [
+   -0.08398625465102066,
+   0.0037218011525372067
+  ],
+  "half_width": 0.04385402790177893,
+  "verdict": "survives"
+ },
+ "T5_auc_p2rank": {
+  "name": "apo P2Rank residue AUC",
+  "published166": 0.7967178288256892,
+  "published166_ci": [
+   0.7749275914992971,
+   0.817497809961084
+  ],
+  "clean": 0.7982955573894949,
+  "clean_ci": [
+   0.7725217032157978,
+   0.8225994901626714
+  ],
+  "leaked": 0.7922047913059653,
+  "leaked_ci": [
+   0.7506459351326272,
+   0.8311832118246083
+  ],
+  "diff": 0.006090766083529542,
+  "diff_ci": [
+   -0.04036243354410862,
+   0.05342997544097935
+  ],
+  "half_width": 0.04689620449254399,
+  "verdict": "survives"
+ },
+ "T5_auc_minus_p2rank": {
+  "name": "AUC minus P2Rank, paired",
+  "published166": 0.09756883673596425,
+  "published166_ci": [
+   0.07557758772658119,
+   0.11822905205772645
+  ],
+  "clean": 0.0857583257006248,
+  "clean_ci": [
+   0.05868880792959674,
+   0.11133350804948226
+  ],
+  "leaked": 0.1313523915579818,
+  "leaked_ci": [
+   0.10203744466247583,
+   0.16113362285173205
+  ],
+  "diff": -0.04559406585735701,
+  "diff_ci": [
+   -0.08594365148112842,
+   -0.006516774016723125
+  ],
+  "half_width": 0.03971343873220265,
+  "verdict": "differs, clean level inside the published interval"
+ },
+ "T6_hit20": {
+  "name": "hit@20",
+  "published166": 0.8614457831325302,
+  "published166_ci": [
+   0.8072289156626506,
+   0.9096385542168675
+  ],
+  "clean": 0.8699186991869918,
+  "clean_ci": [
+   0.8048780487804879,
+   0.926829268292683
+  ],
+  "leaked": 0.8372093023255814,
+  "leaked_ci": [
+   0.7209302325581395,
+   0.9302325581395349
+  ],
+  "diff": 0.03270939686141039,
+  "diff_ci": [
+   -0.08583853280393261,
+   0.15825297787861603
+  ],
+  "half_width": 0.12204575534127432,
+  "verdict": "not established"
+ },
+ "site_p2rank": {
+  "name": "mean site P2Rank probability",
+  "published166": 0.2250414238215725,
+  "published166_ci": [
+   0.19384935871736247,
+   0.2584373333983377
+  ],
+  "clean": 0.22073706295649836,
+  "clean_ci": [
+   0.1853209307542397,
+   0.258589471846101
+  ],
+  "leaked": 0.2373538979239941,
+  "leaked_ci": [
+   0.17696877409703482,
+   0.3031152469721801
+  ],
+  "diff": -0.016616834967495747,
+  "diff_ci": [
+   -0.09119845512688726,
+   0.053828688546515194
+  ],
+  "half_width": 0.07251357183670123,
+  "verdict": "survives"
+ },
+ "T8_share_hit": {
+  "name": "share hit",
+  "published166": 0.7771084337349398,
+  "published166_ci": [
+   0.7108433734939759,
+   0.8373493975903614
+  ],
+  "clean": 0.7804878048780488,
+  "clean_ci": [
+   0.7073170731707317,
+   0.8536585365853658
+  ],
+  "leaked": 0.7674418604651163,
+  "leaked_ci": [
+   0.6505813953488377,
+   0.8837209302325582
+  ],
+  "diff": 0.013045944412932498,
+  "diff_ci": [
+   -0.12875779920589903,
+   0.15957647948572518
+  ],
+  "half_width": 0.1441671393458121,
+  "verdict": "not established"
+ },
+ "T8_share_near": {
+  "name": "share near",
+  "published166": 0.09036144578313253,
+  "published166_ci": [
+   0.04819277108433735,
+   0.13855421686746988
+  ],
+  "clean": 0.0975609756097561,
+  "clean_ci": [
+   0.04878048780487805,
+   0.15447154471544716
+  ],
+  "leaked": 0.06976744186046512,
+  "leaked_ci": [
+   0.0,
+   0.13953488372093023
+  ],
+  "diff": 0.027793533749290986,
+  "diff_ci": [
+   -0.0663925127623369,
+   0.11495556816033277
+  ],
+  "half_width": 0.09067404046133484,
+  "verdict": "survives"
+ },
+ "T8_share_far": {
+  "name": "share far",
+  "published166": 0.13253012048192772,
+  "published166_ci": [
+   0.08433734939759036,
+   0.18674698795180722
+  ],
+  "clean": 0.12195121951219512,
+  "clean_ci": [
+   0.06504065040650407,
+   0.17886178861788618
+  ],
+  "leaked": 0.16279069767441862,
+  "leaked_ci": [
+   0.06976744186046512,
+   0.27906976744186046
+  ],
+  "diff": -0.0408394781622235,
+  "diff_ci": [
+   -0.16638305917942903,
+   0.0777084515031197
+  ],
+  "half_width": 0.12204575534127436,
+  "verdict": "not established"
+ },
+ "T8_oracle_success3": {
+  "name": "oracle top-3",
+  "published166": 0.8674698795180723,
+  "published166_ci": [
+   0.8132530120481928,
+   0.9156626506024096
+  ],
+  "clean": 0.8780487804878049,
+  "clean_ci": [
+   0.8211382113821138,
+   0.9349593495934959
+  ],
+  "leaked": 0.8372093023255814,
+  "leaked_ci": [
+   0.7209302325581395,
+   0.9302325581395349
+  ],
+  "diff": 0.04083947816222344,
+  "diff_ci": [
+   -0.07770845150311967,
+   0.16638305917942897
+  ],
+  "half_width": 0.12204575534127432,
+  "verdict": "not established"
+ },
+ "T8_oracle_gain": {
+  "name": "oracle gain over top-3",
+  "published166": 0.09036144578313253,
+  "published166_ci": [
+   0.04819277108433735,
+   0.13855421686746988
+  ],
+  "clean": 0.0975609756097561,
+  "clean_ci": [
+   0.04878048780487805,
+   0.15447154471544716
+  ],
+  "leaked": 0.06976744186046512,
+  "leaked_ci": [
+   0.0,
+   0.13953488372093023
+  ],
+  "diff": 0.027793533749290986,
+  "diff_ci": [
+   -0.0663925127623369,
+   0.11495556816033277
+  ],
+  "half_width": 0.09067404046133484,
+  "verdict": "survives"
+ },
+ "T9_median_rho": {
+  "name": "median ENM rho",
+  "published166": -0.7959072369406521,
+  "published166_ci": [
+   -0.8084289948609165,
+   -0.7750001411791959
+  ],
+  "clean": -0.7895440270935911,
+  "clean_ci": [
+   -0.8084289948609165,
+   -0.7683199086763965
+  ],
+  "leaked": -0.7974507631844406,
+  "leaked_ci": [
+   -0.8223431280507127,
+   -0.7865611454502431
+  ],
+  "diff": 0.007906736090849575,
+  "diff_ci": [
+   -0.016123120435582616,
+   0.0446151494231678
+  ],
+  "half_width": 0.030369134929375208,
+  "verdict": "survives",
+  "n": [
+   164,
+   121,
+   43
+  ],
+  "premise_holds": {
+   "published166": true,
+   "clean": true,
+   "leaked": true
+  }
+ },
+ "T10_comparator": {
+  "top-3 success": {
+   "clean_test_other": 0.7804878048780488,
+   "clean_test_other_ci": [
+    0.7073170731707317,
+    0.8536585365853658
+   ],
+   "clean_strict": 0.5,
+   "clean_strict_ci": [
+    0.3076923076923077,
+    0.6923076923076923
+   ],
+   "gap": 0.2804878048780488,
+   "gap_ci": [
+    0.08005003126954346,
+    0.48311444652908064
+   ],
+   "half_width": 0.2015322076297686,
+   "verdict": "gap survives",
+   "n": [
+    123,
+    26
+   ]
+  },
+  "top-1 success": {
+   "clean_test_other": 0.5691056910569106,
+   "clean_test_other_ci": [
+    0.4796747967479675,
+    0.6585365853658537
+   ],
+   "clean_strict": 0.4230769230769231,
+   "clean_strict_ci": [
+    0.23076923076923078,
+    0.6153846153846154
+   ],
+   "gap": 0.14602876797998748,
+   "gap_ci": [
+    -0.06472795497185735,
+    0.350844277673546
+   ],
+   "half_width": 0.20778611632270166,
+   "verdict": "gap not established",
+   "n": [
+    123,
+    26
+   ]
+  },
+  "residue AUC": {
+   "clean_test_other": 0.8840538830901198,
+   "clean_test_other_ci": [
+    0.8513321248705018,
+    0.9138189130479745
+   ],
+   "clean_strict": 0.7004485616186393,
+   "clean_strict_ci": [
+    0.6073160789212866,
+    0.7862764660192149
+   ],
+   "gap": 0.18360532147148045,
+   "gap_ci": [
+    0.09009252277637882,
+    0.2815084485641556
+   ],
+   "half_width": 0.09570796289388839,
+   "verdict": "gap survives",
+   "n": [
+    123,
+    26
+   ]
+  },
+  "AUC minus P2Rank, paired": {
+   "clean_test_other": 0.0857583257006248,
+   "clean_test_other_ci": [
+    0.05868880792959674,
+    0.11133350804948226
+   ],
+   "clean_strict": 0.0024425211481148954,
+   "clean_strict_ci": [
+    -0.07383128909613929,
+    0.0792722094545945
+   ],
+   "gap": 0.0833158045525099,
+   "gap_ci": [
+    0.0014926009693171122,
+    0.1621441177889321
+   ],
+   "half_width": 0.08032575840980749,
+   "verdict": "gap survives",
+   "n": [
+    123,
+    26
+   ]
+  },
+  "hit@20": {
+   "clean_test_other": 0.8699186991869918,
+   "clean_test_other_ci": [
+    0.8048780487804879,
+    0.926829268292683
+   ],
+   "clean_strict": 0.6923076923076923,
+   "clean_strict_ci": [
+    0.5,
+    0.8461538461538461
+   ],
+   "gap": 0.17761100687929954,
+   "gap_ci": [
+    -0.0028142589118198558,
+    0.37210756722951843
+   ],
+   "half_width": 0.18746091307066914,
+   "verdict": "gap not established",
+   "n": [
+    123,
+    26
+   ]
+  },
+  "top-20 residue precision": {
+   "clean_test_other": 0.42357723577235773,
+   "clean_test_other_ci": [
+    0.37560975609756103,
+    0.4711483739837397
+   ],
+   "clean_strict": 0.25961538461538464,
+   "clean_strict_ci": [
+    0.16346153846153846,
+    0.3615865384615379
+   ],
+   "gap": 0.1639618511569731,
+   "gap_ci": [
+    0.051013914946841786,
+    0.26998162914321444
+   ],
+   "half_width": 0.10948385709818632,
+   "verdict": "gap survives",
+   "n": [
+    123,
+    26
+   ]
+  },
+  "share far": {
+   "clean_test_other": 0.12195121951219512,
+   "clean_test_other_ci": [
+    0.06504065040650407,
+    0.17886178861788618
+   ],
+   "clean_strict": 0.34615384615384615,
+   "clean_strict_ci": [
+    0.15384615384615385,
+    0.5384615384615384
+   ],
+   "gap": -0.22420262664165103,
+   "gap_ci": [
+    -0.4186991869918699,
+    -0.037836147592245156
+   ],
+   "half_width": 0.19043151969981237,
+   "verdict": "gap survives",
+   "n": [
+    123,
+    26
+   ]
+  },
+  "oracle top-3": {
+   "clean_test_other": 0.8780487804878049,
+   "clean_test_other_ci": [
+    0.8211382113821138,
+    0.9349593495934959
+   ],
+   "clean_strict": 0.6538461538461539,
+   "clean_strict_ci": [
+    0.46153846153846156,
+    0.8461538461538461
+   ],
+   "gap": 0.22420262664165103,
+   "gap_ci": [
+    0.037836147592245184,
+    0.4186991869918699
+   ],
+   "half_width": 0.19043151969981237,
+   "verdict": "gap survives",
+   "n": [
+    123,
+    26
+   ]
+  }
+ },
+ "T10_published_gap": {
+  "top-3 success": {
+   "test_other166": 0.7771084337349398,
+   "strict114": 0.6929824561403509,
+   "gap": 0.08412597759458884,
+   "gap_ci": [
+    -0.022722468822659048,
+    0.19044599450433308
+   ]
+  },
+  "top-1 success": {
+   "test_other166": 0.572289156626506,
+   "strict114": 0.5,
+   "gap": 0.07228915662650603,
+   "gap_ci": [
+    -0.048311667723525596,
+    0.19065736630733465
+   ]
+  },
+  "residue AUC": {
+   "test_other166": 0.8942866655616535,
+   "strict114": 0.8282406152518103,
+   "gap": 0.06604605030984323,
+   "gap_ci": [
+    0.02186681491323486,
+    0.11137677006939507
+   ]
+  }
+ },
+ "class_counts": {
+  "published166": {
+   "n": 166,
+   "hit": 129,
+   "near": 15,
+   "far": 22,
+   "pool_ceiling": 0.8674698795180723
+  },
+  "clean123": {
+   "n": 123,
+   "hit": 96,
+   "near": 12,
+   "far": 15,
+   "pool_ceiling": 0.8780487804878049
+  },
+  "leaked43": {
+   "n": 43,
+   "hit": 33,
+   "near": 3,
+   "far": 7,
+   "pool_ceiling": 0.8372093023255814
+  }
+ },
+ "T8_oracle_definition": {
+  "note": "T8's 'oracle top-3' above is the pool ceiling (hit-or-near). Phase 335's published oracle applies a measured near_recovered -- 0.933 test other, 0.737 strict -- which is not stored per chain, so the clean subset's oracle cannot be measured here, only bounded above and estimated by carrying the group's published recovery rate across.",
+  "near_recovered_test_other": 0.9333333333333333,
+  "near_recovered_strict": 0.7368421052631579,
+  "published_oracle_166": 0.8614457831325302,
+  "published_oracle_strict114": 0.8157894736842105,
+  "estimate_published166": 0.8614457831325302,
+  "estimate_clean123": 0.8715447154471545,
+  "estimate_leaked43": 0.8325581395348837,
+  "estimate_strict_clean26": 0.6133603238866396
+ },
+ "confound_covariates": {
+  "chain length": {
+   "clean": 303.6747967479675,
+   "leaked": 296.3953488372093,
+   "diff": 7.279447910758165,
+   "diff_ci": [
+    -33.134543391945556,
+    47.13267630932125
+   ]
+  },
+  "labelled site size": {
+   "clean": 14.495934959349594,
+   "leaked": 15.13953488372093,
+   "diff": -0.6435999243713368,
+   "diff_ci": [
+    -3.499730572887123,
+    2.101772546795233
+   ]
+  },
+  "positive rate": {
+   "clean": 0.05753703328161827,
+   "leaked": 0.05741893229623059,
+   "diff": 0.0001181009853876841,
+   "diff_ci": [
+    -0.012844317718367259,
+    0.012289091747203265
+   ]
+  }
+ },
+ "raw_counts": {
+  "published166": {
+   "success3": 129,
+   "success1": 95,
+   "n": 166
+  },
+  "clean123": {
+   "success3": 96,
+   "success1": 70,
+   "n": 123
+  },
+  "leaked43": {
+   "success3": 33,
+   "success1": 25,
+   "n": 43
+  },
+  "strict_clean26": {
+   "success3": 13,
+   "success1": 11,
+   "n": 26
+  }
+ },
+ "meta": {
+  "n_clean": 123,
+  "n_leaked": 43,
+  "clean": [
+   "1bk2_A",
+   "1e6k_A",
+   "1evy_A",
+   "1g59_A",
+   "1k47_D",
+   "1ksg_B",
+   "1kx9_A",
+   "1kxr_A",
+   "1nd7_A",
+   "1p9o_A",
+   "1pu5_C",
+   "1se8_A",
+   "1uka_A",
+   "1x2g_C",
+   "1xgd_A",
+   "1xjf_A",
+   "1xqv_A",
+   "1xtc_A",
+   "1zm0_A",
+   "2aka_A",
+   "2d05_A",
+   "2dfp_A",
+   "2fem_A",
+   "2fhz_B",
+   "2h7s_A",
+   "2i3a_D",
+   "2iyt_A",
+   "2phz_A",
+   "2pwz_G",
+   "2qbv_A",
+   "2vl2_C",
+   "2vqz_F",
+   "2vyr_A",
+   "2x47_A",
+   "2xsa_A",
+   "2zj7_A",
+   "3bjp_A",
+   "3f4k_A",
+   "3flg_A",
+   "3h8a_B",
+   "3k01_A",
+   "3mwg_B",
+   "3n4u_A",
+   "3rwv_A",
+   "3st6_C",
+   "3tpo_A",
+   "3ugk_A",
+   "3uyi_A",
+   "3v55_A",
+   "3w90_A",
+   "3wb9_C",
+   "4aem_A",
+   "4amv_B",
+   "4bg8_A",
+   "4cmw_B",
+   "4dnc_B",
+   "4fkm_B",
+   "4gv9_A",
+   "4hye_A",
+   "4ikv_A",
+   "4ilg_A",
+   "4jfr_C",
+   "4kmy_A",
+   "4mwi_A",
+   "4nzv_B",
+   "4oqo_B",
+   "4qvk_B",
+   "4ttp_A",
+   "4uc8_A",
+   "4zm7_A",
+   "4zoe_B",
+   "5caz_A",
+   "5hij_A",
+   "5i3t_E",
+   "5igh_A",
+   "5kcg_B",
+   "5loc_A",
+   "5sc2_A",
+   "5uxa_A",
+   "5wbm_B",
+   "5yhb_A",
+   "5yqp_A",
+   "5ysb_B",
+   "5z18_C",
+   "5zj4_D",
+   "6a98_C",
+   "6bty_B",
+   "6du4_A",
+   "6f52_A",
+   "6fc2_C",
+   "6fgj_B",
+   "6g6y_A",
+   "6hei_A",
+   "6isu_A",
+   "6jq9_B",
+   "6ksc_A",
+   "6nei_B",
+   "6o4f_H",
+   "6vle_A",
+   "7c48_A",
+   "7c63_A",
+   "7de1_A",
+   "7f4y_B",
+   "7kay_A",
+   "7nc8_D",
+   "7ndl_B",
+   "7nlx_A",
+   "7qoq_A",
+   "7qzr_D",
+   "7w19_A",
+   "7x0g_B",
+   "7x0i_B",
+   "7xgf_E",
+   "7yjc_A",
+   "8aqi_B",
+   "8bre_B",
+   "8h27_A",
+   "8i84_B",
+   "8ias_B",
+   "8j11_X",
+   "8onn_E",
+   "8u3n_A",
+   "8vxu_B"
+  ],
+  "leaked": [
+   "1arl_A",
+   "1cwq_A",
+   "1dq2_A",
+   "1h13_A",
+   "1i7n_A",
+   "1lbe_B",
+   "1m5w_D",
+   "1p4o_B",
+   "1p4v_A",
+   "1rjb_A",
+   "1rtc_A",
+   "1vsn_A",
+   "2i3r_A",
+   "2pkf_A",
+   "2v6m_D",
+   "3a0x_A",
+   "3fzo_A",
+   "3gdg_B",
+   "3i8s_B",
+   "3idh_A",
+   "3t8b_A",
+   "3vgm_A",
+   "4e1y_A",
+   "4gpi_C",
+   "4j4e_F",
+   "4jax_F",
+   "4p2f_A",
+   "4r0x_A",
+   "4rvt_B",
+   "4uum_A",
+   "5acv_B",
+   "5ey7_B",
+   "5hto_E",
+   "5o8b_A",
+   "5tc0_B",
+   "6cqe_B",
+   "6eqj_A",
+   "6w10_A",
+   "7e5q_B",
+   "7v8k_B",
+   "8aeq_A",
+   "8b9p_A",
+   "9atc_A"
+  ],
+  "leaked_with_cbtrain_witness": [
+   "1p4o_B",
+   "1p4v_A",
+   "1rjb_A",
+   "1vsn_A",
+   "2i3r_A",
+   "3fzo_A",
+   "3gdg_B",
+   "3t8b_A",
+   "4rvt_B",
+   "5tc0_B",
+   "6cqe_B",
+   "6w10_A",
+   "7v8k_B",
+   "8aeq_A"
+  ],
+  "strict_clean26": [
+   "1AF3_A",
+   "1BSR_A",
+   "1GCA_A",
+   "1IWM_A",
+   "1OXS_C",
+   "1PP0_A",
+   "1R6K_A",
+   "1VJG_A",
+   "1Y5Y_A",
+   "2J80_A",
+   "3DC4_A",
+   "3HIB_A",
+   "3jzg_A",
+   "3ly8_A",
+   "3nx1_B",
+   "3pbf_A",
+   "4JM7_A",
+   "5OF2_A",
+   "5b0e_B",
+   "5e0v_A",
+   "5yj2_C",
+   "6E5D_A",
+   "6KCO_A",
+   "6tx0_B",
+   "7o1i_A",
+   "7x0f_A"
+  ],
+  "bootstrap": 10000,
+  "seed": 0,
+  "split_source": "phase372 mmseqs2 cbtest_leak, measured",
+  "pool_caveat": "both Phase 277c and Phase 372 screen against 7,339 pool chains while phase266b-pretrain-3b-clean.log records training on 7,004; up to 335 chains' worth of flags may be false positives, and 29 of the 43 leaked test-other chains rest on a POOL witness alone. False positives dilute the leaked group, so the measured effects are conservative.",
+  "out_of_scope": "Phase 342's retrieval-alone AUC (0.806 test other, 0.717 strict) is the most homology-dependent number in the repo but only its aggregates were kept, so it cannot be re-split here; the 760 CV chains are CryptoBench train and are leaked against the fine-tuning set by definition."
+ }
+}
