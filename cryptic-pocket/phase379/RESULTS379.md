@@ -67,8 +67,8 @@ Clean 37, pool reach over all pockets regardless of rank:
 
 4x the candidates buys +0.162 of pool reach, and at K=120 with depth 12 the clean-37 success is
 **0.784, paired +0.162 [+0.027, +0.297]** against the published arm — an interval excluding zero. It is
-also unusable: precision 0.105 against the guard's 0.2335, a factor of 2.2 out, showing 9.8 pockets and
-116 residues per chain. The guard fails at the **first** step up, K=40 at depth 3 (0.223 < 0.2335).
+also unusable: precision 0.105 against the guard's 0.2335, a factor of 2.2 out, showing 9.7 pockets and
+111 residues per chain against the published arm's 2.6 pockets and 26 residues. The guard fails at the **first** step up, K=40 at depth 3 (0.223 < 0.2335).
 
 **No guard-passing cell anywhere in the sweep beats 0.622 on the clean 37.** The guard-passing cells are
 K=20 (0.622), K=30 (0.622 at k>=3, 0.459 at k=1), K=40 k=1 (0.459) and K=60 k=1 (0.432). The same holds on
