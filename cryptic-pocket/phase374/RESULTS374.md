@@ -62,6 +62,8 @@ leaked** (was 123 + 43).
 > verdict stand under the corrected name.
 
 
+> **Correction (Phase 383).** Where this file calls the Phase 350 elastic-network correlation a "premise" that holds, that is wrong. The quantity is Phase 350's **gate 0a**, the check that the Hessian is built correctly, which `prereg350.md` states is "a check on the code and not on the hypothesis". Phase 350 tested the hypothesis, all three stage-0 gates passed, and the kill criterion fired: every openability arm lost to the shipped rule (`omax` 0.549, `hinge` 0.563, `pxo` 0.667 against `base` 0.687) and the combinations were anti-additive. The correlation surviving the homology screen means the instrument still works, not that the route is open. See `phase383/scope383.md` section 0.
+
 Raw: 23 of 37 clean chains succeed at top-3. Classes 23 hit / 4 near / 10 far. The guard and the ENM
 openness premise hold in every group, as before.
 

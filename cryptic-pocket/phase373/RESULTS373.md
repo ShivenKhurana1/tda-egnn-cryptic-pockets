@@ -27,6 +27,8 @@ witness alone.
 > could reach, not what the candidate pool contains. Phase 379 measures the pool ceiling directly: on the
 > clean test-other 144 it is 0.792, against success@3 of 0.785. The row stands under the corrected name.
 
+> **Correction (Phase 383).** Where this file calls the Phase 350 elastic-network correlation a "premise" that holds, that is wrong. The quantity is Phase 350's **gate 0a**, the check that the Hessian is built correctly, which `prereg350.md` states is "a check on the code and not on the hypothesis". Phase 350 tested the hypothesis, all three stage-0 gates passed, and the kill criterion fired: every openability arm lost to the shipped rule (`omax` 0.549, `hinge` 0.563, `pxo` 0.667 against `base` 0.687) and the combinations were anti-additive. The correlation surviving the homology screen means the instrument still works, not that the route is open. See `phase383/scope383.md` section 0.
+
 | T3 Phase 327 guard | holds | **holds** | holds | — | holds in every group |
 | T9 median ENM rho | −0.796 | **−0.790** [−0.808, −0.768] | −0.798 | +0.008 [−0.016, +0.045] | survives |
 

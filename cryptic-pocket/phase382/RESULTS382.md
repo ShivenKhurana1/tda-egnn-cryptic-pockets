@@ -105,9 +105,14 @@ pockets and a clean leakage control do not move the clean cryptic 37 off 0.405 a
 3. Together with Phase 335's re-centring null, Phase 379's candidate-count null and Phase 381's rule null,
 every post-hoc transformation of a fixed set of residue probabilities is now measured and exhausted.
 
-What remains is the residue probabilities themselves — the ENM-conformer work, whose premise (Phase 350's
-openness anti-correlation, −0.820 on the corrected clean set) is the one live hypothesis that changes the
-input rather than rearranging the output. Phase 380's candidates A and B remain the only adoptable gains
+What remains is the residue probabilities themselves. **Correction (Phase 383): the sentence that stood
+here called the ENM-conformer work "the one live hypothesis" on the strength of Phase 350's openness
+anti-correlation. That figure is Phase 350's gate 0a — a check that the Hessian is correct, not the
+hypothesis — and Phase 350's kill criterion fired, closing mechanics as a ranking feature.** An
+ENM-*conformer* run is a different experiment (it changes the model's input rather than re-ranking fixed
+pockets, so Phase 350 does not refute it), but it is bounded by Phase 312, the ceiling for any
+conformation-sampling approach: the true ligand-bound backbone is worth +0.042 protein AUC on 16 cryptic
+chains, with a 95% interval of [−0.005, +0.099]. Phase 380's candidates A and B remain the only adoptable gains
 found in this line of work.
 
 ## 7. Limits
