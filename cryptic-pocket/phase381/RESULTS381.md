@@ -92,6 +92,14 @@ against today's 0.459**. That reframes Phase 380: showing 6 or 12 pockets buys r
 answer, which is a substitute for ranking rather than ranking. The same recall is available at rank 1 to
 anything that can tell the pockets apart.
 
+> **Answered (Phase 382).** The learned pocket-level scorer this section pointed to was trained: 27
+> label-free features, logistic regression and gradient-boosted trees, 12,119 training pockets, a clean
+> shuffled-label control. It does **not** close the gap. Out-of-fold it takes 5.3% of the rank-1 headroom
+> and +0.0132 at depth 3, it is slightly *worse* than `sum` at the adopted geometry, and it never changes
+> which configuration CV selects. It lifts rank 1 by about +0.12 on general CryptoBench chains and by
+> **+0.000 [-0.081, +0.081] on the homology-clean cryptic 37**. The ceiling quoted below therefore stands
+> unreached, and the gap is not in the pocket representation. See `phase382/RESULTS382.md`.
+
 ## 6. What this closes and what it opens
 
 Closed: the ranking **rule** as a cheap lever. Pocket-level features computable in closed form from the
