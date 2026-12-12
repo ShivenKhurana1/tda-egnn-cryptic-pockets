@@ -13,7 +13,13 @@ warnings.filterwarnings("ignore")
 E = torch.load(sys.argv[1], map_location="cpu", weights_only=False)["stack3"]["seeds"]
 V = torch.load(sys.argv[2], map_location="cpu", weights_only=False)["preds"]["stack3"]
 LAB = json.load(open(CP / "phase276/phase276a_crypticity_labels.json")); D = json.load(open(CP / "phase276/cryptobench_dataset.json"))
-HOM = json.load(open(CP / "phase277/results/phase277c_homology.json"))["csb_leak"]
+sys.path.insert(0, str(CP / "phase377"))
+from homflags import load_flags, make_lookup, describe  # noqa: E402
+# The benchmark chains' `clean` field used to come from phase277c_homology.json, whose csb_leak was screened
+# against 7,339 pool chains when the shipped checkpoints trained on 7,004 (Phase 374). homflags merges the
+# corrected flag files and raises on a chain it has no flag for, rather than defaulting it to leaked.
+HOM = load_flags(); describe(HOM)
+csb_leaked = make_lookup(HOM["csb_leak"], label="csb_leak")
 
 
 def dep(v): return np.concatenate([v["p"][None]] + [np.asarray(v[f], np.float32) for f in ("ps", "pa") if f in v and len(v[f])]).mean(0)
@@ -46,7 +52,7 @@ for k in sorted(E[0]["test"]):
 for k in sorted(E[0]["csb_cryptic"]):
     p = np.mean([dep(E[s]["csb_cryptic"][k]) for s in E], 0); y = E[0]["csb_cryptic"][k]["y"].astype(int)
     r = rec("strict", f"{k[0]}_{k[1]}", p, y, CP / f"phase326/stage/{k[0].lower()}.cif", k[1], CP / f"phase326/p2rank_out/{k[0].lower()}.cif_residues.csv",
-            label="cryptic", source="benchmark set", clean=not HOM.get(f"{k[0]}_{k[1]}", True))
+            label="cryptic", source="benchmark set", clean=not csb_leaked(f"{k[0]}_{k[1]}"))
     if r: rows.append(r)
 for k in sorted(V[0]):
     pdb, ch = k; e = next(x for x in D[pdb] if x["is_main_holo_structure"] and x["apo_chain"] == ch)
@@ -59,3 +65,6 @@ for k in sorted(V[0]):
     if r: rows.append(r)
 pickle.dump(rows, open(sys.argv[3], "wb"))
 print("records", {g: sum(r["group"] == g for r in rows) for g in ("strict", "test other", "cv")})
+csb_leaked.report()
+print("benchmark cryptic clean:", sum(1 for r in rows if r.get("source") == "benchmark set" and r["clean"]),
+      "of", sum(1 for r in rows if r.get("source") == "benchmark set"))
