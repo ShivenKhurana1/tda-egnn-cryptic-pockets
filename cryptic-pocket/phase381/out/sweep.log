@@ -1,0 +1,82 @@
+rules: 16 label-free candidates + 2 references
+homology flags:
+  cbtest_leak  <- phase374/out/phase374_homology.json  (182 chains, 26 leaked)
+  csb_leak     <- phase374/out/phase374_homology.json  (98 chains, 73 leaked)
+  pm_leak      <- phase376/out/phase376_homology.json  (35 chains, 26 leaked)
+scored geometry grow_K30_d12_m3
+scored geometry grow_K30_d12_m2
+scored geometry grow_K30_d6_m2
+scored geometry grow_K60_d6_m2
+
+G1 chain counts {'cv': 760, 'testother166': 166, 'strict114': 114} PASSED
+G2 strict114      ok | s1 0.5000/0.5  s3 0.6930/0.693  s3_6 0.5263/0.526  o3 0.8509/0.851  prec 0.3417/0.342  size 10.3158/10.3  shown 26.6491/26.6
+G2 testother166   ok | s1 0.5723/0.572  s3 0.7771/0.777  s3_6 0.5542/0.554  o3 0.8675/0.867  prec 0.3767/0.377  size 10.0341/10.0  shown 26.5783/26.6
+G3 strict114      (79, 19, 16) vs published (79, 19, 16) ok
+G3 testother166   (129, 15, 22) vs published (129, 15, 22) ok
+G4 pool invariance across all 18 rules, 4 geometries, 5 populations: ok
+G5 oracle@1 == pool reach everywhere: ok
+G6 grow_K30_d6_m2   k=12 strict_clean     0.7027 vs Phase 380 0.7027 ok
+G6 grow_K30_d6_m2   k=12 testother_clean  0.8403 vs Phase 380 0.8403 ok
+G6 grow_K30_d12_m2  k=6  strict_clean     0.6757 vs Phase 380 0.6757 ok
+G6 grow_K30_d12_m2  k=6  testother_clean  0.8264 vs Phase 380 0.8264 ok
+
+all hard gates passed
+
+========================================================================================================================
+cv  n=760  depth 3  guard: size <= 25 and precision >= 0.3037   (* = guard-passing)
+  rule           grow_K30_d12_m3         grow_K30_d12_m2         grow_K30_d6_m2          grow_K60_d6_m2          
+  sum            0.695* sh 26.7 pr0.33  0.699* sh 27.0 pr0.33  0.626* sh 11.9 pr0.37  0.609* sh 14.8 pr0.31     <- ADOPTED RULE
+  mean           0.695* sh 26.5 pr0.33  0.699* sh 26.3 pr0.33  0.601* sh  9.7 pr0.40  0.595* sh 11.0 pr0.35  
+  max            0.699* sh 26.6 pr0.33  0.705* sh 26.7 pr0.33  0.595* sh 10.6 pr0.39  0.574* sh 12.7 pr0.33  
+  median         0.689* sh 26.4 pr0.33  0.688* sh 26.2 pr0.33  0.608* sh 10.0 pr0.40  0.588* sh 11.7 pr0.35  
+  sum_n025       0.695* sh 26.7 pr0.33  0.699* sh 27.0 pr0.33  0.628* sh 11.9 pr0.37  0.612* sh 14.6 pr0.32  
+  sum_n050       0.696* sh 26.7 pr0.33  0.700* sh 27.0 pr0.33  0.630* sh 11.8 pr0.38  0.625* sh 14.2 pr0.33  
+  sum_n075       0.699* sh 26.7 pr0.33  0.703* sh 26.9 pr0.33  0.634* sh 11.5 pr0.39  0.630* sh 13.5 pr0.34  
+  top3sum        0.696* sh 26.6 pr0.33  0.700* sh 26.9 pr0.33  0.624* sh 11.6 pr0.38  0.618* sh 13.8 pr0.34  
+  top5sum        0.695* sh 26.7 pr0.33  0.699* sh 27.0 pr0.33  0.626* sh 11.9 pr0.37  0.609* sh 14.7 pr0.31  
+  top3mean       0.696* sh 26.6 pr0.33  0.703* sh 26.8 pr0.33  0.617* sh 10.5 pr0.40  0.607* sh 13.0 pr0.34  
+  sumsq          0.696* sh 26.7 pr0.33  0.700* sh 27.0 pr0.33  0.626* sh 11.8 pr0.38  0.621* sh 14.3 pr0.32  
+  count_top20    0.697* sh 26.6 pr0.33  0.703* sh 26.9 pr0.33  0.617* sh 11.7 pr0.38  0.616* sh 14.1 pr0.33  
+  rg             0.654* sh 24.7 pr0.33  0.553* sh 20.2 pr0.31  0.471* sh  6.6 pr0.31  0.271  sh  6.2 pr0.17  
+  sum_rg         0.697* sh 26.6 pr0.33  0.697* sh 26.9 pr0.33  0.626* sh 11.6 pr0.37  0.604* sh 14.2 pr0.32  
+  burial         0.688* sh 26.3 pr0.33  0.674* sh 25.7 pr0.33  0.611* sh  9.5 pr0.35  0.480  sh 10.3 pr0.25  
+  sum_burial     0.693* sh 26.7 pr0.33  0.700* sh 27.0 pr0.33  0.637* sh 11.7 pr0.36  0.620* sh 14.5 pr0.31  
+  p2r_sum        0.697* sh 26.5 pr0.33  0.708* sh 26.5 pr0.33  0.580* sh 10.5 pr0.37  0.546  sh 12.6 pr0.29  
+  oracle_dcc     0.712* sh 26.2 pr0.34  0.737* sh 25.6 pr0.35  0.780* sh  9.5 pr0.53  0.875* sh 10.8 pr0.52  
+  POOL REACH     0.712  (3.03 pockets)   0.737  (3.68 pockets)   0.780  (8.22 pockets)   0.875  (15.95 pockets)  
+========================================================================================================================
+strict_clean  n=37  depth 3  guard: size <= 25 and precision >= 0.2335   (* = guard-passing)
+  rule           grow_K30_d12_m3         grow_K30_d12_m2         grow_K30_d6_m2          grow_K60_d6_m2          
+  sum            0.622* sh 25.8 pr0.26  0.622* sh 26.3 pr0.26  0.595* sh 12.0 pr0.31  0.568* sh 14.9 pr0.26     <- ADOPTED RULE
+  mean           0.622* sh 25.4 pr0.27  0.595* sh 25.2 pr0.27  0.514* sh 10.2 pr0.33  0.486* sh 11.6 pr0.27  
+  max            0.622* sh 25.4 pr0.27  0.622* sh 25.9 pr0.27  0.541* sh 10.8 pr0.32  0.486* sh 12.8 pr0.28  
+  median         0.595* sh 25.3 pr0.27  0.595* sh 25.4 pr0.27  0.514* sh 10.4 pr0.31  0.541* sh 12.1 pr0.29  
+  sum_n025       0.622* sh 25.8 pr0.26  0.622* sh 26.3 pr0.26  0.568* sh 11.9 pr0.31  0.568* sh 14.6 pr0.26  
+  sum_n050       0.622* sh 25.7 pr0.26  0.622* sh 26.3 pr0.26  0.595* sh 11.7 pr0.31  0.568* sh 14.1 pr0.26  
+  sum_n075       0.622* sh 25.7 pr0.26  0.622* sh 26.3 pr0.26  0.595* sh 11.4 pr0.31  0.568* sh 13.4 pr0.28  
+  top3sum        0.622* sh 25.4 pr0.27  0.622* sh 26.0 pr0.27  0.595* sh 11.8 pr0.32  0.568* sh 13.8 pr0.28  
+  top5sum        0.622* sh 25.8 pr0.26  0.622* sh 26.3 pr0.26  0.595* sh 12.0 pr0.31  0.568* sh 14.7 pr0.26  
+  top3mean       0.622* sh 25.4 pr0.27  0.622* sh 25.9 pr0.27  0.568* sh 10.9 pr0.32  0.541* sh 13.1 pr0.28  
+  sumsq          0.622* sh 25.7 pr0.26  0.622* sh 26.3 pr0.26  0.595* sh 11.7 pr0.30  0.568* sh 14.2 pr0.26  
+  count_top20    0.622* sh 25.7 pr0.26  0.622* sh 26.2 pr0.26  0.622* sh 11.9 pr0.31  0.595* sh 14.2 pr0.29  
+  rg             0.595* sh 23.9 pr0.26  0.514  sh 19.4 pr0.23  0.270  sh  6.6 pr0.22  0.189  sh  6.1 pr0.11  
+  sum_rg         0.622* sh 25.8 pr0.26  0.622* sh 26.3 pr0.26  0.649* sh 11.6 pr0.32  0.568* sh 14.2 pr0.27  
+  burial         0.622* sh 25.1 pr0.27  0.595* sh 25.1 pr0.28  0.622* sh  9.7 pr0.29  0.541  sh  9.9 pr0.19  
+  sum_burial     0.622* sh 25.7 pr0.27  0.622* sh 26.2 pr0.27  0.649* sh 11.8 pr0.33  0.622* sh 14.5 pr0.28  
+  p2r_sum        0.622* sh 25.4 pr0.26  0.622* sh 25.5 pr0.27  0.703* sh 10.7 pr0.34  0.622* sh 12.3 pr0.30  
+  oracle_dcc     0.622* sh 25.1 pr0.27  0.676* sh 24.3 pr0.29  0.703* sh  9.7 pr0.47  0.784* sh 10.8 pr0.48  
+  POOL REACH     0.622  (2.89 pockets)   0.676  (3.65 pockets)   0.703  (8.05 pockets)   0.784  (15.95 pockets)  
+========================================================================================================================
+pre-registered verdicts; adopted cell grow_K30_d12_m3|sum k3: CV 0.6947
+  drop_in_rule_at_adopted_geometry     {"adopted_cv": 0.6947368421052632, "n_beating": 0, "best": {"rule": "max", "cv": 0.6986842105263158}}
+                                       -> no
+  rule_and_geometry_together           {"adopted_cv": 0.6947368421052632, "n_beating": 67, "best": {"cell": "grow_K30_d6_m2|sum|k12", "cv": 0.7802631578947369, "shown": 23.960526315789473}}
+                                       -> YES
+  headroom_closable_label_free         {"geometry": "grow_K60_d6_m2", "reach": 0.875, "n_within_005": 0, "best": {"cell": "grow_K60_d6_m2|top3mean|k6", "cv": 0.7539473684210526}}
+                                       -> no
+  p2rank_adds_beyond_the_model         {"p2r": 0.7802631578947369, "best_label_free": 0.7802631578947369, "geom": "grow_K30_d6_m2", "depth": 12, "guard": true}
+                                       -> no
+  gain_survives_equal_output_budget    {"budget": 26.7, "adopted_cv": 0.6947368421052632, "n_beating": 35, "best": {"cell": "grow_K30_d6_m2|sum|k12", "cv": 0.7802631578947369, "shown": 23.960526315789473}}
+                                       -> YES
+
+wrote phase381/out/phase381_sweep.json
