@@ -25,14 +25,34 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 CP = Path(__file__).resolve().parents[1]
-FEATS, REC, LIG = sys.argv[1], sys.argv[2], sys.argv[3]
-OUT = sys.argv[4] if len(sys.argv) > 4 else None
+SPLIT = "--split" in sys.argv[1:]
+_ARGV = [a for a in sys.argv if a != "--split"]
+FEATS, REC, LIG = _ARGV[1], _ARGV[2], _ARGV[3]
+OUT = _ARGV[4] if len(_ARGV) > 4 else None
 sys.path.insert(0, str(CP / "phase327"))
 sys.argv = [sys.argv[0], REC]                 # pockets327.py reads a records path from sys.argv[1] at import
 from pockets327 import pockets, judge, G as G327          # noqa: E402
 
 T = pickle.load(open(FEATS, "rb"))
 LJ = json.load(open(LIG)); CHAIN_LIG, CHEM = LJ["chain_ligand"], LJ["chemistry"]
+
+# Phase 384: optional homology split of the held-out report. Flags come from phase374/phase376 through
+# homflags.py, never from a stored `clean` field; `source` decides which flag set a chain belongs to,
+# exactly as phase374/recheck374.py resolves it.
+LEAK = None
+if SPLIT:
+    sys.path.insert(0, str(CP / "phase377"))
+    from homflags import load_flags, describe          # noqa: E402
+    _H = load_flags(); describe(_H)
+    _CBT = _H["cbtest_leak"]; _CSB = {k.upper(): v for k, v in _H["csb_leak"].items()}
+    _SRC = {r["key"]: r["source"] for r in json.load(open(CP / "phase327" / "p327b.json"))}
+
+    def LEAK(key):
+        if _SRC[key] == "CryptoBench test":
+            assert key in _CBT, key
+            return bool(_CBT[key])
+        assert key.upper() in _CSB, key
+        return bool(_CSB[key.upper()])
 
 # ---- the one change: pocket chemistry paired against ligand chemistry -------------------------------------------------------
 LX = ["fit", "absfit", "packHA", "sizeHA", "hydlp", "polhb", "chgq", "aroar", "depthHA", "voxtpsa"]
@@ -144,6 +164,20 @@ for g in ("test other", "strict"):
         print(f"  {g:10s} success@{k}: oracle {succ(H, k).mean():.3f} vs baseline {succ(b, k).mean():.3f}, "
               f"{d.mean():+.3f} [{lo:+.3f}, {hi:+.3f}]")
         rep[f"{g}|{k}"] = [float(succ(H, k).mean()), float(succ(b, k).mean()), float(d.mean()), float(lo), float(hi)]
+    if SPLIT:
+        kk = [t["key"] for t in G[g]]
+        for nm, ii in (("clean", [i for i, key in enumerate(kk) if not LEAK(key)]),
+                       ("leaked", [i for i, key in enumerate(kk) if LEAK(key)])):
+            if not ii:
+                continue
+            Hs, bss = [H[i] for i in ii], [b[i] for i in ii]
+            for k in (1, 3):
+                d = succ(Hs, k) - succ(bss, k); bs = [d[rng.integers(0, len(d), len(d))].mean() for _ in range(2000)]
+                lo, hi = np.percentile(bs, [2.5, 97.5])
+                print(f"    {g:10s} {nm:6s} n {len(ii):3d} success@{k}: oracle {succ(Hs, k).mean():.3f} vs baseline "
+                      f"{succ(bss, k).mean():.3f}, {d.mean():+.3f} [{lo:+.3f}, {hi:+.3f}]")
+                rep[f"{g}|{nm}|{k}"] = [float(succ(Hs, k).mean()), float(succ(bss, k).mean()), float(d.mean()),
+                                        float(lo), float(hi), len(ii)]
 
 # ---- secondary, model-free: the hit pocket against the chain's best non-hit pocket --------------------------------------
 print("\nSECONDARY, model-free (hit pocket vs the chain's best-scoring non-hit pocket, paired over chains):")
