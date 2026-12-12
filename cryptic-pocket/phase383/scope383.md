@@ -48,6 +48,12 @@ Phase 382's conclusion pointed at. So the idea is not refuted by Phase 350. It i
 > [−0.083, +0.000] on the clean 36** (published +0.000 on the mixed 113). Neither moved in the
 > direction that would reopen a route, so the recommendation below stands and is slightly
 > strengthened. See `phase384/RESULTS384.md`.
+>
+> **Phase 385** then read Phase 350's own openability arms on cryptic chains for the first time —
+> the protocol there selected on CV and never reached strict. On the 37 homology-clean cryptic
+> chains the best arm ties the shipped configuration at exactly +0.000 and the rest lose, with the
+> same ordering CV showed. All three bars are therefore closed on homology-clean cryptic chains.
+> See `phase385/RESULTS385.md`.
 
 Phase 312 exists precisely for this. Its own docstring: *"This is the ceiling for any conformation-sampling
 approach (MD, BioEmu, AF2 subsampling): if the trained model cannot find a cryptic pocket even in the

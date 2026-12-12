@@ -200,8 +200,20 @@ descending 0.122.
 > **Phase 384.** The two other bars this conclusion rests on were re-read on
 > homology-clean chains after the Phase 374 flag correction: Phase 341's ligand oracle is −0.028
 > [−0.083, +0.000] on the clean 36 (published +0.000 on 113), and Phase 312's holo oracle is
-> +0.0366 [−0.0188, +0.0959] on the clean 12 (published +0.0424 on 16). Both hold. This phase's
-> own openability arms have not been re-read; that needs `p350_feats` rebuilt.
+> +0.0366 [−0.0188, +0.0959] on the clean 12 (published +0.0424 on 16). Both hold.
+>
+> **Phase 385.** This phase's own arms have now been read on cryptic chains, which the protocol below never
+> did: selection ran on CV, no arm cleared the bar, so no arm earned the strict readout and
+> `phase350_result.json` holds CV only. Phase 385 rebuilt the openability features for the strict 114 and
+> computed that readout. **The arm ordering and the magnitudes are the same on cryptic chains as on the
+> non-cryptic CV pool**, and on the 37 homology-clean cryptic chains the best arm, `pxoh`, is **exactly
+> +0.000 [−0.108, +0.108]** against the shipped configuration — a tie, not a gain. `hinge` is the worst at
+> −0.270 [−0.486, −0.054]. Every arm fails the guard on every population, `base` included, so that failure
+> belongs to the Phase 337/338 union pool and not to openability. The one raw positive, `hinge` on
+> clean-minus-leaked, dies at Holm 0.2548 and at a difference in differences of −0.101 [−0.345, +0.153].
+> So the conclusion below now holds on the population the hypothesis was about. Caveat recorded there:
+> this is post-hoc, nothing can be adopted on it, and the published CV figures are not reproduced.
+> See `phase385/RESULTS385.md`.
 
 
 The kill criterion fired. No arm clears the bar, so the mechanics route closes and this is the tenth closed route into pocket
