@@ -198,9 +198,10 @@ for p in ("strict", "clean", "leaked"):
     bsz, bpr, bp20 = guard([BJ[i][:3] for i in ii], [R[i] for i in ii])
     m, lo, hi = ci([BH3[i] for i in ii], p)
     m1, _, _ = ci([BH1[i] for i in ii], p)
-    res[f"base|{p}"] = dict(success3=m, lo=lo, hi=hi, success1=m1, size=bsz, prec=bpr, p20=bp20,
-                            ok=bool(bsz <= 25 and bpr >= 0.8 * bp20))
-    print(f"  base   {p:7s} n {len(ii):3d}  success@3 {m:.3f} [{lo:.3f}, {hi:.3f}]  @1 {m1:.3f}  "
+    # keyed "ref", NOT "base": the arm named `base` is the union pool ranked by psum, a different thing
+    res[f"ref|{p}"] = dict(success3=m, lo=lo, hi=hi, success1=m1, size=bsz, prec=bpr, p20=bp20,
+                           ok=bool(bsz <= 25 and bpr >= 0.8 * bp20))
+    print(f"  ref    {p:7s} n {len(ii):3d}  success@3 {m:.3f} [{lo:.3f}, {hi:.3f}]  @1 {m1:.3f}  "
           f"size {bsz:5.1f}  precision {bpr:.3f} (needs >= {0.8 * bp20:.3f})  "
           f"guard {'ok ' if bsz <= 25 and bpr >= 0.8 * bp20 else 'out'}")
 
