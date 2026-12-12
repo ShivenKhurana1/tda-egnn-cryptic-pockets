@@ -1,7 +1,24 @@
 # Phase 379: the candidate-count headroom sweep
 
+> **Correction (Phase 380).** This phase's central conclusion — that pool reach equals success@3, so
+> there is **no ranking headroom** — holds only at the adopted geometry (`grow`, d=12, `min_size`=3),
+> which generates 2.89 pockets per chain, so "top 3" is nearly "all of them". Phase 380 swept the
+> geometry and found guard-passing cells with far richer pools: on CV, `grow_K60_d6_m2` reaches 0.875
+> against success@3 0.609 (**+0.266** of ranking headroom, guard-passing at depth 3), and on the clean 37
+> the best guard-passing reach is 0.811 against success@3 0.568 (+0.243). Re-ranking is a live lever, not
+> a dead one. Everything measured here about the **candidate count** stands; so does the conclusion that
+> the guard binds before the candidate count pays. See `phase380/RESULTS380.md` section 6.
+
 Pre-registered in `prereg379.md` (`da0ab0f`) before the records pickle was rebuilt. Sweep script committed
 (`29ed0ac`) before any sweep number existed. `phase379/out/phase379_sweep.json`, log in `out/sweep.log`.
+
+> **Correction (Phase 380).** "Reproduces the published one" is right for strict and test-other and
+> wrong for CV: G2 here covered only the two test groups. The rebuilt CV gives success@3 0.6947 where
+> `p327a.log` prints 0.699 — but `p335_precheck.log` prints `cv: n 760 | hit 528` = 0.6947 for the same
+> configuration, so the two published artifacts disagree with each other and the rebuild agrees with the
+> later one. `phase380/cvdiag380.py` locates the difference in the CV **probabilities** alone: the
+> structures, labels and P2Rank output are bit-identical, and so are the strict and test-other
+> probabilities. The CV selection decision is unaffected (Phase 380 gate G4).
 
 ## 1. The instrument was rebuilt, and it reproduces the published one
 
