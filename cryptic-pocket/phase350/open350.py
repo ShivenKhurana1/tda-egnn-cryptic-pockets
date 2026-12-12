@@ -184,8 +184,11 @@ if __name__ == "__main__":
     REC, STAGE = A[0], A[1]
     nmode = int(A[A.index("--modes") + 1]) if "--modes" in A else NMODE
     load(REC)
-    idx = [i for i, r in enumerate(R) if r["group"] in ("cv", "strict")]
-    print(f"records {len(R)}  cv+strict {len(idx)}  modes {nmode}")
+    # optional --group restricts the rebuild to one group; absent, the pre-registered cv+strict set, unchanged
+    grp = A[A.index("--group") + 1] if "--group" in A else None
+    want = (grp,) if grp else ("cv", "strict")
+    idx = [i for i, r in enumerate(R) if r["group"] in want]
+    print(f"records {len(R)}  {grp or 'cv+strict'} {len(idx)}  modes {nmode}")
     if STAGE == "check":
         nerr = n = 0
         for i in idx[:6]:
