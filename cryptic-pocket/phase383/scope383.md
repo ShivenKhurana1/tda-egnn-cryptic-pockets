@@ -42,6 +42,13 @@ Phase 382's conclusion pointed at. So the idea is not refuted by Phase 350. It i
 
 ## 2. The ceiling is already measured, and it is small
 
+> **Re-read on homology-clean chains (Phase 384).** Both bars below have now been re-read after the
+> Phase 374 flag correction. The conformation-sampling ceiling is **+0.0366 [−0.0188, +0.0959] on the
+> homology-clean 12** (published +0.0424 on the mixed 16), and the ligand oracle is **−0.028
+> [−0.083, +0.000] on the clean 36** (published +0.000 on the mixed 113). Neither moved in the
+> direction that would reopen a route, so the recommendation below stands and is slightly
+> strengthened. See `phase384/RESULTS384.md`.
+
 Phase 312 exists precisely for this. Its own docstring: *"This is the ceiling for any conformation-sampling
 approach (MD, BioEmu, AF2 subsampling): if the trained model cannot find a cryptic pocket even in the
 structure where it is open, generating open states cannot help."* It hands the trained 8-seed model the true

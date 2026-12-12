@@ -197,6 +197,13 @@ descending 0.122.
 
 ## Conclusion
 
+> **Phase 384.** The two other bars this conclusion rests on were re-read on
+> homology-clean chains after the Phase 374 flag correction: Phase 341's ligand oracle is −0.028
+> [−0.083, +0.000] on the clean 36 (published +0.000 on 113), and Phase 312's holo oracle is
+> +0.0366 [−0.0188, +0.0959] on the clean 12 (published +0.0424 on 16). Both hold. This phase's
+> own openability arms have not been re-read; that needs `p350_feats` rebuilt.
+
+
 The kill criterion fired. No arm clears the bar, so the mechanics route closes and this is the tenth closed route into pocket
 selection. All three physical descriptions of the problem are now bounded: chemistry by Phase 341's ligand oracle at +0.000,
 endpoint conformation by Phase 312's holo oracle at +0.04 on detection, and the elastic cost of opening by this phase.
