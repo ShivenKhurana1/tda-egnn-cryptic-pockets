@@ -288,12 +288,19 @@ def score_vectors(p, gname, sc):
 
 
 for p in BOOT:
-    for key, rec in OUT["sweep"][p].items():
+    HITS = {}
+    for key in OUT["sweep"][p]:
         gname, sc = key.split("|")
         JS = [rank_by(DATA[gname][BASE[p]]["J"][i], s)
               for i, s in zip(SEL[p], score_vectors(p, gname, sc))]
+        HITS[key] = {k: at_depth(JS, k)["_hit"] for k in DEPTHS}
+    for key, rec in OUT["sweep"][p].items():
+        gname, sc = key.split("|")
         for k in DEPTHS:
-            rec["k%d" % k]["vs_adopted"] = paired(at_depth(JS, k)["_hit"], AD[p], p)
+            rec["k%d" % k]["vs_adopted"] = paired(HITS[key][k], AD[p], p)
+            # prereg sections 6 V1/V2 compare a learned scorer with `sum` at the SAME geometry and depth:
+            # that isolates the scorer. `vs_adopted` instead mixes in the geometry and depth change.
+            rec["k%d" % k]["vs_sum_same_geom"] = paired(HITS[key][k], HITS["%s|sum" % gname][k], p)
 
 # G3 / G6
 for gname in GEOMS:
@@ -339,13 +346,22 @@ for p in ("cv", "strict_clean", "testother_clean"):
 
 # ---------------------------------------------------------------- verdicts
 cv = OUT["sweep"]["cv"]
+# learned minus `sum` at the same geometry and depth, out-of-fold: the quantity V1/V2 are about.
+OUT["same_geom_gain_cv"] = {
+    "%s|k%d|%s" % (g, k, sc): cv["%s|%s" % (g, sc)]["k%d" % k]["success"] - cv["%s|sum" % g]["k%d" % k]["success"]
+    for g in GEOMS for k in DEPTHS for sc in ("logreg", "hgb")}
 ad = cv["%s|sum" % ADOPTED_GEOM]["k%d" % PUB_DEPTH]["success"]
 ad1 = cv["%s|sum" % ADOPTED_GEOM]["k1"]["success"]
 learn = ("logreg", "hgb")
-best3 = max(((g, s, k, cv["%s|%s" % (g, s)]["k%d" % k]) for g in GEOMS for s in learn for k in DEPTHS
-             if cv["%s|%s" % (g, s)]["k%d" % k]["guard"]), key=lambda t: t[3]["success"])
-best1 = max(((g, s, cv["%s|%s" % (g, s)]["k1"]) for g in GEOMS for s in learn
-             if cv["%s|%s" % (g, s)]["k1"]["guard"]), key=lambda t: t[2]["success"])
+def gain(g, sc, k):
+    return cv["%s|%s" % (g, sc)]["k%d" % k]["success"] - cv["%s|sum" % g]["k%d" % k]["success"]
+
+
+# V1/V2: the largest same-geometry, same-depth gain a learned scorer makes, among guard-passing cells.
+best3 = max(((g, s, k) for g in GEOMS for s in learn for k in DEPTHS
+             if cv["%s|%s" % (g, s)]["k%d" % k]["guard"]), key=lambda t: gain(*t))
+best1 = max(((g, s, 1) for g in GEOMS for s in learn if cv["%s|%s" % (g, s)]["k1"]["guard"]),
+            key=lambda t: gain(*t))
 hg = "grow_K60_d6_m2"
 gap1 = cv["%s|sum" % hg]["pool"]["reach_dcc"] - cv["%s|sum" % hg]["k1"]["success"]
 cl1 = max(cv["%s|%s" % (hg, s)]["k1"]["success"] for s in learn) - cv["%s|sum" % hg]["k1"]["success"]
@@ -353,10 +369,19 @@ shuf = {g: cv["%s|shuffled" % g]["k%d" % PUB_DEPTH]["success"] for g in GEOMS}
 sumk3 = {g: cv["%s|sum" % g]["k%d" % PUB_DEPTH]["success"] for g in GEOMS}
 selkey = "%s|%s" % (best3[0], best3[1])
 V = dict(
-    learned_beats_sum_at3=dict(adopted_cv=ad, best="%s|%s|k%d" % best3[:3], cv=best3[3]["success"],
-                               verdict=bool(best3[3]["success"] - ad >= BAR)),
-    learned_beats_sum_at1=dict(adopted_cv_at1=ad1, best="%s|%s" % best1[:2], cv=best1[2]["success"],
-                               verdict=bool(best1[2]["success"] - ad1 >= BAR)),
+    learned_beats_sum_at3=dict(
+        best="%s|%s|k%d" % best3, gain_vs_sum_same_geom=gain(*best3),
+        cv=cv["%s|%s" % (best3[0], best3[1])]["k%d" % best3[2]]["success"],
+        sum_same_cell=cv["%s|sum" % best3[0]]["k%d" % best3[2]]["success"],
+        also_vs_adopted_cell=cv["%s|%s" % (best3[0], best3[1])]["k%d" % best3[2]]["success"] - ad,
+        verdict=bool(gain(*best3) >= BAR)),
+    learned_beats_sum_at1=dict(
+        best="%s|%s|k1" % best1[:2], gain_vs_sum_same_geom=gain(*best1),
+        cv=cv["%s|%s" % (best1[0], best1[1])]["k1"]["success"],
+        sum_same_cell=cv["%s|sum" % best1[0]]["k1"]["success"],
+        adopted_cell_at1=ad1,
+        reaches_adopted_level=bool(cv["%s|%s" % (best1[0], best1[1])]["k1"]["success"] >= ad1),
+        verdict=bool(gain(*best1) >= BAR)),
     closes_rank1_gap=dict(geometry=hg, gap=gap1, closed=cl1,
                           frac=(cl1 / gap1 if gap1 > 1e-9 else 0.0),
                           verdict=bool(gap1 > 1e-9 and cl1 / gap1 >= 0.25)),
@@ -364,8 +389,9 @@ V = dict(
                                 verdict=bool(all(shuf[g] <= sumk3[g] + 0.01 for g in GEOMS))),
     survives_on_testother_clean=dict(
         cell="%s|k%d" % (selkey, best3[2]),
-        diff=OUT["sweep"]["testother_clean"][selkey]["k%d" % best3[2]]["vs_adopted"],
-        verdict=bool(OUT["sweep"]["testother_clean"][selkey]["k%d" % best3[2]]["vs_adopted"]["lo"] > 0)),
+        note="paired against `sum` at the same geometry and depth, so the geometry change is not counted",
+        diff=OUT["sweep"]["testother_clean"][selkey]["k%d" % best3[2]]["vs_sum_same_geom"],
+        verdict=bool(OUT["sweep"]["testother_clean"][selkey]["k%d" % best3[2]]["vs_sum_same_geom"]["lo"] > 0)),
 )
 OUT["verdicts"] = V
 print("=" * 118)

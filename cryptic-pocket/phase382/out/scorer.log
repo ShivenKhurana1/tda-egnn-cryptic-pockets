@@ -1,0 +1,96 @@
+homology flags:
+  cbtest_leak  <- phase374/out/phase374_homology.json  (182 chains, 26 leaked)
+  csb_leak     <- phase374/out/phase374_homology.json  (98 chains, 73 leaked)
+  pm_leak      <- phase376/out/phase376_homology.json  (35 chains, 26 leaked)
+built features for grow_K30_d12_m3: cv pockets 2301
+built features for grow_K30_d6_m2: cv pockets 6245
+built features for grow_K60_d6_m2: cv pockets 12119
+
+G1 chain counts {'cv': 760, 'testother166': 166, 'strict114': 114} PASSED
+G2 grow_K30_d12_m3  cv 0.6947/0.6947  strict_clean 0.6216/0.6216  ok
+G2 grow_K30_d6_m2   cv 0.6263/0.6263  strict_clean 0.5946/0.5946  ok
+G2 grow_K60_d6_m2   cv 0.6092/0.6092  strict_clean 0.5676/0.5676  ok
+G4 features bit-identical under permuted labels: ok (0 mismatches)
+fitted grow_K30_d12_m3: 2301 pockets, hit rate 0.308, folds [152, 152, 152, 152, 152]
+fitted grow_K30_d6_m2: 6245 pockets, hit rate 0.240, folds [152, 152, 152, 152, 152]
+fitted grow_K60_d6_m2: 12119 pockets, hit rate 0.152, folds [152, 152, 152, 152, 152]
+G5 every cv chain in exactly one held-out fold: ok
+G3 pool invariance across scorers: ok
+G6 oracle@1 == pool reach: ok
+
+all hard gates passed
+
+======================================================================================================================
+cv  n=760  guard: size <= 25 and precision >= 0.3037   (* = guard-passing)   [out-of-fold]
+  geometry         scorer       succ@1   succ@3   succ@6  succ@12  shown@3   reach
+  grow_K30_d12_m3  sum          0.5224   0.6947   0.7118   0.7118    26.7*  0.7118
+  grow_K30_d12_m3  logreg       0.5197   0.6908   0.7118   0.7118    26.5*  0.7118
+  grow_K30_d12_m3  hgb          0.5079   0.6921   0.7118   0.7118    26.5*  0.7118
+  grow_K30_d12_m3  shuffled     0.3237   0.6776   0.7118   0.7118    25.7*  0.7118
+  grow_K30_d12_m3  oracle_dcc   0.7118   0.7118   0.7118   0.7118    26.2*  0.7118
+  grow_K30_d6_m2   sum          0.3816   0.6263   0.7487   0.7803    11.9*  0.7803
+  grow_K30_d6_m2   logreg       0.4092   0.6289   0.7447   0.7803    10.7*  0.7803
+  grow_K30_d6_m2   hgb          0.3961   0.6118   0.7447   0.7803    10.7*  0.7803
+  grow_K30_d6_m2   shuffled     0.2329   0.5263   0.7237   0.7803     8.6*  0.7803
+  grow_K30_d6_m2   oracle_dcc   0.7803   0.7803   0.7803   0.7803     9.5*  0.7803
+  grow_K60_d6_m2   sum          0.3816   0.6092   0.7487   0.8395    14.8*  0.8750
+  grow_K60_d6_m2   logreg       0.4079   0.6224   0.7368   0.8303    12.9*  0.8750
+  grow_K60_d6_m2   hgb          0.3961   0.6079   0.7158   0.8316    12.8*  0.8750
+  grow_K60_d6_m2   shuffled     0.1816   0.4000   0.6197   0.8224     9.9   0.8750
+  grow_K60_d6_m2   oracle_dcc   0.8750   0.8750   0.8750   0.8750    10.8*  0.8750
+======================================================================================================================
+strict_clean  n=37  guard: size <= 25 and precision >= 0.2335   (* = guard-passing)   [model refit on all 760 cv]
+  geometry         scorer       succ@1   succ@3   succ@6  succ@12  shown@3   reach
+  grow_K30_d12_m3  sum          0.4595   0.6216   0.6216   0.6216    25.8*  0.6216
+  grow_K30_d12_m3  logreg       0.4324   0.5946   0.6216   0.6216    25.4*  0.6216
+  grow_K30_d12_m3  hgb          0.4324   0.5946   0.6216   0.6216    25.6*  0.6216
+  grow_K30_d12_m3  oracle_dcc   0.6216   0.6216   0.6216   0.6216    25.1*  0.6216
+  grow_K30_d6_m2   sum          0.4054   0.5946   0.7027   0.7027    12.0*  0.7027
+  grow_K30_d6_m2   logreg       0.4054   0.5676   0.6757   0.7027    10.6*  0.7027
+  grow_K30_d6_m2   hgb          0.3514   0.5676   0.6757   0.7027    10.6*  0.7027
+  grow_K30_d6_m2   oracle_dcc   0.7027   0.7027   0.7027   0.7027     9.7*  0.7027
+  grow_K60_d6_m2   sum          0.4054   0.5676   0.6486   0.7297    14.9*  0.7838
+  grow_K60_d6_m2   logreg       0.3784   0.5676   0.6486   0.7568    12.5*  0.7838
+  grow_K60_d6_m2   hgb          0.4054   0.5676   0.6757   0.7568    12.9*  0.7838
+  grow_K60_d6_m2   oracle_dcc   0.7838   0.7838   0.7838   0.7838    10.8*  0.7838
+======================================================================================================================
+testother_clean  n=144  guard: size <= 25 and precision >= 0.3444   (* = guard-passing)   [model refit on all 760 cv]
+  geometry         scorer       succ@1   succ@3   succ@6  succ@12  shown@3   reach
+  grow_K30_d12_m3  sum          0.5764   0.7847   0.7917   0.7917    26.5*  0.7917
+  grow_K30_d12_m3  logreg       0.5764   0.7778   0.7917   0.7917    26.3*  0.7917
+  grow_K30_d12_m3  hgb          0.5694   0.7708   0.7917   0.7917    26.2*  0.7917
+  grow_K30_d12_m3  oracle_dcc   0.7917   0.7917   0.7917   0.7917    26.1*  0.7917
+  grow_K30_d6_m2   sum          0.3681   0.6875   0.8056   0.8403    11.9*  0.8403
+  grow_K30_d6_m2   logreg       0.4931   0.7222   0.7986   0.8403    10.6*  0.8403
+  grow_K30_d6_m2   hgb          0.4861   0.7083   0.8194   0.8403    10.6*  0.8403
+  grow_K30_d6_m2   oracle_dcc   0.8403   0.8403   0.8403   0.8403     9.2*  0.8403
+  grow_K60_d6_m2   sum          0.3403   0.6458   0.8194   0.8681    14.8   0.8958
+  grow_K60_d6_m2   logreg       0.4583   0.7014   0.7917   0.8750    12.7*  0.8958
+  grow_K60_d6_m2   hgb          0.4375   0.6875   0.7778   0.8611    12.8*  0.8958
+  grow_K60_d6_m2   oracle_dcc   0.8958   0.8958   0.8958   0.8958    10.6*  0.8958
+======================================================================================================================
+pre-registered verdicts; adopted cell grow_K30_d12_m3|sum k3: CV succ@3 0.6947, succ@1 0.5224
+  learned_beats_sum_at3          {"best": "grow_K30_d6_m2|logreg|k1", "gain_vs_sum_same_geom": 0.027631578947368396, "cv": 0.40921052631578947, "sum_same_cell": 0.3815789473684211, "also_vs_adopted_cell": -0.28552631578947374}
+                                 -> YES
+  learned_beats_sum_at1          {"best": "grow_K30_d6_m2|logreg|k1", "gain_vs_sum_same_geom": 0.027631578947368396, "cv": 0.40921052631578947, "sum_same_cell": 0.3815789473684211, "adopted_cell_at1": 0.5223684210526316, "reaches_adopted_level": false}
+                                 -> YES
+  closes_rank1_gap               {"geometry": "grow_K60_d6_m2", "gap": 0.4934210526315789, "closed": 0.02631578947368418, "frac": 0.053333333333333274}
+                                 -> no
+  shuffled_control_clean         {"shuffled": {"grow_K30_d12_m3": 0.6776315789473685, "grow_K30_d6_m2": 0.5263157894736842, "grow_K60_d6_m2": 0.4}, "sum": {"grow_K30_d12_m3": 0.6947368421052632, "grow_K30_d6_m2": 0.6263157894736842, "grow_K60_d6_m2": 0.6092105263157894}}
+                                 -> YES
+  survives_on_testother_clean    {"cell": "grow_K30_d6_m2|logreg|k1", "note": "paired against `sum` at the same geometry and depth, so the geometry change is not counted", "diff": {"diff": 0.125, "lo": 0.0763888888888889, "hi": 0.18055555555555555}}
+                                 -> YES
+
+logreg standardised coefficients at grow_K60_d6_m2 (largest 10):
+  sum              -1.073
+  sumsq            +1.014
+  mean             +0.648
+  n                +0.348
+  std              +0.312
+  chain_p20        -0.293
+  burial_rel       +0.264
+  count_top20      +0.226
+  dist_best        -0.223
+  min              +0.197
+
+wrote phase382/out/phase382_scorer.json
