@@ -105,3 +105,17 @@ all three physical descriptions are closed on homology-clean cryptic chains spec
   `prereg350.md` already names as the main reason to expect a null: rigid-residue propagation at 1.5 Å
   RMSD, with no sidechain rearrangement.
 - It says nothing about the 760 CV chains' own homology status, which has never been screened.
+
+## Addendum, committed while the rebuild was still running and before it printed any result
+
+A further reproduction check on the degeneracy path, fixed here because the expected value is derivable from
+artifacts that already exist. Phase 350's full run reported five degenerate chains (openability undefined,
+so the arm falls back to the reference ordering): `2rfj_B`, `2fyu_D`, `4c6b_A`, `5ics_C`, `6ddl_B`. Looking
+up their groups in the records pickle, **exactly one is strict: `2rfj_B`.**
+
+- **G3c** — the strict-only rebuild must report its degenerate set as exactly `['2rfj_B']`, and zero errors.
+
+Two consequences worth stating now. `2rfj_B` is one of the four **leaked** strict CryptoBench chains
+(Phase 384), so **the homology-clean 37 contain no degenerate chain** and every arm genuinely reorders on
+all of them — no clean-group result can be an artifact of the fallback. And the gate 0a `skipped` list has
+seven entries of which only `2rfj_B` is strict, which G1 checks directly.
