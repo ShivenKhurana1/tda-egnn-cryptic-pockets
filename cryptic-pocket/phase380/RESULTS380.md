@@ -105,6 +105,14 @@ Candidate A's cost is at the top of the list: success@1 falls from 0.572 to 0.36
 small pockets are ranked worse at rank 1 than three large ones, while the right one lands inside the
 first twelve. A is the better shortlist; B is the better single guess, and B is free.
 
+> **Refinement (Phase 381).** The headroom measured here is real and it is a **rank-1** problem, not a
+> depth problem: the oracle is flat in depth at every geometry (`oracle@1 = oracle@3 = oracle@12 =
+> reach`), so one pocket suffices if it is the right one. Phase 381 swept 16 label-free ranking rules and
+> none closes it — 7.9% of the gap at `grow_K60_d6_m2`, and nothing beats `sum` at the adopted geometry
+> (+0.004 on CV, +0.000 once-reported on both strict populations). So candidates A and B buy recall by
+> **enlarging the answer**, which is a substitute for ranking rather than ranking; the same recall sits at
+> rank 1 for anything that can tell the pockets apart. See `phase381/RESULTS381.md`.
+
 ## 6. This corrects Phase 379, and the correction is mine
 
 Phase 379 concluded, and I reported, that **"there is no ranking headroom. None."** That is true at the
