@@ -1,0 +1,140 @@
+[{"stream_name":"stderr","time":9.541825724,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.541907206,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.988268748,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.988317331,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.988327732,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.988331682,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.035123177,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.035156253,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.03516208,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.035165821,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.116922623,"data":"reconstructed 7 files under /kaggle/working/cp\n"}
+,{"stream_name":"stdout","time":15.116959764,"data":"     17416  phase276/phase276a_crypticity_labels.json\n"}
+,{"stream_name":"stdout","time":15.116964711,"data":"      7770  phase277/analyze277.py\n"}
+,{"stream_name":"stdout","time":15.116968341,"data":"      2412  phase277/results/phase277c_homology.json\n"}
+,{"stream_name":"stdout","time":15.116971658,"data":"      5135  phase311/analyze311.py\n"}
+,{"stream_name":"stdout","time":15.116975497,"data":"     17812  phase374/out/phase374_homology.json\n"}
+,{"stream_name":"stdout","time":15.116979612,"data":"      7293  phase376/out/phase376_homology.json\n"}
+,{"stream_name":"stdout","time":15.116983242,"data":"      5136  phase377/homflags.py\n"}
+,{"stream_name":"stdout","time":15.281251877,"data":"\n"}
+,{"stream_name":"stdout","time":15.281316153,"data":"dumps: /kaggle/input/notebooks/blackpearls1/phase277d-external-validation/phase277d_full_preds.pt | /kaggle/input/notebooks/blackpearls1/phase311-stack3-external/phase311_ext_preds.pt\n"}
+,{"stream_name":"stdout","time":15.480587008,"data":"====================================================================================================\n"}
+,{"stream_name":"stdout","time":15.480694969,"data":"GATE A -- the fixed scripts with LEGACY flags must reproduce what was published\n"}
+,{"stream_name":"stdout","time":15.480702028,"data":"====================================================================================================\n"}
+,{"stream_name":"stdout","time":15.480705734,"data":"\n"}
+,{"stream_name":"stdout","time":15.480709283,"data":"$ phase277/analyze277.py /kaggle/input/notebooks/blackpearls1/phase277d-external-validation/phase277d_full_preds.pt legacy /kaggle/working/a277_legacy\n"}
+,{"stream_name":"stdout","time":24.735069279,"data":"homology flags:\n"}
+,{"stream_name":"stdout","time":24.735106876,"data":"  csb_leak     \u003c- phase277/results/phase277c_homology.json  (98 chains, 82 leaked)\n"}
+,{"stream_name":"stdout","time":24.735112236,"data":"  pm_leak      \u003c- phase277/results/phase277c_homology.json  (35 chains, 29 leaked)\n"}
+,{"stream_name":"stdout","time":24.735132456,"data":"  not provided: cbtest_leak\n"}
+,{"stream_name":"stdout","time":24.735136426,"data":"########## PocketMiner (34 usable of 35; MD-simulation-derived labels; POOLED evaluation only -- see docstring) ##########\n"}
+,{"stream_name":"stdout","time":24.735140428,"data":"  NOTE: one clean chain, 4apeA, carries 102 evaluated residues and ZERO positives, so it moves pooled ROC and PR in opposite\n"}
+,{"stream_name":"stdout","time":24.735144315,"data":"  directions. It is in the clean group because the flags say so; see phase377/RESULTS377.md section 1.\n"}
+,{"stream_name":"stdout","time":24.735148389,"data":"  [all ] 34 proteins, 1735 evaluated residues, 563 positive | per-seed mean over 8 seeds: pooled PR-AUC 0.8968 +- 0.0158  ROC-AUC 0.9252 +- 0.0124\n"}
+,{"stream_name":"stdout","time":24.735152384,"data":"  [clean] 6 proteins, 365 evaluated residues, 104 positive | per-seed mean over 8 seeds: pooled PR-AUC 0.8870 +- 0.0528  ROC-AUC 0.9198 +- 0.0254\n"}
+,{"stream_name":"stdout","time":24.735157003,"data":"\n"}
+,{"stream_name":"stdout","time":24.735160472,"data":"########## cryptic-site-benchmark cryptic subset (99 chains; standard per-chain site/non-site labels) ##########\n"}
+,{"stream_name":"stdout","time":24.735164646,"data":"  [all ] 98 proteins, 21666 residues, 1523 positive | pooled PR-AUC 0.3633 +- 0.0216  ROC-AUC 0.8326 +- 0.0155  |  protein-level PR-AUC 0.4763  ROC-AUC 0.8249\n"}
+,{"stream_name":"stdout","time":24.735168758,"data":"  [clean] 16 proteins, 3143 residues, 270 positive | pooled PR-AUC 0.3105 +- 0.0216  ROC-AUC 0.7573 +- 0.0244  |  protein-level PR-AUC 0.3744  ROC-AUC 0.7403\n"}
+,{"stream_name":"stdout","time":24.735172835,"data":"  pm_leak: 35 flags, 29 leaked\n"}
+,{"stream_name":"stdout","time":24.735176433,"data":"    matched by dropping the chain letter (5): 2ossA-\u003e2oss, 3gz0A-\u003e3gz0, 4apeA-\u003e4ape, 5uojA-\u003e5uoj, 5zn5A-\u003e5zn5\n"}
+,{"stream_name":"stdout","time":24.735180655,"data":"  csb_leak: 98 flags, 82 leaked\n"}
+,{"stream_name":"stdout","time":24.735184213,"data":"\n"}
+,{"stream_name":"stdout","time":24.735188181,"data":"8-seed ENSEMBLE (mean probability across seeds)\n"}
+,{"stream_name":"stdout","time":24.735192151,"data":"  pocketminer  [all ] n= 34 proteins  pooled PR 0.9205  ROC 0.9418\n"}
+,{"stream_name":"stdout","time":24.73519608,"data":"  pocketminer  [clean] n=  6 proteins  pooled PR 0.9093  ROC 0.9367\n"}
+,{"stream_name":"stdout","time":24.735199757,"data":"  csb_cryptic  [all ] n= 98 proteins  pooled PR 0.4077  ROC 0.8570\n"}
+,{"stream_name":"stdout","time":24.7352038,"data":"  csb_cryptic  [clean] n= 16 proteins  pooled PR 0.3391  ROC 0.7813\n"}
+,{"stream_name":"stdout","time":24.735207486,"data":"\n"}
+,{"stream_name":"stdout","time":24.735210943,"data":"  analyze277.py legacy vs phase277_analysis.txt (tol 6e-5)\n"}
+,{"stream_name":"stdout","time":24.73521463,"data":"    pocketminer all n_proteins                     got 34                     want 34                     ok\n"}
+,{"stream_name":"stdout","time":24.735220892,"data":"    pocketminer all n_res                          got 1735                   want 1735                   ok\n"}
+,{"stream_name":"stdout","time":24.7352249,"data":"    pocketminer all n_pos                          got 563                    want 563                    ok\n"}
+,{"stream_name":"stdout","time":24.735228626,"data":"    pocketminer all pr                             got 0.8967901118411064     want 0.8968                 ok\n"}
+,{"stream_name":"stdout","time":24.735232423,"data":"    pocketminer all roc                            got 0.9252064149273456     want 0.9252                 ok\n"}
+,{"stream_name":"stdout","time":24.735240203,"data":"    pocketminer clean n_proteins                   got 6                      want 6                      ok\n"}
+,{"stream_name":"stdout","time":24.735244203,"data":"    pocketminer clean n_res                        got 365                    want 365                    ok\n"}
+,{"stream_name":"stdout","time":24.735248412,"data":"    pocketminer clean n_pos                        got 104                    want 104                    ok\n"}
+,{"stream_name":"stdout","time":24.73525232,"data":"    pocketminer clean pr                           got 0.8869568868550939     want 0.887                  ok\n"}
+,{"stream_name":"stdout","time":24.735256414,"data":"    pocketminer clean roc                          got 0.9198441644562334     want 0.9198                 ok\n"}
+,{"stream_name":"stdout","time":24.735260498,"data":"    csb_cryptic all n_proteins                     got 98                     want 98                     ok\n"}
+,{"stream_name":"stdout","time":24.735266839,"data":"    csb_cryptic all n_res                          got 21666                  want 21666                  ok\n"}
+,{"stream_name":"stdout","time":24.735270707,"data":"    csb_cryptic all n_pos                          got 1523                   want 1523                   ok\n"}
+,{"stream_name":"stdout","time":24.735274524,"data":"    csb_cryptic all pr                             got 0.3632529540888171     want 0.3633                 ok\n"}
+,{"stream_name":"stdout","time":24.73527832,"data":"    csb_cryptic all roc                            got 0.8325794579752798     want 0.8326                 ok\n"}
+,{"stream_name":"stdout","time":24.735282355,"data":"    csb_cryptic all pr_prot                        got 0.4762630113896421     want 0.4763                 ok\n"}
+,{"stream_name":"stdout","time":24.735286143,"data":"    csb_cryptic all roc_prot                       got 0.8249126020046343     want 0.8249                 ok\n"}
+,{"stream_name":"stdout","time":24.735290269,"data":"    csb_cryptic clean n_proteins                   got 16                     want 16                     ok\n"}
+,{"stream_name":"stdout","time":24.735294095,"data":"    csb_cryptic clean n_res                        got 3143                   want 3143                   ok\n"}
+,{"stream_name":"stdout","time":24.735297968,"data":"    csb_cryptic clean n_pos                        got 270                    want 270                    ok\n"}
+,{"stream_name":"stdout","time":24.73530225,"data":"    csb_cryptic clean pr                           got 0.31046358728836715    want 0.3105                 ok\n"}
+,{"stream_name":"stdout","time":24.735306148,"data":"    csb_cryptic clean roc                          got 0.757276559539003      want 0.7573                 ok\n"}
+,{"stream_name":"stdout","time":24.73530994,"data":"    csb_cryptic clean pr_prot                      got 0.3743609010195611     want 0.3744                 ok\n"}
+,{"stream_name":"stdout","time":24.735313807,"data":"    csb_cryptic clean roc_prot                     got 0.7402689548836079     want 0.7403                 ok\n"}
+,{"stream_name":"stdout","time":24.735317612,"data":"\n"}
+,{"stream_name":"stdout","time":24.735321387,"data":"$ phase311/analyze311.py /kaggle/input/notebooks/blackpearls1/phase311-stack3-external/phase311_ext_preds.pt /kaggle/working/a311_legacy.json --flags legacy\n"}
+,{"stream_name":"stdout","time":28.840443443,"data":"homology flags:\n"}
+,{"stream_name":"stdout","time":28.84048371,"data":"  csb_leak     \u003c- phase277/results/phase277c_homology.json  (98 chains, 82 leaked)\n"}
+,{"stream_name":"stdout","time":28.840489832,"data":"  pm_leak      \u003c- phase277/results/phase277c_homology.json  (35 chains, 29 leaked)\n"}
+,{"stream_name":"stdout","time":28.84051244,"data":"  not provided: cbtest_leak\n"}
+,{"stream_name":"stdout","time":28.840516737,"data":"pocketminer  [all  ]  34 proteins   1735 residues   563 pos | per-seed ROC 0.9261 PR 0.9030 | ensemble ROC 0.9428 PR 0.9243\n"}
+,{"stream_name":"stdout","time":28.84052119,"data":"pocketminer  [clean]   6 proteins    365 residues   104 pos | per-seed ROC 0.9469 PR 0.9143 | ensemble ROC 0.9692 PR 0.9418\n"}
+,{"stream_name":"stdout","time":28.840525709,"data":"csb_cryptic  [all  ]  98 proteins  21666 residues  1523 pos | per-seed ROC 0.8484 PR 0.3751 | ensemble ROC 0.8639 PR 0.3983 | per-protein ROC 0.8481\n"}
+,{"stream_name":"stdout","time":28.840529644,"data":"csb_cryptic  [clean]  16 proteins   3143 residues   270 pos | per-seed ROC 0.7730 PR 0.3246 | ensemble ROC 0.7898 PR 0.3466 | per-protein ROC 0.7529\n"}
+,{"stream_name":"stdout","time":28.840533755,"data":"CryptoBench strictly cryptic (16 proteins, main-site labels): ensemble ROC 0.7489, per-seed 0.7405\n"}
+,{"stream_name":"stdout","time":28.840537642,"data":"CryptoBench test ensemble ROC 0.9079 PR 0.4762 (Phase 310 seeds 0-7: 0.9079 / 0.4762)\n"}
+,{"stream_name":"stdout","time":28.840541497,"data":"\n"}
+,{"stream_name":"stdout","time":28.840544997,"data":"--- stderr ---\n"}
+,{"stream_name":"stdout","time":28.840548638,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":28.840552548,"data":"  File \"/kaggle/working/cp/phase311/analyze311.py\", line 54, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":28.84055701,"data":"    B = torch.load(sys.argv[3], map_location=\"cpu\", weights_only=False)[\"stack3\"][\"seeds\"]\n"}
+,{"stream_name":"stdout","time":28.84056154,"data":"        ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":28.840565592,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/serialization.py\", line 1530, in load\n"}
+,{"stream_name":"stdout","time":28.840569649,"data":"    with _open_file_like(f, \"rb\") as opened_file:\n"}
+,{"stream_name":"stdout","time":28.840573545,"data":"         ~~~~~~~~~~~~~~~^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":28.840577369000002,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/serialization.py\", line 795, in _open_file_like\n"}
+,{"stream_name":"stdout","time":28.840581344,"data":"    return _open_file(name_or_buffer, mode)\n"}
+,{"stream_name":"stdout","time":28.840584712,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/serialization.py\", line 776, in __init__\n"}
+,{"stream_name":"stdout","time":28.840588194,"data":"    super().__init__(open(name, mode))  # noqa: SIM115\n"}
+,{"stream_name":"stdout","time":28.84059157,"data":"                     ~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":28.840594969,"data":"FileNotFoundError: [Errno 2] No such file or directory: '--flags'\n"}
+,{"stream_name":"stdout","time":28.840598459,"data":"\n"}
+,{"stream_name":"stderr","time":29.375031452,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":29.375924752,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":29.375956085,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":29.375963623,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":29.375982907,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":29.375986294,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":29.375988965,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":29.375991357,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":29.375994057,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":29.376106767,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":29.376115604,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":29.376119387,"data":"Exception encountered at \"In [4]\":\n"}
+,{"stream_name":"stderr","time":29.376122983,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":29.376126335,"data":"FileNotFoundError                         Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":29.376129961,"data":"/tmp/ipykernel_16/3001059885.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":29.37613385,"data":"      8 \n"}
+,{"stream_name":"stderr","time":29.376136969,"data":"      9 run([\"phase311/analyze311.py\", D311, \"/kaggle/working/a311_legacy.json\", \"--flags\", \"legacy\"], \"311_legacy\")\n"}
+,{"stream_name":"stderr","time":29.376140966,"data":"---\u003e 10 RESULTS[\"a311_legacy\"] = gate311(\"/kaggle/working/a311_legacy.json\", GATE_A_311, TOL_EXACT,\n"}
+,{"stream_name":"stderr","time":29.376144965,"data":"     11                                  \"analyze311.py legacy vs phase311_summary.json (tol 1e-6)\")\n"}
+,{"stream_name":"stderr","time":29.376148525,"data":"     12 print(\"\\nGATE A: %s\" % (\"PASSED\" if not FAILS else \"FAILED -- %d mismatches\" % len(FAILS)))\n"}
+,{"stream_name":"stderr","time":29.376152422,"data":"\n"}
+,{"stream_name":"stderr","time":29.37615567,"data":"/tmp/ipykernel_16/2532996296.py in gate311(path, gate, tol, tag)\n"}
+,{"stream_name":"stderr","time":29.376159228,"data":"     29 \n"}
+,{"stream_name":"stderr","time":29.376162343,"data":"     30 def gate311(path, gate, tol, tag):\n"}
+,{"stream_name":"stderr","time":29.376165927,"data":"---\u003e 31     got = json.load(open(path))\n"}
+,{"stream_name":"stderr","time":29.376169503,"data":"     32     print(\"  %s\" % tag)\n"}
+,{"stream_name":"stderr","time":29.376173443,"data":"     33     for sect, want in gate.items():\n"}
+,{"stream_name":"stderr","time":29.376176858,"data":"\n"}
+,{"stream_name":"stderr","time":29.376180238,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/a311_legacy.json'\n"}
+,{"stream_name":"stderr","time":29.376183975,"data":"\n"}
+,{"stream_name":"stderr","time":32.49057602,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":32.490622419,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":32.677953705,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":32.677977349,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":33.646386839,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":33.745762335,"data":"[NbConvertApp] Writing 112260 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":37.466280237,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":38.257933179,"data":"[NbConvertApp] Writing 419760 bytes to __results__.html\n"}
+]

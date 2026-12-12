@@ -49,7 +49,11 @@ elif cmd == "output":
     print("files:", [f.get("fileName") for f in files])
     out = CP / "phase378/out"; out.mkdir(exist_ok=True)
     for f in files:
-        if f.get("fileName", "").endswith(".json"):
-            urllib.request.urlretrieve(f["url"], out / f["fileName"])
+        # the kernel reconstructs a cp/ tree in /kaggle/working to run the scripts in place; skip it
+        name = f.get("fileName", "")
+        if name.endswith(".json") and not name.startswith("cp/"):
+            dest = out / name
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            urllib.request.urlretrieve(f["url"], dest)
             print("fetched ->", out / f["fileName"])
     if logs: (out / "log.txt").write_text(logs if isinstance(logs, str) else json.dumps(logs)); print("log ->", out / "log.txt")

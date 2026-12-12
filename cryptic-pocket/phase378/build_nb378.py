@@ -137,6 +137,9 @@ def read277(prefix):
     return out
 
 def gate277(prefix, gate, tol, tag):
+    if not os.path.exists(prefix + "_csb_pooled_per_seed.csv"):
+        FAILS.append("%s: the script wrote no csvs, so this gate could not run" % tag)
+        print("  %s -- NOT RUN, no csvs" % tag); return {}
     got = read277(prefix)
     print("  %s" % tag)
     for key, want in gate.items():
@@ -147,6 +150,9 @@ def gate277(prefix, gate, tol, tag):
     return got
 
 def gate311(path, gate, tol, tag):
+    if not os.path.exists(path):
+        FAILS.append("%s: the script wrote no json, so this gate could not run" % tag)
+        print("  %s -- NOT RUN, no json" % tag); return {}
     got = json.load(open(path))
     print("  %s" % tag)
     for sect, want in gate.items():
@@ -201,6 +207,8 @@ for tag in ("277_legacy", "277_auto", "311_legacy", "311_auto"):
     if unmatched: FAILS.append("%s: reported an unmatched chain" % tag)
 for tag, path, want_pm, want_csb in (("311_legacy", "/kaggle/working/a311_legacy.json", "phase277", "phase277"),
                                      ("311_auto", "/kaggle/working/a311_auto.json", "phase376", "phase374")):
+    if not os.path.exists(path):
+        FAILS.append("%s: no json to check flag provenance in" % tag); print("  %-12s no json" % tag); continue
     d = json.load(open(path))
     src = d.get("_flag_sources", {})
     print("  %-12s _flag_sources pm_leak=%s csb_leak=%s" % (tag, src.get("pm_leak"), src.get("csb_leak")))
@@ -219,6 +227,7 @@ out = dict(gate_a=bool(GATE_A_OK), gate_b=bool(GATE_B_OK), gate_c=bool(GATE_C_OK
            results={"%s|%s|%s" % (r, k[0], k[1]) if isinstance(k, tuple) else "%s|%s" % (r, k): v
                     for r, d in RESULTS.items() for k, v in d.items()},
            logs=LOGS)
+import shutil; shutil.rmtree(ROOT, ignore_errors=True)
 json.dump(out, open("/kaggle/working/phase378_verify.json", "w"), indent=1)
 print("GATE A %s   GATE B %s   GATE C %s" % tuple("PASSED" if g else "FAILED" for g in (GATE_A_OK, GATE_B_OK, GATE_C_OK)))
 if FAILS:

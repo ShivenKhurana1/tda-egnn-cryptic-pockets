@@ -14,9 +14,11 @@ import numpy as np, torch
 from sklearn.metrics import average_precision_score, roc_auc_score
 CP = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(CP / "phase377"))
-from homflags import load_flags, make_lookup, describe
-A = torch.load(sys.argv[1], map_location="cpu", weights_only=False)["stack3"]["seeds"]; seeds = sorted(A); assert seeds == list(range(8)), seeds
-_fa = sys.argv[sys.argv.index("--flags") + 1] if "--flags" in sys.argv else "auto"
+from homflags import load_flags, make_lookup, describe, split_flags_arg
+# strip the option pair BEFORE reading any positional: the third positional is optional, so a trailing
+# `--flags X` would otherwise be read as the Phase 310 dump path. Tested in phase377/test_homflags.py.
+AV, _fa = split_flags_arg(sys.argv)
+A = torch.load(AV[1], map_location="cpu", weights_only=False)["stack3"]["seeds"]; seeds = sorted(A); assert seeds == list(range(8)), seeds
 hom = load_flags(*([] if _fa == "auto" else _fa.split(",")))
 describe(hom)
 _leaked = {"pocketminer": make_lookup(hom["pm_leak"], label="pm_leak"),
@@ -50,12 +52,12 @@ print(f"CryptoBench strictly cryptic ({len(CR)} proteins, main-site labels): ens
 yt = np.concatenate([T[k]["y"] for k in KT]); pt = np.concatenate([np.mean([A[s]["test"][k]["p"] for s in seeds], 0) for k in KT])
 out["cryptobench_test"] = dict(roc_ens=float(roc_auc_score(yt, pt)), pr_ens=float(average_precision_score(yt, pt)))
 print(f"CryptoBench test ensemble ROC {roc_auc_score(yt, pt):.4f} PR {average_precision_score(yt, pt):.4f} (Phase 310 seeds 0-7: 0.9079 / 0.4762)")
-if len(sys.argv) > 3:
-    B = torch.load(sys.argv[3], map_location="cpu", weights_only=False)["stack3"]["seeds"]
+if len(AV) > 3:
+    B = torch.load(AV[3], map_location="cpu", weights_only=False)["stack3"]["seeds"]
     dmax = max(float(np.abs(A[s]["test"][k]["p"] - B[s]["test"][k]["p"]).max()) for s in seeds for k in KT)
     print(f"max |p| difference vs Phase 310 on test: {dmax:.2e}")
 for _n, _l in _leaked.items():
     _l.report()
 out["_flag_sources"] = hom["_sources"]
 out["_pm_keys_normalised"] = dict(_leaked["pocketminer"].normalised)
-json.dump(out, open(sys.argv[2], "w"), indent=1); print("wrote", sys.argv[2])
+json.dump(out, open(AV[2], "w"), indent=1); print("wrote", AV[2])

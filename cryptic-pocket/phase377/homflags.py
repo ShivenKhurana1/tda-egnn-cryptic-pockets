@@ -63,6 +63,22 @@ def load_flags(*paths):
     return out
 
 
+def split_flags_arg(argv):
+    """Pull a `--flags X` option pair out of argv and return (argv without it, X, default "auto").
+
+    Needed because analyze311.py takes an OPTIONAL third positional (the Phase 310 dump) and tested for
+    it with `len(sys.argv) > 3`. Appending `--flags legacy` made argv[3] the literal string "--flags",
+    which the script then tried to torch.load. Strip the pair before any positional is read.
+    """
+    av = list(argv)
+    if "--flags" not in av:
+        return av, "auto"
+    i = av.index("--flags")
+    if i + 1 >= len(av):
+        raise SystemExit("--flags needs a value: auto, legacy, or a comma-separated list of paths")
+    return av[:i] + av[i + 2:], av[i + 1]
+
+
 def _candidates(key, flags):
     """Exact match first; then the 4-character PDB id, for the chain-letterless PocketMiner keys."""
     if key in flags:
