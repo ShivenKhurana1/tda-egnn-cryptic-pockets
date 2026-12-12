@@ -110,6 +110,11 @@ OUT = {"config": dict(method=METHOD, d=D, Ks=list(KS), depths=list(DEPTHS), boot
 # ---- G1/G2/G3, the reproduction gates fixed in prereg379.md section 5
 G2PUB = {"strict114": dict(s1=0.500, s3=0.693, s3_6=0.526, o3=0.851, prec=0.342, size=10.3, shown=26.6),
          "testother166": dict(s1=0.572, s3=0.777, s3_6=0.554, o3=0.867, prec=0.377, size=10.0, shown=26.6)}
+# Tolerance is the half-ulp of the precision p327a.log actually printed, not a single number: fmt() writes
+# the rates to 3 decimals and `size`/`shown` to 1, so 10.3 is a rounded display of anything in
+# [10.25, 10.35). Gating a 1-decimal display at 1e-3, as the first run of this script did, fails on the
+# transcription rather than on the instrument.
+G2TOL = {"s1": 5.1e-4, "s3": 5.1e-4, "s3_6": 5.1e-4, "o3": 5.1e-4, "prec": 5.1e-4, "size": 5.1e-2, "shown": 5.1e-2}
 G3PUB = {"cv": (528, 108, 124), "strict114": (79, 19, 16), "testother166": (129, 15, 22)}
 fails = []
 
@@ -122,8 +127,9 @@ g2 = {}
 for p, pub in G2PUB.items():
     m = summarise([J for _, _, J in SC[(p, PUB_K)]], top=PUB_DEPTH)
     g2[p] = {k: float(m[k]) for k in pub}
-    bad = {k: (round(float(m[k]), 4), pub[k]) for k in pub if abs(float(m[k]) - pub[k]) > 1.05e-3}
-    print("G2 %-14s %s" % (p, "ok" if not bad else "MISMATCH %s" % bad))
+    bad = {k: (round(float(m[k]), 4), pub[k]) for k in pub if abs(float(m[k]) - pub[k]) > G2TOL[k]}
+    print("G2 %-14s %s | %s" % (p, "ok" if not bad else "MISMATCH %s" % bad,
+                                "  ".join("%s %.4f/%s" % (k, float(m[k]), pub[k]) for k in pub)))
     if bad:
         fails.append("G2 %s %s" % (p, bad))
 

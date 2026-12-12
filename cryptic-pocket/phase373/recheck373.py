@@ -210,6 +210,8 @@ for nm, vals in (("top-3 success", s3), ("top-1 success", s1), ("residue AUC", a
 import collections
 PC335 = PC
 res["class_counts"] = {}
+# "pool ceiling" here is a RE-CENTRING ceiling: the Phase 335 classes are defined on the top 3 pockets.
+# Phase 379 measures the candidate pool's own ceiling separately.
 print("\nraw Phase 335 classes and the pool ceiling:")
 for nm, ks in (("published166", ALL), ("clean123", CLEAN), ("leaked43", LEAK)):
     c = collections.Counter(CLS[k] for k in ks); n = len(ks)

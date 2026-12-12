@@ -99,6 +99,9 @@ METRICS = [("top-3 success", s3, None, "mean"), ("top-1 success", s1, None, "mea
            ("hit@20", hit20, None, "mean"), ("top-20 residue precision", p20, None, "mean"),
            ("mean top-3 pocket size", size, None, "mean"), ("top-3 site precision", nsite, npok, "mean"),
            ("share far", far, None, "mean"), ("pool ceiling (hit-or-near)", orc, None, "mean")]
+# "pool ceiling" is a misnomer kept for continuity with the published JSONs: Phase 335's classes are
+# defined on the top 3 pockets, so hit-or-near is a RE-CENTRING ceiling. Phase 379 measures the pool's
+# own ceiling (a pocket centre within 8 A anywhere in the pool) and finds it equal to success@3.
 
 res = dict(split=SPLIT, flags_file=os.path.abspath(sys.argv[1]), bootstrap=B, seed=0)
 

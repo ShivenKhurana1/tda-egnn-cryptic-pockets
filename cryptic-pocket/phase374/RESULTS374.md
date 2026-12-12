@@ -55,6 +55,13 @@ leaked** (was 123 + 43).
 | share far | 0.140 | 0.344 | 0.270 | 0.078 | leakage-driven |
 | pool ceiling | 0.860 | 0.654 | 0.730 | 0.922 | leakage-driven |
 
+> **Correction (Phase 379).** The "pool ceiling" row is a **re-centring** ceiling, not a pool ceiling:
+> Phase 335's classes are defined on the top 3 pockets, so hit-or-near is the share a centre-moving rule
+> could reach. Phase 379 measures the pool's own ceiling on the same clean 37 and gets **0.622**, equal to
+> success@3 — the ranking already extracts everything the candidate set holds. The row's values and
+> verdict stand under the corrected name.
+
+
 Raw: 23 of 37 clean chains succeed at top-3. Classes 23 hit / 4 near / 10 far. The guard and the ENM
 openness premise hold in every group, as before.
 

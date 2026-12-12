@@ -113,6 +113,16 @@ Two readings of this, and both belong in the record:
 | oracle top-3 (pool ceiling) | 0.860 [0.789, 0.921] | 0.656 [0.500, 0.813] | 0.939 | −0.283 [−0.458, −0.114] | differs |
 | oracle gain over top-3 | 0.167 | 0.125 | 0.183 | −0.058 [−0.194, +0.090] | not established |
 
+> **Correction (Phase 379).** Two labels in the table above are wrong, and they are mine. `precheck335.py`
+> defines all three classes **on the top 3 pockets**, so "far (not in the pool at all)" is really *not
+> reached by the top 3*, and "pool ceiling" is really a **re-centring** ceiling — the share a rule that
+> moved the reported centre could reach. The pool's own ceiling was never measured here. Phase 379
+> measures it: on the clean 37 a pocket centre within 8 A exists anywhere in the pool for **0.622** of
+> chains, exactly the published success@3, so the pool is already fully exploited by the ranking and the
+> true re-ranking headroom is **zero**. The numbers in the table are unchanged and so are its verdicts;
+> what they are called is not.
+
+
 >
 > **Correction (Phase 373).** The "oracle top-3" row here, and the `near_recovered` note in
 > `recheck371.py`, are the **pool ceiling**: hit-or-near. Phase 335's published oracle is lower — it

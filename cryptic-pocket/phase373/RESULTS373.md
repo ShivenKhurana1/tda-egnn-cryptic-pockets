@@ -21,6 +21,12 @@ witness alone.
 | T7 top-20 residue precision | 0.433 | 0.424 [0.376, 0.471] | 0.462 | −0.038 [−0.139, +0.061] | survives |
 | T8 share far | 0.133 | 0.122 [0.065, 0.179] | 0.163 | −0.041 [−0.166, +0.078] | not established |
 | T8 pool ceiling (hit-or-near) | 0.868 | 0.878 [0.821, 0.935] | 0.837 | +0.041 [−0.078, +0.166] | not established |
+
+> **Correction (Phase 379).** "T8 pool ceiling (hit-or-near)" is a **re-centring** ceiling. All three
+> Phase 335 classes are defined on the top 3 pockets, so hit-or-near bounds what moving a reported centre
+> could reach, not what the candidate pool contains. Phase 379 measures the pool ceiling directly: on the
+> clean test-other 144 it is 0.792, against success@3 of 0.785. The row stands under the corrected name.
+
 | T3 Phase 327 guard | holds | **holds** | holds | — | holds in every group |
 | T9 median ENM rho | −0.796 | **−0.790** [−0.808, −0.768] | −0.798 | +0.008 [−0.016, +0.045] | survives |
 
