@@ -26,7 +26,10 @@ from sklearn.preprocessing import StandardScaler
 
 CP = Path(__file__).resolve().parents[1]
 SPLIT = "--split" in sys.argv[1:]
-_ARGV = [a for a in sys.argv if a != "--split"]
+# Phase 384: optional override of which model of the PRIMARY feature set is refit for the held-out report.
+# Default (no flag) keeps Phase 341's own selection, so the published path is unchanged.
+_ARM = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--arm=")), None)
+_ARGV = [a for a in sys.argv if a != "--split" and not a.startswith("--arm=")]
 FEATS, REC, LIG = _ARGV[1], _ARGV[2], _ARGV[3]
 OUT = _ARGV[4] if len(_ARGV) > 4 else None
 sys.path.insert(0, str(CP / "phase327"))
@@ -153,6 +156,10 @@ print(f"\nPRIMARY arm best {best} CV {res[best]['success3']:.3f} against bar {ba
       f"{'ADOPTED' if adopted else 'NOT ADOPTED'}")
 
 fs, mn = best
+if _ARM:
+    assert _ARM in MODELS, _ARM
+    mn = _ARM
+    print(f"  --arm override: reporting the held-out groups with ({fs}, {mn}) instead of the selected arm")
 m = MODELS[mn]().fit(*xy(cv, FS[fs]))
 rng = np.random.default_rng(0); rep = {}
 print("reported once on the held-out groups either way:")
