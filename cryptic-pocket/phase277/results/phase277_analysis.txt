@@ -48,4 +48,13 @@
       protein-level (per-seed mean, as this file reports it)  PR 0.3989  ROC 0.7777  (was 0.3744 / 0.7403)
       ensemble  PR 0.3401  ROC 0.8084                                  (was 0.3391 / 0.7813)
   See phase377/RESULTS377.md.
+
+########## VERIFIED IN PLACE (Phase 378) ##########
+  This script was run against phase277d_full_preds.pt on Kaggle, unmodified from the committed version.
+  With `legacy` flags it reproduces every [all] and [clean] figure above to the published precision; with
+  `auto` flags it reproduces Phase 377's corrected figures to the last digit. The 5 short-keyed
+  PocketMiner chains are resolved and reported, and the corrected clean group is 9 chains.
+    python3 analyze277.py <phase277d_full_preds.pt> legacy <out_prefix>   # reproduces this file
+    python3 analyze277.py <phase277d_full_preds.pt> auto   <out_prefix>   # corrected membership
+  See phase378/RESULTS378.md.
   See phase375/RESULTS375.md and phase374/RESULTS374.md.

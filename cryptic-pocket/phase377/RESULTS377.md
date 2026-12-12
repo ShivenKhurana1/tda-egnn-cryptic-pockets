@@ -119,6 +119,15 @@ PocketMiner keys Phase 377 observed. All checks pass: identical clean sets under
 `analyze277.py` also now prints a warning about `4apeA` carrying no positive label, since that chain
 moves pooled ROC and PR in opposite directions.
 
+> **Verified in place, Phase 378.** Neither script could be executed here — both need their dumps — so
+> Phase 378 ran them on Kaggle. All three of its gates passed: with `legacy` flags both scripts reproduce
+> every published figure, with `auto` they reproduce this phase's corrected figures **to the last digit**
+> (one protein-level mean differs by 1 ulp, from a different reduction order), and the PocketMiner clean
+> group is 9 chains in the production code path. That run also caught a bug in this fix: adding `--flags`
+> as a trailing option pair made `analyze311.py` read it as its optional third positional and
+> `torch.load("--flags")`. Parsing moved into `homflags.split_flags_arg` with a regression test. See
+> `phase378/RESULTS378.md`.
+
 ## 7. Limits
 
 - 9 chains and 521 residues on the PocketMiner clean side, one of them without a positive label. No

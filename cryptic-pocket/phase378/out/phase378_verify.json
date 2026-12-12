@@ -1,0 +1,197 @@
+{
+ "gate_a": true,
+ "gate_b": true,
+ "gate_c": true,
+ "failures": [],
+ "results": {
+  "a277_legacy|pocketminer|all": {
+   "n_proteins": 34,
+   "n_res": 1735,
+   "n_pos": 563,
+   "pr": 0.8967901118411064,
+   "roc": 0.9252064149273456
+  },
+  "a277_legacy|pocketminer|clean": {
+   "n_proteins": 6,
+   "n_res": 365,
+   "n_pos": 104,
+   "pr": 0.8869568868550939,
+   "roc": 0.9198441644562334
+  },
+  "a277_legacy|csb_cryptic|all": {
+   "n_proteins": 98,
+   "n_res": 21666,
+   "n_pos": 1523,
+   "pr": 0.3632529540888171,
+   "roc": 0.8325794579752798,
+   "pr_prot": 0.4762630113896421,
+   "roc_prot": 0.8249126020046343
+  },
+  "a277_legacy|csb_cryptic|clean": {
+   "n_proteins": 16,
+   "n_res": 3143,
+   "n_pos": 270,
+   "pr": 0.31046358728836715,
+   "roc": 0.757276559539003,
+   "pr_prot": 0.3743609010195611,
+   "roc_prot": 0.7402689548836079
+  },
+  "a311_legacy|pocketminer_all": {
+   "n_proteins": 34,
+   "n_res": 1735,
+   "n_pos": 563,
+   "roc_seed_mean": 0.9261260563230862,
+   "pr_seed_mean": 0.9029879487241657,
+   "roc_ens": 0.9427509259876697,
+   "pr_ens": 0.9243176382762215
+  },
+  "a311_legacy|pocketminer_clean": {
+   "n_proteins": 6,
+   "n_res": 365,
+   "n_pos": 104,
+   "roc_seed_mean": 0.946912761567934,
+   "pr_seed_mean": 0.9142516104498914,
+   "roc_ens": 0.9692012967875037,
+   "pr_ens": 0.9418048367704963
+  },
+  "a311_legacy|csb_cryptic_all": {
+   "n_proteins": 98,
+   "n_res": 21666,
+   "n_pos": 1523,
+   "roc_seed_mean": 0.8484221862436045,
+   "pr_seed_mean": 0.37506133067849945,
+   "roc_ens": 0.863929910333499,
+   "pr_ens": 0.3982709915680747,
+   "protein_roc_ens": 0.8481376907153887
+  },
+  "a311_legacy|csb_cryptic_clean": {
+   "n_proteins": 16,
+   "n_res": 3143,
+   "n_pos": 270,
+   "roc_seed_mean": 0.7729702466127806,
+   "pr_seed_mean": 0.3245640186612727,
+   "roc_ens": 0.7897564811591959,
+   "pr_ens": 0.3465876503964358,
+   "protein_roc_ens": 0.7529232922147336
+  },
+  "a311_legacy|cryptobench_strict": {
+   "n_proteins": 16,
+   "roc_ens": 0.7489407713570053,
+   "roc_seed_mean": 0.7404674283951065,
+   "pr_ens": 0.1507175990735048
+  },
+  "a311_legacy|cryptobench_test": {
+   "roc_ens": 0.9078604734975544,
+   "pr_ens": 0.47621464804473923
+  },
+  "a311_legacy|_flag_sources": {
+   "pm_leak": "phase277/results/phase277c_homology.json",
+   "csb_leak": "phase277/results/phase277c_homology.json"
+  },
+  "a311_legacy|_pm_keys_normalised": {
+   "2ossA": "2oss",
+   "3gz0A": "3gz0",
+   "4apeA": "4ape",
+   "5uojA": "5uoj",
+   "5zn5A": "5zn5"
+  },
+  "a277_auto|pocketminer|all": {
+   "n_proteins": 34,
+   "n_res": 1735,
+   "n_pos": 563,
+   "pr": 0.8967901118411064,
+   "roc": 0.9252064149273456
+  },
+  "a277_auto|pocketminer|clean": {
+   "n_proteins": 9,
+   "n_res": 521,
+   "n_pos": 158,
+   "pr": 0.8498907349031074,
+   "roc": 0.8906266345852077
+  },
+  "a277_auto|csb_cryptic|all": {
+   "n_proteins": 98,
+   "n_res": 21666,
+   "n_pos": 1523,
+   "pr": 0.3632529540888171,
+   "roc": 0.8325794579752798,
+   "pr_prot": 0.4762630113896421,
+   "roc_prot": 0.8249126020046343
+  },
+  "a277_auto|csb_cryptic|clean": {
+   "n_proteins": 25,
+   "n_res": 4821,
+   "n_pos": 379,
+   "pr": 0.3105027337453912,
+   "roc": 0.7843873662176466,
+   "pr_prot": 0.3988940192457646,
+   "roc_prot": 0.7776657407296461
+  },
+  "a311_auto|pocketminer_all": {
+   "n_proteins": 34,
+   "n_res": 1735,
+   "n_pos": 563,
+   "roc_seed_mean": 0.9261260563230862,
+   "pr_seed_mean": 0.9029879487241657,
+   "roc_ens": 0.9427509259876697,
+   "pr_ens": 0.9243176382762215
+  },
+  "a311_auto|pocketminer_clean": {
+   "n_proteins": 9,
+   "n_res": 521,
+   "n_pos": 158,
+   "roc_seed_mean": 0.8772099592007532,
+   "pr_seed_mean": 0.8429871603305437,
+   "roc_ens": 0.8971126686891935,
+   "pr_ens": 0.865406890281311
+  },
+  "a311_auto|csb_cryptic_all": {
+   "n_proteins": 98,
+   "n_res": 21666,
+   "n_pos": 1523,
+   "roc_seed_mean": 0.8484221862436045,
+   "pr_seed_mean": 0.37506133067849945,
+   "roc_ens": 0.863929910333499,
+   "pr_ens": 0.3982709915680747,
+   "protein_roc_ens": 0.8481376907153887
+  },
+  "a311_auto|csb_cryptic_clean": {
+   "n_proteins": 25,
+   "n_res": 4821,
+   "n_pos": 379,
+   "roc_seed_mean": 0.8010768224634366,
+   "pr_seed_mean": 0.3297117384360324,
+   "roc_ens": 0.8183987340794693,
+   "pr_ens": 0.35171525225557715,
+   "protein_roc_ens": 0.7975342287043138
+  },
+  "a311_auto|cryptobench_strict": {
+   "n_proteins": 16,
+   "roc_ens": 0.7489407713570053,
+   "roc_seed_mean": 0.7404674283951065,
+   "pr_ens": 0.1507175990735048
+  },
+  "a311_auto|cryptobench_test": {
+   "roc_ens": 0.9078604734975544,
+   "pr_ens": 0.47621464804473923
+  },
+  "a311_auto|_flag_sources": {
+   "csb_leak": "phase374/out/phase374_homology.json",
+   "cbtest_leak": "phase374/out/phase374_homology.json",
+   "pm_leak": "phase376/out/phase376_homology.json"
+  },
+  "a311_auto|_pm_keys_normalised": {
+   "2ossA": "2oss",
+   "3gz0A": "3gz0",
+   "4apeA": "4ape",
+   "5uojA": "5uoj",
+   "5zn5A": "5zn5"
+  }
+ },
+ "logs": {
+  "277_legacy": "homology flags:\n  csb_leak     <- phase277/results/phase277c_homology.json  (98 chains, 82 leaked)\n  pm_leak      <- phase277/results/phase277c_homology.json  (35 chains, 29 leaked)\n  not provided: cbtest_leak\n########## PocketMiner (34 usable of 35; MD-simulation-derived labels; POOLED evaluation only -- see docstring) ##########\n  NOTE: one clean chain, 4apeA, carries 102 evaluated residues and ZERO positives, so it moves pooled ROC and PR in opposite\n  directions. It is in the clean group because the flags say so; see phase377/RESULTS377.md section 1.\n  [all ] 34 proteins, 1735 evaluated residues, 563 positive | per-seed mean over 8 seeds: pooled PR-AUC 0.8968 +- 0.0158  ROC-AUC 0.9252 +- 0.0124\n  [clean] 6 proteins, 365 evaluated residues, 104 positive | per-seed mean over 8 seeds: pooled PR-AUC 0.8870 +- 0.0528  ROC-AUC 0.9198 +- 0.0254\n\n########## cryptic-site-benchmark cryptic subset (99 chains; standard per-chain site/non-site labels) ##########\n  [all ] 98 proteins, 21666 residues, 1523 positive | pooled PR-AUC 0.3633 +- 0.0216  ROC-AUC 0.8326 +- 0.0155  |  protein-level PR-AUC 0.4763  ROC-AUC 0.8249\n  [clean] 16 proteins, 3143 residues, 270 positive | pooled PR-AUC 0.3105 +- 0.0216  ROC-AUC 0.7573 +- 0.0244  |  protein-level PR-AUC 0.3744  ROC-AUC 0.7403\n  pm_leak: 35 flags, 29 leaked\n    matched by dropping the chain letter (5): 2ossA->2oss, 3gz0A->3gz0, 4apeA->4ape, 5uojA->5uoj, 5zn5A->5zn5\n  csb_leak: 98 flags, 82 leaked\n\n8-seed ENSEMBLE (mean probability across seeds)\n  pocketminer  [all ] n= 34 proteins  pooled PR 0.9205  ROC 0.9418\n  pocketminer  [clean] n=  6 proteins  pooled PR 0.9093  ROC 0.9367\n  csb_cryptic  [all ] n= 98 proteins  pooled PR 0.4077  ROC 0.8570\n  csb_cryptic  [clean] n= 16 proteins  pooled PR 0.3391  ROC 0.7813\n",
+  "311_legacy": "homology flags:\n  csb_leak     <- phase277/results/phase277c_homology.json  (98 chains, 82 leaked)\n  pm_leak      <- phase277/results/phase277c_homology.json  (35 chains, 29 leaked)\n  not provided: cbtest_leak\npocketminer  [all  ]  34 proteins   1735 residues   563 pos | per-seed ROC 0.9261 PR 0.9030 | ensemble ROC 0.9428 PR 0.9243\npocketminer  [clean]   6 proteins    365 residues   104 pos | per-seed ROC 0.9469 PR 0.9143 | ensemble ROC 0.9692 PR 0.9418\ncsb_cryptic  [all  ]  98 proteins  21666 residues  1523 pos | per-seed ROC 0.8484 PR 0.3751 | ensemble ROC 0.8639 PR 0.3983 | per-protein ROC 0.8481\ncsb_cryptic  [clean]  16 proteins   3143 residues   270 pos | per-seed ROC 0.7730 PR 0.3246 | ensemble ROC 0.7898 PR 0.3466 | per-protein ROC 0.7529\nCryptoBench strictly cryptic (16 proteins, main-site labels): ensemble ROC 0.7489, per-seed 0.7405\nCryptoBench test ensemble ROC 0.9079 PR 0.4762 (Phase 310 seeds 0-7: 0.9079 / 0.4762)\n  pm_leak: 35 flags, 29 leaked\n    matched by dropping the chain letter (5): 2ossA->2oss, 3gz0A->3gz0, 4apeA->4ape, 5uojA->5uoj, 5zn5A->5zn5\n  csb_leak: 98 flags, 82 leaked\nwrote /kaggle/working/a311_legacy.json\n",
+  "277_auto": "homology flags:\n  cbtest_leak  <- phase374/out/phase374_homology.json  (182 chains, 26 leaked)\n  csb_leak     <- phase374/out/phase374_homology.json  (98 chains, 73 leaked)\n  pm_leak      <- phase376/out/phase376_homology.json  (35 chains, 26 leaked)\n########## PocketMiner (34 usable of 35; MD-simulation-derived labels; POOLED evaluation only -- see docstring) ##########\n  NOTE: one clean chain, 4apeA, carries 102 evaluated residues and ZERO positives, so it moves pooled ROC and PR in opposite\n  directions. It is in the clean group because the flags say so; see phase377/RESULTS377.md section 1.\n  [all ] 34 proteins, 1735 evaluated residues, 563 positive | per-seed mean over 8 seeds: pooled PR-AUC 0.8968 +- 0.0158  ROC-AUC 0.9252 +- 0.0124\n  [clean] 9 proteins, 521 evaluated residues, 158 positive | per-seed mean over 8 seeds: pooled PR-AUC 0.8499 +- 0.0613  ROC-AUC 0.8906 +- 0.0410\n\n########## cryptic-site-benchmark cryptic subset (99 chains; standard per-chain site/non-site labels) ##########\n  [all ] 98 proteins, 21666 residues, 1523 positive | pooled PR-AUC 0.3633 +- 0.0216  ROC-AUC 0.8326 +- 0.0155  |  protein-level PR-AUC 0.4763  ROC-AUC 0.8249\n  [clean] 25 proteins, 4821 residues, 379 positive | pooled PR-AUC 0.3105 +- 0.0268  ROC-AUC 0.7844 +- 0.0214  |  protein-level PR-AUC 0.3989  ROC-AUC 0.7777\n  pm_leak: 35 flags, 26 leaked\n    matched by dropping the chain letter (5): 2ossA->2oss, 3gz0A->3gz0, 4apeA->4ape, 5uojA->5uoj, 5zn5A->5zn5\n  csb_leak: 98 flags, 73 leaked\n\n8-seed ENSEMBLE (mean probability across seeds)\n  pocketminer  [all ] n= 34 proteins  pooled PR 0.9205  ROC 0.9418\n  pocketminer  [clean] n=  9 proteins  pooled PR 0.8772  ROC 0.9172\n  csb_cryptic  [all ] n= 98 proteins  pooled PR 0.4077  ROC 0.8570\n  csb_cryptic  [clean] n= 25 proteins  pooled PR 0.3401  ROC 0.8084\n",
+  "311_auto": "homology flags:\n  cbtest_leak  <- phase374/out/phase374_homology.json  (182 chains, 26 leaked)\n  csb_leak     <- phase374/out/phase374_homology.json  (98 chains, 73 leaked)\n  pm_leak      <- phase376/out/phase376_homology.json  (35 chains, 26 leaked)\npocketminer  [all  ]  34 proteins   1735 residues   563 pos | per-seed ROC 0.9261 PR 0.9030 | ensemble ROC 0.9428 PR 0.9243\npocketminer  [clean]   9 proteins    521 residues   158 pos | per-seed ROC 0.8772 PR 0.8430 | ensemble ROC 0.8971 PR 0.8654\ncsb_cryptic  [all  ]  98 proteins  21666 residues  1523 pos | per-seed ROC 0.8484 PR 0.3751 | ensemble ROC 0.8639 PR 0.3983 | per-protein ROC 0.8481\ncsb_cryptic  [clean]  25 proteins   4821 residues   379 pos | per-seed ROC 0.8011 PR 0.3297 | ensemble ROC 0.8184 PR 0.3517 | per-protein ROC 0.7975\nCryptoBench strictly cryptic (16 proteins, main-site labels): ensemble ROC 0.7489, per-seed 0.7405\nCryptoBench test ensemble ROC 0.9079 PR 0.4762 (Phase 310 seeds 0-7: 0.9079 / 0.4762)\n  pm_leak: 35 flags, 26 leaked\n    matched by dropping the chain letter (5): 2ossA->2oss, 3gz0A->3gz0, 4apeA->4ape, 5uojA->5uoj, 5zn5A->5zn5\n  csb_leak: 98 flags, 73 leaked\nwrote /kaggle/working/a311_auto.json\n"
+ }
+}

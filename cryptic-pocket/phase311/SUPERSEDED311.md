@@ -44,6 +44,17 @@ raises on an unflagged chain rather than calling it leaked, and defaults to the 
 records flag provenance and any normalised keys in its own output, so rerunning it will not silently
 reproduce the stale figures above.
 
+**Verified in place (Phase 378).** The fixed script was run against `phase311_ext_preds.pt` on Kaggle.
+With `--flags legacy` it reproduces **every field** of all six sections of `phase311_summary.json` at
+1e-6, including `protein_roc_ens` and the Phase 310 cross-check; with `--flags auto` it reproduces Phase
+377's corrected figures to the last digit, with the PocketMiner clean group at 9 chains. That run also
+caught a bug in the fix itself: `--flags` was being read as the optional third positional and passed to
+`torch.load`. Now parsed by `homflags.split_flags_arg`, with a regression test.
+
+One path is still unexercised: the optional Phase 310 comparison (`max |p| difference vs Phase 310 on
+test`) was not run, because `phase310_test_preds.pt` was not supplied in either run — and that is the
+positional the CLI bug lived in. See `phase378/RESULTS378.md` section 5.
+
 Authoritative flags: `phase374/out/phase374_homology.json` (benchmark and CryptoBench test),
 `phase376/out/phase376_homology.json` (PocketMiner). See `phase375/RESULTS375.md` §7 and
 `phase376/RESULTS376.md`.
