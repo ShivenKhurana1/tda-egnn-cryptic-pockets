@@ -1,0 +1,17 @@
+{
+ "id": "blackpearls1/phase378-verify-fixed-analysis-scripts",
+ "title": "Phase378 Verify Fixed Analysis Scripts",
+ "code_file": "phase378_verify.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": [
+  "blackpearls1/phase277d-external-validation",
+  "blackpearls1/phase311-stack3-external"
+ ]
+}
