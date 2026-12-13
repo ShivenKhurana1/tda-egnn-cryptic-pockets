@@ -1,0 +1,1072 @@
+{
+ "gate1": true,
+ "gate2": true,
+ "gate3": true,
+ "gate4": true,
+ "v1_251_fixpoint": false,
+ "v2_266a_fixpoint": false,
+ "v3_under_1pct": true,
+ "v4_prior11_confirmed": [
+  "1CS4_B",
+  "2YHX_A",
+  "3D6N_B",
+  "4RVR_A",
+  "6BLF_B",
+  "6JXF_A",
+  "6OGA_B",
+  "7BMH_A",
+  "7P9L_BBB",
+  "8CK9_A",
+  "9KME_A"
+ ],
+ "v4_prior11_not_confirmed": [],
+ "n_blob": 7513,
+ "n_pool7178": 7178,
+ "n_pool7004": 7004,
+ "n_coach": 420,
+ "n_cb": 942,
+ "mmseqs_runs": 16,
+ "g251_leaked": 332,
+ "g266_drops": 174,
+ "g266_mismatch": [],
+ "f251": {
+  "rounds": 5,
+  "history": [
+   {
+    "round": 1,
+    "n_pool": 7178,
+    "n_drop": 33,
+    "drop": [
+     "1KRR_C",
+     "1Q4J_B",
+     "2B9L_A",
+     "2GF0_B",
+     "2HXS_A",
+     "2UY3_A",
+     "2W2L_A",
+     "2W5F_B",
+     "2Z1Q_B",
+     "3MCO_A",
+     "3ODU_A",
+     "3UQD_D",
+     "3VPQ_A",
+     "4DOS_A",
+     "4FL2_A",
+     "4LAX_A",
+     "4SLI_A",
+     "5AZA_A",
+     "5EQC_A",
+     "5ZCM_A",
+     "6HDP_A",
+     "6I3U_A",
+     "6L1P_C",
+     "6RB7_F",
+     "6U7C_A",
+     "7BIA_A",
+     "7DSJ_A",
+     "7L1Y_A",
+     "7RY7_A",
+     "7SKM_A",
+     "8CRH_A",
+     "8EVY_B",
+     "8S0L_A"
+    ],
+    "why": {
+     "1KRR_C": [
+      "COACH__1KHR_D"
+     ],
+     "1Q4J_B": [
+      "COACH__1K3Y_A"
+     ],
+     "2B9L_A": [
+      "COACH__1D3P_B",
+      "COACH__1D4P_B",
+      "COACH__1ETR_H",
+      "COACH__1ETT_H",
+      "COACH__1EZQ_A",
+      "COACH__1F0T_A",
+      "COACH__1FJS_A",
+      "COACH__1K1J_A",
+      "COACH__1K22_H",
+      "COACH__1LQD_B",
+      "COACH__1MQ5_A",
+      "COACH__1MQ6_A",
+      "COACH__1PPC_E",
+      "COACH__1PPH_E",
+      "COACH__1QL9_A",
+      "COACH__1UVT_H"
+     ],
+     "2GF0_B": [
+      "COACH__1OW3_B",
+      "COACH__2NTY_C"
+     ],
+     "2HXS_A": [
+      "COACH__1OW3_B",
+      "COACH__2NTY_C"
+     ],
+     "2UY3_A": [
+      "COACH__1LLO_A"
+     ],
+     "2W2L_A": [
+      "COACH__3BAZ_A"
+     ],
+     "2W5F_B": [
+      "COACH__1GOQ_A"
+     ],
+     "2Z1Q_B": [
+      "COACH__2D29_A"
+     ],
+     "3MCO_A": [
+      "COACH__1EX8_A"
+     ],
+     "3ODU_A": [
+      "COACH__148L_E"
+     ],
+     "3UQD_D": [
+      "COACH__2JGV_D"
+     ],
+     "3VPQ_A": [
+      "COACH__1K3Y_A"
+     ],
+     "4DOS_A": [
+      "COACH__2ZAS_A"
+     ],
+     "4FL2_A": [
+      "COACH__2QO9_A"
+     ],
+     "4LAX_A": [
+      "COACH__1A7X_A",
+      "COACH__1FKG_A"
+     ],
+     "4SLI_A": [
+      "COACH__3H72_A"
+     ],
+     "5AZA_A": [
+      "COACH__3HPI_A"
+     ],
+     "5EQC_A": [
+      "COACH__3DU4_A"
+     ],
+     "5ZCM_A": [
+      "COACH__2WZM_A"
+     ],
+     "6HDP_A": [
+      "COACH__1H1P_A",
+      "COACH__1H1S_A",
+      "COACH__1JSV_A",
+      "COACH__1KV1_A",
+      "COACH__1KV2_A",
+      "COACH__3ERK_A"
+     ],
+     "6I3U_A": [
+      "COACH__2CHZ_A"
+     ],
+     "6L1P_C": [
+      "COACH__2RJC_A"
+     ],
+     "6RB7_F": [
+      "COACH__1F7B_A"
+     ],
+     "6U7C_A": [
+      "COACH__1YDS_E",
+      "COACH__1YDT_E"
+     ],
+     "7BIA_A": [
+      "COACH__1K3Y_A"
+     ],
+     "7DSJ_A": [
+      "COACH__1KGZ_B"
+     ],
+     "7L1Y_A": [
+      "COACH__1C5I_A"
+     ],
+     "7RY7_A": [
+      "COACH__1XDH_A"
+     ],
+     "7SKM_A": [
+      "COACH__5TLN_A"
+     ],
+     "8CRH_A": [
+      "COACH__1U72_A"
+     ],
+     "8EVY_B": [
+      "COACH__2ZDQ_A"
+     ],
+     "8S0L_A": [
+      "COACH__7EST_E"
+     ]
+    }
+   },
+   {
+    "round": 2,
+    "n_pool": 7145,
+    "n_drop": 8,
+    "drop": [
+     "4Y93_A",
+     "6O49_A",
+     "6P2I_B",
+     "7BVQ_A",
+     "8CIW_B",
+     "8Q61_A",
+     "8TYP_A",
+     "9UZ4_A"
+    ],
+    "why": {
+     "4Y93_A": [
+      "COACH__2QO9_A"
+     ],
+     "6O49_A": [
+      "COACH__1A7X_A",
+      "COACH__1FKG_A"
+     ],
+     "6P2I_B": [
+      "COACH__3BAZ_A"
+     ],
+     "7BVQ_A": [
+      "COACH__148L_E"
+     ],
+     "8CIW_B": [
+      "COACH__2D29_A"
+     ],
+     "8Q61_A": [
+      "COACH__1YDS_E",
+      "COACH__1YDT_E"
+     ],
+     "8TYP_A": [
+      "COACH__1D3P_B",
+      "COACH__1D4P_B",
+      "COACH__1ETR_H",
+      "COACH__1ETT_H",
+      "COACH__1EZQ_A",
+      "COACH__1F0T_A",
+      "COACH__1FJS_A",
+      "COACH__1K1J_A",
+      "COACH__1K22_H",
+      "COACH__1LQD_B",
+      "COACH__1MQ5_A",
+      "COACH__1MQ6_A",
+      "COACH__1PPC_E",
+      "COACH__1PPH_E",
+      "COACH__1QL9_A",
+      "COACH__1UVT_H",
+      "COACH__7EST_E"
+     ],
+     "9UZ4_A": [
+      "COACH__3HPI_A"
+     ]
+    }
+   },
+   {
+    "round": 3,
+    "n_pool": 7137,
+    "n_drop": 5,
+    "drop": [
+     "29AJ_D",
+     "4MSP_B",
+     "5JGA_A",
+     "6ES9_B",
+     "9GEK_A"
+    ],
+    "why": {
+     "29AJ_D": [
+      "COACH__148L_E"
+     ],
+     "4MSP_B": [
+      "COACH__1A7X_A",
+      "COACH__1FKG_A"
+     ],
+     "5JGA_A": [
+      "COACH__2QO9_A"
+     ],
+     "6ES9_B": [
+      "COACH__2D29_A"
+     ],
+     "9GEK_A": [
+      "COACH__3HPI_A"
+     ]
+    }
+   },
+   {
+    "round": 4,
+    "n_pool": 7132,
+    "n_drop": 2,
+    "drop": [
+     "5T0A_B",
+     "9HC0_A"
+    ],
+    "why": {
+     "5T0A_B": [
+      "COACH__3HPI_A"
+     ],
+     "9HC0_A": [
+      "COACH__148L_E"
+     ]
+    }
+   },
+   {
+    "round": 5,
+    "n_pool": 7130,
+    "n_drop": 2,
+    "drop": [
+     "3DM0_A",
+     "7KWA_A"
+    ],
+    "why": {
+     "3DM0_A": [
+      "COACH__3HPI_A"
+     ],
+     "7KWA_A": [
+      "COACH__148L_E"
+     ]
+    }
+   }
+  ],
+  "capped": true,
+  "total_drop": [
+   "1KRR_C",
+   "1Q4J_B",
+   "29AJ_D",
+   "2B9L_A",
+   "2GF0_B",
+   "2HXS_A",
+   "2UY3_A",
+   "2W2L_A",
+   "2W5F_B",
+   "2Z1Q_B",
+   "3DM0_A",
+   "3MCO_A",
+   "3ODU_A",
+   "3UQD_D",
+   "3VPQ_A",
+   "4DOS_A",
+   "4FL2_A",
+   "4LAX_A",
+   "4MSP_B",
+   "4SLI_A",
+   "4Y93_A",
+   "5AZA_A",
+   "5EQC_A",
+   "5JGA_A",
+   "5T0A_B",
+   "5ZCM_A",
+   "6ES9_B",
+   "6HDP_A",
+   "6I3U_A",
+   "6L1P_C",
+   "6O49_A",
+   "6P2I_B",
+   "6RB7_F",
+   "6U7C_A",
+   "7BIA_A",
+   "7BVQ_A",
+   "7DSJ_A",
+   "7KWA_A",
+   "7L1Y_A",
+   "7RY7_A",
+   "7SKM_A",
+   "8CIW_B",
+   "8CRH_A",
+   "8EVY_B",
+   "8Q61_A",
+   "8S0L_A",
+   "8TYP_A",
+   "9GEK_A",
+   "9HC0_A",
+   "9UZ4_A"
+  ],
+  "n_pool_final": 7128,
+  "fixpoint": false
+ },
+ "f266a": {
+  "rounds": 4,
+  "history": [
+   {
+    "round": 1,
+    "n_pool": 7004,
+    "n_drop": 19,
+    "drop": [
+     "1CS4_B",
+     "2YHX_A",
+     "3D6N_B",
+     "3I61_A",
+     "4RVR_A",
+     "4UAI_A",
+     "5FSY_A",
+     "5JGA_A",
+     "6BLF_B",
+     "6H57_A",
+     "6JXF_A",
+     "6OGA_B",
+     "7BMH_A",
+     "7P9L_BBB",
+     "7PAY_A",
+     "8CK9_A",
+     "8S0L_A",
+     "9KME_A",
+     "9V59_B"
+    ],
+    "why": {
+     "1CS4_B": [
+      "CB__4p2f_A__test"
+     ],
+     "2YHX_A": [
+      "CB__3idh_A__test",
+      "CB__4jax_F__test"
+     ],
+     "3D6N_B": [
+      "CB__9atc_A__test"
+     ],
+     "3I61_A": [
+      "CB__6aib_A__val"
+     ],
+     "4RVR_A": [
+      "CB__2rfj_B__test"
+     ],
+     "4UAI_A": [
+      "CB__1u4p_A__val"
+     ],
+     "5FSY_A": [
+      "CB__5lcc_A__val"
+     ],
+     "5JGA_A": [
+      "CB__1p4o_B__test",
+      "CB__1rjb_A__test",
+      "CB__3fzo_A__test",
+      "CB__5tc0_B__test"
+     ],
+     "6BLF_B": [
+      "CB__7f2m_B__test"
+     ],
+     "6H57_A": [
+      "CB__6up2_A__val"
+     ],
+     "6JXF_A": [
+      "CB__5o8b_A__test"
+     ],
+     "6OGA_B": [
+      "CB__5o8b_A__test"
+     ],
+     "7BMH_A": [
+      "CB__1cwq_A__test"
+     ],
+     "7P9L_BBB": [
+      "CB__3vgm_A__test"
+     ],
+     "7PAY_A": [
+      "CB__3qas_A__val"
+     ],
+     "8CK9_A": [
+      "CB__7e5q_B__test"
+     ],
+     "8S0L_A": [
+      "CB__3bv9_B__val"
+     ],
+     "9KME_A": [
+      "CB__1cwq_A__test"
+     ],
+     "9V59_B": [
+      "CB__5nin_B__val"
+     ]
+    }
+   },
+   {
+    "round": 2,
+    "n_pool": 6985,
+    "n_drop": 5,
+    "drop": [
+     "5VS7_A",
+     "7T1E_D",
+     "8TYP_A",
+     "9T2F_A",
+     "9ZDG_A"
+    ],
+    "why": {
+     "5VS7_A": [
+      "CB__2rfj_B__test"
+     ],
+     "7T1E_D": [
+      "CB__1u4p_A__val"
+     ],
+     "8TYP_A": [
+      "CB__3bv9_B__val"
+     ],
+     "9T2F_A": [
+      "CB__2rfj_B__test"
+     ],
+     "9ZDG_A": [
+      "CB__5nin_B__val"
+     ]
+    }
+   },
+   {
+    "round": 3,
+    "n_pool": 6980,
+    "n_drop": 1,
+    "drop": [
+     "4OY4_A"
+    ],
+    "why": {
+     "4OY4_A": [
+      "CB__5nin_B__val"
+     ]
+    }
+   },
+   {
+    "round": 4,
+    "n_pool": 6979,
+    "n_drop": 0,
+    "drop": [],
+    "why": {}
+   }
+  ],
+  "total_drop": [
+   "1CS4_B",
+   "2YHX_A",
+   "3D6N_B",
+   "3I61_A",
+   "4OY4_A",
+   "4RVR_A",
+   "4UAI_A",
+   "5FSY_A",
+   "5JGA_A",
+   "5VS7_A",
+   "6BLF_B",
+   "6H57_A",
+   "6JXF_A",
+   "6OGA_B",
+   "7BMH_A",
+   "7P9L_BBB",
+   "7PAY_A",
+   "7T1E_D",
+   "8CK9_A",
+   "8S0L_A",
+   "8TYP_A",
+   "9KME_A",
+   "9T2F_A",
+   "9V59_B",
+   "9ZDG_A"
+  ],
+  "n_pool_final": 6979,
+  "fixpoint": false
+ },
+ "f_both": {
+  "rounds": 5,
+  "history": [
+   {
+    "round": 1,
+    "n_pool": 7004,
+    "n_drop": 44,
+    "drop": [
+     "1CS4_B",
+     "1E92_A",
+     "1KRR_C",
+     "1Q4J_B",
+     "2UY3_A",
+     "2W2L_A",
+     "2W5F_B",
+     "2YHX_A",
+     "2Z1Q_B",
+     "3D6N_B",
+     "3I61_A",
+     "3MCO_A",
+     "3ODU_A",
+     "3UQD_D",
+     "3VPQ_A",
+     "3WUC_B",
+     "4DOS_A",
+     "4RVR_A",
+     "4SLI_A",
+     "4UAI_A",
+     "5AZA_A",
+     "5EQC_A",
+     "5FSY_A",
+     "5JGA_A",
+     "6BLF_B",
+     "6H57_A",
+     "6HDP_A",
+     "6I3U_A",
+     "6JXF_A",
+     "6L1P_C",
+     "6OGA_B",
+     "6RB7_F",
+     "6U7C_A",
+     "7BIA_A",
+     "7BMH_A",
+     "7L1Y_A",
+     "7P9L_BBB",
+     "7PAY_A",
+     "7SKM_A",
+     "8CK9_A",
+     "8S0L_A",
+     "8TYP_A",
+     "9KME_A",
+     "9V59_B"
+    ],
+    "why": {
+     "1CS4_B": [
+      "CB__4p2f_A__test"
+     ],
+     "1E92_A": [
+      "COACH__2YW9_D"
+     ],
+     "1KRR_C": [
+      "COACH__1KHR_D"
+     ],
+     "1Q4J_B": [
+      "COACH__1K3Y_A"
+     ],
+     "2UY3_A": [
+      "COACH__1LLO_A"
+     ],
+     "2W2L_A": [
+      "COACH__3BAZ_A"
+     ],
+     "2W5F_B": [
+      "COACH__1GOQ_A"
+     ],
+     "2YHX_A": [
+      "CB__3idh_A__test",
+      "CB__4jax_F__test"
+     ],
+     "2Z1Q_B": [
+      "COACH__2D29_A"
+     ],
+     "3D6N_B": [
+      "CB__9atc_A__test"
+     ],
+     "3I61_A": [
+      "CB__6aib_A__val"
+     ],
+     "3MCO_A": [
+      "COACH__1EX8_A"
+     ],
+     "3ODU_A": [
+      "COACH__148L_E"
+     ],
+     "3UQD_D": [
+      "COACH__2JGV_D"
+     ],
+     "3VPQ_A": [
+      "COACH__1K3Y_A"
+     ],
+     "3WUC_B": [
+      "COACH__5GAL_B"
+     ],
+     "4DOS_A": [
+      "COACH__2ZAS_A"
+     ],
+     "4RVR_A": [
+      "CB__2rfj_B__test"
+     ],
+     "4SLI_A": [
+      "COACH__3H72_A"
+     ],
+     "4UAI_A": [
+      "CB__1u4p_A__val"
+     ],
+     "5AZA_A": [
+      "COACH__3HPI_A"
+     ],
+     "5EQC_A": [
+      "COACH__3DU4_A"
+     ],
+     "5FSY_A": [
+      "CB__5lcc_A__val"
+     ],
+     "5JGA_A": [
+      "COACH__1JKK_A"
+     ],
+     "6BLF_B": [
+      "CB__7f2m_B__test"
+     ],
+     "6H57_A": [
+      "CB__6up2_A__val"
+     ],
+     "6HDP_A": [
+      "COACH__1H1P_A",
+      "COACH__1H1S_A",
+      "COACH__1JSV_A",
+      "COACH__1KV1_A",
+      "COACH__1KV2_A",
+      "COACH__3ERK_A"
+     ],
+     "6I3U_A": [
+      "COACH__2CHZ_A"
+     ],
+     "6JXF_A": [
+      "CB__5o8b_A__test"
+     ],
+     "6L1P_C": [
+      "COACH__2RJC_A"
+     ],
+     "6OGA_B": [
+      "CB__5o8b_A__test"
+     ],
+     "6RB7_F": [
+      "COACH__1F7B_A"
+     ],
+     "6U7C_A": [
+      "COACH__1YDS_E",
+      "COACH__1YDT_E"
+     ],
+     "7BIA_A": [
+      "COACH__1K3Y_A"
+     ],
+     "7BMH_A": [
+      "CB__1cwq_A__test"
+     ],
+     "7L1Y_A": [
+      "COACH__1C5I_A"
+     ],
+     "7P9L_BBB": [
+      "CB__3vgm_A__test"
+     ],
+     "7PAY_A": [
+      "CB__3qas_A__val"
+     ],
+     "7SKM_A": [
+      "COACH__5TLN_A"
+     ],
+     "8CK9_A": [
+      "CB__7e5q_B__test"
+     ],
+     "8S0L_A": [
+      "COACH__1F0T_A",
+      "COACH__1K1J_A",
+      "COACH__1PPC_E",
+      "COACH__1PPH_E",
+      "COACH__1QL9_A",
+      "COACH__7EST_E"
+     ],
+     "8TYP_A": [
+      "CB__3bv9_B__val",
+      "COACH__1D3P_B",
+      "COACH__1D4P_B",
+      "COACH__1ETR_H",
+      "COACH__1ETT_H",
+      "COACH__1EZQ_A",
+      "COACH__1FJS_A",
+      "COACH__1K22_H",
+      "COACH__1LQD_B",
+      "COACH__1MQ5_A",
+      "COACH__1MQ6_A",
+      "COACH__1UVT_H"
+     ],
+     "9KME_A": [
+      "CB__1cwq_A__test"
+     ],
+     "9V59_B": [
+      "CB__5nin_B__val"
+     ]
+    }
+   },
+   {
+    "round": 2,
+    "n_pool": 6960,
+    "n_drop": 8,
+    "drop": [
+     "5VS7_A",
+     "6P2I_B",
+     "7BVQ_A",
+     "7T1E_D",
+     "8CIW_B",
+     "9T2F_A",
+     "9UZ4_A",
+     "9ZDG_A"
+    ],
+    "why": {
+     "5VS7_A": [
+      "CB__2rfj_B__test"
+     ],
+     "6P2I_B": [
+      "COACH__3BAZ_A"
+     ],
+     "7BVQ_A": [
+      "COACH__148L_E"
+     ],
+     "7T1E_D": [
+      "CB__1u4p_A__val"
+     ],
+     "8CIW_B": [
+      "COACH__2D29_A"
+     ],
+     "9T2F_A": [
+      "CB__2rfj_B__test"
+     ],
+     "9UZ4_A": [
+      "COACH__3HPI_A"
+     ],
+     "9ZDG_A": [
+      "CB__5nin_B__val"
+     ]
+    }
+   },
+   {
+    "round": 3,
+    "n_pool": 6952,
+    "n_drop": 4,
+    "drop": [
+     "29AJ_D",
+     "4OY4_A",
+     "6ES9_B",
+     "9GEK_A"
+    ],
+    "why": {
+     "29AJ_D": [
+      "COACH__148L_E"
+     ],
+     "4OY4_A": [
+      "CB__5nin_B__val"
+     ],
+     "6ES9_B": [
+      "COACH__2D29_A"
+     ],
+     "9GEK_A": [
+      "COACH__3HPI_A"
+     ]
+    }
+   },
+   {
+    "round": 4,
+    "n_pool": 6948,
+    "n_drop": 2,
+    "drop": [
+     "5T0A_B",
+     "9HC0_A"
+    ],
+    "why": {
+     "5T0A_B": [
+      "COACH__3HPI_A"
+     ],
+     "9HC0_A": [
+      "COACH__148L_E"
+     ]
+    }
+   },
+   {
+    "round": 5,
+    "n_pool": 6946,
+    "n_drop": 2,
+    "drop": [
+     "3DM0_A",
+     "7KWA_A"
+    ],
+    "why": {
+     "3DM0_A": [
+      "COACH__3HPI_A"
+     ],
+     "7KWA_A": [
+      "COACH__148L_E"
+     ]
+    }
+   }
+  ],
+  "capped": true,
+  "total_drop": [
+   "1CS4_B",
+   "1E92_A",
+   "1KRR_C",
+   "1Q4J_B",
+   "29AJ_D",
+   "2UY3_A",
+   "2W2L_A",
+   "2W5F_B",
+   "2YHX_A",
+   "2Z1Q_B",
+   "3D6N_B",
+   "3DM0_A",
+   "3I61_A",
+   "3MCO_A",
+   "3ODU_A",
+   "3UQD_D",
+   "3VPQ_A",
+   "3WUC_B",
+   "4DOS_A",
+   "4OY4_A",
+   "4RVR_A",
+   "4SLI_A",
+   "4UAI_A",
+   "5AZA_A",
+   "5EQC_A",
+   "5FSY_A",
+   "5JGA_A",
+   "5T0A_B",
+   "5VS7_A",
+   "6BLF_B",
+   "6ES9_B",
+   "6H57_A",
+   "6HDP_A",
+   "6I3U_A",
+   "6JXF_A",
+   "6L1P_C",
+   "6OGA_B",
+   "6P2I_B",
+   "6RB7_F",
+   "6U7C_A",
+   "7BIA_A",
+   "7BMH_A",
+   "7BVQ_A",
+   "7KWA_A",
+   "7L1Y_A",
+   "7P9L_BBB",
+   "7PAY_A",
+   "7SKM_A",
+   "7T1E_D",
+   "8CIW_B",
+   "8CK9_A",
+   "8S0L_A",
+   "8TYP_A",
+   "9GEK_A",
+   "9HC0_A",
+   "9KME_A",
+   "9T2F_A",
+   "9UZ4_A",
+   "9V59_B",
+   "9ZDG_A"
+  ],
+  "n_pool_final": 6944,
+  "fixpoint": false
+ },
+ "residual_251": [
+  "1KRR_C",
+  "1Q4J_B",
+  "29AJ_D",
+  "2B9L_A",
+  "2GF0_B",
+  "2HXS_A",
+  "2UY3_A",
+  "2W2L_A",
+  "2W5F_B",
+  "2Z1Q_B",
+  "3DM0_A",
+  "3MCO_A",
+  "3ODU_A",
+  "3UQD_D",
+  "3VPQ_A",
+  "4DOS_A",
+  "4FL2_A",
+  "4LAX_A",
+  "4MSP_B",
+  "4SLI_A",
+  "4Y93_A",
+  "5AZA_A",
+  "5EQC_A",
+  "5JGA_A",
+  "5T0A_B",
+  "5ZCM_A",
+  "6ES9_B",
+  "6HDP_A",
+  "6I3U_A",
+  "6L1P_C",
+  "6O49_A",
+  "6P2I_B",
+  "6RB7_F",
+  "6U7C_A",
+  "7BIA_A",
+  "7BVQ_A",
+  "7DSJ_A",
+  "7KWA_A",
+  "7L1Y_A",
+  "7RY7_A",
+  "7SKM_A",
+  "8CIW_B",
+  "8CRH_A",
+  "8EVY_B",
+  "8Q61_A",
+  "8S0L_A",
+  "8TYP_A",
+  "9GEK_A",
+  "9HC0_A",
+  "9UZ4_A"
+ ],
+ "residual_266a": [
+  "1CS4_B",
+  "2YHX_A",
+  "3D6N_B",
+  "3I61_A",
+  "4OY4_A",
+  "4RVR_A",
+  "4UAI_A",
+  "5FSY_A",
+  "5JGA_A",
+  "5VS7_A",
+  "6BLF_B",
+  "6H57_A",
+  "6JXF_A",
+  "6OGA_B",
+  "7BMH_A",
+  "7P9L_BBB",
+  "7PAY_A",
+  "7T1E_D",
+  "8CK9_A",
+  "8S0L_A",
+  "8TYP_A",
+  "9KME_A",
+  "9T2F_A",
+  "9V59_B",
+  "9ZDG_A"
+ ],
+ "residual_both": [
+  "1CS4_B",
+  "1E92_A",
+  "1KRR_C",
+  "1Q4J_B",
+  "29AJ_D",
+  "2UY3_A",
+  "2W2L_A",
+  "2W5F_B",
+  "2YHX_A",
+  "2Z1Q_B",
+  "3D6N_B",
+  "3DM0_A",
+  "3I61_A",
+  "3MCO_A",
+  "3ODU_A",
+  "3UQD_D",
+  "3VPQ_A",
+  "3WUC_B",
+  "4DOS_A",
+  "4OY4_A",
+  "4RVR_A",
+  "4SLI_A",
+  "4UAI_A",
+  "5AZA_A",
+  "5EQC_A",
+  "5FSY_A",
+  "5JGA_A",
+  "5T0A_B",
+  "5VS7_A",
+  "6BLF_B",
+  "6ES9_B",
+  "6H57_A",
+  "6HDP_A",
+  "6I3U_A",
+  "6JXF_A",
+  "6L1P_C",
+  "6OGA_B",
+  "6P2I_B",
+  "6RB7_F",
+  "6U7C_A",
+  "7BIA_A",
+  "7BMH_A",
+  "7BVQ_A",
+  "7KWA_A",
+  "7L1Y_A",
+  "7P9L_BBB",
+  "7PAY_A",
+  "7SKM_A",
+  "7T1E_D",
+  "8CIW_B",
+  "8CK9_A",
+  "8S0L_A",
+  "8TYP_A",
+  "9GEK_A",
+  "9HC0_A",
+  "9KME_A",
+  "9T2F_A",
+  "9UZ4_A",
+  "9V59_B",
+  "9ZDG_A"
+ ],
+ "n_pool_if_iterated": 6944
+}
