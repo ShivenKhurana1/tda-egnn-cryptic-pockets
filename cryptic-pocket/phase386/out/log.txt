@@ -1,0 +1,73 @@
+[{"stream_name":"stderr","time":10.270482585,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.270525327,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.722033263,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.722058873,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.722065161,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.722070415,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.597815782,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.597848315,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.597854443,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.597859695,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":63.073612756,"data":"CryptoBench train chains: 700  test chains: 182\n"}
+,{"stream_name":"stdout","time":101.802656165,"data":"blob chains: 7513  Phase 266a drops: 174  its stored n_pool: 7178\n"}
+,{"stream_name":"stdout","time":101.817230958,"data":"Phase 251 clean list: 7178\n"}
+,{"stream_name":"stdout","time":101.817258431,"data":"GATE 1 PASSED: POOL7004 7004 + EXTRA335 335 = 7339\n"}
+,{"stream_name":"stdout","time":179.496834326,"data":"benchmark cryptic apo sequences: 98\n"}
+,{"stream_name":"stdout","time":184.015537043,"data":"R1, the reference clustering\n"}
+,{"stream_name":"stdout","time":203.357915265,"data":"  [r1] 8319 sequences -\u003e 7512 clusters\n"}
+,{"stream_name":"stdout","time":203.357941947,"data":"\n"}
+,{"stream_name":"stdout","time":203.357946795,"data":"GATE 2, R1 against Phase 374's stored flags:\n"}
+,{"stream_name":"stdout","time":203.357951095,"data":"  CryptoBench test: 26/182 leaked (Phase 374: 26/182), mismatching: 0 []\n"}
+,{"stream_name":"stdout","time":203.357956923,"data":"  benchmark:        73/98 leaked (Phase 374: 73/98),  mismatching: 0 []\n"}
+,{"stream_name":"stdout","time":203.357962756,"data":"GATE 2 PASSED\n"}
+,{"stream_name":"stdout","time":203.357967827,"data":"\n"}
+,{"stream_name":"stdout","time":203.357973217,"data":"E1 from R1, protecting the 98 benchmark chains:\n"}
+,{"stream_name":"stdout","time":203.357979127,"data":"  pool chains to drop      : 66  (locally derived: 66)\n"}
+,{"stream_name":"stdout","time":203.357984495,"data":"  CryptoBench train to drop: 19  (locally derived: 19)\n"}
+,{"stream_name":"stdout","time":203.357990333,"data":"  adding the 16 CryptoBench strict cryptic chains: pool +2, train +6\n"}
+,{"stream_name":"stdout","time":203.560831825,"data":"R2, the screen clustering (POOL7004 + the 98 protected chains only)\n"}
+,{"stream_name":"stdout","time":221.476446599,"data":"  [r2] 7102 sequences -\u003e 7008 clusters\n"}
+,{"stream_name":"stdout","time":221.476491953,"data":"  benchmark chains leaked via the pool: 67/98\n"}
+,{"stream_name":"stdout","time":221.476499211,"data":"  pool chains to drop: 67\n"}
+,{"stream_name":"stdout","time":221.476515503,"data":"\n"}
+,{"stream_name":"stdout","time":221.476519046,"data":"V3, R1 against R2 on the pool exclusion list:\n"}
+,{"stream_name":"stdout","time":221.476522214,"data":"  in both         : 65\n"}
+,{"stream_name":"stdout","time":221.476525193,"data":"  only from R1    : 1 ['4MQ0_A']\n"}
+,{"stream_name":"stdout","time":221.476528119,"data":"  only from R2    : 2 ['4DOS_A', '6KCM_B']\n"}
+,{"stream_name":"stdout","time":221.476531343,"data":"  V3 (identical lists): NO\n"}
+,{"stream_name":"stdout","time":221.678997054,"data":"\n"}
+,{"stream_name":"stdout","time":221.679019581,"data":"VP, the pool-only screen (verdict V4 expects \u003e= 10 still leaked through the fine-tuning set)\n"}
+,{"stream_name":"stdout","time":241.056020401,"data":"  [vp_r1] 8251 sequences -\u003e 7499 clusters\n"}
+,{"stream_name":"stdout","time":241.056053546,"data":"  [vp round 1] pool 6936, train 700 -\u003e 22 of 98 still leaked\n"}
+,{"stream_name":"stdout","time":241.056060614,"data":"\n"}
+,{"stream_name":"stdout","time":241.056066077,"data":"VF, pool plus fine-tuning set (GATE 4 requires 0 of 98)\n"}
+,{"stream_name":"stdout","time":260.364055084,"data":"  [vf_r1] 8232 sequences -\u003e 7498 clusters\n"}
+,{"stream_name":"stdout","time":260.364345837,"data":"  [vf round 1] pool 6936, train 681 -\u003e 10 of 98 still leaked\n"}
+,{"stream_name":"stdout","time":281.116505701,"data":"  [vf_r2] 8223 sequences -\u003e 7499 clusters\n"}
+,{"stream_name":"stdout","time":281.116652203,"data":"  [vf round 2] pool 6929, train 679 -\u003e 0 of 98 still leaked\n"}
+,{"stream_name":"stdout","time":281.116661061,"data":"\n"}
+,{"stream_name":"stdout","time":281.116666493,"data":"GATE 4 PASSED\n"}
+,{"stream_name":"stdout","time":281.116671561,"data":"V2 (one round is a fixpoint): NO, 2 rounds\n"}
+,{"stream_name":"stdout","time":281.116677001,"data":"V4 (pool-only leaves \u003e= 10 leaked): YES -- 22 still leaked\n"}
+,{"stream_name":"stdout","time":281.31788438,"data":"\n"}
+,{"stream_name":"stdout","time":281.317928266,"data":"protecting the whole strict 114 as well: pool drop 70, train drop 25\n"}
+,{"stream_name":"stdout","time":303.339984428,"data":"  [v114_r1] 8224 sequences -\u003e 7498 clusters\n"}
+,{"stream_name":"stdout","time":303.340037319,"data":"  [v114 round 1] pool 6934, train 675 -\u003e 10 of 98 still leaked\n"}
+,{"stream_name":"stdout","time":324.009989755,"data":"  [v114_r2] 8215 sequences -\u003e 7499 clusters\n"}
+,{"stream_name":"stdout","time":324.010037202,"data":"  [v114 round 2] pool 6927, train 673 -\u003e 0 of 98 still leaked\n"}
+,{"stream_name":"stdout","time":324.01004535,"data":"  all 114 clean: YES (csb 0, cb16 0 still leaked)\n"}
+,{"stream_name":"stdout","time":324.010050917,"data":"\n"}
+,{"stream_name":"stdout","time":324.010055924,"data":"=== deliverable ===\n"}
+,{"stream_name":"stdout","time":324.010060997,"data":"  pool     7004 -\u003e 6934  (70 dropped, 1.00%)\n"}
+,{"stream_name":"stdout","time":324.010067138,"data":"  finetune 700 -\u003e 675  (25 dropped, 3.57%)\n"}
+,{"stream_name":"stdout","time":324.010072774,"data":"  clean cryptic evaluation chains: 37 -\u003e 114\n"}
+,{"stream_name":"stdout","time":324.010078842,"data":"wrote /kaggle/working/phase386_exclusions.json\n"}
+,{"stream_name":"stderr","time":329.351136343,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":329.351179673,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":329.57628594,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":329.576324933,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":330.464620428,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":330.566105615,"data":"[NbConvertApp] Writing 33409 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":333.729287697,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":334.496256754,"data":"[NbConvertApp] Writing 383217 bytes to __results__.html\n"}
+]
