@@ -1,0 +1,218 @@
+# The nulls: what this project has measured and closed
+
+A single reading of the seven refuted or bounded hypotheses behind the current deliverable, with the
+figure each one actually turned on. Written after Phases 374-385 corrected the homology flags, so every
+figure here is on the corrected split; where a phase's original reading differed, both are given.
+
+Nothing in this file is new evidence. It is a consolidation, and its purpose is to make the shape of the
+remaining problem legible: **the loss is not in the pocket stage, and it is not in any of the three
+physical descriptions of crypticity this project has been able to compute.**
+
+## 0. The standard each null was judged against
+
+Fixed before any of these phases ran, and unchanged throughout:
+
+* **Primary metric** top-3 pocket success at DCC <= 8 A. Goal 0.80.
+* **Adopt bar** +0.02 on the CV 760, which is the selection instrument. Phase 341 used an absolute
+  equivalent (CV 0.715 against a 0.695 baseline).
+* **Guard** (Phase 327) mean top-3 pocket size <= 25 **and** pooled top-3 site precision >= 0.8 x p20,
+  computed per population. An arm that wins on the metric and fails the guard is not adoptable.
+* **Selection on CV, reported once on the held-out instruments.** Strict 114 is the cryptic instrument
+  (16 CryptoBench strict cryptic + 98 cryptic-site-benchmark chains); test-other 166 is the
+  general-difficulty comparator.
+* **Intervals** 10,000-resample chain bootstrap, seed 0, paired within chain for differences.
+
+Two populations matter for reading everything below. **Strict clean 37** is the homology-clean cryptic
+set after Phase 374/376: 37 of the 114 cryptic chains have no training-side homolog at 30% identity.
+**CV 760** is the Phase 96 pool proteins used for selection; it is not cryptic and has never been
+homology-screened at all.
+
+Current deliverable on those populations: strict 114 top-3 **0.693**, strict clean 37 top-3 **0.622**
+[0.459, 0.784], per-chain residue AUC 0.740-0.753, test-other 166 top-3 **0.777**.
+
+## 1. The nulls in one table
+
+| phase | hypothesis tested | selection | result | verdict |
+|---|---|---|---|---|
+| **335** tier 1 | re-centre the reported pocket by a label-free rule (7 rules) | CV 760 | best `top8` **-0.009**; strict 0.693 -> 0.667, paired **-0.026** [-0.061, +0.000] | not adopted |
+| **341** | condition pocket scoring on the ligand's chemistry (9 interaction features) | CV 758 | best `A+LX` gbm CV **0.693** (-0.003) vs bar 0.715; strict **+0.000** [-0.062, +0.062] | kill criterion fired |
+| **350** | rank by the elastic cost of opening (6 ENM openability arms) | CV 760 | best `pxoh` **-0.023**; every arm guard-out | kill criterion fired |
+| **379** | report more candidates, or more of them | clean 37 + CV | no guard-passing K beats **0.622**; K=120/depth-12 is +0.162 and **guard-infeasible** | not adopted |
+| **381** | a better pocket ranking rule (16 label-free rules) | CV 760 | best `max` **+0.0040**; clean 37 **+0.0000** [+0.0000, +0.0000] | not adopted |
+| **382** | a *learned* pocket-level scorer (27 features, logreg + HGB, 12,119 pockets) | CV out-of-fold | depth 3 **+0.0132**; clean 37 rank 1 **+0.0000** [-0.0811, +0.0811] | not adopted |
+| **385** | the Phase 350 arms, read on cryptic and homology-clean chains for the first time | — (post-hoc) | best `pxoh` **+0.000** [-0.108, +0.108]; worst `hinge` -0.270 [-0.486, -0.054] | nothing adoptable |
+
+And the two oracles these are judged against, re-read on homology-clean chains in Phase 384:
+
+| oracle | what it bounds | published | **homology-clean** |
+|---|---|---|---|
+| Phase 312 holo-structure | **every** conformation-sampling method (MD, BioEmu, AF2 subsampling) | +0.0424 [-0.0058, +0.0963] protein AUC, n=16 | **+0.0366** [-0.0188, +0.0959], n=12 |
+| Phase 341 ligand | knowing the exact molecule that made the label | +0.000 [-0.062, +0.062] top-3, n=113 | **-0.028** [-0.083, +0.000], n=36 |
+
+Both bars survived the homology screen and both moved **against** the project.
+
+## 2. Group A: every post-hoc transformation of a fixed residue-probability map
+
+Five of the seven nulls share a structure. The EGNN emits a residue probability map; each arm takes that
+map as given and transforms what is built or reported from it. They are now exhaustive over that space:
+
+| what is transformed | phase | best guard-passing gain, clean 37 |
+|---|---|---|
+| which residues become a pocket centre | 335 tier 1 | -0.026 on strict 114 (clean split not read) |
+| how many candidates, and how many are shown | 379 | **+0.000** |
+| the order the pockets are reported in (closed-form rules) | 381 | **+0.0000** |
+| the order the pockets are reported in (learned, 27 features) | 382 | **+0.0000** at rank 1 |
+| the order, using elastic-network openability | 350 / 385 | **+0.000** |
+
+**The reason they all fail is one fact, and Phase 380 located it.** At the adopted geometry the generator
+produces 2.89-3.03 pockets per chain, so "top 3" is very nearly "all of them": pool reach equals
+success@3 exactly on the clean 37, 0.622 = 0.622. There is nothing for a ranker to reorder. Enlarging the
+pool does create ranking headroom - on CV, `grow_K60_d6_m2` reaches 0.875 against success@3 0.609, and on
+the clean 37 the best guard-passing reach is 0.811 against 0.568 - and then nothing in Group A can collect
+it. Phase 381's rule family closes 6.8-7.9% of the gap at the rich geometries; Phase 382's learned scorer
+closes **5.3%** of a 0.493 rank-1 gap out-of-fold.
+
+**Phase 382 is the sharpest of these, because it is the one with a dissociation.** The same learned
+scorer, same geometry, same fold structure, at rank 1:
+
+| population | n | `grow_K30_d6_m2` | `grow_K60_d6_m2` |
+|---|---|---|---|
+| testother_clean | 144 | **+0.1250** [+0.0764, +0.1806] | **+0.1181** [+0.0625, +0.1806] |
+| strict114 | 114 | +0.0175 [-0.0351, +0.0702] | +0.0263 [-0.0175, +0.0702] |
+| **strict_clean** | **37** | **+0.0000** [-0.0811, +0.0811] | **-0.0270** [-0.0811, +0.0000] |
+
+It learned something real - a negative weight on summed probability beside a positive weight on summed
+*squared* probability, a preference for concentrated over merely large pockets that none of Phase 381's
+monotone rules could express. That is worth +0.12 at rank 1 on general-difficulty chains and **0.00 on
+cryptic ones**. The shuffled-label control was clean (0.678 / 0.526 / 0.400 against `sum`'s 0.695 / 0.626
+/ 0.609), which is what licenses reading the rest.
+
+So the rank-1 gap on cryptic chains is **not in the pocket representation.**
+
+## 3. Group B: all three physical descriptions of the problem
+
+Phase 350's kill criterion names these as the three ways to describe what makes a pocket cryptic. Each
+has now been measured on homology-clean cryptic chains:
+
+| description | instrument | figure, homology-clean |
+|---|---|---|
+| **chemistry** - what the ligand is | Phase 341 oracle, re-read in 384 | **-0.028** [-0.083, +0.000] top-3, n=36 |
+| **endpoint conformation** - the structure where the pocket is open | Phase 312 ceiling, re-read in 384 | **+0.0366** [-0.0188, +0.0959] protein AUC, n=12 |
+| **the elastic cost of opening** - how the pocket would have to move | Phases 350 and 385 | **+0.000** at best, n=37 |
+
+The chemistry row is worth stating plainly: an oracle that is *told the exact molecule* which produced the
+label changes nothing about which pocket is ranked first, second or third, and on the clean 36 it **loses**
+0.028 with an upper bound of exactly +0.000 - no bootstrap resample has it helping. Phase 341's secondary
+analysis says why: complementarity between a pocket and its true ligand separates the site from its best
+decoy on 55-65% of chains, where a scorer needs something near 90% to rearrange a top-3 list that is
+already right 70% of the time. The signal is real and an order of magnitude too small. Size fit - the
+feature most people would bet on - carries no information at all (p 0.64 CV, 0.38 strict).
+
+The endpoint-conformation row is the one that bounds an entire class of future work. Phase 312's design
+note: "if the trained model cannot find a cryptic pocket even in the structure where it is open, generating
+open states cannot help." It gains **+0.0366 protein AUC with an interval including zero**, on residue AUC
+rather than on the primary metric, against the +0.08 that Phase 383 fixed in advance as the threshold for
+reopening conformer work.
+
+## 4. The guard voided two of these, and in both cases it is independent of the hypothesis
+
+Worth separating out, because it is easy to misread as "the hypothesis failed the guard".
+
+* **Phase 335 tier 1.** Base centre support was 0.823 against the pre-registered 0.95 threshold, so the
+  guard is void for the whole arm family including the baseline. The arms still lost on the metric.
+* **Phases 350 and 385.** Every arm fails the guard on every population **including `base`, which uses no
+  openability at all**: the Phase 337/338 union pool shows 15-20 residues per top-3 pocket against the
+  shipped grouping's 10.7, at precision 0.123-0.176 against the required 0.234. The guard half of the
+  verdict belongs to the pool construction, not to openability. Phase 350's own CV table marks `base`
+  guard-out for the same reason.
+
+In both cases the verdict is doubly determined: the arms lose on the primary metric *and* the guard is
+void for reasons that have nothing to do with what was being tested. That makes the nulls more robust,
+not less - the hypothesis is not being blamed for a bookkeeping constraint.
+
+## 5. What survived
+
+One thing, and it is not in Group A or B. Phase 380 swept the grouping **geometry**, the only axis of the
+pocket stage that had never been re-examined, and found two guard-passing candidates that buy recall by
+enlarging the reported answer:
+
+| candidate | change | clean 37 | test-other clean 144 |
+|---|---|---|---|
+| A | `grow_K30_d6_m2`, report 12 | +0.0811 | +0.0556 |
+| B | `grow_K30_d6_m2`, report 6 | - | - |
+
+Phase 381 showed that the rule contributes nothing to candidate A: at 8.05 pockets per chain, depth 12
+shows every pocket, so **all 16 label-free rules tie at exactly 0.7803** and a 256-cell search reselects
+it unchanged. The gain is geometry and depth. Both candidates' clean-37 lower bound is exactly +0.0000,
+and selection ran over 352 pairs, so the CV figure is optimistically biased. They remain the only
+adoptable gains this line of work produced.
+
+Phase 379 also recorded a free, guard-passing near-miss: reporting 6 pockets instead of 3 at the adopted
+geometry gains **+0.017 on CV**, just under the +0.02 bar, and +0.000 on the clean 37.
+
+## 6. What these nulls do NOT close
+
+Stated explicitly, because a consolidated null summary is exactly where overreach would hide.
+
+* **Power.** The clean cryptic group is 37 chains, minimum detectable top-3 difference about **+-0.19**.
+  Every "no" on that population is underpowered as well as negative. Phase 382's is the only one with a
+  point estimate of exactly 0.000 backed by a three-times-larger population pointing the same way.
+* **Atomistic chemistry.** Phase 341 tested complementarity from residue-class composition and pocket
+  volume. A learned ligand-protein representation or an atomistic interaction model is not refuted - it
+  would start with no evidence from this project that the information it needs is present at a usable
+  strength.
+* **Training-time conformer augmentation.** Phase 312 substituted the structure at **test** time only.
+  Aggregation over many conformers, and training on them, are unbounded by it. Phase 383 scoped that work
+  and recommended against it on cost (~5 GPU-hours for the pretrain alone, plus 8 finetunes under Phase
+  349's seed rule) chasing a fraction of +0.0366 on a metric not shown to convert.
+* **Whether the ENM can represent the opening at all.** Phases 350 and 385 cannot separate "openability
+  does not help" from "this generator cannot express it": rigid-residue propagation at 1.5 A RMSD, no
+  sidechain rearrangement, which `prereg350.md` itself names as the main reason to expect a null.
+* **The rule and feature families are families, not proofs.** Sixteen rules, seven re-centring rules, 27
+  features, six openability arms - all fixed before any result, but all chosen by me from one view of the
+  problem.
+* **CV has never been homology-screened.** Five of the seven nulls were *selected* on the CV 760, which
+  are pool proteins, not cryptic, and carry no leak flags. Phase 350 in particular killed a cryptic-site
+  hypothesis on a population containing no cryptic sites; Phase 385 is what closed that gap, and only for
+  Phase 350.
+* **Phase 385 is post-hoc.** Phase 350's protocol reports strict only for a *selected* arm and none was
+  selected, so nothing in Phase 385 is adoptable whatever it showed. Its six published CV arm figures are
+  also **not reproduced** - that needs the 8.4-hour rebuild of the CV 760.
+* **The ~20 arms refuted in Phases 331-358** were judged against the mixed-population 0.693 when the
+  clean bar is 0.622. Some may have helped on clean chains. Their per-chain outputs are aggregate-only
+  and off this machine, so this is mostly unrecoverable rather than a to-do.
+
+## 7. The one honest summary sentence
+
+Every lever that leaves the residue probabilities untouched has been measured and is worth about zero on
+homology-clean cryptic chains, and all three physical descriptions of crypticity this project can compute
+are bounded at or below +0.04. What remains is the residue probabilities themselves and the number of
+chains the answer is read on: at 37 clean cryptic chains the headline interval is **+-0.16**, which no
+model change shrinks.
+
+## 8. Provenance
+
+| phase | pre-registration | result | re-read on corrected flags |
+|---|---|---|---|
+| 312 | - | `phase312_summary.json` | Phase 384 arm A (`a5055c4`) |
+| 335 | `phase335/prereg335.md` | `p335_tier1.log`, `phase335_tier1.json` | - |
+| 341 | `phase341/prereg341.md` | `phase341_result.json`, `p341_oracle.log` | Phase 384 arm B (`a5055c4`) |
+| 350 | `phase350/prereg350.md` | `phase350_result.json`, `p350_rank.log` | Phase 385 (`eb4668d`) |
+| 379 | `phase379/prereg379.md` (`da0ab0f`) | `phase379/RESULTS379.md` | computed on corrected flags |
+| 380 | `phase380/prereg380.md` (`33004e4`) | `phase380/RESULTS380.md` | computed on corrected flags |
+| 381 | `phase381/prereg381.md` (`0b3f449`) | `phase381/RESULTS381.md` | computed on corrected flags |
+| 382 | `phase382/prereg382.md` (`088cff2`) | `phase382/RESULTS382.md` | computed on corrected flags |
+| 383 | - (scope document) | `phase383/scope383.md` | - |
+| 384 | `phase384/prereg384.md` | `phase384/RESULTS384.md` | - |
+| 385 | `phase385/prereg385.md` (`f2a174b`) | `phase385/RESULTS385.md` | - |
+
+Authoritative homology flags: `phase374/out/phase374_homology.json` (`csb_leak`, `cbtest_leak`) and
+`phase376/out/phase376_homology.json` (`pm_leak`). Superseded: `phase277/results/phase277c_homology.json`,
+which screened against a 7,339-chain pool instead of the 7,004 the checkpoints trained on and produced
+**35 false-positive leak calls out of 166**.
+
+Two defects found in my own code during these phases are disclosed where they occurred, not only here:
+Phase 377 section 9 of the error record (a protein-level estimator mismatch), Phase 378 (a CLI
+positional-argument bug introduced by the `homflags` join fix), and Phase 385 section 6 (a JSON key
+collision that wrote an arm's figures where the reference's belonged; console output was correct, the
+artifact was not, and both scripts were re-run).
