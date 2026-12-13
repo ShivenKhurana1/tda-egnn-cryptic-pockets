@@ -136,16 +136,18 @@ One thing, and it is not in Group A or B. Phase 380 swept the grouping **geometr
 pocket stage that had never been re-examined, and found two guard-passing candidates that buy recall by
 enlarging the reported answer:
 
-| candidate | change | clean 37 | test-other clean 144 |
-|---|---|---|---|
-| A | `grow_K30_d6_m2`, report 12 | +0.0811 | +0.0556 |
-| B | `grow_K30_d6_m2`, report 6 | - | - |
+| candidate | change | clean 37 | test-other clean 144 | cost |
+|---|---|---|---|---|
+| **A** | `grow_K30_d6_m2` at depth 12 | 0.6216 -> **0.7027**, +0.0811 [+0.0000, +0.1892] | +0.0556 [+0.0139, +0.0972] | success@1 0.459 -> 0.405; on test-other 0.572 -> 0.361 |
+| **B** | `grow_K30_d12_m2` at depth 6 (`min_size` 2, six shown) | 0.6216 -> **0.6757**, +0.0541 [+0.0000, +0.1351] | +0.0417 [+0.0139, +0.0764] | success@1 **unchanged** on all four populations |
 
 Phase 381 showed that the rule contributes nothing to candidate A: at 8.05 pockets per chain, depth 12
 shows every pocket, so **all 16 label-free rules tie at exactly 0.7803** and a 256-cell search reselects
-it unchanged. The gain is geometry and depth. Both candidates' clean-37 lower bound is exactly +0.0000,
-and selection ran over 352 pairs, so the CV figure is optimistically biased. They remain the only
-adoptable gains this line of work produced.
+it unchanged. The gain is geometry and depth, and both candidates buy recall by **enlarging the reported
+answer** rather than by ranking better - which is why Group A's nulls and these gains are consistent.
+Both candidates' clean-37 lower bound is exactly +0.0000, and selection ran over 352 guard-passing pairs,
+so candidate A's CV +0.0855 is optimistically biased. They remain the only adoptable gains this line of
+work produced.
 
 Phase 379 also recorded a free, guard-passing near-miss: reporting 6 pockets instead of 3 at the adopted
 geometry gains **+0.017 on CV**, just under the +0.02 bar, and +0.000 on the clean 37.
@@ -211,8 +213,9 @@ Authoritative homology flags: `phase374/out/phase374_homology.json` (`csb_leak`,
 which screened against a 7,339-chain pool instead of the 7,004 the checkpoints trained on and produced
 **35 false-positive leak calls out of 166**.
 
-Two defects found in my own code during these phases are disclosed where they occurred, not only here:
-Phase 377 section 9 of the error record (a protein-level estimator mismatch), Phase 378 (a CLI
-positional-argument bug introduced by the `homflags` join fix), and Phase 385 section 6 (a JSON key
-collision that wrote an arm's figures where the reference's belonged; console output was correct, the
-artifact was not, and both scripts were re-run).
+Defects found in my own code during these phases are disclosed where they occurred, not only here:
+`phase377/RESULTS377.md` section 4 (a protein-level AUC estimator mismatch, caught by a gate), a CLI
+positional-argument bug that `phase378` caught in the `homflags` join fix before it could produce a
+figure, and `phase385/RESULTS385.md` section 6 (a JSON key collision that wrote an arm's figures where
+the reference's belonged; console output was correct, the artifact was not, and both scripts were
+re-run).
