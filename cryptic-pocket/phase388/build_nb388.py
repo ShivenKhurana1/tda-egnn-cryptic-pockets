@@ -61,7 +61,9 @@ _ex = json.load(open(locate("phase266a_pool_exclusions.json")))
 drop174 = {(a, b) for a, b in _ex["drop"]}
 pool7178 = {k: blob[k] for k in ORDER}
 pool7004 = {k: blob[k] for k in ORDER if k not in drop174}
-extra335 = {k: v for k, v in blob.items() if k not in pool7004}
+# Phase 374 defines EXTRA335 as what Phases 277c/372 screened, minus what the checkpoints saw:
+# blob - the 174 Phase 266a drops - the 7,004. Not blob - 7,004, which is 509.
+extra335 = {k: v for k, v in blob.items() if k not in drop174 and k not in pool7004}
 print("blob %d | Phase 251 list %d | Phase 266a drops %d | pool %d | extra %d"
       % (len(blob), len(pool7178), len(drop174), len(pool7004), len(extra335)))
 

@@ -1,0 +1,43 @@
+[{"stream_name":"stderr","time":8.662251375,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.662317778,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.928114303,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.928148547,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.928154663,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.92815954,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.753128169,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.753165146,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.753171076,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.753175387,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":102.873832953,"data":"blob 7513 | Phase 251 list 7178 | Phase 266a drops 174 | pool 7004 | extra 509\n"}
+,{"stream_name":"stderr","time":106.211135855,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":106.211952536,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":106.211980429,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":106.211989641,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":106.211996187,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":106.212002378,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":106.21200813,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":106.212013109,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":106.212018286,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":106.212023115,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":106.212027964,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":106.212032939,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":106.21203781,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":106.212042695,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":106.212047384,"data":"/tmp/ipykernel_16/3927951122.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":106.212123324,"data":"     31 assert len(pool7178) == 7178 and len(pool7004) == 7004\n"}
+,{"stream_name":"stderr","time":106.212143621,"data":"     32 assert set(pool7178) - set(pool7004) == drop174\n"}
+,{"stream_name":"stderr","time":106.212150129,"data":"---\u003e 33 assert len(pool7004) + len(extra335) == 7339\n"}
+,{"stream_name":"stderr","time":106.212155527,"data":"     34 gate1 = True\n"}
+,{"stream_name":"stderr","time":106.212159875,"data":"     35 print(\"GATE 1 PASSED  7004 + %d = %d; Phase 251 stored n_train_excluded = %s\"\n"}
+,{"stream_name":"stderr","time":106.212164285,"data":"\n"}
+,{"stream_name":"stderr","time":106.212168013,"data":"AssertionError: \n"}
+,{"stream_name":"stderr","time":106.212171842,"data":"\n"}
+,{"stream_name":"stderr","time":109.240834001,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":109.240873555,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":109.444595366,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":109.444626176,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":110.431249743,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":110.523736325,"data":"[NbConvertApp] Writing 36038 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":113.907320441,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":114.661429338,"data":"[NbConvertApp] Writing 386114 bytes to __results__.html\n"}
+]
