@@ -192,6 +192,15 @@ are bounded at or below +0.04. What remains is the residue probabilities themsel
 chains the answer is read on: at 37 clean cryptic chains the headline interval is **+-0.16**, which no
 model change shrinks.
 
+> **Addendum (Phase 386).** The second of those is now costed. Extending the exclusion screen to the 98
+> benchmark cryptic chains, iterated to a fixpoint, needs **77 pool chains (1.10%) and 27 fine-tuning
+> chains (3.86%)** removed; that makes the whole strict 114 homology-clean and takes the interval to about
+> **+-0.09**. It requires a pretrain and a fine-tune across 8 seeds, so until that runs every figure above
+> stands as written and the clean cryptic set is still 37. Phase 386 also found that the single-pass
+> screens used by **Phases 251 and 266a are not fixpoints**, so the 7,004-chain pool may still hold
+> homologs of COACH420 or CryptoBench val/test; and that one benchmark chain, `1QWY_A`, is in the
+> pretraining pool as the **identical chain**. See `phase386/RESULTS386.md`.
+
 ## 8. Provenance
 
 | phase | pre-registration | result | re-read on corrected flags |
