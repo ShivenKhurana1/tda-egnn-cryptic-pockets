@@ -4,7 +4,12 @@ usage: build_nb266b.py <output_root>
 Same recipe as Phase 97 (3B, COACH420-clean 7,178 chains from Phase 251, 92/8 split RandomState 42, lambda 0.1, 40 epochs, patience 8, batch 16)
 but every arm has an identical 51-wide side channel (34 topology + 17 geometry, unselected columns zeroed), so checkpoints of every arm
 share one architecture and can all seed the CryptoBench fine-tune (Phase 264). 8 seeds per arm; node features stay fp16 in RAM and are
-cast to fp32 per batch (halves the ~19 GB the fp32 upcast needed)."""
+cast to fp32 per batch (halves the ~19 GB the fp32 upcast needed).
+CORRECTION (Phase 387): this claim about the pool is false as written. The screen is a single easy-cluster pass,
+which is not idempotent; re-running it on its own output finds residual homologs -- 25 chains for Phase 266a
+(converged) and at least 50 for Phase 251 (not converged). The leak FLAGS are unaffected: they are measured against
+the pool as it actually is. See phase387/RESULTS387.md.
+"""
 import json, sys
 from pathlib import Path
 

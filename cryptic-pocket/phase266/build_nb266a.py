@@ -3,7 +3,12 @@
 Previously: how many CryptoBench chains have a >=30%-identity homolog in the main-pipeline pretraining pool (the pool that seeds the 3B transfer)?
 Phase 97/263 cleaned the pool only against COACH420; the CryptoBench transfer numbers (Phase 129/264) never checked it against CryptoBench.
 CPU kernel. Pool = Phase 251's clean list (chain sequences from the Phase 96 blob); CryptoBench = Phase 48 blob (sequences decoded losslessly from the
-one-hot block). MMseqs2 easy-cluster at 30% identity, 80% coverage (cov-mode 1), exactly as Phase 97."""
+one-hot block). MMseqs2 easy-cluster at 30% identity, 80% coverage (cov-mode 1), exactly as Phase 97.
+CORRECTION (Phase 387): this claim about the pool is false as written. The screen is a single easy-cluster pass,
+which is not idempotent; re-running it on its own output finds residual homologs -- 25 chains for Phase 266a
+(converged) and at least 50 for Phase 251 (not converged). The leak FLAGS are unaffected: they are measured against
+the pool as it actually is. See phase387/RESULTS387.md.
+"""
 import json
 from pathlib import Path
 C = []

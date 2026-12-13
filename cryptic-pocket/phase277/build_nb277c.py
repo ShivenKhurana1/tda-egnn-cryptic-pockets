@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """Phase 277c: does either external test set (PocketMiner's 35 proteins, cryptic-site-benchmark's 99 cryptic entries) share a >=30%-identity
 homolog with anything our model was ever trained on -- the CryptoBench train split (700 chains) or the 3B pretraining pool as actually used
-(the 7,004-chain homology-clean-vs-CryptoBench pool, Phase 266a/266b)? CPU kernel, mmseqs2 easy-cluster, identical settings to Phase 265/266a."""
+(the 7,004-chain homology-clean-vs-CryptoBench pool, Phase 266a/266b)? CPU kernel, mmseqs2 easy-cluster, identical settings to Phase 265/266a.
+CORRECTION (Phase 387): this claim about the pool is false as written. The screen is a single easy-cluster pass,
+which is not idempotent; re-running it on its own output finds residual homologs -- 25 chains for Phase 266a
+(converged) and at least 50 for Phase 251 (not converged). The leak FLAGS are unaffected: they are measured against
+the pool as it actually is. See phase387/RESULTS387.md.
+"""
 import json
 from pathlib import Path
 C = []

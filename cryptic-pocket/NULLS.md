@@ -197,9 +197,17 @@ model change shrinks.
 > chains (3.86%)** removed; that makes the whole strict 114 homology-clean and takes the interval to about
 > **+-0.09**. It requires a pretrain and a fine-tune across 8 seeds, so until that runs every figure above
 > stands as written and the clean cryptic set is still 37. Phase 386 also found that the single-pass
-> screens used by **Phases 251 and 266a are not fixpoints**, so the 7,004-chain pool may still hold
-> homologs of COACH420 or CryptoBench val/test; and that one benchmark chain, `1QWY_A`, is in the
-> pretraining pool as the **identical chain**. See `phase386/RESULTS386.md`.
+> screens used by **Phases 251 and 266a are not fixpoints**; and that one benchmark chain, `1QWY_A`, is
+> in the pretraining pool as the **identical chain**. See `phase386/RESULTS386.md`.
+>
+> **Phase 387 settled the fixpoint question.** Both screens were reproduced exactly (332 COACH420
+> exclusions; Phase 266a's 174 drops chain for chain, zero mismatches) and neither is a fixpoint: the
+> 7,004-chain pool the shipped checkpoints trained on holds **25 chains homologous to CryptoBench
+> val/test** (converged) and **at least 50 homologous to COACH420** (not converged at a cap of 5
+> rounds) — at least 60 chains, 0.86%. **No figure here changes**, because the leak flags are measured
+> against the pool as it actually is. What it does mean: 8 CryptoBench test chains are leaked
+> *avoidably*, and COACH420 — a benchmark this project reports on — has **no leak flag anywhere**, so
+> those numbers cannot be corrected the way the others were. See `phase387/RESULTS387.md`.
 
 ## 8. Provenance
 

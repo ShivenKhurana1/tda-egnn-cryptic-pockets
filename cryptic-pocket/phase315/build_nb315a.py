@@ -8,7 +8,12 @@ computed exactly as in Phases 297-299: ESM2-650M and ProtT5 on the graph sequenc
 chain (structures from RCSB, PDB format first as in Phase 96). The ~13 GB of fp16 embeddings live in disk-backed memmaps.
 Arms (8 seeds each): br (stack3 branches) and nob (no branches, a same-environment re-run of Phase 266b as a control for the Python 3.13
 image). Checkpoints pretrain315_{arm}_seed{s}.pt load into the stack3 fine-tune with no missing keys (br).
-usage: build_nb315a.py <output_root>"""
+usage: build_nb315a.py <output_root>
+CORRECTION (Phase 387): this claim about the pool is false as written. The screen is a single easy-cluster pass,
+which is not idempotent; re-running it on its own output finds residual homologs -- 25 chains for Phase 266a
+(converged) and at least 50 for Phase 251 (not converged). The leak FLAGS are unaffected: they are measured against
+the pool as it actually is. See phase387/RESULTS387.md.
+"""
 import json, subprocess, sys, tempfile
 from pathlib import Path
 ROOT_OUT = Path(sys.argv[1]).resolve(); SLUG = "315a"
