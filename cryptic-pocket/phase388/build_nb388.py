@@ -264,20 +264,30 @@ print("R, reproducing Phase 374")
 repR = cluster(kl(list(pool7004), pool7004, "POOL7004") + kl(list(extra335), extra335, "EXTRA335")
                + kl(list(cbtrain), cbtrain, "CBTRAIN") + kl(list(cbtest), cbtest, "CBTEST")
                + sl(csb, "CSB"), "R")
-lk = leaked_queries(repR,
-                    lambda m: m.startswith(("POOL7004__", "EXTRA335__", "CBTRAIN__")),
-                    lambda m: m.startswith(("CBTEST__", "CSB__")))
-got_cbt = {k[len("CBTEST__"):] for k in lk if k.startswith("CBTEST__")}
-got_csb = {k[len("CSB__"):] for k in lk if k.startswith("CSB__")}
+# Phase 374's two readings, both gated. Reading (b) -- what the checkpoints actually saw -- counts
+# only POOL7004 and CBTRAIN as training-side; reading (a) also counts the 335 never-trained-on
+# chains, which is the error Phase 374 was built to diagnose. Version 1 of this kernel gated
+# reading (a)'s output against reading (b)'s stored flags and failed; both are checked here.
+def read(train_prefixes):
+    lk = leaked_queries(repR, lambda m: m.startswith(train_prefixes),
+                        lambda m: m.startswith(("CBTEST__", "CSB__")))
+    return ({k[len("CBTEST__"):] for k in lk if k.startswith("CBTEST__")},
+            {k[len("CSB__"):] for k in lk if k.startswith("CSB__")})
+
+b_cbt, b_csb = read(("POOL7004__", "CBTRAIN__"))
+a_cbt, a_csb = read(("POOL7004__", "EXTRA335__", "CBTRAIN__"))
 exp_cbt = {k for k, v in STORED["cbtest_leak"].items() if v}
 exp_csb = {k for k, v in STORED["csb_leak"].items() if v}
-m_cbt, m_csb = sorted(got_cbt ^ exp_cbt), sorted(got_csb ^ exp_csb)
-print("  cbtest %d/%d leaked (Phase 374: %d), mismatches %d %s"
-      % (len(got_cbt), len(STORED["cbtest_leak"]), len(exp_cbt), len(m_cbt), m_cbt[:6]))
-print("  csb    %d/%d leaked (Phase 374: %d), mismatches %d %s"
-      % (len(got_csb), len(STORED["csb_leak"]), len(exp_csb), len(m_csb), m_csb[:6]))
+m_cbt, m_csb = sorted(b_cbt ^ exp_cbt), sorted(b_csb ^ exp_csb)
+print("  reading (b) cbtest %d/%d leaked (Phase 374: %d), mismatches %d %s"
+      % (len(b_cbt), len(STORED["cbtest_leak"]), len(exp_cbt), len(m_cbt), m_cbt[:6]))
+print("  reading (b) csb    %d/%d leaked (Phase 374: %d), mismatches %d %s"
+      % (len(b_csb), len(STORED["csb_leak"]), len(exp_csb), len(m_csb), m_csb[:6]))
+print("  reading (a) cbtest %d (Phase 374 reading_a: 49) | csb %d (82)" % (len(a_cbt), len(a_csb)))
 gate2 = (not m_cbt) and (not m_csb)
+gate2a = (len(a_cbt) == 49 and len(a_csb) == 82)
 print("GATE 2", "PASSED" if gate2 else "FAILED -- Phase 374's flags were not reproduced")
+print("GATE 2a", "PASSED" if gate2a else "FAILED", "-- reading (a) against Phase 374's own reading_a")
 
 # --- C: reproduce Phase 251's 332 ----------------------------------------------------------------
 print("\nC, reproducing Phase 251 on the 7,513 blob")
@@ -291,7 +301,8 @@ del repC
 
 code(r'''
 # --- H: the screen, iterated to a verified fixpoint ----------------------------------------------
-def fixpoint(cap=6):
+PREREG_CAP = 6   # prereg388.md section 5: not converged within 6 rounds -> report a lower bound
+def fixpoint(cap=16):
     live_p = list(pool7004); live_t = list(cbtrain); hist = []
     first_leak = None
     for rnd in range(1, cap + 1):
@@ -305,16 +316,19 @@ def fixpoint(cap=6):
         still = len(leaked_queries(rep, IS_TRAIN, IS_HOLO))
         hist.append({"round": rnd, "n_pool": len(live_p), "n_train": len(live_t),
                      "n_drop_pool": len(dp), "n_drop_train": len(dt),
-                     "drop_pool": dp, "drop_train": dt, "holo_chains_leaked": still})
-        print("  [H round %d] pool %d, finetune %d -> drop %d + %d; HOLO4K chains still leaked: %d"
-              % (rnd, len(live_p), len(live_t), len(dp), len(dt), still))
+                     "drop_pool": dp, "drop_train": dt, "holo_chains_leaked": still,
+                     "post_hoc": rnd > PREREG_CAP})
+        print("  [H round %d%s] pool %d, finetune %d -> drop %d + %d; HOLO4K chains still leaked: %d"
+              % (rnd, " POST-HOC" if rnd > PREREG_CAP else "", len(live_p), len(live_t), len(dp), len(dt), still))
         del rep
         if not dp and not dt:
             return {"rounds": rnd, "history": hist, "converged": True, "fixpoint": rnd == 1,
+                    "converged_within_prereg_cap": rnd <= PREREG_CAP,
                     "n_pool_final": len(live_p), "n_train_final": len(live_t)}, first_leak
         live_p = [k for k in live_p if "%s_%s" % k not in set(dp)]
         live_t = [k for k in live_t if "%s_%s" % k not in set(dt)]
     return {"rounds": cap, "history": hist, "converged": False, "capped": True, "fixpoint": False,
+            "converged_within_prereg_cap": False,
             "n_pool_final": len(live_p), "n_train_final": len(live_t)}, first_leak
 
 print("\nH, screening the 7,004 pool and the 700-chain finetune set against all of HOLO4K")
@@ -345,8 +359,13 @@ v4_diff = sorted(set(leaked_structs) ^ would_clear)
 print("\n=== verdicts ===")
 print("V1 the 7,004 pool is clean w.r.t. HOLO4K:",
       "YES" if fh["fixpoint"] else "NO -- round 1 drops %d pool + %d finetune chains" % (len(r1_p), len(r1_t)))
-print("V2 fixpoint: %d rounds, %s -- %d pool + %d finetune chains in all; pool %d -> %d, finetune 700 -> %d"
-      % (fh["rounds"], "converged" if fh["converged"] else "CAPPED, a lower bound",
+pre_p = sorted({x for h in fh["history"] if h["round"] <= PREREG_CAP for x in h["drop_pool"]})
+pre_t = sorted({x for h in fh["history"] if h["round"] <= PREREG_CAP for x in h["drop_train"]})
+pre_done = fh["converged"] and fh["rounds"] <= PREREG_CAP
+print("V2 as pre-registered (cap %d): %s -- >= %d pool + >= %d finetune chains"
+      % (PREREG_CAP, "converged" if pre_done else "NOT converged, so a lower bound", len(pre_p), len(pre_t)))
+print("V2 continued (post-hoc): %d rounds, %s -- %d pool + %d finetune chains in all; pool %d -> %d, finetune 700 -> %d"
+      % (fh["rounds"], "converged" if fh["converged"] else "STILL CAPPED, a lower bound",
          len(all_p), len(all_t), 7004, 7004 - len(all_p), 700 - len(all_t)))
 print("V3 HOLO4K leaked: %d of %d chains, %d of %d structures (%.1f%%); %d chains via finetune alone"
       % (len(leaked_chains), len(holo_seqs), len(leaked_structs), n_holo_struct,
@@ -356,7 +375,9 @@ print("V4 every leaked structure is cleared by V2's list:", "YES" if not v4_diff
 print("\nverification: HOLO4K chains still leaked at the final round:",
       fh["history"][-1]["holo_chains_leaked"])
 
-res = dict(gate1=gate1, gate2=gate2, gate3=gate3, gate4=gate4,
+res = dict(gate1=gate1, gate2=gate2, gate2a=gate2a, gate3=gate3, gate4=gate4,
+           prereg_cap=PREREG_CAP, v2_prereg=dict(n_drop_pool=len(pre_p), n_drop_train=len(pre_t), converged=pre_done),
+           reading_a_cbtest=len(a_cbt), reading_a_csb=len(a_csb),
            v1_pool_clean=bool(fh["fixpoint"]), v2=dict(rounds=fh["rounds"], converged=fh["converged"],
            n_drop_pool=len(all_p), n_drop_train=len(all_t)),
            v3=dict(n_chains_leaked=len(leaked_chains), n_chains_total=len(holo_seqs),

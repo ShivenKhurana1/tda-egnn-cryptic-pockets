@@ -1,0 +1,62 @@
+[{"stream_name":"stderr","time":8.763416146,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.763476078,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.013286927,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.013341528,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.013355742,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.013360095,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.856453198,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.856493314,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.856499399,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.856503757,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":95.965080788,"data":"blob 7513 | Phase 251 list 7178 | Phase 266a drops 174 | pool 7004 | extra 335\n"}
+,{"stream_name":"stdout","time":95.965125662,"data":"GATE 1 PASSED  7004 + 335 = 7339; Phase 251 stored n_train_excluded = 332\n"}
+,{"stream_name":"stdout","time":104.549379934,"data":"CryptoBench chains: 942 {'train': 700, 'test': 182, 'val': 60}\n"}
+,{"stream_name":"stdout","time":145.746336165,"data":"benchmark cryptic apo sequences: 98 of 98\n"}
+,{"stream_name":"stdout","time":145.746377003,"data":"COACH420 entries: 420\n"}
+,{"stream_name":"stdout","time":186.457939297,"data":"COACH420 sequences recovered: 420 of 420  [0.7 min]\n"}
+,{"stream_name":"stdout","time":186.657027927,"data":"HOLO4K entries in the .ds file: 4009  (unique PDB ids: 4009)\n"}
+,{"stream_name":"stdout","time":235.072799744,"data":"fetched 4009 of 4009 structures  [0.8 min]\n"}
+,{"stream_name":"stdout","time":568.709415765,"data":"HOLO4K: 4009 structures with at least one usable chain, 7331 chains total  [5.6 min]\n"}
+,{"stream_name":"stdout","time":568.709559313,"data":"GATE 4 PASSED (100.0% of entries fetched)\n"}
+,{"stream_name":"stdout","time":572.392316516,"data":"R, reproducing Phase 374\n"}
+,{"stream_name":"stdout","time":596.966170004,"data":"    [R] 8319 sequences -\u003e 7512 clusters\n"}
+,{"stream_name":"stdout","time":596.966214099,"data":"  cbtest 49/182 leaked (Phase 374: 26), mismatches 23 ['1arl_A', '1dq2_A', '1h13_A', '1i7n_A', '1lbe_B', '1m5w_D']\n"}
+,{"stream_name":"stdout","time":596.96622015,"data":"  csb    82/98 leaked (Phase 374: 73), mismatches 9 ['1AZ5_A', '1E4D_A', '1GOU_A', '1I9I_H', '1J31_A', '1LKF_A']\n"}
+,{"stream_name":"stdout","time":596.966225263,"data":"GATE 2 FAILED -- Phase 374's flags were not reproduced\n"}
+,{"stream_name":"stdout","time":596.966230081,"data":"\n"}
+,{"stream_name":"stdout","time":596.966234695,"data":"C, reproducing Phase 251 on the 7,513 blob\n"}
+,{"stream_name":"stdout","time":619.257097054,"data":"    [C] 7933 sequences -\u003e 7526 clusters\n"}
+,{"stream_name":"stdout","time":619.257135387,"data":"  training chains homologous to COACH420: 332  (Phase 251 excluded 332)\n"}
+,{"stream_name":"stdout","time":619.25715476,"data":"GATE 3 PASSED\n"}
+,{"stream_name":"stdout","time":619.452174081,"data":"\n"}
+,{"stream_name":"stdout","time":619.452214941,"data":"H, screening the 7,004 pool and the 700-chain finetune set against all of HOLO4K\n"}
+,{"stream_name":"stdout","time":642.776234501,"data":"    [h_r1] 15035 sequences -\u003e 7438 clusters\n"}
+,{"stream_name":"stdout","time":642.776277906,"data":"  [H round 1] pool 7004, finetune 700 -\u003e drop 679 + 234; HOLO4K chains still leaked: 5283\n"}
+,{"stream_name":"stdout","time":664.814397919,"data":"    [h_r2] 14122 sequences -\u003e 7373 clusters\n"}
+,{"stream_name":"stdout","time":664.814450641,"data":"  [H round 2] pool 6325, finetune 466 -\u003e drop 55 + 3; HOLO4K chains still leaked: 349\n"}
+,{"stream_name":"stdout","time":686.758051141,"data":"    [h_r3] 14064 sequences -\u003e 7360 clusters\n"}
+,{"stream_name":"stdout","time":686.758123616,"data":"  [H round 3] pool 6270, finetune 463 -\u003e drop 10 + 0; HOLO4K chains still leaked: 71\n"}
+,{"stream_name":"stdout","time":708.886646319,"data":"    [h_r4] 14054 sequences -\u003e 7353 clusters\n"}
+,{"stream_name":"stdout","time":708.886679789,"data":"  [H round 4] pool 6260, finetune 463 -\u003e drop 5 + 1; HOLO4K chains still leaked: 32\n"}
+,{"stream_name":"stdout","time":730.561051983,"data":"    [h_r5] 14048 sequences -\u003e 7350 clusters\n"}
+,{"stream_name":"stdout","time":730.561094812,"data":"  [H round 5] pool 6255, finetune 462 -\u003e drop 2 + 0; HOLO4K chains still leaked: 23\n"}
+,{"stream_name":"stdout","time":752.042927505,"data":"    [h_r6] 14046 sequences -\u003e 7348 clusters\n"}
+,{"stream_name":"stdout","time":752.042966933,"data":"  [H round 6] pool 6253, finetune 462 -\u003e drop 2 + 0; HOLO4K chains still leaked: 23\n"}
+,{"stream_name":"stdout","time":752.115405848,"data":"\n"}
+,{"stream_name":"stdout","time":752.115442331,"data":"=== verdicts ===\n"}
+,{"stream_name":"stdout","time":752.115448741,"data":"V1 the 7,004 pool is clean w.r.t. HOLO4K: NO -- round 1 drops 679 pool + 234 finetune chains\n"}
+,{"stream_name":"stdout","time":752.115453832,"data":"V2 fixpoint: 6 rounds, CAPPED, a lower bound -- 753 pool + 238 finetune chains in all; pool 7004 -\u003e 6251, finetune 700 -\u003e 462\n"}
+,{"stream_name":"stdout","time":752.115459152,"data":"V3 HOLO4K leaked: 5283 of 7331 chains, 3056 of 4009 structures (76.2%); 809 chains via finetune alone\n"}
+,{"stream_name":"stdout","time":752.11546352,"data":"V4 every leaked structure is cleared by V2's list: YES -- 3056 of 3056 structures cleared\n"}
+,{"stream_name":"stdout","time":752.115466764,"data":"\n"}
+,{"stream_name":"stdout","time":752.115469823,"data":"verification: HOLO4K chains still leaked at the final round: 23\n"}
+,{"stream_name":"stdout","time":752.115473095,"data":"wrote /kaggle/working/phase388_holo4k.json\n"}
+,{"stream_name":"stderr","time":759.278922961,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":759.278967297,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":759.525766183,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":759.52580526,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":760.528017794,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":760.631983677,"data":"[NbConvertApp] Writing 40220 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":764.064558183,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":764.857731066,"data":"[NbConvertApp] Writing 388061 bytes to __results__.html\n"}
+]
