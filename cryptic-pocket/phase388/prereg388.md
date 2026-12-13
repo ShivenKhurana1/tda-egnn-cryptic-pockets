@@ -109,3 +109,29 @@ A gate failure is reported as a failure. No HOLO4K exclusion list is adopted on 
 - A HOLO4K exclusion list is not composable with Phase 386's by union without re-verification,
   because removing chains for one benchmark can leave residuals for another. If both are ever
   wanted at once the screen must be re-run with both query sets present.
+
+## 7. Addendum, written after the kernel was pushed and before any result
+
+Reading the rest of the archived HOLO4K line sharpens §0 further, and against me. The Phase 24
+screen was not a one-off: Phases 33, 39, 54, 94 and 99 all re-run it verbatim, on the **same**
+seeded sample (`np.random.RandomState(2024)`, `holo_ids[:1000]`, stated in each notebook as
+"identical to Phase 24/33/39"), at the same mmseqs settings, against successively larger pools:
+
+| phase | training pool screened against the HOLO4K sample |
+|---|---|
+| 24, 33 | the original ~2,056 chains |
+| 39 | round 2, 5,339 clusters |
+| **54, 94, 99, 100** | **round 3, 7,513 clusters — the Phase 96 blob the 7,004 pool is cut from** |
+
+So the blob itself has been screened against a quarter of HOLO4K, and the HOLO4K-reporting
+checkpoints were trained on a pool with those homologs removed. My §1 claim stands only in its
+exact form: the **7,004-chain pool** — blob minus COACH420 homologs minus CryptoBench val/test
+homologs — is a different exclusion of the same blob, and it has never been screened against
+HOLO4K, nor has the CryptoBench-train finetune set. The gaps are the sample (1,000 of 4,009
+structures, 24.9%), the direction (training side only in that line), the iteration, and the
+absent flag artifact.
+
+None of the drop counts from Phases 24/33/39/54 is recoverable: those notebooks carry no saved
+outputs and no run logs for them survive in the repository, so this phase has no stored number
+of its own to reproduce for HOLO4K. That is why G2 and G3 gate on COACH420 and the Phase 374
+flags instead: they are the only HOLO4K-adjacent screens whose answers were written down.
