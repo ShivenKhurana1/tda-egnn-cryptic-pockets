@@ -208,6 +208,17 @@ model change shrinks.
 > against the pool as it actually is. What it does mean: 8 CryptoBench test chains are leaked
 > *avoidably*, and COACH420 — a benchmark this project reports on — has **no leak flag anywhere**, so
 > those numbers cannot be corrected the way the others were. See `phase387/RESULTS387.md`.
+>
+> **Phase 388 screened HOLO4K, and corrected a claim Phase 387 ended on.** HOLO4K had *not* gone
+> unscreened: Phase 15 screened it on the benchmark side and Phase 24 on the training side, both at these
+> settings, and Phases 33/39/54/94/99/100 re-ran the Phase 24 screen verbatim — Phase 54 onward against the
+> round-3 7,513-cluster blob. What had never been screened is the **7,004-chain pool** and the
+> CryptoBench-train fine-tune set, and against those HOLO4K is **76.2% leaked** (3,056 of 4,009 structures;
+> 5,283 of 7,331 chains), with 809 chains leaked via the fine-tune set alone. Cleaning it takes **759 pool
+> chains (10.84%) and 238 fine-tune chains (34.00%)**, converging at round 13 and verified to zero — an order
+> of magnitude more than the 77 and 27 that Phase 386's benchmark screen needs, and the two lists do not
+> compose. **No figure here changes**: Phases 236/246/247 train on the 2,055-chain pool, which this does not
+> touch. See `phase388/RESULTS388.md`.
 
 ## 8. Provenance
 

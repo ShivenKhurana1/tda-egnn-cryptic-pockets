@@ -121,7 +121,13 @@ the verification is a re-clustering that finds nothing, not the absence of a rea
   follow from an iterated screen plus a retrain, not figures this phase produces.
 * **The criterion is inherited.** 30% identity at 80% coverage via `easy-cluster`; a fixpoint of this
   criterion is not a guarantee under an all-against-all search, which would likely name more chains.
-* **HOLO4K has never been screened at all**, in any phase, and `phase236` reports on it. That is a
-  different and larger gap than the one audited here.
+* ~~**HOLO4K has never been screened at all**, in any phase, and `phase236` reports on it. That is a
+  different and larger gap than the one audited here.~~
+  **CORRECTION (Phase 388): this is false.** HOLO4K was screened by Phase 15 on the benchmark side and by
+  Phase 24 on the training side, both at these exact settings, and Phases 33/39/54/94/99/100 re-run the
+  Phase 24 screen verbatim -- Phase 54 onward against the round-3 7,513-cluster blob itself. What had never
+  been screened is the **7,004-chain pool** and the CryptoBench-train finetune set, which Phase 388 then did:
+  HOLO4K is 76.2% leaked against them, and the screen converges at 759 pool and 238 finetune chains. See
+  `phase388/RESULTS388.md`.
 * Phase 251's protected set was screened against its own 7,178 output; the checkpoints trained on 7,004,
   which the combined F-both run covers.
