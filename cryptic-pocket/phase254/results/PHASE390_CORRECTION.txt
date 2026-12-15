@@ -1,0 +1,26 @@
+PHASE 390 CORRECTION (homology-clean rescore)
+=============================================
+These aggregates are over all 413 ligand-bearing COACH420 structures, unscreened. Phase 389 found
+that 53 of 420 entries (52 with a ligand) have a >=30%-identity homolog in the 7,178-chain list
+these checkpoints trained on. Phase 390 re-ran this scoring (gates: all 32 per-seed values and 4
+ensemble rates reproduced at 1e-9) and split by those flags.
+
+8-seed ensemble pooled DCC          all 413      clean 361
+  no-topo                           0.5012        0.4792
+  full                              0.5860        0.5679
+  geom                              0.6199        0.6122
+  geom+topo                         0.5884        0.5900
+
+Contrasts that change on the clean subset:
+  geom - full      all: +0.0339 [-0.0024, +0.0726] 6/8  ->  clean: +0.0443 [+0.0055, +0.0831] 8/8
+                   i.e. geometry's advantage over topology BECOMES established
+  geom+topo - geom all: -0.0315 [-0.0654, +0.0000] 1/8  ->  clean: -0.0222 [-0.0582, +0.0139] 2/8
+  full - no-topo   unchanged: +0.0847 -> +0.0886, both 8/8, both exclude zero
+
+Leaked structures score higher, and only for the arms that lean on sequence:
+  no-topo   clean 0.4792 vs leaked 0.6538   -0.1746 [-0.3068, -0.0291]
+  full      clean 0.5679 vs leaked 0.7115   -0.1437 [-0.2727, -0.0063]
+  geom      clean 0.6122 vs leaked 0.6731   -0.0609 [-0.1931, +0.0767]  not established
+  geom+topo clean 0.5900 vs leaked 0.5769   +0.0131 [-0.1272, +0.1591]  not established
+
+See phase390/RESULTS390.md and phase389/out/phase389_coach420_flags.json (column pool7178_leak).

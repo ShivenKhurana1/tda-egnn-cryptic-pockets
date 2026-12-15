@@ -83,7 +83,9 @@ flags exist; `phase387/RESULTS387.md` §4 and the `NULLS.md` addendum are correc
 per-structure hits, so **no COACH420 `[clean]` DCC can be computed from what is on disk.** That
 needs a scoring run against the 32 Phase 253 checkpoints. Phase 254's own scoring kernel ran in
 2.5 minutes on a T4 and all five of its kernel sources are still available, so it is cheap —
-but it is a run, not a re-read. Phase 390 does it.
+but it is a run, not a re-read. **Phase 390 ran it:** all four gates passed, and on the 361
+clean ligand-bearing structures the arms move by at most 0.022 (no-topo 0.5012 -> 0.4792, full
+0.5860 -> 0.5679, geom 0.6199 -> 0.6122, geom+topo 0.5884 -> 0.5900). See `phase390/RESULTS390.md`.
 
 Also untouched: the **2,055-chain pool** behind the COACH420 figures in Phases 236/246/247,
 which is not available locally and is a different training set from either column here.

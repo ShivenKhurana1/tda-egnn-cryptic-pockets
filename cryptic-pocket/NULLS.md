@@ -214,8 +214,20 @@ model change shrinks.
 > actually trained on**, 53 of 420 entries are leaked (12.6%); against the raw blob 371 (88.3%), so
 > Phase 251's screen cleared 318 of them and 53 survived it. The 53 have 33 distinct witnesses and
 > **all 33 lie inside Phase 387's 50-chain residual** — the COACH420 leak *is* that non-idempotence,
-> seen from the benchmark side. What remains open is the metric: `phase254_summary.json` stores only
-> aggregates, so a COACH420 `[clean]` DCC needs a scoring run, not a re-read.
+> seen from the benchmark side.
+>
+> **Phase 390 rescored COACH420 on the clean subset, and it is the first of these corrections that
+> leaves a headline figure intact.** All four gates passed, including reproduction of all 32
+> published per-seed values at 1e-9. On the 361 clean ligand-bearing structures the arms move by at
+> most 0.022 — no-topo 0.5012 → 0.4792, full 0.5860 → 0.5679, geom 0.6199 → 0.6122, geom+topo
+> 0.5884 → 0.5900 — because only 12.6% of entries are leaked, against 68% of the cryptic 114. Two
+> things did change. **Geometry's advantage over topology becomes established**: `geom − full` goes
+> from +0.0339 [−0.0024, +0.0726] at 6/8 seeds to **+0.0443 [+0.0055, +0.0831] at 8/8**, so the
+> Phase 236–247 conclusion is *strengthened* by the screen. And leaked structures score higher, but
+> only for the arms that lean on sequence: no-topo −0.1746 [−0.3068, −0.0291] and full −0.1437
+> [−0.2727, −0.0063] clear zero, while geom −0.0609 and geom+topo +0.0131 do not. Suggestive of
+> geometry being the leak-independent signal; the interaction itself was not pre-registered and is
+> not tested. See `phase390/RESULTS390.md`.
 >
 > **Phase 388 screened HOLO4K, and corrected a claim Phase 387 ended on.** HOLO4K had *not* gone
 > unscreened: Phase 15 screened it on the benchmark side and Phase 24 on the training side, both at these
