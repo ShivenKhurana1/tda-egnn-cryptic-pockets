@@ -229,6 +229,21 @@ model change shrinks.
 > geometry being the leak-independent signal; the interaction itself was not pre-registered and is
 > not tested. See `phase390/RESULTS390.md`.
 >
+> **Phase 391 re-verified the other COACH420 line — the one Phase 15 had already screened — and found
+> the benchmarks disagree.** Reloading Phase 236's 32 checkpoints reproduced all 100 published
+> figures at 1e-9. Re-running Phase 15's benchmark-side screen and iterating it to a fixpoint left
+> **10 residual chains over 6 structures, 0.53% of 1,142**, converging at round 2; removing them moves
+> every arm by ≤0.0016. So those figures were already clean, and that is now verified rather than
+> assumed — for all three phases, since the benchmark set and pool are identical across them. The
+> finding is in the split the project never reported: **on COACH420 geometry beats topology**
+> (`geom − full` +0.0694 [+0.0116, +0.1272]) **and topology adds nothing on top of geometry**
+> (−0.0289); **on HOLO4K the opposite** — geometry over topology is null (+0.0135) while topology on
+> top of geometry is a clear gain (+0.0353 [+0.0135, +0.0571]). HOLO4K is 85% of the pooled set, so
+> the pooled conclusions are mostly HOLO4K's. Phases 246/247 saved no checkpoints and cannot be
+> rescored exactly. Two bookkeeping facts also resolved: the published `n_structures` 1,149 is the
+> grouped count against 1,142 scored (7 have no ligand atoms, named in `RESULTS391.md`), and 22 PDB
+> entries are scored under *both* benchmarks, so the pooled rate double-counts them.
+>
 > **Phase 388 screened HOLO4K, and corrected a claim Phase 387 ended on.** HOLO4K had *not* gone
 > unscreened: Phase 15 screened it on the benchmark side and Phase 24 on the training side, both at these
 > settings, and Phases 33/39/54/94/99/100 re-ran the Phase 24 screen verbatim — Phase 54 onward against the

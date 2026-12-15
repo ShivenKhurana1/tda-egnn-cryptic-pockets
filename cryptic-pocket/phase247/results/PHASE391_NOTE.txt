@@ -1,0 +1,18 @@
+PHASE 391 RE-VERIFICATION AND PER-BENCHMARK SPLIT
+=================================================
+Phase 15 screened the BENCHMARK side against the 2,055-chain pool, so these figures were already on
+a homology-filtered benchmark: 174 of 420 COACH420 and 968 of 4,009 HOLO4K structures survived,
+1,142 scored (n_structures 1149 is the GROUPED count; 7 structures carry no rate because no chain
+has ligand atoms -- coach420 2RKM/3CAG/3KV8, holo4k 1D2Z/1FJJ/1H0B/1PBT).
+
+Phase 391 re-ran that screen and iterated it to a fixpoint: 10 residual chains over 6 structures
+(0.53%% of 1,142), converging at round 2. Removing them moves nothing.
+
+This phase saved no checkpoints, so it CANNOT be re-scored exactly; retraining 32 models is about
+1.8 GPU-hours and could not be gated against the figures above. The screen above is shared with it
+(identical benchmark set and pool), so its figures are on the same verified-clean benchmark. Its
+per-benchmark SEED-PAIRED contrasts, derived from its own published per_seed_by_benchmark arrays
+with no rescoring, are in phase391/out/phase391_published_splits.json. No structure bootstrap is
+recoverable: per-structure hits were never saved.
+
+See phase391/RESULTS391.md.

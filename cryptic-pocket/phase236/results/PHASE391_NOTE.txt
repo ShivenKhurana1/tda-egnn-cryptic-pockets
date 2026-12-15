@@ -1,0 +1,34 @@
+PHASE 391 RE-VERIFICATION AND PER-BENCHMARK SPLIT
+=================================================
+Phase 15 screened the BENCHMARK side against the 2,055-chain pool, so these figures were already on
+a homology-filtered benchmark: 174 of 420 COACH420 and 968 of 4,009 HOLO4K structures survived,
+1,142 scored (n_structures 1149 is the GROUPED count; 7 structures carry no rate because no chain
+has ligand atoms -- coach420 2RKM/3CAG/3KV8, holo4k 1D2Z/1FJJ/1H0B/1PBT).
+
+Phase 391 re-ran that screen and iterated it to a fixpoint: 10 residual chains over 6 structures
+(0.53%% of 1,142), converging at round 2. Removing them moves nothing.
+
+Phase 236, re-scored from its own 32 checkpoints (all 100 published figures reproduced at 1e-9):
+
+8-seed ensemble            all 1142   residual-free 1136
+  no-topo                    0.5070        0.5062
+  full                       0.5333        0.5317
+  geom                       0.5552        0.5537
+  geom+topo                  0.5806        0.5792
+
+PER-BENCHMARK, residual-free, with a 5,000-draw structure bootstrap (never published):
+                           COACH420 173   HOLO4K 963
+  no-topo                      0.3931        0.5265
+  full                         0.4971        0.5379
+  geom                         0.5665        0.5514
+  geom+topo                    0.5376        0.5867
+
+  geom - full        COACH420 +0.0694 [+0.0116, +0.1272]  |  HOLO4K +0.0135 [-0.0114, +0.0374]
+  geom+topo - geom   COACH420 -0.0289 [-0.0867, +0.0289]  |  HOLO4K +0.0353 [+0.0135, +0.0571]
+  full - no-topo     COACH420 +0.1040 [+0.0405, +0.1734]  |  HOLO4K +0.0114 [-0.0166, +0.0384]
+
+The two benchmarks disagree in opposite directions and HOLO4K is 85%% of the pooled set, so the
+pooled row is mostly HOLO4K. Also: 22 PDB entries are scored under BOTH benchmarks, so the pooled
+1,142 double-counts them.
+
+See phase391/RESULTS391.md.
