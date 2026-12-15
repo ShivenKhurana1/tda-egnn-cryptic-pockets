@@ -1,0 +1,460 @@
+{
+ "note": "per-benchmark seed-paired contrasts derived from the published per_seed_by_benchmark arrays of Phases 236/246/247; no rescoring, no structure bootstrap (per-structure hits were never saved)",
+ "denominators": {
+  "coach420": 174,
+  "holo4k": 968,
+  "pooled": 1142
+ },
+ "rows": [
+  {
+   "phase": "236",
+   "subset": "pooled",
+   "a": "full",
+   "b": "no-topo",
+   "n": 1142,
+   "mean_delta": 0.05494746059544659,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "236",
+   "subset": "pooled",
+   "a": "geom",
+   "b": "no-topo",
+   "n": 1142,
+   "mean_delta": 0.08548598949211908,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "236",
+   "subset": "pooled",
+   "a": "geom",
+   "b": "full",
+   "n": 1142,
+   "mean_delta": 0.03053852889667249,
+   "wins": 7,
+   "wilcoxon_p": 0.015625
+  },
+  {
+   "phase": "236",
+   "subset": "pooled",
+   "a": "geom+topo",
+   "b": "geom",
+   "n": 1142,
+   "mean_delta": 0.005144483362521879,
+   "wins": 3,
+   "wilcoxon_p": 0.921875
+  },
+  {
+   "phase": "236",
+   "subset": "pooled",
+   "a": "geom+topo",
+   "b": "full",
+   "n": 1142,
+   "mean_delta": 0.03568301225919437,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "236",
+   "subset": "coach420",
+   "a": "full",
+   "b": "no-topo",
+   "n": 174,
+   "mean_delta": 0.08405172413793104,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "236",
+   "subset": "coach420",
+   "a": "geom",
+   "b": "no-topo",
+   "n": 174,
+   "mean_delta": 0.14942528735632182,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "236",
+   "subset": "coach420",
+   "a": "geom",
+   "b": "full",
+   "n": 174,
+   "mean_delta": 0.0653735632183908,
+   "wins": 7,
+   "wilcoxon_p": 0.0234375
+  },
+  {
+   "phase": "236",
+   "subset": "coach420",
+   "a": "geom+topo",
+   "b": "geom",
+   "n": 174,
+   "mean_delta": -0.019396551724137907,
+   "wins": 3,
+   "wilcoxon_p": 0.3203125
+  },
+  {
+   "phase": "236",
+   "subset": "coach420",
+   "a": "geom+topo",
+   "b": "full",
+   "n": 174,
+   "mean_delta": 0.045977011494252894,
+   "wins": 7,
+   "wilcoxon_p": 0.0234375
+  },
+  {
+   "phase": "236",
+   "subset": "holo4k",
+   "a": "full",
+   "b": "no-topo",
+   "n": 968,
+   "mean_delta": 0.04971590909090909,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "236",
+   "subset": "holo4k",
+   "a": "geom",
+   "b": "no-topo",
+   "n": 968,
+   "mean_delta": 0.07399276859504134,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "236",
+   "subset": "holo4k",
+   "a": "geom",
+   "b": "full",
+   "n": 968,
+   "mean_delta": 0.02427685950413224,
+   "wins": 7,
+   "wilcoxon_p": 0.0546875
+  },
+  {
+   "phase": "236",
+   "subset": "holo4k",
+   "a": "geom+topo",
+   "b": "geom",
+   "n": 968,
+   "mean_delta": 0.00955578512396691,
+   "wins": 5,
+   "wilcoxon_p": 0.5234375
+  },
+  {
+   "phase": "236",
+   "subset": "holo4k",
+   "a": "geom+topo",
+   "b": "full",
+   "n": 968,
+   "mean_delta": 0.03383264462809915,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "246",
+   "subset": "pooled",
+   "a": "full",
+   "b": "no-topo",
+   "n": 1142,
+   "mean_delta": 0.022657618213660247,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "246",
+   "subset": "pooled",
+   "a": "geom",
+   "b": "no-topo",
+   "n": 1142,
+   "mean_delta": 0.05954465849387042,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "246",
+   "subset": "pooled",
+   "a": "geom",
+   "b": "full",
+   "n": 1142,
+   "mean_delta": 0.03688704028021017,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "246",
+   "subset": "pooled",
+   "a": "geom+topo",
+   "b": "geom",
+   "n": 1142,
+   "mean_delta": 0.02057793345008757,
+   "wins": 6,
+   "wilcoxon_p": 0.078125
+  },
+  {
+   "phase": "246",
+   "subset": "pooled",
+   "a": "geom+topo",
+   "b": "full",
+   "n": 1142,
+   "mean_delta": 0.05746497373029774,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "246",
+   "subset": "coach420",
+   "a": "full",
+   "b": "no-topo",
+   "n": 174,
+   "mean_delta": 0.01508620689655172,
+   "wins": 5,
+   "wilcoxon_p": 0.4609375
+  },
+  {
+   "phase": "246",
+   "subset": "coach420",
+   "a": "geom",
+   "b": "no-topo",
+   "n": 174,
+   "mean_delta": 0.04813218390804598,
+   "wins": 7,
+   "wilcoxon_p": 0.015625
+  },
+  {
+   "phase": "246",
+   "subset": "coach420",
+   "a": "geom",
+   "b": "full",
+   "n": 174,
+   "mean_delta": 0.03304597701149426,
+   "wins": 6,
+   "wilcoxon_p": 0.1484375
+  },
+  {
+   "phase": "246",
+   "subset": "coach420",
+   "a": "geom+topo",
+   "b": "geom",
+   "n": 174,
+   "mean_delta": 0.02370689655172415,
+   "wins": 6,
+   "wilcoxon_p": 0.2109375
+  },
+  {
+   "phase": "246",
+   "subset": "coach420",
+   "a": "geom+topo",
+   "b": "full",
+   "n": 174,
+   "mean_delta": 0.05675287356321841,
+   "wins": 7,
+   "wilcoxon_p": 0.015625
+  },
+  {
+   "phase": "246",
+   "subset": "holo4k",
+   "a": "full",
+   "b": "no-topo",
+   "n": 968,
+   "mean_delta": 0.024018595041322303,
+   "wins": 7,
+   "wilcoxon_p": 0.015625
+  },
+  {
+   "phase": "246",
+   "subset": "holo4k",
+   "a": "geom",
+   "b": "no-topo",
+   "n": 968,
+   "mean_delta": 0.06159607438016529,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "246",
+   "subset": "holo4k",
+   "a": "geom",
+   "b": "full",
+   "n": 968,
+   "mean_delta": 0.037577479338842985,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "246",
+   "subset": "holo4k",
+   "a": "geom+topo",
+   "b": "geom",
+   "n": 968,
+   "mean_delta": 0.020015495867768573,
+   "wins": 6,
+   "wilcoxon_p": 0.0390625
+  },
+  {
+   "phase": "246",
+   "subset": "holo4k",
+   "a": "geom+topo",
+   "b": "full",
+   "n": 968,
+   "mean_delta": 0.05759297520661156,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "247",
+   "subset": "pooled",
+   "a": "full",
+   "b": "no-topo",
+   "n": 1142,
+   "mean_delta": 0.04553415061295971,
+   "wins": 7,
+   "wilcoxon_p": 0.0390625
+  },
+  {
+   "phase": "247",
+   "subset": "pooled",
+   "a": "geom",
+   "b": "no-topo",
+   "n": 1142,
+   "mean_delta": 0.07092819614711032,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "247",
+   "subset": "pooled",
+   "a": "geom",
+   "b": "full",
+   "n": 1142,
+   "mean_delta": 0.025394045534150617,
+   "wins": 5,
+   "wilcoxon_p": 0.109375
+  },
+  {
+   "phase": "247",
+   "subset": "pooled",
+   "a": "geom+topo",
+   "b": "geom",
+   "n": 1142,
+   "mean_delta": -0.0006567425569176805,
+   "wins": 4,
+   "wilcoxon_p": 1.0
+  },
+  {
+   "phase": "247",
+   "subset": "pooled",
+   "a": "geom+topo",
+   "b": "full",
+   "n": 1142,
+   "mean_delta": 0.024737302977232936,
+   "wins": 6,
+   "wilcoxon_p": 0.1484375
+  },
+  {
+   "phase": "247",
+   "subset": "coach420",
+   "a": "full",
+   "b": "no-topo",
+   "n": 174,
+   "mean_delta": 0.029454022988505718,
+   "wins": 5,
+   "wilcoxon_p": 0.1953125
+  },
+  {
+   "phase": "247",
+   "subset": "coach420",
+   "a": "geom",
+   "b": "no-topo",
+   "n": 174,
+   "mean_delta": 0.07614942528735633,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "247",
+   "subset": "coach420",
+   "a": "geom",
+   "b": "full",
+   "n": 174,
+   "mean_delta": 0.04669540229885061,
+   "wins": 7,
+   "wilcoxon_p": 0.03125
+  },
+  {
+   "phase": "247",
+   "subset": "coach420",
+   "a": "geom+topo",
+   "b": "geom",
+   "n": 174,
+   "mean_delta": -0.04094827586206897,
+   "wins": 1,
+   "wilcoxon_p": 0.015625
+  },
+  {
+   "phase": "247",
+   "subset": "coach420",
+   "a": "geom+topo",
+   "b": "full",
+   "n": 174,
+   "mean_delta": 0.005747126436781637,
+   "wins": 5,
+   "wilcoxon_p": 0.578125
+  },
+  {
+   "phase": "247",
+   "subset": "holo4k",
+   "a": "full",
+   "b": "no-topo",
+   "n": 968,
+   "mean_delta": 0.04842458677685947,
+   "wins": 7,
+   "wilcoxon_p": 0.0390625
+  },
+  {
+   "phase": "247",
+   "subset": "holo4k",
+   "a": "geom",
+   "b": "no-topo",
+   "n": 968,
+   "mean_delta": 0.0699896694214876,
+   "wins": 8,
+   "wilcoxon_p": 0.0078125
+  },
+  {
+   "phase": "247",
+   "subset": "holo4k",
+   "a": "geom",
+   "b": "full",
+   "n": 968,
+   "mean_delta": 0.021565082644628128,
+   "wins": 5,
+   "wilcoxon_p": 0.1953125
+  },
+  {
+   "phase": "247",
+   "subset": "holo4k",
+   "a": "geom+topo",
+   "b": "geom",
+   "n": 968,
+   "mean_delta": 0.006585743801652888,
+   "wins": 4,
+   "wilcoxon_p": 0.640625
+  },
+  {
+   "phase": "247",
+   "subset": "holo4k",
+   "a": "geom+topo",
+   "b": "full",
+   "n": 968,
+   "mean_delta": 0.028150826446281016,
+   "wins": 5,
+   "wilcoxon_p": 0.140625
+  }
+ ]
+}
