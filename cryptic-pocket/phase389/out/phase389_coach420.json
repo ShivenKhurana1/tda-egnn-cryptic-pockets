@@ -1,0 +1,4543 @@
+{
+ "gate1": true,
+ "gate2": true,
+ "gate3": true,
+ "gate4": true,
+ "criterion": "mmseqs2 easy-cluster --min-seq-id 0.30 -c 0.8 --cov-mode 1; a COACH420 entry is flagged leaked for a training side if it shares a cluster with any member of it",
+ "n_coach": 420,
+ "n_blob": 7513,
+ "n_pool7178": 7178,
+ "n_pool7004": 7004,
+ "n_cbtrain": 700,
+ "n_cbtest": 182,
+ "n_csb": 98,
+ "mmseqs_runs": 5,
+ "coach_named_chain_absent": [],
+ "train_side_332": 332,
+ "train_side_chains": {
+  "blob_leak": [
+   "1AJ0_A",
+   "1B12_A",
+   "1B7H_A",
+   "1BYU_B",
+   "1D2A_B",
+   "1D7O_A",
+   "1DCP_H",
+   "1DVJ_A",
+   "1EHI_A",
+   "1EIX_C",
+   "1FBL_A",
+   "1FK5_A",
+   "1FV3_B",
+   "1G2N_A",
+   "1G69_B",
+   "1G7V_A",
+   "1GHP_A",
+   "1GNE_A",
+   "1GSA_A",
+   "1GWM_A",
+   "1H12_A",
+   "1HV6_A",
+   "1HVB_A",
+   "1I7L_B",
+   "1ID0_A",
+   "1JCL_A",
+   "1JQP_A",
+   "1K4M_C",
+   "1LMT_A",
+   "1M0W_A",
+   "1M48_B",
+   "1MB9_B",
+   "1MDT_B",
+   "1N08_B",
+   "1NYW_B",
+   "1OJM_A",
+   "1OM0_A",
+   "1OS1_A",
+   "1P6X_A",
+   "1PNF_A",
+   "1PZG_B",
+   "1R3Q_A",
+   "1R55_A",
+   "1RJM_B",
+   "1RZU_B",
+   "1S2I_C",
+   "1SBY_B",
+   "1SEH_A",
+   "1SLM_A",
+   "1SQF_A",
+   "1SXQ_B",
+   "1TYR_B",
+   "1UF5_B",
+   "1UM0_D",
+   "1UOZ_A",
+   "1V6X_B",
+   "1VD1_A",
+   "1WOR_A",
+   "1X2E_A",
+   "1XBY_B",
+   "1XLL_B",
+   "1XQP_A",
+   "1XVT_A",
+   "1XZM_A",
+   "1Y2X_D",
+   "1Y30_B",
+   "1Y6O_B",
+   "1YBU_D",
+   "1YFR_B",
+   "1YVF_A",
+   "1ZAI_D",
+   "23MI_B",
+   "2APC_A",
+   "2ATM_A",
+   "2B3D_A",
+   "2BNE_B",
+   "2BOA_B",
+   "2C4B_B",
+   "2C4W_A",
+   "2C8M_C",
+   "2CWF_B",
+   "2D52_A",
+   "2DKD_A",
+   "2DTT_E",
+   "2E0N_B",
+   "2E6U_X",
+   "2F27_B",
+   "2F9W_B",
+   "2GCQ_A",
+   "2HBK_A",
+   "2HXD_A",
+   "2IO9_B",
+   "2IX4_B",
+   "2J8Y_D",
+   "2JG1_B",
+   "2NM3_A",
+   "2OOR_A",
+   "2P8U_B",
+   "2P9C_A",
+   "2PQD_A",
+   "2QEH_A",
+   "2QYQ_A",
+   "2R79_A",
+   "2V8M_D",
+   "2VFK_A",
+   "2VFP_A",
+   "2VJK_B",
+   "2VQX_A",
+   "2VXO_B",
+   "2WKR_A",
+   "2WL9_A",
+   "2WNZ_A",
+   "2X65_B",
+   "2YB0_E",
+   "2YS6_A",
+   "2Z0X_A",
+   "2Z3P_A",
+   "2Z4T_A",
+   "2ZE9_A",
+   "2ZQV_A",
+   "30IZ_D",
+   "3ADP_A",
+   "3AFK_A",
+   "3ANX_B",
+   "3ARY_A",
+   "3B4Y_B",
+   "3B6C_B",
+   "3BPW_A",
+   "3CI1_A",
+   "3CRR_A",
+   "3CXM_A",
+   "3DJ4_A",
+   "3DUV_B",
+   "3EJ2_A",
+   "3F46_A",
+   "3F70_B",
+   "3GBU_D",
+   "3H3R_A",
+   "3HIY_B",
+   "3HP8_B",
+   "3IB9_B",
+   "3IBH_A",
+   "3ICI_A",
+   "3IDS_D",
+   "3ILZ_A",
+   "3JUM_B",
+   "3K57_A",
+   "3KJI_B",
+   "3KP6_A",
+   "3KW1_F",
+   "3LFI_B",
+   "3LGS_C",
+   "3LL3_A",
+   "3MWC_A",
+   "3N1S_J",
+   "3N4K_A",
+   "3NEM_B",
+   "3O6D_A",
+   "3O8Q_B",
+   "3OM2_A",
+   "3OZF_B",
+   "3PD2_A",
+   "3PFT_B",
+   "3PR3_A",
+   "3QWB_D",
+   "3R9G_A",
+   "3ROA_B",
+   "3SFC_B",
+   "3SUC_A",
+   "3TAH_B",
+   "3TCY_A",
+   "3U2V_B",
+   "3WV6_B",
+   "3ZP7_F",
+   "3ZVE_A",
+   "4A2B_A",
+   "4A62_B",
+   "4BVP_B",
+   "4DZ6_D",
+   "4E9U_A",
+   "4EYW_B",
+   "4F7F_D",
+   "4FNM_A",
+   "4GV4_A",
+   "4GY9_A",
+   "4HUS_A",
+   "4IAG_A",
+   "4JPC_A",
+   "4JPS_A",
+   "4K0N_A",
+   "4L4L_B",
+   "4M7U_A",
+   "4MKH_A",
+   "4MX1_A",
+   "4NSY_B",
+   "4P86_A",
+   "4PMJ_A",
+   "4Q5M_A",
+   "4Q7I_A",
+   "4R5H_A",
+   "4UUN_B",
+   "4WER_A",
+   "4WYW_A",
+   "4XER_A",
+   "4Y7E_A",
+   "4YCB_B",
+   "4YS0_A",
+   "4YWU_B",
+   "4Z3G_B",
+   "5BN3_B",
+   "5C2K_A",
+   "5C2L_A",
+   "5CPW_D",
+   "5CSY_B",
+   "5DCE_D",
+   "5DK3_B",
+   "5DZC_A",
+   "5EDM_A",
+   "5H04_A",
+   "5HJ5_B",
+   "5I0N_A",
+   "5KYT_B",
+   "5M7P_A",
+   "5N0G_A",
+   "5N5D_A",
+   "5TMA_A",
+   "5TVX_B",
+   "5V0P_B",
+   "5XZA_A",
+   "6B62_B",
+   "6BQC_A",
+   "6C0E_A",
+   "6C9R_B",
+   "6E8E_A",
+   "6ELF_A",
+   "6GX2_A",
+   "6HOO_B",
+   "6HTY_B",
+   "6ID6_A",
+   "6IFD_B",
+   "6KKA_B",
+   "6MVS_A",
+   "6NVF_C",
+   "6O1G_A",
+   "6QPR_A",
+   "6QZH_A",
+   "6RH7_A",
+   "6RX8_A",
+   "6S4Q_B",
+   "6SA0_D",
+   "6STD_C",
+   "6U33_A",
+   "6UCY_B",
+   "6VU9_A",
+   "6ZEA_A",
+   "7AKG_A",
+   "7AQ1_B",
+   "7BKA_E",
+   "7BVY_A",
+   "7CSA_D",
+   "7CXT_B",
+   "7CY5_A",
+   "7DEX_A",
+   "7EBI_A",
+   "7F3Y_A",
+   "7KJC_A",
+   "7KP5_AA1",
+   "7LKL_A",
+   "7LVB_F",
+   "7O48_B",
+   "7P50_A",
+   "7Q32_BBB",
+   "7QVS_A",
+   "7RY5_BBB",
+   "7S7G_A",
+   "7SZS_A",
+   "7THI_A",
+   "7ULX_B",
+   "7VHF_F",
+   "7VKE_A",
+   "7XGL_A",
+   "7Z5Z_A",
+   "7ZWW_A",
+   "8B1N_A",
+   "8BOS_G",
+   "8C6E_A",
+   "8H59_A",
+   "8HUM_A",
+   "8HY6_B",
+   "8K56_B",
+   "8K9Y_A",
+   "8OTN_B",
+   "8OWR_B",
+   "8S01_A",
+   "8SK1_A",
+   "8U0Z_A",
+   "8VZL_A",
+   "8W8L_A",
+   "8WB2_A",
+   "8WO3_A",
+   "8X46_B",
+   "8XI9_A",
+   "8ZE7_A",
+   "9AY7_B",
+   "9C11_B",
+   "9C6X_A",
+   "9CBR_A",
+   "9CF4_B",
+   "9CSN_A",
+   "9CUM_A",
+   "9EIM_A",
+   "9FX4_A",
+   "9GQX_B",
+   "9H1K_A",
+   "9I9U_A",
+   "9JAF_A",
+   "9JOP_L",
+   "9KTB_A",
+   "9LMJ_B",
+   "9MG5_A",
+   "9MXC_A",
+   "9NZL_A",
+   "9QK6_A",
+   "9QYK_B",
+   "9RAN_A",
+   "9RG6_A",
+   "9UDJ_B",
+   "9UHR_A",
+   "9VHW_A",
+   "9W11_B",
+   "9W78_C",
+   "9YHE_C"
+  ],
+  "pool7178_leak": [
+   "1KRR_C",
+   "1Q4J_B",
+   "2B9L_A",
+   "2GF0_B",
+   "2HXS_A",
+   "2UY3_A",
+   "2W2L_A",
+   "2W5F_B",
+   "2Z1Q_B",
+   "3MCO_A",
+   "3ODU_A",
+   "3UQD_D",
+   "3VPQ_A",
+   "4DOS_A",
+   "4FL2_A",
+   "4LAX_A",
+   "4SLI_A",
+   "5AZA_A",
+   "5EQC_A",
+   "5ZCM_A",
+   "6HDP_A",
+   "6I3U_A",
+   "6L1P_C",
+   "6RB7_F",
+   "6U7C_A",
+   "7BIA_A",
+   "7DSJ_A",
+   "7L1Y_A",
+   "7RY7_A",
+   "7SKM_A",
+   "8CRH_A",
+   "8EVY_B",
+   "8S0L_A"
+  ],
+  "pool7004_leak": [
+   "1KRR_C",
+   "1Q4J_B",
+   "2GF0_B",
+   "2HXS_A",
+   "2UY3_A",
+   "2W2L_A",
+   "2W5F_B",
+   "2Z1Q_B",
+   "3MCO_A",
+   "3ODU_A",
+   "3UQD_D",
+   "3VPQ_A",
+   "4DOS_A",
+   "4SLI_A",
+   "5AZA_A",
+   "5EQC_A",
+   "5JGA_A",
+   "6HDP_A",
+   "6I3U_A",
+   "6L1P_C",
+   "6O49_A",
+   "6RB7_F",
+   "6U7C_A",
+   "7BIA_A",
+   "7DSJ_A",
+   "7L1Y_A",
+   "7RY7_A",
+   "7SKM_A",
+   "8S0L_A",
+   "8TYP_A"
+  ],
+  "cbtrain_leak": [
+   "1a4u_B",
+   "1a8d_A",
+   "1ad1_A",
+   "1ak1_A",
+   "1byi_A",
+   "1cuz_A",
+   "1dc6_A",
+   "1dpj_A",
+   "1dte_A",
+   "1e5l_B",
+   "1efh_B",
+   "1esw_A",
+   "1f8a_B",
+   "1fvr_A",
+   "1k0n_A",
+   "1kn9_D",
+   "1lug_A",
+   "1m1z_A",
+   "1mwk_A",
+   "1n05_A",
+   "1os2_B",
+   "1p74_A",
+   "1pfz_C",
+   "1pt7_A",
+   "1rf5_D",
+   "1rkm_A",
+   "1s2l_C",
+   "1sjs_A",
+   "1snd_B",
+   "1sul_A",
+   "1thv_A",
+   "1vju_B",
+   "1vr2_A",
+   "1wjg_A",
+   "1z7g_D",
+   "2b0j_A",
+   "2biv_B",
+   "2ci4_A",
+   "2e3m_A",
+   "2e64_B",
+   "2ffy_A",
+   "2fk7_A",
+   "2frs_B",
+   "2g5l_A",
+   "2h6d_A",
+   "2hyy_A",
+   "2j5i_J",
+   "2jgv_C",
+   "2oqu_A",
+   "2qg5_D",
+   "2qsu_A",
+   "2r57_A",
+   "2w9t_A",
+   "2wet_A",
+   "2wvh_X",
+   "2xbp_A",
+   "2xc1_A",
+   "2xur_B",
+   "2y7a_B",
+   "2yjr_A",
+   "2ywb_A",
+   "2z6w_B",
+   "2zco_A",
+   "2zgu_A",
+   "2zsu_B",
+   "3aar_A",
+   "3bn9_A",
+   "3cbj_A",
+   "3chf_B",
+   "3dfa_A",
+   "3dfj_A",
+   "3eom_D",
+   "3f9f_A",
+   "3fut_A",
+   "3hsj_A",
+   "3iec_B",
+   "3kje_A",
+   "3lck_A",
+   "3mo7_A",
+   "3nax_A",
+   "3nsh_B",
+   "3oic_D",
+   "3p08_B",
+   "3p6e_A",
+   "3psg_A",
+   "3q6u_A",
+   "3qr9_B",
+   "3qwa_B",
+   "3qwd_J",
+   "3rwo_B",
+   "3ssx_R",
+   "3x13_A",
+   "4eiz_A",
+   "4f0i_A",
+   "4hc4_A",
+   "4hr7_A",
+   "4hzr_A",
+   "4i36_D",
+   "4ian_B",
+   "4klx_A",
+   "4l7k_C",
+   "4mow_A",
+   "4n5g_B",
+   "4nog_A",
+   "4r7t_C",
+   "4rpi_D",
+   "4rvs_A",
+   "4wjx_A",
+   "4xg2_A",
+   "4xzp_A",
+   "5ar2_B",
+   "5caa_A",
+   "5f3k_B",
+   "5fio_B",
+   "5giz_B",
+   "5lgr_B",
+   "5op0_B",
+   "5t7t_A",
+   "5u95_B",
+   "5un3_A",
+   "5zrn_B",
+   "6bn5_B",
+   "6g9z_A",
+   "6kyq_A",
+   "6l1i_B",
+   "6l61_A",
+   "6qpe_A",
+   "6rwd_A",
+   "6tbt_B",
+   "6u9c_A",
+   "6xl4_C",
+   "7aqb_B",
+   "7bhj_A",
+   "7btc_B",
+   "7gos_B",
+   "7jrb_A",
+   "7k4w_A",
+   "7l1z_B",
+   "7m2g_A",
+   "7p75_AAA",
+   "7ujr_A",
+   "7wyo_B",
+   "8azb_A",
+   "8cn8_C",
+   "8evv_A",
+   "8g25_H",
+   "8gw3_A",
+   "8h6p_A",
+   "8i7x_C"
+  ]
+ },
+ "reading_b_cbtest": 26,
+ "reading_b_csb": 73,
+ "reading_a_cbtest": 49,
+ "reading_a_csb": 82,
+ "r_cbtest_mismatch": [],
+ "r_csb_mismatch": [],
+ "clean_every_side": [
+  "1CEN_A",
+  "1FTH_A",
+  "1I7Z_A",
+  "1JYL_A",
+  "1LSP_A",
+  "1MU0_A",
+  "1OG1_A",
+  "1OGO_X",
+  "1OJZ_A",
+  "1OXV_A",
+  "1SGC_A",
+  "1SZ3_A",
+  "1TVP_B",
+  "2AHW_A",
+  "2B99_A",
+  "2CX8_A",
+  "2FHJ_A",
+  "2FV0_A",
+  "2G25_A",
+  "2I56_A",
+  "2J4E_B",
+  "2J72_B",
+  "2JBT_A",
+  "2OVD_A",
+  "2Q6V_A",
+  "2R68_A",
+  "2W1A_C",
+  "2Z1S_A",
+  "2ZJA_A",
+  "3A2S_X",
+  "3BTS_B",
+  "3CAG_A",
+  "3CT5_A",
+  "3F1K_A",
+  "3FWR_A",
+  "3GD9_A",
+  "3GH6_A",
+  "3GPL_A",
+  "3H18_A",
+  "3H2K_A",
+  "3H39_A",
+  "3IN1_A",
+  "3KU1_A",
+  "3LZZ_A",
+  "3NK7_A"
+ ],
+ "direct_inclusion": {
+  "1DCP_A": {
+   "blob_leak": [
+    "BLOB__1DCP_H"
+   ]
+  },
+  "1GSA_A": {
+   "blob_leak": [
+    "BLOB__1GSA_A"
+   ]
+  },
+  "1GWM_A": {
+   "blob_leak": [
+    "BLOB__1GWM_A"
+   ]
+  },
+  "1I7L_A": {
+   "blob_leak": [
+    "BLOB__1I7L_B"
+   ]
+  },
+  "1JCL_B": {
+   "blob_leak": [
+    "BLOB__1JCL_A"
+   ]
+  },
+  "1M48_A": {
+   "blob_leak": [
+    "BLOB__1M48_B"
+   ]
+  },
+  "1PNF_A": {
+   "blob_leak": [
+    "BLOB__1PNF_A"
+   ]
+  },
+  "1RZU_A": {
+   "blob_leak": [
+    "BLOB__1RZU_B"
+   ]
+  },
+  "1SBY_A": {
+   "blob_leak": [
+    "BLOB__1SBY_B"
+   ]
+  },
+  "1SQF_A": {
+   "blob_leak": [
+    "BLOB__1SQF_A"
+   ]
+  },
+  "1UM0_A": {
+   "blob_leak": [
+    "BLOB__1UM0_D"
+   ]
+  },
+  "1XQP_A": {
+   "blob_leak": [
+    "BLOB__1XQP_A"
+   ]
+  },
+  "1XVT_A": {
+   "blob_leak": [
+    "BLOB__1XVT_A"
+   ]
+  },
+  "1Y30_A": {
+   "blob_leak": [
+    "BLOB__1Y30_B"
+   ]
+  },
+  "1YBU_A": {
+   "blob_leak": [
+    "BLOB__1YBU_D"
+   ]
+  },
+  "1YFR_A": {
+   "blob_leak": [
+    "BLOB__1YFR_B"
+   ]
+  },
+  "2B3D_A": {
+   "blob_leak": [
+    "BLOB__2B3D_A"
+   ]
+  },
+  "2DTT_B": {
+   "blob_leak": [
+    "BLOB__2DTT_E"
+   ]
+  },
+  "2E0N_B": {
+   "blob_leak": [
+    "BLOB__2E0N_B"
+   ]
+  },
+  "2E6U_X": {
+   "blob_leak": [
+    "BLOB__2E6U_X"
+   ]
+  },
+  "2F9W_A": {
+   "blob_leak": [
+    "BLOB__2F9W_B"
+   ]
+  },
+  "2J8Y_A": {
+   "blob_leak": [
+    "BLOB__2J8Y_D"
+   ]
+  },
+  "2QEH_A": {
+   "blob_leak": [
+    "BLOB__2QEH_A"
+   ]
+  },
+  "2QYQ_A": {
+   "blob_leak": [
+    "BLOB__2QYQ_A"
+   ]
+  },
+  "2Z0X_A": {
+   "blob_leak": [
+    "BLOB__2Z0X_A"
+   ]
+  },
+  "3ADP_A": {
+   "blob_leak": [
+    "BLOB__3ADP_A"
+   ]
+  },
+  "3B4Y_A": {
+   "blob_leak": [
+    "BLOB__3B4Y_B"
+   ]
+  },
+  "3CRR_A": {
+   "blob_leak": [
+    "BLOB__3CRR_A"
+   ]
+  },
+  "3HIY_A": {
+   "blob_leak": [
+    "BLOB__3HIY_B"
+   ]
+  },
+  "3HP8_A": {
+   "blob_leak": [
+    "BLOB__3HP8_B"
+   ]
+  },
+  "3LL3_A": {
+   "blob_leak": [
+    "BLOB__3LL3_A"
+   ]
+  },
+  "1ESW_A": {
+   "cbtrain_leak": [
+    "CBTRAIN__1esw_A"
+   ]
+  },
+  "1K0N_A": {
+   "cbtrain_leak": [
+    "CBTRAIN__1k0n_A"
+   ]
+  },
+  "2JGV_D": {
+   "cbtrain_leak": [
+    "CBTRAIN__2jgv_C"
+   ]
+  }
+ },
+ "v4_witness_chains": [
+  "1KRR_C",
+  "1Q4J_B",
+  "2B9L_A",
+  "2GF0_B",
+  "2HXS_A",
+  "2UY3_A",
+  "2W2L_A",
+  "2W5F_B",
+  "2Z1Q_B",
+  "3MCO_A",
+  "3ODU_A",
+  "3UQD_D",
+  "3VPQ_A",
+  "4DOS_A",
+  "4FL2_A",
+  "4LAX_A",
+  "4SLI_A",
+  "5AZA_A",
+  "5EQC_A",
+  "5ZCM_A",
+  "6HDP_A",
+  "6I3U_A",
+  "6L1P_C",
+  "6RB7_F",
+  "6U7C_A",
+  "7BIA_A",
+  "7DSJ_A",
+  "7L1Y_A",
+  "7RY7_A",
+  "7SKM_A",
+  "8CRH_A",
+  "8EVY_B",
+  "8S0L_A"
+ ],
+ "v4_inside_res251": [
+  "1KRR_C",
+  "1Q4J_B",
+  "2B9L_A",
+  "2GF0_B",
+  "2HXS_A",
+  "2UY3_A",
+  "2W2L_A",
+  "2W5F_B",
+  "2Z1Q_B",
+  "3MCO_A",
+  "3ODU_A",
+  "3UQD_D",
+  "3VPQ_A",
+  "4DOS_A",
+  "4FL2_A",
+  "4LAX_A",
+  "4SLI_A",
+  "5AZA_A",
+  "5EQC_A",
+  "5ZCM_A",
+  "6HDP_A",
+  "6I3U_A",
+  "6L1P_C",
+  "6RB7_F",
+  "6U7C_A",
+  "7BIA_A",
+  "7DSJ_A",
+  "7L1Y_A",
+  "7RY7_A",
+  "7SKM_A",
+  "8CRH_A",
+  "8EVY_B",
+  "8S0L_A"
+ ],
+ "v4_outside_res251": [],
+ "blob_leak": {
+  "148L_E": true,
+  "1A26_A": true,
+  "1A2K_C": true,
+  "1A4K_H": true,
+  "1A7X_A": true,
+  "1A8T_A": true,
+  "1AFK_A": true,
+  "1ARC_A": true,
+  "1ATL_A": true,
+  "1B8U_A": true,
+  "1BLC_A": true,
+  "1BNW_A": true,
+  "1BQ3_A": true,
+  "1BQO_B": true,
+  "1BR6_A": true,
+  "1BS1_A": true,
+  "1BSV_A": true,
+  "1BXQ_A": true,
+  "1BZY_A": true,
+  "1C1H_A": true,
+  "1C3J_A": true,
+  "1C5I_A": true,
+  "1CEN_A": false,
+  "1CET_A": true,
+  "1CH8_A": true,
+  "1CIM_A": true,
+  "1CQF_B": true,
+  "1D3P_B": true,
+  "1D4P_B": true,
+  "1DCP_A": true,
+  "1DDT_A": true,
+  "1E3V_A": true,
+  "1E4G_T": true,
+  "1E5Q_A": false,
+  "1EFY_A": true,
+  "1EIN_A": true,
+  "1ESW_A": true,
+  "1ETR_H": true,
+  "1ETT_H": true,
+  "1EVE_A": true,
+  "1EX8_A": true,
+  "1EXA_A": true,
+  "1EYR_A": true,
+  "1EZQ_A": true,
+  "1F0T_A": true,
+  "1F4E_A": true,
+  "1F4F_A": true,
+  "1F4G_A": true,
+  "1F7B_A": true,
+  "1F8G_A": true,
+  "1FCV_A": true,
+  "1FFQ_A": true,
+  "1FJS_A": true,
+  "1FK6_A": true,
+  "1FKG_A": true,
+  "1FOA_A": true,
+  "1FQO_A": true,
+  "1FTH_A": false,
+  "1G4O_A": true,
+  "1G6C_A": true,
+  "1G97_A": true,
+  "1GOQ_A": true,
+  "1GOY_A": true,
+  "1GSA_A": true,
+  "1GWM_A": true,
+  "1GWX_A": true,
+  "1H0S_A": true,
+  "1H1P_A": true,
+  "1H1S_A": true,
+  "1H9U_A": true,
+  "1HDQ_A": true,
+  "1HNJ_A": true,
+  "1HPV_A": true,
+  "1HTF_A": true,
+  "1I1H_A": true,
+  "1I7L_A": true,
+  "1I7Z_A": false,
+  "1I8Z_A": true,
+  "1IF7_A": true,
+  "1IXN_A": true,
+  "1J8R_A": true,
+  "1J9K_A": true,
+  "1JCG_A": true,
+  "1JCL_B": true,
+  "1JIE_A": true,
+  "1JKK_A": true,
+  "1JQ3_A": true,
+  "1JSV_A": true,
+  "1JYL_A": false,
+  "1K0N_A": true,
+  "1K1J_A": true,
+  "1K22_H": true,
+  "1K3Y_A": true,
+  "1K54_A": true,
+  "1K7E_A": true,
+  "1K7F_A": true,
+  "1KAQ_A": true,
+  "1KGZ_B": true,
+  "1KHR_D": true,
+  "1KPE_B": true,
+  "1KV1_A": true,
+  "1KV2_A": true,
+  "1KWC_B": true,
+  "1L8G_A": true,
+  "1LBY_A": true,
+  "1LLO_A": true,
+  "1LLR_D": true,
+  "1LQD_B": true,
+  "1LSP_A": false,
+  "1LTZ_A": true,
+  "1LXM_A": true,
+  "1LZS_A": true,
+  "1M48_A": true,
+  "1MBZ_A": true,
+  "1MKA_A": true,
+  "1MMB_A": true,
+  "1MNC_A": true,
+  "1MQ5_A": true,
+  "1MQ6_A": true,
+  "1MU0_A": false,
+  "1MXI_A": true,
+  "1N07_A": true,
+  "1NDI_A": true,
+  "1NHU_A": true,
+  "1NHV_A": true,
+  "1NMK_A": true,
+  "1NZ7_A": true,
+  "1O86_A": true,
+  "1OF8_B": true,
+  "1OG1_A": false,
+  "1OGK_B": true,
+  "1OGO_X": false,
+  "1OHR_A": true,
+  "1OJZ_A": false,
+  "1ONH_A": true,
+  "1OW3_B": true,
+  "1OXM_A": true,
+  "1OXV_A": false,
+  "1P4N_A": true,
+  "1P5R_A": true,
+  "1P77_A": true,
+  "1PFK_A": true,
+  "1PKK_B": true,
+  "1PNF_A": true,
+  "1PPC_E": true,
+  "1PPH_E": true,
+  "1PW1_A": true,
+  "1Q51_A": true,
+  "1Q8J_A": true,
+  "1QBU_A": true,
+  "1QHI_A": true,
+  "1QJI_A": true,
+  "1QL9_A": true,
+  "1QTI_A": true,
+  "1R09_1": true,
+  "1R15_A": true,
+  "1RI1_A": true,
+  "1RN8_A": true,
+  "1RSD_A": true,
+  "1RZU_A": true,
+  "1S3F_A": true,
+  "1S7L_A": true,
+  "1SBY_A": true,
+  "1SGC_A": false,
+  "1SQF_A": true,
+  "1STH_A": true,
+  "1SVW_A": true,
+  "1SWK_A": true,
+  "1SZ3_A": false,
+  "1SZJ_G": true,
+  "1TEI_A": true,
+  "1THE_A": true,
+  "1TJW_A": true,
+  "1TKY_A": true,
+  "1TVP_B": false,
+  "1TXC_A": true,
+  "1TYW_A": true,
+  "1U72_A": true,
+  "1U7Z_A": true,
+  "1UAM_A": true,
+  "1UCD_A": true,
+  "1UF8_A": true,
+  "1UM0_A": true,
+  "1UVT_H": true,
+  "1V0Y_A": true,
+  "1V3S_A": true,
+  "1VCU_A": true,
+  "1VH3_A": true,
+  "1VPS_B": true,
+  "1WNZ_A": true,
+  "1WOP_A": true,
+  "1WQ1_G": true,
+  "1X2B_A": true,
+  "1X55_A": true,
+  "1X6U_A": true,
+  "1X7P_A": true,
+  "1XDH_A": true,
+  "1XNY_A": true,
+  "1XPY_C": true,
+  "1XQP_A": true,
+  "1XTB_A": true,
+  "1XVT_A": true,
+  "1XWQ_A": true,
+  "1XZ8_A": true,
+  "1Y2V_A": true,
+  "1Y30_A": true,
+  "1Y3I_A": true,
+  "1YBU_A": true,
+  "1YDS_E": true,
+  "1YDT_E": true,
+  "1YFR_A": true,
+  "1YTJ_A": true,
+  "1YTM_A": true,
+  "1ZAJ_A": true,
+  "1ZDF_A": true,
+  "1ZNZ_A": true,
+  "1ZT9_A": true,
+  "1ZU0_A": true,
+  "2AHW_A": false,
+  "2ART_A": true,
+  "2ATE_A": true,
+  "2B3D_A": true,
+  "2B99_A": false,
+  "2BAW_A": true,
+  "2BBW_A": true,
+  "2BOG_X": true,
+  "2C6Z_A": true,
+  "2C96_A": true,
+  "2CHT_F": true,
+  "2CHZ_A": true,
+  "2CSN_A": true,
+  "2CWH_B": true,
+  "2CX8_A": false,
+  "2D29_A": true,
+  "2DKC_A": true,
+  "2DPT_A": true,
+  "2DTT_B": true,
+  "2DVE_A": false,
+  "2DYA_B": true,
+  "2DZB_A": true,
+  "2E0N_B": true,
+  "2E1T_A": true,
+  "2E3R_A": true,
+  "2E5M_A": true,
+  "2E6U_X": true,
+  "2E9Z_A": true,
+  "2ED4_A": true,
+  "2F9W_A": true,
+  "2FA0_A": true,
+  "2FHJ_A": false,
+  "2FK8_A": true,
+  "2FSG_A": true,
+  "2FV0_A": false,
+  "2FZS_B": true,
+  "2G25_A": false,
+  "2G97_A": true,
+  "2GFX_A": true,
+  "2GGA_A": true,
+  "2GJ5_A": true,
+  "2GTE_A": true,
+  "2GWH_A": true,
+  "2GZ3_A": true,
+  "2HBL_A": true,
+  "2HIX_A": true,
+  "2HK1_A": true,
+  "2HL0_A": true,
+  "2HOB_A": true,
+  "2HXM_A": true,
+  "2HZQ_A": true,
+  "2I4N_B": true,
+  "2I56_A": false,
+  "2IHZ_A": true,
+  "2IOA_A": true,
+  "2IRX_A": true,
+  "2IXL_A": true,
+  "2J4E_B": false,
+  "2J72_B": false,
+  "2J8Y_A": true,
+  "2JBT_A": false,
+  "2JGV_D": true,
+  "2NTY_C": true,
+  "2OAL_B": true,
+  "2OEC_B": true,
+  "2OVD_A": false,
+  "2PKN_A": true,
+  "2Q6V_A": false,
+  "2Q71_A": true,
+  "2QEH_A": true,
+  "2QO9_A": true,
+  "2QTT_A": true,
+  "2QV7_A": true,
+  "2QWI_A": true,
+  "2QYQ_A": true,
+  "2QZZ_A": true,
+  "2R68_A": false,
+  "2R7A_A": true,
+  "2RFH_A": true,
+  "2RJC_A": true,
+  "2RK2_A": true,
+  "2RKM_A": true,
+  "2ROY_A": true,
+  "2UYQ_A": true,
+  "2V8L_A": true,
+  "2VAQ_A": true,
+  "2VAR_A": true,
+  "2VCJ_A": true,
+  "2VFC_A": true,
+  "2VFL_A": true,
+  "2VKM_A": true,
+  "2VU9_A": true,
+  "2W1A_C": false,
+  "2WN7_A": true,
+  "2WVA_A": true,
+  "2WZM_A": true,
+  "2X4O_A": true,
+  "2X60_A": true,
+  "2YW2_A": true,
+  "2YW9_D": true,
+  "2YWC_A": true,
+  "2YYU_B": true,
+  "2Z09_A": false,
+  "2Z0X_A": true,
+  "2Z1S_A": false,
+  "2ZA1_A": true,
+  "2ZAS_A": true,
+  "2ZCP_A": true,
+  "2ZDQ_A": true,
+  "2ZGM_B": true,
+  "2ZGZ_A": true,
+  "2ZHZ_B": true,
+  "2ZJA_A": false,
+  "2ZU3_A": true,
+  "3A0T_A": true,
+  "3A2S_X": false,
+  "3A5R_A": true,
+  "3AAQ_A": true,
+  "3ADP_A": true,
+  "3B3F_A": true,
+  "3B4Y_A": true,
+  "3B6A_A": true,
+  "3BAZ_A": true,
+  "3BTS_B": false,
+  "3BYN_A": true,
+  "3C2F_A": true,
+  "3CAG_A": false,
+  "3CGY_A": true,
+  "3CPA_A": true,
+  "3CRR_A": true,
+  "3CT5_A": false,
+  "3CWK_A": true,
+  "3CXI_A": true,
+  "3D1G_A": true,
+  "3D4P_A": true,
+  "3DSR_A": true,
+  "3DU4_A": true,
+  "3DUW_A": true,
+  "3DWR_A": false,
+  "3DZL_B": true,
+  "3E3S_A": true,
+  "3EFV_A": true,
+  "3EJ0_A": true,
+  "3EK5_A": true,
+  "3ERG_A": true,
+  "3ERK_A": true,
+  "3EXS_A": true,
+  "3F1K_A": false,
+  "3F47_A": true,
+  "3FTF_A": true,
+  "3FWR_A": false,
+  "3G1X_A": true,
+  "3GD9_A": false,
+  "3GDL_A": true,
+  "3GH6_A": false,
+  "3GID_A": true,
+  "3GPL_A": false,
+  "3GPO_A": true,
+  "3GQK_A": true,
+  "3H18_A": false,
+  "3H2K_A": false,
+  "3H39_A": false,
+  "3H72_A": true,
+  "3HIT_A": true,
+  "3HIY_A": true,
+  "3HP8_A": true,
+  "3HPI_A": true,
+  "3HVL_A": true,
+  "3HVO_A": true,
+  "3I0D_A": true,
+  "3I6C_A": true,
+  "3I8X_A": true,
+  "3IDO_A": true,
+  "3IES_A": true,
+  "3IIQ_A": true,
+  "3IN1_A": false,
+  "3JYN_A": true,
+  "3KAK_A": true,
+  "3KBN_A": true,
+  "3KDI_A": true,
+  "3KJG_A": true,
+  "3KP5_A": true,
+  "3KU1_A": false,
+  "3KV8_A": true,
+  "3LBZ_A": true,
+  "3LDK_A": true,
+  "3LL3_A": true,
+  "3LZZ_A": false,
+  "3M4E_A": true,
+  "3MAN_A": true,
+  "3MAQ_A": true,
+  "3NK7_A": false,
+  "3STD_A": true,
+  "4F10_A": true,
+  "4STD_A": true,
+  "5GAL_B": true,
+  "5STD_A": true,
+  "5TLN_A": true,
+  "7DFR_A": true,
+  "7EST_E": true,
+  "830C_A": true,
+  "966C_A": true
+ },
+ "pool7178_leak": {
+  "148L_E": true,
+  "1A26_A": false,
+  "1A2K_C": false,
+  "1A4K_H": false,
+  "1A7X_A": true,
+  "1A8T_A": false,
+  "1AFK_A": false,
+  "1ARC_A": false,
+  "1ATL_A": false,
+  "1B8U_A": false,
+  "1BLC_A": false,
+  "1BNW_A": false,
+  "1BQ3_A": false,
+  "1BQO_B": false,
+  "1BR6_A": false,
+  "1BS1_A": false,
+  "1BSV_A": false,
+  "1BXQ_A": false,
+  "1BZY_A": false,
+  "1C1H_A": false,
+  "1C3J_A": false,
+  "1C5I_A": true,
+  "1CEN_A": false,
+  "1CET_A": false,
+  "1CH8_A": false,
+  "1CIM_A": false,
+  "1CQF_B": false,
+  "1D3P_B": true,
+  "1D4P_B": true,
+  "1DCP_A": false,
+  "1DDT_A": false,
+  "1E3V_A": false,
+  "1E4G_T": false,
+  "1E5Q_A": false,
+  "1EFY_A": false,
+  "1EIN_A": false,
+  "1ESW_A": false,
+  "1ETR_H": true,
+  "1ETT_H": true,
+  "1EVE_A": false,
+  "1EX8_A": true,
+  "1EXA_A": false,
+  "1EYR_A": false,
+  "1EZQ_A": true,
+  "1F0T_A": true,
+  "1F4E_A": false,
+  "1F4F_A": false,
+  "1F4G_A": false,
+  "1F7B_A": true,
+  "1F8G_A": false,
+  "1FCV_A": false,
+  "1FFQ_A": false,
+  "1FJS_A": true,
+  "1FK6_A": false,
+  "1FKG_A": true,
+  "1FOA_A": false,
+  "1FQO_A": false,
+  "1FTH_A": false,
+  "1G4O_A": false,
+  "1G6C_A": false,
+  "1G97_A": false,
+  "1GOQ_A": true,
+  "1GOY_A": false,
+  "1GSA_A": false,
+  "1GWM_A": false,
+  "1GWX_A": false,
+  "1H0S_A": false,
+  "1H1P_A": true,
+  "1H1S_A": true,
+  "1H9U_A": false,
+  "1HDQ_A": false,
+  "1HNJ_A": false,
+  "1HPV_A": false,
+  "1HTF_A": false,
+  "1I1H_A": false,
+  "1I7L_A": false,
+  "1I7Z_A": false,
+  "1I8Z_A": false,
+  "1IF7_A": false,
+  "1IXN_A": false,
+  "1J8R_A": false,
+  "1J9K_A": false,
+  "1JCG_A": false,
+  "1JCL_B": false,
+  "1JIE_A": false,
+  "1JKK_A": false,
+  "1JQ3_A": false,
+  "1JSV_A": true,
+  "1JYL_A": false,
+  "1K0N_A": false,
+  "1K1J_A": true,
+  "1K22_H": true,
+  "1K3Y_A": true,
+  "1K54_A": false,
+  "1K7E_A": false,
+  "1K7F_A": false,
+  "1KAQ_A": false,
+  "1KGZ_B": true,
+  "1KHR_D": true,
+  "1KPE_B": false,
+  "1KV1_A": true,
+  "1KV2_A": true,
+  "1KWC_B": false,
+  "1L8G_A": false,
+  "1LBY_A": false,
+  "1LLO_A": true,
+  "1LLR_D": false,
+  "1LQD_B": true,
+  "1LSP_A": false,
+  "1LTZ_A": false,
+  "1LXM_A": false,
+  "1LZS_A": false,
+  "1M48_A": false,
+  "1MBZ_A": false,
+  "1MKA_A": false,
+  "1MMB_A": false,
+  "1MNC_A": false,
+  "1MQ5_A": true,
+  "1MQ6_A": true,
+  "1MU0_A": false,
+  "1MXI_A": false,
+  "1N07_A": false,
+  "1NDI_A": false,
+  "1NHU_A": false,
+  "1NHV_A": false,
+  "1NMK_A": false,
+  "1NZ7_A": false,
+  "1O86_A": false,
+  "1OF8_B": false,
+  "1OG1_A": false,
+  "1OGK_B": false,
+  "1OGO_X": false,
+  "1OHR_A": false,
+  "1OJZ_A": false,
+  "1ONH_A": false,
+  "1OW3_B": true,
+  "1OXM_A": false,
+  "1OXV_A": false,
+  "1P4N_A": false,
+  "1P5R_A": false,
+  "1P77_A": false,
+  "1PFK_A": false,
+  "1PKK_B": false,
+  "1PNF_A": false,
+  "1PPC_E": true,
+  "1PPH_E": true,
+  "1PW1_A": false,
+  "1Q51_A": false,
+  "1Q8J_A": false,
+  "1QBU_A": false,
+  "1QHI_A": false,
+  "1QJI_A": false,
+  "1QL9_A": true,
+  "1QTI_A": false,
+  "1R09_1": false,
+  "1R15_A": false,
+  "1RI1_A": false,
+  "1RN8_A": false,
+  "1RSD_A": false,
+  "1RZU_A": false,
+  "1S3F_A": false,
+  "1S7L_A": false,
+  "1SBY_A": false,
+  "1SGC_A": false,
+  "1SQF_A": false,
+  "1STH_A": false,
+  "1SVW_A": false,
+  "1SWK_A": false,
+  "1SZ3_A": false,
+  "1SZJ_G": false,
+  "1TEI_A": false,
+  "1THE_A": false,
+  "1TJW_A": false,
+  "1TKY_A": false,
+  "1TVP_B": false,
+  "1TXC_A": false,
+  "1TYW_A": false,
+  "1U72_A": true,
+  "1U7Z_A": false,
+  "1UAM_A": false,
+  "1UCD_A": false,
+  "1UF8_A": false,
+  "1UM0_A": false,
+  "1UVT_H": true,
+  "1V0Y_A": false,
+  "1V3S_A": false,
+  "1VCU_A": false,
+  "1VH3_A": false,
+  "1VPS_B": false,
+  "1WNZ_A": false,
+  "1WOP_A": false,
+  "1WQ1_G": false,
+  "1X2B_A": false,
+  "1X55_A": false,
+  "1X6U_A": false,
+  "1X7P_A": false,
+  "1XDH_A": true,
+  "1XNY_A": false,
+  "1XPY_C": false,
+  "1XQP_A": false,
+  "1XTB_A": false,
+  "1XVT_A": false,
+  "1XWQ_A": false,
+  "1XZ8_A": false,
+  "1Y2V_A": false,
+  "1Y30_A": false,
+  "1Y3I_A": false,
+  "1YBU_A": false,
+  "1YDS_E": true,
+  "1YDT_E": true,
+  "1YFR_A": false,
+  "1YTJ_A": false,
+  "1YTM_A": false,
+  "1ZAJ_A": false,
+  "1ZDF_A": false,
+  "1ZNZ_A": false,
+  "1ZT9_A": false,
+  "1ZU0_A": false,
+  "2AHW_A": false,
+  "2ART_A": false,
+  "2ATE_A": false,
+  "2B3D_A": false,
+  "2B99_A": false,
+  "2BAW_A": false,
+  "2BBW_A": false,
+  "2BOG_X": false,
+  "2C6Z_A": false,
+  "2C96_A": false,
+  "2CHT_F": false,
+  "2CHZ_A": true,
+  "2CSN_A": false,
+  "2CWH_B": false,
+  "2CX8_A": false,
+  "2D29_A": true,
+  "2DKC_A": false,
+  "2DPT_A": false,
+  "2DTT_B": false,
+  "2DVE_A": false,
+  "2DYA_B": false,
+  "2DZB_A": false,
+  "2E0N_B": false,
+  "2E1T_A": false,
+  "2E3R_A": false,
+  "2E5M_A": false,
+  "2E6U_X": false,
+  "2E9Z_A": false,
+  "2ED4_A": false,
+  "2F9W_A": false,
+  "2FA0_A": false,
+  "2FHJ_A": false,
+  "2FK8_A": false,
+  "2FSG_A": false,
+  "2FV0_A": false,
+  "2FZS_B": false,
+  "2G25_A": false,
+  "2G97_A": false,
+  "2GFX_A": false,
+  "2GGA_A": false,
+  "2GJ5_A": false,
+  "2GTE_A": false,
+  "2GWH_A": false,
+  "2GZ3_A": false,
+  "2HBL_A": false,
+  "2HIX_A": false,
+  "2HK1_A": false,
+  "2HL0_A": false,
+  "2HOB_A": false,
+  "2HXM_A": false,
+  "2HZQ_A": false,
+  "2I4N_B": false,
+  "2I56_A": false,
+  "2IHZ_A": false,
+  "2IOA_A": false,
+  "2IRX_A": false,
+  "2IXL_A": false,
+  "2J4E_B": false,
+  "2J72_B": false,
+  "2J8Y_A": false,
+  "2JBT_A": false,
+  "2JGV_D": true,
+  "2NTY_C": true,
+  "2OAL_B": false,
+  "2OEC_B": false,
+  "2OVD_A": false,
+  "2PKN_A": false,
+  "2Q6V_A": false,
+  "2Q71_A": false,
+  "2QEH_A": false,
+  "2QO9_A": true,
+  "2QTT_A": false,
+  "2QV7_A": false,
+  "2QWI_A": false,
+  "2QYQ_A": false,
+  "2QZZ_A": false,
+  "2R68_A": false,
+  "2R7A_A": false,
+  "2RFH_A": false,
+  "2RJC_A": true,
+  "2RK2_A": false,
+  "2RKM_A": false,
+  "2ROY_A": false,
+  "2UYQ_A": false,
+  "2V8L_A": false,
+  "2VAQ_A": false,
+  "2VAR_A": false,
+  "2VCJ_A": false,
+  "2VFC_A": false,
+  "2VFL_A": false,
+  "2VKM_A": false,
+  "2VU9_A": false,
+  "2W1A_C": false,
+  "2WN7_A": false,
+  "2WVA_A": false,
+  "2WZM_A": true,
+  "2X4O_A": false,
+  "2X60_A": false,
+  "2YW2_A": false,
+  "2YW9_D": false,
+  "2YWC_A": false,
+  "2YYU_B": false,
+  "2Z09_A": false,
+  "2Z0X_A": false,
+  "2Z1S_A": false,
+  "2ZA1_A": false,
+  "2ZAS_A": true,
+  "2ZCP_A": false,
+  "2ZDQ_A": true,
+  "2ZGM_B": false,
+  "2ZGZ_A": false,
+  "2ZHZ_B": false,
+  "2ZJA_A": false,
+  "2ZU3_A": false,
+  "3A0T_A": false,
+  "3A2S_X": false,
+  "3A5R_A": false,
+  "3AAQ_A": false,
+  "3ADP_A": false,
+  "3B3F_A": false,
+  "3B4Y_A": false,
+  "3B6A_A": false,
+  "3BAZ_A": true,
+  "3BTS_B": false,
+  "3BYN_A": false,
+  "3C2F_A": false,
+  "3CAG_A": false,
+  "3CGY_A": false,
+  "3CPA_A": false,
+  "3CRR_A": false,
+  "3CT5_A": false,
+  "3CWK_A": false,
+  "3CXI_A": false,
+  "3D1G_A": false,
+  "3D4P_A": false,
+  "3DSR_A": false,
+  "3DU4_A": true,
+  "3DUW_A": false,
+  "3DWR_A": false,
+  "3DZL_B": false,
+  "3E3S_A": false,
+  "3EFV_A": false,
+  "3EJ0_A": false,
+  "3EK5_A": false,
+  "3ERG_A": false,
+  "3ERK_A": true,
+  "3EXS_A": false,
+  "3F1K_A": false,
+  "3F47_A": false,
+  "3FTF_A": false,
+  "3FWR_A": false,
+  "3G1X_A": false,
+  "3GD9_A": false,
+  "3GDL_A": false,
+  "3GH6_A": false,
+  "3GID_A": false,
+  "3GPL_A": false,
+  "3GPO_A": false,
+  "3GQK_A": false,
+  "3H18_A": false,
+  "3H2K_A": false,
+  "3H39_A": false,
+  "3H72_A": true,
+  "3HIT_A": false,
+  "3HIY_A": false,
+  "3HP8_A": false,
+  "3HPI_A": true,
+  "3HVL_A": false,
+  "3HVO_A": false,
+  "3I0D_A": false,
+  "3I6C_A": false,
+  "3I8X_A": false,
+  "3IDO_A": false,
+  "3IES_A": false,
+  "3IIQ_A": false,
+  "3IN1_A": false,
+  "3JYN_A": false,
+  "3KAK_A": false,
+  "3KBN_A": false,
+  "3KDI_A": false,
+  "3KJG_A": false,
+  "3KP5_A": false,
+  "3KU1_A": false,
+  "3KV8_A": false,
+  "3LBZ_A": false,
+  "3LDK_A": false,
+  "3LL3_A": false,
+  "3LZZ_A": false,
+  "3M4E_A": false,
+  "3MAN_A": false,
+  "3MAQ_A": false,
+  "3NK7_A": false,
+  "3STD_A": false,
+  "4F10_A": false,
+  "4STD_A": false,
+  "5GAL_B": false,
+  "5STD_A": false,
+  "5TLN_A": true,
+  "7DFR_A": false,
+  "7EST_E": true,
+  "830C_A": false,
+  "966C_A": false
+ },
+ "pool7004_leak": {
+  "148L_E": true,
+  "1A26_A": false,
+  "1A2K_C": false,
+  "1A4K_H": false,
+  "1A7X_A": true,
+  "1A8T_A": false,
+  "1AFK_A": false,
+  "1ARC_A": false,
+  "1ATL_A": false,
+  "1B8U_A": false,
+  "1BLC_A": false,
+  "1BNW_A": false,
+  "1BQ3_A": false,
+  "1BQO_B": false,
+  "1BR6_A": false,
+  "1BS1_A": false,
+  "1BSV_A": false,
+  "1BXQ_A": false,
+  "1BZY_A": false,
+  "1C1H_A": false,
+  "1C3J_A": false,
+  "1C5I_A": true,
+  "1CEN_A": false,
+  "1CET_A": false,
+  "1CH8_A": false,
+  "1CIM_A": false,
+  "1CQF_B": false,
+  "1D3P_B": true,
+  "1D4P_B": true,
+  "1DCP_A": false,
+  "1DDT_A": false,
+  "1E3V_A": false,
+  "1E4G_T": false,
+  "1E5Q_A": false,
+  "1EFY_A": false,
+  "1EIN_A": false,
+  "1ESW_A": false,
+  "1ETR_H": true,
+  "1ETT_H": true,
+  "1EVE_A": false,
+  "1EX8_A": true,
+  "1EXA_A": false,
+  "1EYR_A": false,
+  "1EZQ_A": true,
+  "1F0T_A": true,
+  "1F4E_A": false,
+  "1F4F_A": false,
+  "1F4G_A": false,
+  "1F7B_A": true,
+  "1F8G_A": false,
+  "1FCV_A": false,
+  "1FFQ_A": false,
+  "1FJS_A": true,
+  "1FK6_A": false,
+  "1FKG_A": true,
+  "1FOA_A": false,
+  "1FQO_A": false,
+  "1FTH_A": false,
+  "1G4O_A": false,
+  "1G6C_A": false,
+  "1G97_A": false,
+  "1GOQ_A": true,
+  "1GOY_A": false,
+  "1GSA_A": false,
+  "1GWM_A": false,
+  "1GWX_A": false,
+  "1H0S_A": false,
+  "1H1P_A": true,
+  "1H1S_A": true,
+  "1H9U_A": false,
+  "1HDQ_A": false,
+  "1HNJ_A": false,
+  "1HPV_A": false,
+  "1HTF_A": false,
+  "1I1H_A": false,
+  "1I7L_A": false,
+  "1I7Z_A": false,
+  "1I8Z_A": false,
+  "1IF7_A": false,
+  "1IXN_A": false,
+  "1J8R_A": false,
+  "1J9K_A": false,
+  "1JCG_A": false,
+  "1JCL_B": false,
+  "1JIE_A": false,
+  "1JKK_A": false,
+  "1JQ3_A": false,
+  "1JSV_A": true,
+  "1JYL_A": false,
+  "1K0N_A": false,
+  "1K1J_A": true,
+  "1K22_H": true,
+  "1K3Y_A": true,
+  "1K54_A": false,
+  "1K7E_A": false,
+  "1K7F_A": false,
+  "1KAQ_A": false,
+  "1KGZ_B": true,
+  "1KHR_D": true,
+  "1KPE_B": false,
+  "1KV1_A": true,
+  "1KV2_A": true,
+  "1KWC_B": false,
+  "1L8G_A": false,
+  "1LBY_A": false,
+  "1LLO_A": true,
+  "1LLR_D": false,
+  "1LQD_B": true,
+  "1LSP_A": false,
+  "1LTZ_A": false,
+  "1LXM_A": false,
+  "1LZS_A": false,
+  "1M48_A": false,
+  "1MBZ_A": false,
+  "1MKA_A": false,
+  "1MMB_A": false,
+  "1MNC_A": false,
+  "1MQ5_A": true,
+  "1MQ6_A": true,
+  "1MU0_A": false,
+  "1MXI_A": false,
+  "1N07_A": false,
+  "1NDI_A": false,
+  "1NHU_A": false,
+  "1NHV_A": false,
+  "1NMK_A": false,
+  "1NZ7_A": false,
+  "1O86_A": false,
+  "1OF8_B": false,
+  "1OG1_A": false,
+  "1OGK_B": false,
+  "1OGO_X": false,
+  "1OHR_A": false,
+  "1OJZ_A": false,
+  "1ONH_A": false,
+  "1OW3_B": true,
+  "1OXM_A": false,
+  "1OXV_A": false,
+  "1P4N_A": false,
+  "1P5R_A": false,
+  "1P77_A": false,
+  "1PFK_A": false,
+  "1PKK_B": false,
+  "1PNF_A": false,
+  "1PPC_E": true,
+  "1PPH_E": true,
+  "1PW1_A": false,
+  "1Q51_A": false,
+  "1Q8J_A": false,
+  "1QBU_A": false,
+  "1QHI_A": false,
+  "1QJI_A": false,
+  "1QL9_A": true,
+  "1QTI_A": false,
+  "1R09_1": false,
+  "1R15_A": false,
+  "1RI1_A": false,
+  "1RN8_A": false,
+  "1RSD_A": false,
+  "1RZU_A": false,
+  "1S3F_A": false,
+  "1S7L_A": false,
+  "1SBY_A": false,
+  "1SGC_A": false,
+  "1SQF_A": false,
+  "1STH_A": false,
+  "1SVW_A": false,
+  "1SWK_A": false,
+  "1SZ3_A": false,
+  "1SZJ_G": false,
+  "1TEI_A": false,
+  "1THE_A": false,
+  "1TJW_A": false,
+  "1TKY_A": false,
+  "1TVP_B": false,
+  "1TXC_A": false,
+  "1TYW_A": false,
+  "1U72_A": false,
+  "1U7Z_A": false,
+  "1UAM_A": false,
+  "1UCD_A": false,
+  "1UF8_A": false,
+  "1UM0_A": false,
+  "1UVT_H": true,
+  "1V0Y_A": false,
+  "1V3S_A": false,
+  "1VCU_A": false,
+  "1VH3_A": false,
+  "1VPS_B": false,
+  "1WNZ_A": false,
+  "1WOP_A": false,
+  "1WQ1_G": false,
+  "1X2B_A": false,
+  "1X55_A": false,
+  "1X6U_A": false,
+  "1X7P_A": false,
+  "1XDH_A": true,
+  "1XNY_A": false,
+  "1XPY_C": false,
+  "1XQP_A": false,
+  "1XTB_A": false,
+  "1XVT_A": false,
+  "1XWQ_A": false,
+  "1XZ8_A": false,
+  "1Y2V_A": false,
+  "1Y30_A": false,
+  "1Y3I_A": false,
+  "1YBU_A": false,
+  "1YDS_E": true,
+  "1YDT_E": true,
+  "1YFR_A": false,
+  "1YTJ_A": false,
+  "1YTM_A": false,
+  "1ZAJ_A": false,
+  "1ZDF_A": false,
+  "1ZNZ_A": false,
+  "1ZT9_A": false,
+  "1ZU0_A": false,
+  "2AHW_A": false,
+  "2ART_A": false,
+  "2ATE_A": false,
+  "2B3D_A": false,
+  "2B99_A": false,
+  "2BAW_A": false,
+  "2BBW_A": false,
+  "2BOG_X": false,
+  "2C6Z_A": false,
+  "2C96_A": false,
+  "2CHT_F": false,
+  "2CHZ_A": true,
+  "2CSN_A": false,
+  "2CWH_B": false,
+  "2CX8_A": false,
+  "2D29_A": true,
+  "2DKC_A": false,
+  "2DPT_A": false,
+  "2DTT_B": false,
+  "2DVE_A": false,
+  "2DYA_B": false,
+  "2DZB_A": false,
+  "2E0N_B": false,
+  "2E1T_A": false,
+  "2E3R_A": false,
+  "2E5M_A": false,
+  "2E6U_X": false,
+  "2E9Z_A": false,
+  "2ED4_A": false,
+  "2F9W_A": false,
+  "2FA0_A": false,
+  "2FHJ_A": false,
+  "2FK8_A": false,
+  "2FSG_A": false,
+  "2FV0_A": false,
+  "2FZS_B": false,
+  "2G25_A": false,
+  "2G97_A": false,
+  "2GFX_A": false,
+  "2GGA_A": false,
+  "2GJ5_A": false,
+  "2GTE_A": false,
+  "2GWH_A": false,
+  "2GZ3_A": false,
+  "2HBL_A": false,
+  "2HIX_A": false,
+  "2HK1_A": false,
+  "2HL0_A": false,
+  "2HOB_A": false,
+  "2HXM_A": false,
+  "2HZQ_A": false,
+  "2I4N_B": false,
+  "2I56_A": false,
+  "2IHZ_A": false,
+  "2IOA_A": false,
+  "2IRX_A": false,
+  "2IXL_A": false,
+  "2J4E_B": false,
+  "2J72_B": false,
+  "2J8Y_A": false,
+  "2JBT_A": false,
+  "2JGV_D": true,
+  "2NTY_C": true,
+  "2OAL_B": false,
+  "2OEC_B": false,
+  "2OVD_A": false,
+  "2PKN_A": false,
+  "2Q6V_A": false,
+  "2Q71_A": false,
+  "2QEH_A": false,
+  "2QO9_A": true,
+  "2QTT_A": false,
+  "2QV7_A": false,
+  "2QWI_A": false,
+  "2QYQ_A": false,
+  "2QZZ_A": false,
+  "2R68_A": false,
+  "2R7A_A": false,
+  "2RFH_A": false,
+  "2RJC_A": true,
+  "2RK2_A": false,
+  "2RKM_A": false,
+  "2ROY_A": false,
+  "2UYQ_A": false,
+  "2V8L_A": false,
+  "2VAQ_A": false,
+  "2VAR_A": false,
+  "2VCJ_A": false,
+  "2VFC_A": false,
+  "2VFL_A": false,
+  "2VKM_A": false,
+  "2VU9_A": false,
+  "2W1A_C": false,
+  "2WN7_A": false,
+  "2WVA_A": false,
+  "2WZM_A": false,
+  "2X4O_A": false,
+  "2X60_A": false,
+  "2YW2_A": false,
+  "2YW9_D": false,
+  "2YWC_A": false,
+  "2YYU_B": false,
+  "2Z09_A": false,
+  "2Z0X_A": false,
+  "2Z1S_A": false,
+  "2ZA1_A": false,
+  "2ZAS_A": true,
+  "2ZCP_A": false,
+  "2ZDQ_A": false,
+  "2ZGM_B": false,
+  "2ZGZ_A": false,
+  "2ZHZ_B": false,
+  "2ZJA_A": false,
+  "2ZU3_A": false,
+  "3A0T_A": false,
+  "3A2S_X": false,
+  "3A5R_A": false,
+  "3AAQ_A": false,
+  "3ADP_A": false,
+  "3B3F_A": false,
+  "3B4Y_A": false,
+  "3B6A_A": false,
+  "3BAZ_A": true,
+  "3BTS_B": false,
+  "3BYN_A": false,
+  "3C2F_A": false,
+  "3CAG_A": false,
+  "3CGY_A": false,
+  "3CPA_A": false,
+  "3CRR_A": false,
+  "3CT5_A": false,
+  "3CWK_A": false,
+  "3CXI_A": false,
+  "3D1G_A": false,
+  "3D4P_A": false,
+  "3DSR_A": false,
+  "3DU4_A": true,
+  "3DUW_A": false,
+  "3DWR_A": false,
+  "3DZL_B": false,
+  "3E3S_A": false,
+  "3EFV_A": false,
+  "3EJ0_A": false,
+  "3EK5_A": false,
+  "3ERG_A": false,
+  "3ERK_A": true,
+  "3EXS_A": false,
+  "3F1K_A": false,
+  "3F47_A": false,
+  "3FTF_A": false,
+  "3FWR_A": false,
+  "3G1X_A": false,
+  "3GD9_A": false,
+  "3GDL_A": false,
+  "3GH6_A": false,
+  "3GID_A": false,
+  "3GPL_A": false,
+  "3GPO_A": false,
+  "3GQK_A": false,
+  "3H18_A": false,
+  "3H2K_A": false,
+  "3H39_A": false,
+  "3H72_A": true,
+  "3HIT_A": false,
+  "3HIY_A": false,
+  "3HP8_A": false,
+  "3HPI_A": true,
+  "3HVL_A": false,
+  "3HVO_A": false,
+  "3I0D_A": false,
+  "3I6C_A": false,
+  "3I8X_A": false,
+  "3IDO_A": false,
+  "3IES_A": false,
+  "3IIQ_A": false,
+  "3IN1_A": false,
+  "3JYN_A": false,
+  "3KAK_A": false,
+  "3KBN_A": false,
+  "3KDI_A": false,
+  "3KJG_A": false,
+  "3KP5_A": false,
+  "3KU1_A": false,
+  "3KV8_A": false,
+  "3LBZ_A": false,
+  "3LDK_A": false,
+  "3LL3_A": false,
+  "3LZZ_A": false,
+  "3M4E_A": false,
+  "3MAN_A": false,
+  "3MAQ_A": false,
+  "3NK7_A": false,
+  "3STD_A": false,
+  "4F10_A": false,
+  "4STD_A": false,
+  "5GAL_B": false,
+  "5STD_A": false,
+  "5TLN_A": true,
+  "7DFR_A": false,
+  "7EST_E": true,
+  "830C_A": false,
+  "966C_A": false
+ },
+ "cbtrain_leak": {
+  "148L_E": false,
+  "1A26_A": false,
+  "1A2K_C": true,
+  "1A4K_H": false,
+  "1A7X_A": false,
+  "1A8T_A": false,
+  "1AFK_A": false,
+  "1ARC_A": false,
+  "1ATL_A": false,
+  "1B8U_A": false,
+  "1BLC_A": false,
+  "1BNW_A": true,
+  "1BQ3_A": false,
+  "1BQO_B": true,
+  "1BR6_A": false,
+  "1BS1_A": true,
+  "1BSV_A": false,
+  "1BXQ_A": true,
+  "1BZY_A": true,
+  "1C1H_A": true,
+  "1C3J_A": false,
+  "1C5I_A": true,
+  "1CEN_A": false,
+  "1CET_A": false,
+  "1CH8_A": false,
+  "1CIM_A": true,
+  "1CQF_B": false,
+  "1D3P_B": true,
+  "1D4P_B": true,
+  "1DCP_A": false,
+  "1DDT_A": false,
+  "1E3V_A": true,
+  "1E4G_T": false,
+  "1E5Q_A": true,
+  "1EFY_A": false,
+  "1EIN_A": true,
+  "1ESW_A": true,
+  "1ETR_H": true,
+  "1ETT_H": true,
+  "1EVE_A": false,
+  "1EX8_A": true,
+  "1EXA_A": false,
+  "1EYR_A": false,
+  "1EZQ_A": true,
+  "1F0T_A": true,
+  "1F4E_A": false,
+  "1F4F_A": false,
+  "1F4G_A": false,
+  "1F7B_A": false,
+  "1F8G_A": false,
+  "1FCV_A": false,
+  "1FFQ_A": true,
+  "1FJS_A": true,
+  "1FK6_A": false,
+  "1FKG_A": false,
+  "1FOA_A": false,
+  "1FQO_A": true,
+  "1FTH_A": false,
+  "1G4O_A": true,
+  "1G6C_A": false,
+  "1G97_A": false,
+  "1GOQ_A": true,
+  "1GOY_A": false,
+  "1GSA_A": false,
+  "1GWM_A": false,
+  "1GWX_A": true,
+  "1H0S_A": false,
+  "1H1P_A": true,
+  "1H1S_A": true,
+  "1H9U_A": true,
+  "1HDQ_A": false,
+  "1HNJ_A": false,
+  "1HPV_A": false,
+  "1HTF_A": false,
+  "1I1H_A": false,
+  "1I7L_A": false,
+  "1I7Z_A": false,
+  "1I8Z_A": true,
+  "1IF7_A": true,
+  "1IXN_A": false,
+  "1J8R_A": false,
+  "1J9K_A": false,
+  "1JCG_A": false,
+  "1JCL_B": true,
+  "1JIE_A": false,
+  "1JKK_A": false,
+  "1JQ3_A": true,
+  "1JSV_A": true,
+  "1JYL_A": false,
+  "1K0N_A": true,
+  "1K1J_A": true,
+  "1K22_H": true,
+  "1K3Y_A": true,
+  "1K54_A": false,
+  "1K7E_A": false,
+  "1K7F_A": false,
+  "1KAQ_A": true,
+  "1KGZ_B": true,
+  "1KHR_D": true,
+  "1KPE_B": true,
+  "1KV1_A": true,
+  "1KV2_A": true,
+  "1KWC_B": false,
+  "1L8G_A": true,
+  "1LBY_A": false,
+  "1LLO_A": false,
+  "1LLR_D": false,
+  "1LQD_B": true,
+  "1LSP_A": false,
+  "1LTZ_A": false,
+  "1LXM_A": false,
+  "1LZS_A": false,
+  "1M48_A": true,
+  "1MBZ_A": true,
+  "1MKA_A": true,
+  "1MMB_A": true,
+  "1MNC_A": true,
+  "1MQ5_A": true,
+  "1MQ6_A": true,
+  "1MU0_A": false,
+  "1MXI_A": false,
+  "1N07_A": true,
+  "1NDI_A": false,
+  "1NHU_A": false,
+  "1NHV_A": false,
+  "1NMK_A": true,
+  "1NZ7_A": true,
+  "1O86_A": false,
+  "1OF8_B": false,
+  "1OG1_A": false,
+  "1OGK_B": false,
+  "1OGO_X": false,
+  "1OHR_A": false,
+  "1OJZ_A": false,
+  "1ONH_A": true,
+  "1OW3_B": true,
+  "1OXM_A": true,
+  "1OXV_A": false,
+  "1P4N_A": false,
+  "1P5R_A": true,
+  "1P77_A": true,
+  "1PFK_A": true,
+  "1PKK_B": false,
+  "1PNF_A": false,
+  "1PPC_E": true,
+  "1PPH_E": true,
+  "1PW1_A": false,
+  "1Q51_A": true,
+  "1Q8J_A": false,
+  "1QBU_A": false,
+  "1QHI_A": false,
+  "1QJI_A": false,
+  "1QL9_A": true,
+  "1QTI_A": false,
+  "1R09_1": false,
+  "1R15_A": false,
+  "1RI1_A": false,
+  "1RN8_A": false,
+  "1RSD_A": false,
+  "1RZU_A": false,
+  "1S3F_A": true,
+  "1S7L_A": false,
+  "1SBY_A": true,
+  "1SGC_A": false,
+  "1SQF_A": false,
+  "1STH_A": true,
+  "1SVW_A": true,
+  "1SWK_A": true,
+  "1SZ3_A": false,
+  "1SZJ_G": true,
+  "1TEI_A": false,
+  "1THE_A": true,
+  "1TJW_A": false,
+  "1TKY_A": false,
+  "1TVP_B": false,
+  "1TXC_A": false,
+  "1TYW_A": true,
+  "1U72_A": false,
+  "1U7Z_A": false,
+  "1UAM_A": false,
+  "1UCD_A": false,
+  "1UF8_A": false,
+  "1UM0_A": false,
+  "1UVT_H": true,
+  "1V0Y_A": true,
+  "1V3S_A": true,
+  "1VCU_A": false,
+  "1VH3_A": false,
+  "1VPS_B": false,
+  "1WNZ_A": false,
+  "1WOP_A": false,
+  "1WQ1_G": false,
+  "1X2B_A": false,
+  "1X55_A": false,
+  "1X6U_A": false,
+  "1X7P_A": false,
+  "1XDH_A": true,
+  "1XNY_A": false,
+  "1XPY_C": false,
+  "1XQP_A": false,
+  "1XTB_A": false,
+  "1XVT_A": false,
+  "1XWQ_A": false,
+  "1XZ8_A": false,
+  "1Y2V_A": false,
+  "1Y30_A": false,
+  "1Y3I_A": false,
+  "1YBU_A": false,
+  "1YDS_E": true,
+  "1YDT_E": true,
+  "1YFR_A": false,
+  "1YTJ_A": false,
+  "1YTM_A": false,
+  "1ZAJ_A": false,
+  "1ZDF_A": false,
+  "1ZNZ_A": false,
+  "1ZT9_A": true,
+  "1ZU0_A": false,
+  "2AHW_A": false,
+  "2ART_A": false,
+  "2ATE_A": false,
+  "2B3D_A": false,
+  "2B99_A": false,
+  "2BAW_A": true,
+  "2BBW_A": false,
+  "2BOG_X": false,
+  "2C6Z_A": true,
+  "2C96_A": false,
+  "2CHT_F": false,
+  "2CHZ_A": false,
+  "2CSN_A": false,
+  "2CWH_B": false,
+  "2CX8_A": false,
+  "2D29_A": true,
+  "2DKC_A": false,
+  "2DPT_A": false,
+  "2DTT_B": false,
+  "2DVE_A": true,
+  "2DYA_B": true,
+  "2DZB_A": true,
+  "2E0N_B": false,
+  "2E1T_A": false,
+  "2E3R_A": true,
+  "2E5M_A": true,
+  "2E6U_X": false,
+  "2E9Z_A": false,
+  "2ED4_A": false,
+  "2F9W_A": false,
+  "2FA0_A": false,
+  "2FHJ_A": false,
+  "2FK8_A": true,
+  "2FSG_A": false,
+  "2FV0_A": false,
+  "2FZS_B": true,
+  "2G25_A": false,
+  "2G97_A": false,
+  "2GFX_A": true,
+  "2GGA_A": true,
+  "2GJ5_A": true,
+  "2GTE_A": false,
+  "2GWH_A": true,
+  "2GZ3_A": false,
+  "2HBL_A": false,
+  "2HIX_A": false,
+  "2HK1_A": false,
+  "2HL0_A": false,
+  "2HOB_A": true,
+  "2HXM_A": false,
+  "2HZQ_A": false,
+  "2I4N_B": false,
+  "2I56_A": false,
+  "2IHZ_A": false,
+  "2IOA_A": false,
+  "2IRX_A": true,
+  "2IXL_A": false,
+  "2J4E_B": false,
+  "2J72_B": false,
+  "2J8Y_A": false,
+  "2JBT_A": false,
+  "2JGV_D": true,
+  "2NTY_C": true,
+  "2OAL_B": true,
+  "2OEC_B": false,
+  "2OVD_A": false,
+  "2PKN_A": false,
+  "2Q6V_A": false,
+  "2Q71_A": false,
+  "2QEH_A": false,
+  "2QO9_A": true,
+  "2QTT_A": true,
+  "2QV7_A": false,
+  "2QWI_A": false,
+  "2QYQ_A": false,
+  "2QZZ_A": false,
+  "2R68_A": false,
+  "2R7A_A": true,
+  "2RFH_A": false,
+  "2RJC_A": true,
+  "2RK2_A": false,
+  "2RKM_A": true,
+  "2ROY_A": false,
+  "2UYQ_A": false,
+  "2V8L_A": false,
+  "2VAQ_A": false,
+  "2VAR_A": false,
+  "2VCJ_A": true,
+  "2VFC_A": false,
+  "2VFL_A": false,
+  "2VKM_A": true,
+  "2VU9_A": true,
+  "2W1A_C": false,
+  "2WN7_A": false,
+  "2WVA_A": true,
+  "2WZM_A": false,
+  "2X4O_A": true,
+  "2X60_A": false,
+  "2YW2_A": false,
+  "2YW9_D": true,
+  "2YWC_A": true,
+  "2YYU_B": false,
+  "2Z09_A": true,
+  "2Z0X_A": false,
+  "2Z1S_A": false,
+  "2ZA1_A": false,
+  "2ZAS_A": false,
+  "2ZCP_A": true,
+  "2ZDQ_A": true,
+  "2ZGM_B": true,
+  "2ZGZ_A": true,
+  "2ZHZ_B": false,
+  "2ZJA_A": false,
+  "2ZU3_A": true,
+  "3A0T_A": false,
+  "3A2S_X": false,
+  "3A5R_A": true,
+  "3AAQ_A": true,
+  "3ADP_A": false,
+  "3B3F_A": true,
+  "3B4Y_A": false,
+  "3B6A_A": false,
+  "3BAZ_A": false,
+  "3BTS_B": false,
+  "3BYN_A": false,
+  "3C2F_A": false,
+  "3CAG_A": false,
+  "3CGY_A": false,
+  "3CPA_A": false,
+  "3CRR_A": false,
+  "3CT5_A": false,
+  "3CWK_A": true,
+  "3CXI_A": false,
+  "3D1G_A": true,
+  "3D4P_A": false,
+  "3DSR_A": false,
+  "3DU4_A": true,
+  "3DUW_A": false,
+  "3DWR_A": true,
+  "3DZL_B": false,
+  "3E3S_A": true,
+  "3EFV_A": false,
+  "3EJ0_A": false,
+  "3EK5_A": false,
+  "3ERG_A": false,
+  "3ERK_A": true,
+  "3EXS_A": false,
+  "3F1K_A": false,
+  "3F47_A": true,
+  "3FTF_A": true,
+  "3FWR_A": false,
+  "3G1X_A": false,
+  "3GD9_A": false,
+  "3GDL_A": true,
+  "3GH6_A": false,
+  "3GID_A": true,
+  "3GPL_A": false,
+  "3GPO_A": false,
+  "3GQK_A": false,
+  "3H18_A": false,
+  "3H2K_A": false,
+  "3H39_A": false,
+  "3H72_A": false,
+  "3HIT_A": false,
+  "3HIY_A": false,
+  "3HP8_A": false,
+  "3HPI_A": true,
+  "3HVL_A": false,
+  "3HVO_A": false,
+  "3I0D_A": true,
+  "3I6C_A": true,
+  "3I8X_A": false,
+  "3IDO_A": false,
+  "3IES_A": true,
+  "3IIQ_A": true,
+  "3IN1_A": false,
+  "3JYN_A": true,
+  "3KAK_A": false,
+  "3KBN_A": false,
+  "3KDI_A": false,
+  "3KJG_A": true,
+  "3KP5_A": false,
+  "3KU1_A": false,
+  "3KV8_A": false,
+  "3LBZ_A": true,
+  "3LDK_A": false,
+  "3LL3_A": false,
+  "3LZZ_A": false,
+  "3M4E_A": false,
+  "3MAN_A": false,
+  "3MAQ_A": false,
+  "3NK7_A": false,
+  "3STD_A": false,
+  "4F10_A": false,
+  "4STD_A": false,
+  "5GAL_B": true,
+  "5STD_A": false,
+  "5TLN_A": true,
+  "7DFR_A": true,
+  "7EST_E": true,
+  "830C_A": true,
+  "966C_A": true
+ },
+ "witness_blob": {
+  "148L_E": [
+   "BLOB__5I0N_A"
+  ],
+  "1A26_A": [
+   "BLOB__4GV4_A"
+  ],
+  "1A2K_C": [
+   "BLOB__1BYU_B"
+  ],
+  "1A4K_H": [
+   "BLOB__5DK3_B"
+  ],
+  "1A7X_A": [
+   "BLOB__8XI9_A"
+  ],
+  "1A8T_A": [
+   "BLOB__8HY6_B"
+  ],
+  "1AFK_A": [
+   "BLOB__9CSN_A",
+   "BLOB__9RAN_A"
+  ],
+  "1ARC_A": [
+   "BLOB__4NSY_B"
+  ],
+  "1ATL_A": [
+   "BLOB__1R55_A"
+  ],
+  "1B8U_A": [
+   "BLOB__4UUN_B"
+  ],
+  "1BLC_A": [
+   "BLOB__1GHP_A"
+  ],
+  "1BNW_A": [
+   "BLOB__7O48_B"
+  ],
+  "1BQ3_A": [
+   "BLOB__7THI_A"
+  ],
+  "1BQO_B": [
+   "BLOB__1SLM_A"
+  ],
+  "1BR6_A": [
+   "BLOB__4MX1_A"
+  ],
+  "1BS1_A": [
+   "BLOB__6NVF_C"
+  ],
+  "1BSV_A": [
+   "BLOB__7CXT_B"
+  ],
+  "1BXQ_A": [
+   "BLOB__9RG6_A"
+  ],
+  "1BZY_A": [
+   "BLOB__3OZF_B"
+  ],
+  "1C1H_A": [
+   "BLOB__9KTB_A"
+  ],
+  "1C3J_A": [
+   "BLOB__1SXQ_B"
+  ],
+  "1C5I_A": [
+   "BLOB__6KKA_B"
+  ],
+  "1CET_A": [
+   "BLOB__1PZG_B",
+   "BLOB__30IZ_D"
+  ],
+  "1CH8_A": [
+   "BLOB__2GCQ_A"
+  ],
+  "1CIM_A": [
+   "BLOB__7O48_B"
+  ],
+  "1CQF_B": [
+   "BLOB__7VHF_F"
+  ],
+  "1D3P_B": [
+   "BLOB__5EDM_A"
+  ],
+  "1D4P_B": [
+   "BLOB__5EDM_A"
+  ],
+  "1DCP_A": [
+   "BLOB__1DCP_H"
+  ],
+  "1DDT_A": [
+   "BLOB__1MDT_B"
+  ],
+  "1E3V_A": [
+   "BLOB__6UCY_B"
+  ],
+  "1E4G_T": [
+   "BLOB__4A2B_A"
+  ],
+  "1EFY_A": [
+   "BLOB__4GV4_A"
+  ],
+  "1EIN_A": [
+   "BLOB__6QPR_A"
+  ],
+  "1ESW_A": [
+   "BLOB__5CSY_B"
+  ],
+  "1ETR_H": [
+   "BLOB__5EDM_A"
+  ],
+  "1ETT_H": [
+   "BLOB__5EDM_A"
+  ],
+  "1EVE_A": [
+   "BLOB__4FNM_A"
+  ],
+  "1EX8_A": [
+   "BLOB__8SK1_A"
+  ],
+  "1EXA_A": [
+   "BLOB__3ILZ_A"
+  ],
+  "1EYR_A": [
+   "BLOB__6IFD_B"
+  ],
+  "1EZQ_A": [
+   "BLOB__5EDM_A"
+  ],
+  "1F0T_A": [
+   "BLOB__6O1G_A"
+  ],
+  "1F4E_A": [
+   "BLOB__7F3Y_A"
+  ],
+  "1F4F_A": [
+   "BLOB__7F3Y_A"
+  ],
+  "1F4G_A": [
+   "BLOB__7F3Y_A"
+  ],
+  "1F7B_A": [
+   "BLOB__2WNZ_A"
+  ],
+  "1F8G_A": [
+   "BLOB__2OOR_A"
+  ],
+  "1FCV_A": [
+   "BLOB__2ATM_A"
+  ],
+  "1FFQ_A": [
+   "BLOB__3ARY_A"
+  ],
+  "1FJS_A": [
+   "BLOB__5EDM_A"
+  ],
+  "1FK6_A": [
+   "BLOB__1FK5_A"
+  ],
+  "1FKG_A": [
+   "BLOB__8XI9_A"
+  ],
+  "1FOA_A": [
+   "BLOB__2APC_A"
+  ],
+  "1FQO_A": [
+   "BLOB__5HJ5_B"
+  ],
+  "1G4O_A": [
+   "BLOB__7O48_B"
+  ],
+  "1G6C_A": [
+   "BLOB__1G69_B"
+  ],
+  "1G97_A": [
+   "BLOB__3DJ4_A"
+  ],
+  "1GOQ_A": [
+   "BLOB__1V6X_B"
+  ],
+  "1GOY_A": [
+   "BLOB__2C4B_B"
+  ],
+  "1GSA_A": [
+   "BLOB__1GSA_A"
+  ],
+  "1GWM_A": [
+   "BLOB__1GWM_A"
+  ],
+  "1GWX_A": [
+   "BLOB__8HUM_A"
+  ],
+  "1H0S_A": [
+   "BLOB__2C4W_A"
+  ],
+  "1H1P_A": [
+   "BLOB__8H59_A"
+  ],
+  "1H1S_A": [
+   "BLOB__8H59_A"
+  ],
+  "1H9U_A": [
+   "BLOB__1G2N_A"
+  ],
+  "1HDQ_A": [
+   "BLOB__2BOA_B"
+  ],
+  "1HNJ_A": [
+   "BLOB__5V0P_B"
+  ],
+  "1HPV_A": [
+   "BLOB__4Q5M_A"
+  ],
+  "1HTF_A": [
+   "BLOB__4Q5M_A"
+  ],
+  "1I1H_A": [
+   "BLOB__5N0G_A"
+  ],
+  "1I7L_A": [
+   "BLOB__1I7L_B"
+  ],
+  "1I8Z_A": [
+   "BLOB__7O48_B"
+  ],
+  "1IF7_A": [
+   "BLOB__7O48_B"
+  ],
+  "1IXN_A": [
+   "BLOB__3O6D_A"
+  ],
+  "1J8R_A": [
+   "BLOB__4Z3G_B"
+  ],
+  "1J9K_A": [
+   "BLOB__4XER_A"
+  ],
+  "1JCG_A": [
+   "BLOB__7BVY_A"
+  ],
+  "1JCL_B": [
+   "BLOB__1JCL_A"
+  ],
+  "1JIE_A": [
+   "BLOB__4IAG_A"
+  ],
+  "1JKK_A": [
+   "BLOB__9AY7_B",
+   "BLOB__9VHW_A"
+  ],
+  "1JQ3_A": [
+   "BLOB__3ANX_B"
+  ],
+  "1JSV_A": [
+   "BLOB__8H59_A"
+  ],
+  "1K0N_A": [
+   "BLOB__4K0N_A"
+  ],
+  "1K1J_A": [
+   "BLOB__6O1G_A"
+  ],
+  "1K22_H": [
+   "BLOB__5EDM_A"
+  ],
+  "1K3Y_A": [
+   "BLOB__1GNE_A"
+  ],
+  "1K54_A": [
+   "BLOB__6HOO_B"
+  ],
+  "1K7E_A": [
+   "BLOB__7LKL_A"
+  ],
+  "1K7F_A": [
+   "BLOB__7LKL_A"
+  ],
+  "1KAQ_A": [
+   "BLOB__1K4M_C"
+  ],
+  "1KGZ_B": [
+   "BLOB__5C2L_A"
+  ],
+  "1KHR_D": [
+   "BLOB__4HUS_A"
+  ],
+  "1KPE_B": [
+   "BLOB__3N1S_J"
+  ],
+  "1KV1_A": [
+   "BLOB__8H59_A"
+  ],
+  "1KV2_A": [
+   "BLOB__8H59_A"
+  ],
+  "1KWC_B": [
+   "BLOB__2WL9_A"
+  ],
+  "1L8G_A": [
+   "BLOB__8S01_A"
+  ],
+  "1LBY_A": [
+   "BLOB__6B62_B"
+  ],
+  "1LLO_A": [
+   "BLOB__1OM0_A"
+  ],
+  "1LLR_D": [
+   "BLOB__7LVB_F"
+  ],
+  "1LQD_B": [
+   "BLOB__5EDM_A"
+  ],
+  "1LTZ_A": [
+   "BLOB__3TCY_A"
+  ],
+  "1LXM_A": [
+   "BLOB__1OJM_A"
+  ],
+  "1LZS_A": [
+   "BLOB__1LMT_A"
+  ],
+  "1M48_A": [
+   "BLOB__1M48_B"
+  ],
+  "1MBZ_A": [
+   "BLOB__1MB9_B"
+  ],
+  "1MKA_A": [
+   "BLOB__7BKA_E"
+  ],
+  "1MMB_A": [
+   "BLOB__1SLM_A"
+  ],
+  "1MNC_A": [
+   "BLOB__1SLM_A"
+  ],
+  "1MQ5_A": [
+   "BLOB__5EDM_A"
+  ],
+  "1MQ6_A": [
+   "BLOB__5EDM_A"
+  ],
+  "1MXI_A": [
+   "BLOB__3N4K_A"
+  ],
+  "1N07_A": [
+   "BLOB__1N08_B"
+  ],
+  "1NDI_A": [
+   "BLOB__4EYW_B"
+  ],
+  "1NHU_A": [
+   "BLOB__1YVF_A"
+  ],
+  "1NHV_A": [
+   "BLOB__1YVF_A"
+  ],
+  "1NMK_A": [
+   "BLOB__3ICI_A"
+  ],
+  "1NZ7_A": [
+   "BLOB__8S01_A"
+  ],
+  "1O86_A": [
+   "BLOB__9W78_C"
+  ],
+  "1OF8_B": [
+   "BLOB__5DCE_D"
+  ],
+  "1OGK_B": [
+   "BLOB__2YB0_E"
+  ],
+  "1OHR_A": [
+   "BLOB__4Q5M_A"
+  ],
+  "1ONH_A": [
+   "BLOB__9EIM_A"
+  ],
+  "1OW3_B": [
+   "BLOB__5C2K_A"
+  ],
+  "1OXM_A": [
+   "BLOB__1XZM_A"
+  ],
+  "1P4N_A": [
+   "BLOB__7Z5Z_A"
+  ],
+  "1P5R_A": [
+   "BLOB__2VJK_B"
+  ],
+  "1P77_A": [
+   "BLOB__3O8Q_B"
+  ],
+  "1PFK_A": [
+   "BLOB__5XZA_A"
+  ],
+  "1PKK_B": [
+   "BLOB__2HXD_A"
+  ],
+  "1PNF_A": [
+   "BLOB__1PNF_A"
+  ],
+  "1PPC_E": [
+   "BLOB__6O1G_A"
+  ],
+  "1PPH_E": [
+   "BLOB__6O1G_A"
+  ],
+  "1PW1_A": [
+   "BLOB__1HVB_A"
+  ],
+  "1Q51_A": [
+   "BLOB__1RJM_B"
+  ],
+  "1Q8J_A": [
+   "BLOB__9CBR_A"
+  ],
+  "1QBU_A": [
+   "BLOB__4Q5M_A"
+  ],
+  "1QHI_A": [
+   "BLOB__1P6X_A"
+  ],
+  "1QJI_A": [
+   "BLOB__7AQ1_B"
+  ],
+  "1QL9_A": [
+   "BLOB__6O1G_A"
+  ],
+  "1QTI_A": [
+   "BLOB__4FNM_A"
+  ],
+  "1R09_1": [
+   "BLOB__9MXC_A"
+  ],
+  "1R15_A": [
+   "BLOB__7VKE_A"
+  ],
+  "1RI1_A": [
+   "BLOB__9MG5_A"
+  ],
+  "1RN8_A": [
+   "BLOB__1SEH_A"
+  ],
+  "1RSD_A": [
+   "BLOB__2NM3_A"
+  ],
+  "1RZU_A": [
+   "BLOB__1RZU_B"
+  ],
+  "1S3F_A": [
+   "BLOB__1S2I_C"
+  ],
+  "1S7L_A": [
+   "BLOB__3R9G_A"
+  ],
+  "1SBY_A": [
+   "BLOB__1SBY_B"
+  ],
+  "1SQF_A": [
+   "BLOB__1SQF_A"
+  ],
+  "1STH_A": [
+   "BLOB__9C11_B"
+  ],
+  "1SVW_A": [
+   "BLOB__7SZS_A"
+  ],
+  "1SWK_A": [
+   "BLOB__6S4Q_B"
+  ],
+  "1SZJ_G": [
+   "BLOB__3IDS_D"
+  ],
+  "1TEI_A": [
+   "BLOB__8ZE7_A"
+  ],
+  "1THE_A": [
+   "BLOB__1JQP_A"
+  ],
+  "1TJW_A": [
+   "BLOB__6RX8_A"
+  ],
+  "1TKY_A": [
+   "BLOB__6VU9_A"
+  ],
+  "1TXC_A": [
+   "BLOB__4GY9_A"
+  ],
+  "1TYW_A": [
+   "BLOB__2VFP_A"
+  ],
+  "1U72_A": [
+   "BLOB__3ROA_B"
+  ],
+  "1U7Z_A": [
+   "BLOB__8OWR_B"
+  ],
+  "1UAM_A": [
+   "BLOB__8B1N_A"
+  ],
+  "1UCD_A": [
+   "BLOB__1VD1_A"
+  ],
+  "1UF8_A": [
+   "BLOB__1UF5_B"
+  ],
+  "1UM0_A": [
+   "BLOB__1UM0_D"
+  ],
+  "1UVT_H": [
+   "BLOB__5EDM_A"
+  ],
+  "1V0Y_A": [
+   "BLOB__2ZE9_A"
+  ],
+  "1V3S_A": [
+   "BLOB__7P50_A"
+  ],
+  "1VCU_A": [
+   "BLOB__2F27_B"
+  ],
+  "1VH3_A": [
+   "BLOB__3DUV_B"
+  ],
+  "1VPS_B": [
+   "BLOB__5CPW_D"
+  ],
+  "1WNZ_A": [
+   "BLOB__8WO3_A"
+  ],
+  "1WOP_A": [
+   "BLOB__1WOR_A"
+  ],
+  "1WQ1_G": [
+   "BLOB__8BOS_G"
+  ],
+  "1X2B_A": [
+   "BLOB__1X2E_A"
+  ],
+  "1X55_A": [
+   "BLOB__3NEM_B"
+  ],
+  "1X6U_A": [
+   "BLOB__1G7V_A"
+  ],
+  "1X7P_A": [
+   "BLOB__9H1K_A"
+  ],
+  "1XDH_A": [
+   "BLOB__3SFC_B"
+  ],
+  "1XNY_A": [
+   "BLOB__3IB9_B"
+  ],
+  "1XPY_C": [
+   "BLOB__3MWC_A"
+  ],
+  "1XQP_A": [
+   "BLOB__1XQP_A"
+  ],
+  "1XTB_A": [
+   "BLOB__3PR3_A"
+  ],
+  "1XVT_A": [
+   "BLOB__1XVT_A"
+  ],
+  "1XWQ_A": [
+   "BLOB__1H12_A"
+  ],
+  "1XZ8_A": [
+   "BLOB__4P86_A"
+  ],
+  "1Y2V_A": [
+   "BLOB__1Y2X_D"
+  ],
+  "1Y30_A": [
+   "BLOB__1Y30_B"
+  ],
+  "1Y3I_A": [
+   "BLOB__7QVS_A"
+  ],
+  "1YBU_A": [
+   "BLOB__1YBU_D"
+  ],
+  "1YDS_E": [
+   "BLOB__5DZC_A",
+   "BLOB__7AKG_A"
+  ],
+  "1YDT_E": [
+   "BLOB__5DZC_A",
+   "BLOB__7AKG_A"
+  ],
+  "1YFR_A": [
+   "BLOB__1YFR_B"
+  ],
+  "1YTJ_A": [
+   "BLOB__4Q5M_A"
+  ],
+  "1YTM_A": [
+   "BLOB__1OS1_A"
+  ],
+  "1ZAJ_A": [
+   "BLOB__1ZAI_D"
+  ],
+  "1ZDF_A": [
+   "BLOB__3U2V_B"
+  ],
+  "1ZNZ_A": [
+   "BLOB__9JAF_A",
+   "BLOB__9UDJ_B"
+  ],
+  "1ZT9_A": [
+   "BLOB__6ELF_A"
+  ],
+  "1ZU0_A": [
+   "BLOB__7EBI_A"
+  ],
+  "2ART_A": [
+   "BLOB__2C8M_C"
+  ],
+  "2ATE_A": [
+   "BLOB__4YCB_B"
+  ],
+  "2B3D_A": [
+   "BLOB__2B3D_A"
+  ],
+  "2BAW_A": [
+   "BLOB__8HUM_A"
+  ],
+  "2BBW_A": [
+   "BLOB__4MKH_A"
+  ],
+  "2BOG_X": [
+   "BLOB__1UOZ_A"
+  ],
+  "2C6Z_A": [
+   "BLOB__7ULX_B"
+  ],
+  "2C96_A": [
+   "BLOB__5M7P_A"
+  ],
+  "2CHT_F": [
+   "BLOB__3ZP7_F"
+  ],
+  "2CHZ_A": [
+   "BLOB__4JPS_A"
+  ],
+  "2CSN_A": [
+   "BLOB__9NZL_A"
+  ],
+  "2CWH_B": [
+   "BLOB__2CWF_B"
+  ],
+  "2D29_A": [
+   "BLOB__7S7G_A"
+  ],
+  "2DKC_A": [
+   "BLOB__2DKD_A"
+  ],
+  "2DPT_A": [
+   "BLOB__2Z3P_A"
+  ],
+  "2DTT_B": [
+   "BLOB__2DTT_E"
+  ],
+  "2DYA_B": [
+   "BLOB__4DZ6_D"
+  ],
+  "2DZB_A": [
+   "BLOB__1AJ0_A"
+  ],
+  "2E0N_B": [
+   "BLOB__2E0N_B"
+  ],
+  "2E1T_A": [
+   "BLOB__7DEX_A"
+  ],
+  "2E3R_A": [
+   "BLOB__3H3R_A"
+  ],
+  "2E5M_A": [
+   "BLOB__6C0E_A"
+  ],
+  "2E6U_X": [
+   "BLOB__2E6U_X"
+  ],
+  "2E9Z_A": [
+   "BLOB__4WYW_A"
+  ],
+  "2ED4_A": [
+   "BLOB__3PFT_B"
+  ],
+  "2F9W_A": [
+   "BLOB__2F9W_B"
+  ],
+  "2FA0_A": [
+   "BLOB__2P8U_B"
+  ],
+  "2FK8_A": [
+   "BLOB__6BQC_A"
+  ],
+  "2FSG_A": [
+   "BLOB__4YS0_A"
+  ],
+  "2FZS_B": [
+   "BLOB__9JOP_L"
+  ],
+  "2G97_A": [
+   "BLOB__4L4L_B"
+  ],
+  "2GFX_A": [
+   "BLOB__2IX4_B"
+  ],
+  "2GGA_A": [
+   "BLOB__2PQD_A"
+  ],
+  "2GJ5_A": [
+   "BLOB__7KP5_AA1"
+  ],
+  "2GTE_A": [
+   "BLOB__4F7F_D",
+   "BLOB__8C6E_A"
+  ],
+  "2GWH_A": [
+   "BLOB__8K9Y_A"
+  ],
+  "2GZ3_A": [
+   "BLOB__4R5H_A"
+  ],
+  "2HBL_A": [
+   "BLOB__2HBK_A"
+  ],
+  "2HIX_A": [
+   "BLOB__8VZL_A"
+  ],
+  "2HK1_A": [
+   "BLOB__4Q7I_A"
+  ],
+  "2HL0_A": [
+   "BLOB__3PD2_A"
+  ],
+  "2HOB_A": [
+   "BLOB__23MI_B"
+  ],
+  "2HXM_A": [
+   "BLOB__3CXM_A"
+  ],
+  "2HZQ_A": [
+   "BLOB__8WB2_A"
+  ],
+  "2I4N_B": [
+   "BLOB__8W8L_A"
+  ],
+  "2IHZ_A": [
+   "BLOB__2Z4T_A"
+  ],
+  "2IOA_A": [
+   "BLOB__2IO9_B"
+  ],
+  "2IRX_A": [
+   "BLOB__6SA0_D"
+  ],
+  "2IXL_A": [
+   "BLOB__1NYW_B"
+  ],
+  "2J8Y_A": [
+   "BLOB__2J8Y_D"
+  ],
+  "2JGV_D": [
+   "BLOB__2JG1_B"
+  ],
+  "2NTY_C": [
+   "BLOB__2WKR_A"
+  ],
+  "2OAL_B": [
+   "BLOB__9LMJ_B"
+  ],
+  "2OEC_B": [
+   "BLOB__7Q32_BBB"
+  ],
+  "2PKN_A": [
+   "BLOB__6C9R_B"
+  ],
+  "2Q71_A": [
+   "BLOB__1R3Q_A"
+  ],
+  "2QEH_A": [
+   "BLOB__2QEH_A"
+  ],
+  "2QO9_A": [
+   "BLOB__7KJC_A"
+  ],
+  "2QTT_A": [
+   "BLOB__3LGS_C"
+  ],
+  "2QV7_A": [
+   "BLOB__4WER_A"
+  ],
+  "2QWI_A": [
+   "BLOB__9GQX_B"
+  ],
+  "2QYQ_A": [
+   "BLOB__2QYQ_A"
+  ],
+  "2QZZ_A": [
+   "BLOB__7CSA_D"
+  ],
+  "2R7A_A": [
+   "BLOB__2R79_A"
+  ],
+  "2RFH_A": [
+   "BLOB__2BOA_B"
+  ],
+  "2RJC_A": [
+   "BLOB__3F70_B"
+  ],
+  "2RK2_A": [
+   "BLOB__9CUM_A"
+  ],
+  "2RKM_A": [
+   "BLOB__1B7H_A"
+  ],
+  "2ROY_A": [
+   "BLOB__1TYR_B"
+  ],
+  "2UYQ_A": [
+   "BLOB__6ID6_A"
+  ],
+  "2V8L_A": [
+   "BLOB__2V8M_D"
+  ],
+  "2VAQ_A": [
+   "BLOB__6ZEA_A"
+  ],
+  "2VAR_A": [
+   "BLOB__3GBU_D"
+  ],
+  "2VCJ_A": [
+   "BLOB__5TVX_B"
+  ],
+  "2VFC_A": [
+   "BLOB__8K56_B"
+  ],
+  "2VFL_A": [
+   "BLOB__2VFK_A"
+  ],
+  "2VKM_A": [
+   "BLOB__4JPC_A"
+  ],
+  "2VU9_A": [
+   "BLOB__1FV3_B"
+  ],
+  "2WN7_A": [
+   "BLOB__5H04_A"
+  ],
+  "2WVA_A": [
+   "BLOB__5TMA_A"
+  ],
+  "2WZM_A": [
+   "BLOB__4PMJ_A"
+  ],
+  "2X4O_A": [
+   "BLOB__9C6X_A"
+  ],
+  "2X60_A": [
+   "BLOB__2X65_B"
+  ],
+  "2YW2_A": [
+   "BLOB__2YS6_A"
+  ],
+  "2YW9_D": [
+   "BLOB__1D7O_A",
+   "BLOB__8OTN_B"
+  ],
+  "2YWC_A": [
+   "BLOB__2VXO_B"
+  ],
+  "2YYU_B": [
+   "BLOB__1EIX_C"
+  ],
+  "2Z0X_A": [
+   "BLOB__2Z0X_A"
+  ],
+  "2ZA1_A": [
+   "BLOB__3BPW_A"
+  ],
+  "2ZAS_A": [
+   "BLOB__9W11_B"
+  ],
+  "2ZCP_A": [
+   "BLOB__4E9U_A"
+  ],
+  "2ZDQ_A": [
+   "BLOB__1EHI_A"
+  ],
+  "2ZGM_B": [
+   "BLOB__3AFK_A"
+  ],
+  "2ZGZ_A": [
+   "BLOB__4A62_B"
+  ],
+  "2ZHZ_B": [
+   "BLOB__3CI1_A"
+  ],
+  "2ZU3_A": [
+   "BLOB__3ZVE_A"
+  ],
+  "3A0T_A": [
+   "BLOB__6RH7_A"
+  ],
+  "3A5R_A": [
+   "BLOB__2D52_A"
+  ],
+  "3AAQ_A": [
+   "BLOB__4BVP_B"
+  ],
+  "3ADP_A": [
+   "BLOB__3ADP_A"
+  ],
+  "3B3F_A": [
+   "BLOB__9I9U_A"
+  ],
+  "3B4Y_A": [
+   "BLOB__3B4Y_B"
+  ],
+  "3B6A_A": [
+   "BLOB__3B6C_B"
+  ],
+  "3BAZ_A": [
+   "BLOB__2P9C_A"
+  ],
+  "3BYN_A": [
+   "BLOB__3OM2_A"
+  ],
+  "3C2F_A": [
+   "BLOB__7XGL_A"
+  ],
+  "3CGY_A": [
+   "BLOB__1ID0_A"
+  ],
+  "3CPA_A": [
+   "BLOB__2BOA_B"
+  ],
+  "3CRR_A": [
+   "BLOB__3CRR_A"
+  ],
+  "3CWK_A": [
+   "BLOB__7RY5_BBB"
+  ],
+  "3CXI_A": [
+   "BLOB__1Y6O_B"
+  ],
+  "3D1G_A": [
+   "BLOB__6E8E_A"
+  ],
+  "3D4P_A": [
+   "BLOB__9QYK_B"
+  ],
+  "3DSR_A": [
+   "BLOB__5BN3_B"
+  ],
+  "3DU4_A": [
+   "BLOB__9CF4_B"
+  ],
+  "3DUW_A": [
+   "BLOB__5N5D_A"
+  ],
+  "3DZL_B": [
+   "BLOB__3JUM_B"
+  ],
+  "3E3S_A": [
+   "BLOB__9FX4_A"
+  ],
+  "3EFV_A": [
+   "BLOB__4YWU_B",
+   "BLOB__6MVS_A"
+  ],
+  "3EJ0_A": [
+   "BLOB__3EJ2_A"
+  ],
+  "3EK5_A": [
+   "BLOB__2BNE_B"
+  ],
+  "3ERG_A": [
+   "BLOB__3IBH_A"
+  ],
+  "3ERK_A": [
+   "BLOB__8H59_A"
+  ],
+  "3EXS_A": [
+   "BLOB__1XBY_B"
+  ],
+  "3F47_A": [
+   "BLOB__3F46_A"
+  ],
+  "3FTF_A": [
+   "BLOB__8X46_B"
+  ],
+  "3G1X_A": [
+   "BLOB__1DVJ_A"
+  ],
+  "3GDL_A": [
+   "BLOB__8U0Z_A"
+  ],
+  "3GID_A": [
+   "BLOB__9UHR_A"
+  ],
+  "3GPO_A": [
+   "BLOB__9YHE_C"
+  ],
+  "3GQK_A": [
+   "BLOB__3SUC_A"
+  ],
+  "3H72_A": [
+   "BLOB__6QZH_A"
+  ],
+  "3HIT_A": [
+   "BLOB__4MX1_A"
+  ],
+  "3HIY_A": [
+   "BLOB__3HIY_B"
+  ],
+  "3HP8_A": [
+   "BLOB__3HP8_B"
+  ],
+  "3HPI_A": [
+   "BLOB__7CY5_A"
+  ],
+  "3HVL_A": [
+   "BLOB__6HTY_B"
+  ],
+  "3HVO_A": [
+   "BLOB__1YVF_A"
+  ],
+  "3I0D_A": [
+   "BLOB__6GX2_A"
+  ],
+  "3I6C_A": [
+   "BLOB__2ZQV_A"
+  ],
+  "3I8X_A": [
+   "BLOB__3TAH_B"
+  ],
+  "3IDO_A": [
+   "BLOB__1D2A_B"
+  ],
+  "3IES_A": [
+   "BLOB__5KYT_B"
+  ],
+  "3IIQ_A": [
+   "BLOB__1B12_A"
+  ],
+  "3JYN_A": [
+   "BLOB__3QWB_D"
+  ],
+  "3KAK_A": [
+   "BLOB__1M0W_A"
+  ],
+  "3KBN_A": [
+   "BLOB__1XLL_B"
+  ],
+  "3KDI_A": [
+   "BLOB__9QK6_A"
+  ],
+  "3KJG_A": [
+   "BLOB__3KJI_B"
+  ],
+  "3KP5_A": [
+   "BLOB__3KP6_A"
+  ],
+  "3KV8_A": [
+   "BLOB__3KW1_F"
+  ],
+  "3LBZ_A": [
+   "BLOB__7ZWW_A"
+  ],
+  "3LDK_A": [
+   "BLOB__3LFI_B"
+  ],
+  "3LL3_A": [
+   "BLOB__3LL3_A"
+  ],
+  "3M4E_A": [
+   "BLOB__6U33_A"
+  ],
+  "3MAN_A": [
+   "BLOB__4Y7E_A"
+  ],
+  "3MAQ_A": [
+   "BLOB__3K57_A"
+  ],
+  "3STD_A": [
+   "BLOB__6STD_C"
+  ],
+  "4F10_A": [
+   "BLOB__1HV6_A"
+  ],
+  "4STD_A": [
+   "BLOB__6STD_C"
+  ],
+  "5GAL_B": [
+   "BLOB__3WV6_B"
+  ],
+  "5STD_A": [
+   "BLOB__6STD_C"
+  ],
+  "5TLN_A": [
+   "BLOB__2VQX_A"
+  ],
+  "7DFR_A": [
+   "BLOB__4M7U_A"
+  ],
+  "7EST_E": [
+   "BLOB__6O1G_A"
+  ],
+  "830C_A": [
+   "BLOB__1SLM_A"
+  ],
+  "966C_A": [
+   "BLOB__1FBL_A"
+  ]
+ },
+ "witness_pool7178": {
+  "148L_E": [
+   "P7178__3ODU_A"
+  ],
+  "1A7X_A": [
+   "P7178__4LAX_A"
+  ],
+  "1C5I_A": [
+   "P7178__7L1Y_A"
+  ],
+  "1D3P_B": [
+   "P7178__2B9L_A"
+  ],
+  "1D4P_B": [
+   "P7178__2B9L_A"
+  ],
+  "1ETR_H": [
+   "P7178__2B9L_A"
+  ],
+  "1ETT_H": [
+   "P7178__2B9L_A"
+  ],
+  "1EX8_A": [
+   "P7178__3MCO_A"
+  ],
+  "1EZQ_A": [
+   "P7178__2B9L_A"
+  ],
+  "1F0T_A": [
+   "P7178__2B9L_A"
+  ],
+  "1F7B_A": [
+   "P7178__6RB7_F"
+  ],
+  "1FJS_A": [
+   "P7178__2B9L_A"
+  ],
+  "1FKG_A": [
+   "P7178__4LAX_A"
+  ],
+  "1GOQ_A": [
+   "P7178__2W5F_B"
+  ],
+  "1H1P_A": [
+   "P7178__6HDP_A"
+  ],
+  "1H1S_A": [
+   "P7178__6HDP_A"
+  ],
+  "1JSV_A": [
+   "P7178__6HDP_A"
+  ],
+  "1K1J_A": [
+   "P7178__2B9L_A"
+  ],
+  "1K22_H": [
+   "P7178__2B9L_A"
+  ],
+  "1K3Y_A": [
+   "P7178__1Q4J_B",
+   "P7178__3VPQ_A",
+   "P7178__7BIA_A"
+  ],
+  "1KGZ_B": [
+   "P7178__7DSJ_A"
+  ],
+  "1KHR_D": [
+   "P7178__1KRR_C"
+  ],
+  "1KV1_A": [
+   "P7178__6HDP_A"
+  ],
+  "1KV2_A": [
+   "P7178__6HDP_A"
+  ],
+  "1LLO_A": [
+   "P7178__2UY3_A"
+  ],
+  "1LQD_B": [
+   "P7178__2B9L_A"
+  ],
+  "1MQ5_A": [
+   "P7178__2B9L_A"
+  ],
+  "1MQ6_A": [
+   "P7178__2B9L_A"
+  ],
+  "1OW3_B": [
+   "P7178__2GF0_B",
+   "P7178__2HXS_A"
+  ],
+  "1PPC_E": [
+   "P7178__2B9L_A"
+  ],
+  "1PPH_E": [
+   "P7178__2B9L_A"
+  ],
+  "1QL9_A": [
+   "P7178__2B9L_A"
+  ],
+  "1U72_A": [
+   "P7178__8CRH_A"
+  ],
+  "1UVT_H": [
+   "P7178__2B9L_A"
+  ],
+  "1XDH_A": [
+   "P7178__7RY7_A"
+  ],
+  "1YDS_E": [
+   "P7178__6U7C_A"
+  ],
+  "1YDT_E": [
+   "P7178__6U7C_A"
+  ],
+  "2CHZ_A": [
+   "P7178__6I3U_A"
+  ],
+  "2D29_A": [
+   "P7178__2Z1Q_B"
+  ],
+  "2JGV_D": [
+   "P7178__3UQD_D"
+  ],
+  "2NTY_C": [
+   "P7178__2GF0_B",
+   "P7178__2HXS_A"
+  ],
+  "2QO9_A": [
+   "P7178__4FL2_A"
+  ],
+  "2RJC_A": [
+   "P7178__6L1P_C"
+  ],
+  "2WZM_A": [
+   "P7178__5ZCM_A"
+  ],
+  "2ZAS_A": [
+   "P7178__4DOS_A"
+  ],
+  "2ZDQ_A": [
+   "P7178__8EVY_B"
+  ],
+  "3BAZ_A": [
+   "P7178__2W2L_A"
+  ],
+  "3DU4_A": [
+   "P7178__5EQC_A"
+  ],
+  "3ERK_A": [
+   "P7178__6HDP_A"
+  ],
+  "3H72_A": [
+   "P7178__4SLI_A"
+  ],
+  "3HPI_A": [
+   "P7178__5AZA_A"
+  ],
+  "5TLN_A": [
+   "P7178__7SKM_A"
+  ],
+  "7EST_E": [
+   "P7178__8S0L_A"
+  ]
+ },
+ "witness_pool7004": {
+  "148L_E": [
+   "P7004__3ODU_A"
+  ],
+  "1A7X_A": [
+   "P7004__6O49_A"
+  ],
+  "1C5I_A": [
+   "P7004__7L1Y_A"
+  ],
+  "1D3P_B": [
+   "P7004__8TYP_A"
+  ],
+  "1D4P_B": [
+   "P7004__8TYP_A"
+  ],
+  "1ETR_H": [
+   "P7004__8TYP_A"
+  ],
+  "1ETT_H": [
+   "P7004__8TYP_A"
+  ],
+  "1EX8_A": [
+   "P7004__3MCO_A"
+  ],
+  "1EZQ_A": [
+   "P7004__8TYP_A"
+  ],
+  "1F0T_A": [
+   "P7004__8S0L_A"
+  ],
+  "1F7B_A": [
+   "P7004__6RB7_F"
+  ],
+  "1FJS_A": [
+   "P7004__8TYP_A"
+  ],
+  "1FKG_A": [
+   "P7004__6O49_A"
+  ],
+  "1GOQ_A": [
+   "P7004__2W5F_B"
+  ],
+  "1H1P_A": [
+   "P7004__6HDP_A"
+  ],
+  "1H1S_A": [
+   "P7004__6HDP_A"
+  ],
+  "1JSV_A": [
+   "P7004__6HDP_A"
+  ],
+  "1K1J_A": [
+   "P7004__8S0L_A"
+  ],
+  "1K22_H": [
+   "P7004__8TYP_A"
+  ],
+  "1K3Y_A": [
+   "P7004__1Q4J_B",
+   "P7004__3VPQ_A",
+   "P7004__7BIA_A"
+  ],
+  "1KGZ_B": [
+   "P7004__7DSJ_A"
+  ],
+  "1KHR_D": [
+   "P7004__1KRR_C"
+  ],
+  "1KV1_A": [
+   "P7004__6HDP_A"
+  ],
+  "1KV2_A": [
+   "P7004__6HDP_A"
+  ],
+  "1LLO_A": [
+   "P7004__2UY3_A"
+  ],
+  "1LQD_B": [
+   "P7004__8TYP_A"
+  ],
+  "1MQ5_A": [
+   "P7004__8TYP_A"
+  ],
+  "1MQ6_A": [
+   "P7004__8TYP_A"
+  ],
+  "1OW3_B": [
+   "P7004__2GF0_B",
+   "P7004__2HXS_A"
+  ],
+  "1PPC_E": [
+   "P7004__8S0L_A"
+  ],
+  "1PPH_E": [
+   "P7004__8S0L_A"
+  ],
+  "1QL9_A": [
+   "P7004__8S0L_A"
+  ],
+  "1UVT_H": [
+   "P7004__8TYP_A"
+  ],
+  "1XDH_A": [
+   "P7004__7RY7_A"
+  ],
+  "1YDS_E": [
+   "P7004__6U7C_A"
+  ],
+  "1YDT_E": [
+   "P7004__6U7C_A"
+  ],
+  "2CHZ_A": [
+   "P7004__6I3U_A"
+  ],
+  "2D29_A": [
+   "P7004__2Z1Q_B"
+  ],
+  "2JGV_D": [
+   "P7004__3UQD_D"
+  ],
+  "2NTY_C": [
+   "P7004__2GF0_B",
+   "P7004__2HXS_A"
+  ],
+  "2QO9_A": [
+   "P7004__5JGA_A"
+  ],
+  "2RJC_A": [
+   "P7004__6L1P_C"
+  ],
+  "2ZAS_A": [
+   "P7004__4DOS_A"
+  ],
+  "3BAZ_A": [
+   "P7004__2W2L_A"
+  ],
+  "3DU4_A": [
+   "P7004__5EQC_A"
+  ],
+  "3ERK_A": [
+   "P7004__6HDP_A"
+  ],
+  "3H72_A": [
+   "P7004__4SLI_A"
+  ],
+  "3HPI_A": [
+   "P7004__5AZA_A"
+  ],
+  "5TLN_A": [
+   "P7004__7SKM_A"
+  ],
+  "7EST_E": [
+   "P7004__8S0L_A"
+  ]
+ },
+ "witness_cbtrain": {
+  "1A2K_C": [
+   "CBTRAIN__3rwo_B"
+  ],
+  "1BNW_A": [
+   "CBTRAIN__1lug_A"
+  ],
+  "1BQO_B": [
+   "CBTRAIN__1os2_B"
+  ],
+  "1BS1_A": [
+   "CBTRAIN__1byi_A"
+  ],
+  "1BXQ_A": [
+   "CBTRAIN__1dpj_A",
+   "CBTRAIN__3psg_A"
+  ],
+  "1BZY_A": [
+   "CBTRAIN__1z7g_D"
+  ],
+  "1C1H_A": [
+   "CBTRAIN__1ak1_A"
+  ],
+  "1C5I_A": [
+   "CBTRAIN__7l1z_B"
+  ],
+  "1CIM_A": [
+   "CBTRAIN__1lug_A"
+  ],
+  "1D3P_B": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1D4P_B": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1E3V_A": [
+   "CBTRAIN__4l7k_C"
+  ],
+  "1E5Q_A": [
+   "CBTRAIN__1e5l_B"
+  ],
+  "1EIN_A": [
+   "CBTRAIN__1dte_A"
+  ],
+  "1ESW_A": [
+   "CBTRAIN__1esw_A"
+  ],
+  "1ETR_H": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1ETT_H": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1EX8_A": [
+   "CBTRAIN__3hsj_A"
+  ],
+  "1EZQ_A": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1F0T_A": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1FFQ_A": [
+   "CBTRAIN__3chf_B",
+   "CBTRAIN__4wjx_A"
+  ],
+  "1FJS_A": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1FQO_A": [
+   "CBTRAIN__4r7t_C"
+  ],
+  "1G4O_A": [
+   "CBTRAIN__1lug_A"
+  ],
+  "1GOQ_A": [
+   "CBTRAIN__7k4w_A"
+  ],
+  "1GWX_A": [
+   "CBTRAIN__4n5g_B"
+  ],
+  "1H1P_A": [
+   "CBTRAIN__4ian_B",
+   "CBTRAIN__7aqb_B",
+   "CBTRAIN__7ujr_A",
+   "CBTRAIN__8h6p_A"
+  ],
+  "1H1S_A": [
+   "CBTRAIN__4ian_B",
+   "CBTRAIN__7aqb_B",
+   "CBTRAIN__7ujr_A",
+   "CBTRAIN__8h6p_A"
+  ],
+  "1H9U_A": [
+   "CBTRAIN__4n5g_B"
+  ],
+  "1I8Z_A": [
+   "CBTRAIN__1lug_A"
+  ],
+  "1IF7_A": [
+   "CBTRAIN__1lug_A"
+  ],
+  "1JCL_B": [
+   "CBTRAIN__7p75_AAA"
+  ],
+  "1JQ3_A": [
+   "CBTRAIN__2zsu_B"
+  ],
+  "1JSV_A": [
+   "CBTRAIN__4ian_B",
+   "CBTRAIN__7aqb_B",
+   "CBTRAIN__7ujr_A",
+   "CBTRAIN__8h6p_A"
+  ],
+  "1K0N_A": [
+   "CBTRAIN__1k0n_A"
+  ],
+  "1K1J_A": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1K22_H": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1K3Y_A": [
+   "CBTRAIN__6rwd_A"
+  ],
+  "1KAQ_A": [
+   "CBTRAIN__4rpi_D"
+  ],
+  "1KGZ_B": [
+   "CBTRAIN__3qr9_B"
+  ],
+  "1KHR_D": [
+   "CBTRAIN__6u9c_A"
+  ],
+  "1KPE_B": [
+   "CBTRAIN__6g9z_A"
+  ],
+  "1KV1_A": [
+   "CBTRAIN__4ian_B",
+   "CBTRAIN__7aqb_B",
+   "CBTRAIN__7ujr_A",
+   "CBTRAIN__8h6p_A"
+  ],
+  "1KV2_A": [
+   "CBTRAIN__4ian_B",
+   "CBTRAIN__7aqb_B",
+   "CBTRAIN__7ujr_A",
+   "CBTRAIN__8h6p_A"
+  ],
+  "1L8G_A": [
+   "CBTRAIN__6bn5_B"
+  ],
+  "1LQD_B": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1M48_A": [
+   "CBTRAIN__7m2g_A"
+  ],
+  "1MBZ_A": [
+   "CBTRAIN__1m1z_A"
+  ],
+  "1MKA_A": [
+   "CBTRAIN__7bhj_A"
+  ],
+  "1MMB_A": [
+   "CBTRAIN__1os2_B"
+  ],
+  "1MNC_A": [
+   "CBTRAIN__1os2_B"
+  ],
+  "1MQ5_A": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1MQ6_A": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1N07_A": [
+   "CBTRAIN__1n05_A"
+  ],
+  "1NMK_A": [
+   "CBTRAIN__2z6w_B"
+  ],
+  "1NZ7_A": [
+   "CBTRAIN__6bn5_B"
+  ],
+  "1ONH_A": [
+   "CBTRAIN__2ffy_A"
+  ],
+  "1OW3_B": [
+   "CBTRAIN__7btc_B"
+  ],
+  "1OXM_A": [
+   "CBTRAIN__1cuz_A"
+  ],
+  "1P5R_A": [
+   "CBTRAIN__1pt7_A"
+  ],
+  "1P77_A": [
+   "CBTRAIN__1p74_A"
+  ],
+  "1PFK_A": [
+   "CBTRAIN__4i36_D"
+  ],
+  "1PPC_E": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1PPH_E": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1Q51_A": [
+   "CBTRAIN__2j5i_J"
+  ],
+  "1QL9_A": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1S3F_A": [
+   "CBTRAIN__1s2l_C"
+  ],
+  "1SBY_A": [
+   "CBTRAIN__1a4u_B"
+  ],
+  "1STH_A": [
+   "CBTRAIN__1snd_B"
+  ],
+  "1SVW_A": [
+   "CBTRAIN__1sul_A"
+  ],
+  "1SWK_A": [
+   "CBTRAIN__2g5l_A"
+  ],
+  "1SZJ_G": [
+   "CBTRAIN__1dc6_A"
+  ],
+  "1THE_A": [
+   "CBTRAIN__3cbj_A"
+  ],
+  "1TYW_A": [
+   "CBTRAIN__2xc1_A"
+  ],
+  "1UVT_H": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "1V0Y_A": [
+   "CBTRAIN__7jrb_A"
+  ],
+  "1V3S_A": [
+   "CBTRAIN__2xbp_A"
+  ],
+  "1XDH_A": [
+   "CBTRAIN__1pfz_C"
+  ],
+  "1YDS_E": [
+   "CBTRAIN__2h6d_A",
+   "CBTRAIN__2qg5_D",
+   "CBTRAIN__3dfa_A",
+   "CBTRAIN__3iec_B",
+   "CBTRAIN__3nax_A",
+   "CBTRAIN__6kyq_A"
+  ],
+  "1YDT_E": [
+   "CBTRAIN__2h6d_A",
+   "CBTRAIN__2qg5_D",
+   "CBTRAIN__3dfa_A",
+   "CBTRAIN__3iec_B",
+   "CBTRAIN__3nax_A",
+   "CBTRAIN__6kyq_A"
+  ],
+  "1ZT9_A": [
+   "CBTRAIN__3ssx_R"
+  ],
+  "2BAW_A": [
+   "CBTRAIN__4n5g_B"
+  ],
+  "2C6Z_A": [
+   "CBTRAIN__2ci4_A"
+  ],
+  "2D29_A": [
+   "CBTRAIN__3eom_D"
+  ],
+  "2DVE_A": [
+   "CBTRAIN__2e64_B"
+  ],
+  "2DYA_B": [
+   "CBTRAIN__5caa_A"
+  ],
+  "2DZB_A": [
+   "CBTRAIN__1ad1_A"
+  ],
+  "2E3R_A": [
+   "CBTRAIN__2e3m_A"
+  ],
+  "2E5M_A": [
+   "CBTRAIN__1sjs_A"
+  ],
+  "2FK8_A": [
+   "CBTRAIN__2fk7_A"
+  ],
+  "2FZS_B": [
+   "CBTRAIN__3qwd_J",
+   "CBTRAIN__8i7x_C"
+  ],
+  "2GFX_A": [
+   "CBTRAIN__8cn8_C"
+  ],
+  "2GGA_A": [
+   "CBTRAIN__1rf5_D"
+  ],
+  "2GJ5_A": [
+   "CBTRAIN__6qpe_A"
+  ],
+  "2GWH_A": [
+   "CBTRAIN__1efh_B"
+  ],
+  "2HOB_A": [
+   "CBTRAIN__3f9f_A"
+  ],
+  "2IRX_A": [
+   "CBTRAIN__5op0_B"
+  ],
+  "2JGV_D": [
+   "CBTRAIN__2jgv_C"
+  ],
+  "2NTY_C": [
+   "CBTRAIN__7btc_B"
+  ],
+  "2OAL_B": [
+   "CBTRAIN__2wet_A"
+  ],
+  "2QO9_A": [
+   "CBTRAIN__1fvr_A",
+   "CBTRAIN__1vr2_A",
+   "CBTRAIN__2hyy_A",
+   "CBTRAIN__2yjr_A",
+   "CBTRAIN__3lck_A",
+   "CBTRAIN__3p08_B",
+   "CBTRAIN__3q6u_A",
+   "CBTRAIN__4f0i_A",
+   "CBTRAIN__4hzr_A",
+   "CBTRAIN__4xg2_A",
+   "CBTRAIN__5ar2_B",
+   "CBTRAIN__6xl4_C",
+   "CBTRAIN__8gw3_A"
+  ],
+  "2QTT_A": [
+   "CBTRAIN__2qsu_A"
+  ],
+  "2R7A_A": [
+   "CBTRAIN__5giz_B"
+  ],
+  "2RJC_A": [
+   "CBTRAIN__2biv_B",
+   "CBTRAIN__2r57_A",
+   "CBTRAIN__6l1i_B"
+  ],
+  "2RKM_A": [
+   "CBTRAIN__1rkm_A",
+   "CBTRAIN__8azb_A"
+  ],
+  "2VCJ_A": [
+   "CBTRAIN__5f3k_B"
+  ],
+  "2VKM_A": [
+   "CBTRAIN__3nsh_B"
+  ],
+  "2VU9_A": [
+   "CBTRAIN__1a8d_A"
+  ],
+  "2WVA_A": [
+   "CBTRAIN__2wvh_X"
+  ],
+  "2X4O_A": [
+   "CBTRAIN__3x13_A"
+  ],
+  "2YW9_D": [
+   "CBTRAIN__3oic_D",
+   "CBTRAIN__4mow_A"
+  ],
+  "2YWC_A": [
+   "CBTRAIN__2ywb_A"
+  ],
+  "2Z09_A": [
+   "CBTRAIN__1wjg_A"
+  ],
+  "2ZCP_A": [
+   "CBTRAIN__2zco_A"
+  ],
+  "2ZDQ_A": [
+   "CBTRAIN__8evv_A"
+  ],
+  "2ZGM_B": [
+   "CBTRAIN__2zgu_A"
+  ],
+  "2ZGZ_A": [
+   "CBTRAIN__1mwk_A"
+  ],
+  "2ZU3_A": [
+   "CBTRAIN__7gos_B",
+   "CBTRAIN__7wyo_B"
+  ],
+  "3A5R_A": [
+   "CBTRAIN__6l61_A"
+  ],
+  "3AAQ_A": [
+   "CBTRAIN__3aar_A"
+  ],
+  "3B3F_A": [
+   "CBTRAIN__4hc4_A",
+   "CBTRAIN__5lgr_B"
+  ],
+  "3CWK_A": [
+   "CBTRAIN__2frs_B",
+   "CBTRAIN__3p6e_A"
+  ],
+  "3D1G_A": [
+   "CBTRAIN__2xur_B"
+  ],
+  "3DU4_A": [
+   "CBTRAIN__4nog_A"
+  ],
+  "3DWR_A": [
+   "CBTRAIN__1vju_B"
+  ],
+  "3E3S_A": [
+   "CBTRAIN__1thv_A"
+  ],
+  "3ERK_A": [
+   "CBTRAIN__4ian_B",
+   "CBTRAIN__7aqb_B",
+   "CBTRAIN__7ujr_A",
+   "CBTRAIN__8h6p_A"
+  ],
+  "3F47_A": [
+   "CBTRAIN__2b0j_A"
+  ],
+  "3FTF_A": [
+   "CBTRAIN__3fut_A"
+  ],
+  "3GDL_A": [
+   "CBTRAIN__3mo7_A"
+  ],
+  "3GID_A": [
+   "CBTRAIN__4hr7_A"
+  ],
+  "3HPI_A": [
+   "CBTRAIN__5fio_B"
+  ],
+  "3I0D_A": [
+   "CBTRAIN__2y7a_B"
+  ],
+  "3I6C_A": [
+   "CBTRAIN__1f8a_B"
+  ],
+  "3IES_A": [
+   "CBTRAIN__5u95_B",
+   "CBTRAIN__5zrn_B"
+  ],
+  "3IIQ_A": [
+   "CBTRAIN__1kn9_D"
+  ],
+  "3JYN_A": [
+   "CBTRAIN__3qwa_B",
+   "CBTRAIN__4rvs_A"
+  ],
+  "3KJG_A": [
+   "CBTRAIN__3kje_A"
+  ],
+  "3LBZ_A": [
+   "CBTRAIN__6tbt_B"
+  ],
+  "5GAL_B": [
+   "CBTRAIN__4xzp_A",
+   "CBTRAIN__5t7t_A"
+  ],
+  "5TLN_A": [
+   "CBTRAIN__5un3_A"
+  ],
+  "7DFR_A": [
+   "CBTRAIN__2w9t_A",
+   "CBTRAIN__4eiz_A",
+   "CBTRAIN__4klx_A"
+  ],
+  "7EST_E": [
+   "CBTRAIN__2oqu_A",
+   "CBTRAIN__3bn9_A",
+   "CBTRAIN__3dfj_A",
+   "CBTRAIN__8g25_H"
+  ],
+  "830C_A": [
+   "CBTRAIN__1os2_B"
+  ],
+  "966C_A": [
+   "CBTRAIN__1os2_B"
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+[{"stream_name":"stderr","time":9.4224183,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.422562454,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.876778751,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.876814829,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.876819922,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.876823584,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.74427056,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.744305855,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.744309649,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.744312286,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":117.594594587,"data":"blob 7513 | Phase 251 list 7178 | Phase 266a drops 174 | pool 7004 | extra 335\n"}
+,{"stream_name":"stdout","time":117.594670151,"data":"GATE 1 PASSED  7004 + 335 = 7339; Phase 251 stored n_train_excluded = 332\n"}
+,{"stream_name":"stdout","time":137.153199661,"data":"CryptoBench chains: 942 {'train': 700, 'test': 182, 'val': 60}\n"}
+,{"stream_name":"stdout","time":137.658764549,"data":"COACH420 entries: 420 | unique PDB ids: 420 | entries with no chain letter: 0\n"}
+,{"stream_name":"stdout","time":177.173957315,"data":"COACH420 sequences recovered: 420 of 420  [0.7 min]; named chain absent for 0\n"}
+,{"stream_name":"stdout","time":177.174001995,"data":"GATE 4 PASSED -- 420 of 420 recovered and every key carries a chain letter\n"}
+,{"stream_name":"stdout","time":224.731581707,"data":"benchmark cryptic apo sequences: 98 of 98\n"}
+,{"stream_name":"stdout","time":228.287867538,"data":"R, reproducing Phase 374\n"}
+,{"stream_name":"stdout","time":251.365496096,"data":"    [R] 8319 sequences -\u003e 7512 clusters\n"}
+,{"stream_name":"stdout","time":251.365554441,"data":"  reading (b) cbtest 26 (Phase 374: 26), mismatches 0 [] | csb 73 (73), mismatches 0 []\n"}
+,{"stream_name":"stdout","time":251.365559722,"data":"  reading (a) cbtest 49 (Phase 374 reading_a: 49) | csb 82 (82)\n"}
+,{"stream_name":"stdout","time":251.365563058,"data":"GATE 3 PASSED\n"}
+,{"stream_name":"stdout","time":251.552437156,"data":"\n"}
+,{"stream_name":"stdout","time":251.552508692,"data":"blob_leak, 7513 training chains + 420 COACH420 entries\n"}
+,{"stream_name":"stdout","time":273.007916377,"data":"    [blob_leak] 7933 sequences -\u003e 7526 clusters\n"}
+,{"stream_name":"stdout","time":273.007966507,"data":"  371 of 420 COACH420 entries leaked (88.3%); 332 training chains homologous to COACH420\n"}
+,{"stream_name":"stdout","time":273.00797191,"data":"\n"}
+,{"stream_name":"stdout","time":273.007975918,"data":"pool7178_leak, 7178 training chains + 420 COACH420 entries\n"}
+,{"stream_name":"stdout","time":293.996573386,"data":"    [pool7178_leak] 7598 sequences -\u003e 7488 clusters\n"}
+,{"stream_name":"stdout","time":293.996618789,"data":"  53 of 420 COACH420 entries leaked (12.6%); 33 training chains homologous to COACH420\n"}
+,{"stream_name":"stdout","time":293.99662374,"data":"\n"}
+,{"stream_name":"stdout","time":293.996627365,"data":"pool7004_leak, 7004 training chains + 420 COACH420 entries\n"}
+,{"stream_name":"stdout","time":314.762938347,"data":"    [pool7004_leak] 7424 sequences -\u003e 7319 clusters\n"}
+,{"stream_name":"stdout","time":314.762987836,"data":"  50 of 420 COACH420 entries leaked (11.9%); 30 training chains homologous to COACH420\n"}
+,{"stream_name":"stdout","time":314.762993674,"data":"\n"}
+,{"stream_name":"stdout","time":314.76299835,"data":"cbtrain_leak, 700 training chains + 420 COACH420 entries\n"}
+,{"stream_name":"stdout","time":322.699514051,"data":"    [cbtrain_leak] 1120 sequences -\u003e 884 clusters\n"}
+,{"stream_name":"stdout","time":322.699559158,"data":"  145 of 420 COACH420 entries leaked (34.5%); 149 training chains homologous to COACH420\n"}
+,{"stream_name":"stdout","time":322.699564398,"data":"\n"}
+,{"stream_name":"stdout","time":322.699578073,"data":"  blob chains homologous to COACH420: 332  (Phase 251 excluded 332)\n"}
+,{"stream_name":"stdout","time":322.699583081,"data":"GATE 2 PASSED\n"}
+,{"stream_name":"stdout","time":322.699587989,"data":"  entries with no homolog on any training side: 45 of 420\n"}
+,{"stream_name":"stdout","time":322.699592533,"data":"  wrote /kaggle/working/phase389_flags_partial.json\n"}
+,{"stream_name":"stdout","time":322.699596789,"data":"\n"}
+,{"stream_name":"stdout","time":322.699600706,"data":"V3 COACH420 entries present in a training set as the same PDB entry: 34\n"}
+,{"stream_name":"stdout","time":322.699605066,"data":"    1DCP_A -\u003e {\"blob_leak\": [\"BLOB__1DCP_H\"]}\n"}
+,{"stream_name":"stdout","time":322.699609948,"data":"    1ESW_A -\u003e {\"cbtrain_leak\": [\"CBTRAIN__1esw_A\"]}\n"}
+,{"stream_name":"stdout","time":322.699614931,"data":"    1GSA_A -\u003e {\"blob_leak\": [\"BLOB__1GSA_A\"]}\n"}
+,{"stream_name":"stdout","time":322.699620062,"data":"    1GWM_A -\u003e {\"blob_leak\": [\"BLOB__1GWM_A\"]}\n"}
+,{"stream_name":"stdout","time":322.699624902,"data":"    1I7L_A -\u003e {\"blob_leak\": [\"BLOB__1I7L_B\"]}\n"}
+,{"stream_name":"stdout","time":322.69962943,"data":"    1JCL_B -\u003e {\"blob_leak\": [\"BLOB__1JCL_A\"]}\n"}
+,{"stream_name":"stdout","time":322.69963412,"data":"    1K0N_A -\u003e {\"cbtrain_leak\": [\"CBTRAIN__1k0n_A\"]}\n"}
+,{"stream_name":"stdout","time":322.699637149,"data":"    1M48_A -\u003e {\"blob_leak\": [\"BLOB__1M48_B\"]}\n"}
+,{"stream_name":"stdout","time":322.699640135,"data":"    1PNF_A -\u003e {\"blob_leak\": [\"BLOB__1PNF_A\"]}\n"}
+,{"stream_name":"stdout","time":322.699643026,"data":"    1RZU_A -\u003e {\"blob_leak\": [\"BLOB__1RZU_B\"]}\n"}
+,{"stream_name":"stdout","time":322.699645965,"data":"\n"}
+,{"stream_name":"stdout","time":322.699648921,"data":"V4 witnesses of the 7,178 leak: 33 chains; inside Phase 387's 50-chain residual: 33; outside: 0\n"}
+,{"stream_name":"stdout","time":322.699651997,"data":"   outside: []\n"}
+,{"stream_name":"stdout","time":322.699654818,"data":"\n"}
+,{"stream_name":"stdout","time":322.699657704,"data":"=== verdicts ===\n"}
+,{"stream_name":"stdout","time":322.699660658,"data":"V1 COACH420 entries leaked against the 7,178 pool Phase 254's checkpoints trained on: 53 of 420 (12.6%)\n"}
+,{"stream_name":"stdout","time":322.69966383,"data":"V2 blob 371 | 7178 53 | 7004 50 | CBTRAIN 145 | clean on every side 45\n"}
+,{"stream_name":"stdout","time":322.699666789,"data":"V3 direct inclusion: 34 entries\n"}
+,{"stream_name":"stdout","time":322.699669726,"data":"V4 Phase 387's residual explains 33 of 33 witness chains\n"}
+,{"stream_name":"stdout","time":322.699690479,"data":"wrote /kaggle/working/phase389_coach420.json\n"}
+,{"stream_name":"stderr","time":329.792997338,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":329.793041576,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":330.019997484,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":330.020036795,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":330.97245611,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":331.07027369,"data":"[NbConvertApp] Writing 35913 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":334.290561953,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":335.073979633,"data":"[NbConvertApp] Writing 373298 bytes to __results__.html\n"}
+]

@@ -93,7 +93,14 @@ COACH420 is not only a screening target in this project, it is a **reported eval
 `phase254` quotes "Phase 86 reference (8 seeds, COACH420 pooled DCC): full 0.5932, no_topo 0.4286", and
 `phase236` reports a COACH420 and HOLO4K results table.
 
-**There is no COACH420 leak flag anywhere in the repository** — `grep -rl coach_leak` returns nothing. So
+> **CORRECTION (Phase 389): the flags now exist.** `phase389/out/phase389_coach420_flags.json`
+> carries four columns over all 420 entries. Against the 7,178-chain list Phase 253/254 trained on,
+> **53 of 420 COACH420 entries are leaked (12.6%)**, with 33 distinct witness chains — and **33 of 33
+> lie inside this phase's own 50-chain `residual_251`**, so the COACH420 leak is exactly the
+> non-idempotence found here, measured from the benchmark side. The paragraph below is left standing
+> as written; only its last two sentences are now false.
+
+~~**There is no COACH420 leak flag anywhere in the repository**~~ — `grep -rl coach_leak` returned nothing when this was written. So
 where the CryptoBench, benchmark-cryptic and PocketMiner figures could all be re-read on corrected flags in
 Phases 374-378, the COACH420 figures cannot: no artifact records which COACH420 entries have a training
 homolog. This phase establishes that **at least 50 pool chains are homologous to COACH420 after the screen

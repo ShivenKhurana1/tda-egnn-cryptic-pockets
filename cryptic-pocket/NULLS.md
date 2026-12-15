@@ -206,8 +206,16 @@ model change shrinks.
 > val/test** (converged) and **at least 50 homologous to COACH420** (not converged at a cap of 5
 > rounds) — at least 60 chains, 0.86%. **No figure here changes**, because the leak flags are measured
 > against the pool as it actually is. What it does mean: 8 CryptoBench test chains are leaked
-> *avoidably*, and COACH420 — a benchmark this project reports on — has **no leak flag anywhere**, so
-> those numbers cannot be corrected the way the others were. See `phase387/RESULTS387.md`.
+> *avoidably*, and COACH420 — a benchmark this project reports on — had **no leak flag anywhere**.
+> See `phase387/RESULTS387.md`.
+>
+> **Phase 389 produced the COACH420 flags, closing that gap on the membership side.** One mmseqs2
+> clustering per training side, four gates passed. Against the **7,178-chain list Phase 253/254
+> actually trained on**, 53 of 420 entries are leaked (12.6%); against the raw blob 371 (88.3%), so
+> Phase 251's screen cleared 318 of them and 53 survived it. The 53 have 33 distinct witnesses and
+> **all 33 lie inside Phase 387's 50-chain residual** — the COACH420 leak *is* that non-idempotence,
+> seen from the benchmark side. What remains open is the metric: `phase254_summary.json` stores only
+> aggregates, so a COACH420 `[clean]` DCC needs a scoring run, not a re-read.
 >
 > **Phase 388 screened HOLO4K, and corrected a claim Phase 387 ended on.** HOLO4K had *not* gone
 > unscreened: Phase 15 screened it on the benchmark side and Phase 24 on the training side, both at these
