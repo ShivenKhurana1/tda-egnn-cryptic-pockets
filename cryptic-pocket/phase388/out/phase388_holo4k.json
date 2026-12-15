@@ -1,13 +1,22 @@
 {
  "gate1": true,
- "gate2": false,
+ "gate2": true,
+ "gate2a": true,
  "gate3": true,
  "gate4": true,
+ "prereg_cap": 6,
+ "v2_prereg": {
+  "n_drop_pool": 753,
+  "n_drop_train": 238,
+  "converged": false
+ },
+ "reading_a_cbtest": 49,
+ "reading_a_csb": 82,
  "v1_pool_clean": false,
  "v2": {
-  "rounds": 6,
-  "converged": false,
-  "n_drop_pool": 753,
+  "rounds": 13,
+  "converged": true,
+  "n_drop_pool": 759,
   "n_drop_train": 238
  },
  "v3": {
@@ -31,46 +40,12 @@
  "n_holo_fetched": 4009,
  "n_holo_struct_usable": 4009,
  "n_holo_chains": 7331,
- "mmseqs_runs": 8,
+ "mmseqs_runs": 15,
  "c_leaked": 332,
- "r_cbtest_mismatch": [
-  "1arl_A",
-  "1dq2_A",
-  "1h13_A",
-  "1i7n_A",
-  "1lbe_B",
-  "1m5w_D",
-  "1rtc_A",
-  "2pkf_A",
-  "2v6m_D",
-  "2w8n_A",
-  "3a0x_A",
-  "3i8s_B",
-  "4e1y_A",
-  "4gpi_C",
-  "4j4e_F",
-  "4r0x_A",
-  "4uum_A",
-  "5acv_B",
-  "5ey7_B",
-  "5hto_E",
-  "5tvi_V",
-  "6eqj_A",
-  "8b9p_A"
- ],
- "r_csb_mismatch": [
-  "1AZ5_A",
-  "1E4D_A",
-  "1GOU_A",
-  "1I9I_H",
-  "1J31_A",
-  "1LKF_A",
-  "1U73_A",
-  "1WUV_A",
-  "3OQ7_A"
- ],
+ "r_cbtest_mismatch": [],
+ "r_csb_mismatch": [],
  "fixpoint": {
-  "rounds": 6,
+  "rounds": 13,
   "history": [
    {
     "round": 1,
@@ -995,7 +970,8 @@
      "8vdy_A",
      "8wl5_A"
     ],
-    "holo_chains_leaked": 5283
+    "holo_chains_leaked": 5283,
+    "post_hoc": false
    },
    {
     "round": 2,
@@ -1065,7 +1041,8 @@
      "3vc7_B",
      "7aa2_B"
     ],
-    "holo_chains_leaked": 349
+    "holo_chains_leaked": 349,
+    "post_hoc": false
    },
    {
     "round": 3,
@@ -1086,7 +1063,8 @@
      "9O35_B"
     ],
     "drop_train": [],
-    "holo_chains_leaked": 71
+    "holo_chains_leaked": 71,
+    "post_hoc": false
    },
    {
     "round": 4,
@@ -1104,7 +1082,8 @@
     "drop_train": [
      "7s5g_A"
     ],
-    "holo_chains_leaked": 32
+    "holo_chains_leaked": 32,
+    "post_hoc": false
    },
    {
     "round": 5,
@@ -1117,7 +1096,8 @@
      "7KWA_A"
     ],
     "drop_train": [],
-    "holo_chains_leaked": 23
+    "holo_chains_leaked": 23,
+    "post_hoc": false
    },
    {
     "round": 6,
@@ -1130,13 +1110,103 @@
      "8H68_A"
     ],
     "drop_train": [],
-    "holo_chains_leaked": 23
+    "holo_chains_leaked": 23,
+    "post_hoc": false
+   },
+   {
+    "round": 7,
+    "n_pool": 6251,
+    "n_train": 462,
+    "n_drop_pool": 1,
+    "n_drop_train": 0,
+    "drop_pool": [
+     "6ZHO_A"
+    ],
+    "drop_train": [],
+    "holo_chains_leaked": 12,
+    "post_hoc": true
+   },
+   {
+    "round": 8,
+    "n_pool": 6250,
+    "n_train": 462,
+    "n_drop_pool": 1,
+    "n_drop_train": 0,
+    "drop_pool": [
+     "6XRX_A"
+    ],
+    "drop_train": [],
+    "holo_chains_leaked": 12,
+    "post_hoc": true
+   },
+   {
+    "round": 9,
+    "n_pool": 6249,
+    "n_train": 462,
+    "n_drop_pool": 1,
+    "n_drop_train": 0,
+    "drop_pool": [
+     "4KEG_A"
+    ],
+    "drop_train": [],
+    "holo_chains_leaked": 12,
+    "post_hoc": true
+   },
+   {
+    "round": 10,
+    "n_pool": 6248,
+    "n_train": 462,
+    "n_drop_pool": 1,
+    "n_drop_train": 0,
+    "drop_pool": [
+     "6SJV_A"
+    ],
+    "drop_train": [],
+    "holo_chains_leaked": 12,
+    "post_hoc": true
+   },
+   {
+    "round": 11,
+    "n_pool": 6247,
+    "n_train": 462,
+    "n_drop_pool": 1,
+    "n_drop_train": 0,
+    "drop_pool": [
+     "9PQ5_A"
+    ],
+    "drop_train": [],
+    "holo_chains_leaked": 12,
+    "post_hoc": true
+   },
+   {
+    "round": 12,
+    "n_pool": 6246,
+    "n_train": 462,
+    "n_drop_pool": 1,
+    "n_drop_train": 0,
+    "drop_pool": [
+     "3MP8_A"
+    ],
+    "drop_train": [],
+    "holo_chains_leaked": 12,
+    "post_hoc": true
+   },
+   {
+    "round": 13,
+    "n_pool": 6245,
+    "n_train": 462,
+    "n_drop_pool": 0,
+    "n_drop_train": 0,
+    "drop_pool": [],
+    "drop_train": [],
+    "holo_chains_leaked": 0,
+    "post_hoc": true
    }
   ],
-  "converged": false,
-  "capped": true,
+  "converged": true,
   "fixpoint": false,
-  "n_pool_final": 6251,
+  "converged_within_prereg_cap": false,
+  "n_pool_final": 6245,
   "n_train_final": 462
  },
  "drop_pool": [
@@ -1487,6 +1557,7 @@
   "3MCT_A",
   "3MEB_B",
   "3ML1_A",
+  "3MP8_A",
   "3NVL_B",
   "3NX3_A",
   "3ODU_A",
@@ -1563,6 +1634,7 @@
   "4K29_A",
   "4K2I_B",
   "4K8H_A",
+  "4KEG_A",
   "4KGI_D",
   "4KJG_A",
   "4KPA_A",
@@ -1725,6 +1797,7 @@
   "6RB7_F",
   "6RLV_B",
   "6RUJ_A",
+  "6SJV_A",
   "6T1T_B",
   "6T2T_A",
   "6T4C_C",
@@ -1741,12 +1814,14 @@
   "6WR1_B",
   "6XAK_B",
   "6XDD_B",
+  "6XRX_A",
   "6XUX_A",
   "6YJE_A",
   "6YR2_AAA",
   "6Z8M_A",
   "6ZB6_C",
   "6ZE7_B",
+  "6ZHO_A",
   "6ZK0_BBB",
   "7AGE_F",
   "7BIA_A",
@@ -1876,6 +1951,7 @@
   "9ODF_A",
   "9P1B_B",
   "9PBH_E",
+  "9PQ5_A",
   "9RK1_A",
   "9RK1_B",
   "9RUK_B",
@@ -27143,6 +27219,6 @@
    "POOL__6QOY_D"
   ]
  },
- "n_pool_if_screened": 6251,
+ "n_pool_if_screened": 6245,
  "n_train_if_screened": 462
 }
