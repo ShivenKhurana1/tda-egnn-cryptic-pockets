@@ -122,8 +122,16 @@ with that caveat.
 
 ## 8. What still cannot be done, and why
 
-- **Phases 246 and 247 cannot be rescored exactly.** `grep torch.save phase246/build_nb_loc_scale.py`
-  is empty: no checkpoint was ever saved. Retraining is ~3.7 GPU-hours and **could not be gated**
+> **CORRECTION (Phase 392): this is false — Phases 246 and 247 DO save their 32 checkpoints.**
+> `build_nb_loc_scale.py` line 58 splices Phase 236's training cell and rewrites only the filename:
+> `s236(12).replace("loc236_{arm...}_seed{seed}", f"loc{PHASE}_...")`. The generated notebooks each
+> carry `torch.save(m.state_dict(), WORK/f"cache/loc246_...pt")` and `...loc247_...pt` in cell 12.
+> My `grep torch.save phase246/build_nb_loc_scale.py` came back empty because the save line lives in
+> Phase 236's notebook, never as a literal in the builder. So both phases can be rescored exactly,
+> gated, in about six minutes each — no retraining, and no ungateable comparison.
+
+- ~~**Phases 246 and 247 cannot be rescored exactly.**~~ `grep torch.save phase246/build_nb_loc_scale.py`
+  is empty, but the save line is spliced in from Phase 236's notebook: both phases DO save 32 checkpoints. Retraining is ~3.7 GPU-hours and **could not be gated**
   against the published figures, so a leakage effect would be inseparable from a training-run
   difference. Their per-benchmark seed-paired contrasts are in
   `phase391/out/phase391_published_splits.json`, which needed no run.

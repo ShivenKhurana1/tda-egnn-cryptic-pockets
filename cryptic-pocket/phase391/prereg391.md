@@ -31,7 +31,15 @@ actually over. That gap is noted here as a bookkeeping discrepancy to resolve, n
   and **Phase 237 already reloads them with no retraining** and rescores on the identical
   benchmark. Inference was 6.1 min for 8 seeds × 4 arms × 1,149 structures. So Phase 236 can be
   re-scored and **gated against its published figures**.
-- **Phases 246 and 247: not exactly.** `grep torch.save phase246/build_nb_loc_scale.py` is empty —
+> **CORRECTION (Phase 392): this is false — Phases 246 and 247 DO save their 32 checkpoints.**
+> `build_nb_loc_scale.py` line 58 splices Phase 236's training cell and rewrites only the filename:
+> `s236(12).replace("loc236_{arm...}_seed{seed}", f"loc{PHASE}_...")`. The generated notebooks each
+> carry `torch.save(m.state_dict(), WORK/f"cache/loc246_...pt")` and `...loc247_...pt` in cell 12.
+> My `grep torch.save phase246/build_nb_loc_scale.py` came back empty because the save line lives in
+> Phase 236's notebook, never as a literal in the builder. So both phases can be rescored exactly,
+> gated, in about six minutes each — no retraining, and no ungateable comparison.
+
+- ~~**Phases 246 and 247: not exactly.**~~ `grep torch.save phase246/build_nb_loc_scale.py` is empty —
   neither phase saved a checkpoint. Rescoring them means retraining 32 models each; each kernel
   ran 103 and 120 minutes end to end, so about 3.7 GPU-hours, and **a retrain could not be gated**
   against the published numbers, because cuDNN nondeterminism would stop it reproducing them. A

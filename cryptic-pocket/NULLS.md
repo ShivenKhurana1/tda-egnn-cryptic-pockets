@@ -239,8 +239,9 @@ model change shrinks.
 > (`geom − full` +0.0694 [+0.0116, +0.1272]) **and topology adds nothing on top of geometry**
 > (−0.0289); **on HOLO4K the opposite** — geometry over topology is null (+0.0135) while topology on
 > top of geometry is a clear gain (+0.0353 [+0.0135, +0.0571]). HOLO4K is 85% of the pooled set, so
-> the pooled conclusions are mostly HOLO4K's. Phases 246/247 saved no checkpoints and cannot be
-> rescored exactly. Two bookkeeping facts also resolved: the published `n_structures` 1,149 is the
+> the pooled conclusions are mostly HOLO4K's. ~~Phases 246/247 saved no checkpoints and cannot be rescored exactly~~ — **wrong, corrected by
+> Phase 392: both save 32 checkpoints, spliced from Phase 236's training cell, so both were
+> rescored exactly.** Two bookkeeping facts also resolved: the published `n_structures` 1,149 is the
 > grouped count against 1,142 scored (7 have no ligand atoms, named in `RESULTS391.md`), and 22 PDB
 > entries are scored under *both* benchmarks, so the pooled rate double-counts them.
 >

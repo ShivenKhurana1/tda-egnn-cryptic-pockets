@@ -8,7 +8,11 @@ has ligand atoms -- coach420 2RKM/3CAG/3KV8, holo4k 1D2Z/1FJJ/1H0B/1PBT).
 Phase 391 re-ran that screen and iterated it to a fixpoint: 10 residual chains over 6 structures
 (0.53%% of 1,142), converging at round 2. Removing them moves nothing.
 
-This phase saved no checkpoints, so it CANNOT be re-scored exactly; retraining 32 models is about
+CORRECTION (Phase 392): the claim below is FALSE. This phase DOES save its 32 checkpoints,
+as cache/loc246_{arm}_seed{seed}.pt -- the save line is spliced in from Phase 236's notebook,
+which is why grep found nothing in build_nb_loc_scale.py. Phase 392 rescores it exactly.
+
+[superseded] This phase saved no checkpoints, so it CANNOT be re-scored exactly; retraining 32 models is about
 1.8 GPU-hours and could not be gated against the figures above. The screen above is shared with it
 (identical benchmark set and pool), so its figures are on the same verified-clean benchmark. Its
 per-benchmark SEED-PAIRED contrasts, derived from its own published per_seed_by_benchmark arrays
