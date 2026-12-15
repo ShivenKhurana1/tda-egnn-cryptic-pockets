@@ -91,3 +91,36 @@ clear zero here.
   training homolog, which is not the same as the model having memorised it.
 - DCC here is Phase 53's definition — predicted pocket centre within 4 Å of any ligand centre of
   mass — not the 8 Å top-3 criterion the cryptic instrument uses. The two are not comparable.
+
+## 8. Addendum, written after the push and before any result: the two kinds of COACH420 figure
+
+§7 says the Phases 236/246/247 COACH420 numbers are "untouched and not claimed to be corrected".
+Reading `archived scripts/phase15_localized_sota_validation.ipynb` cell 20 shows that is right but
+understated: those figures were **already homology-screened, on the benchmark side**, by Phase 15,
+at the identical mmseqs settings this project uses throughout —
+
+```python
+fasta_lines.append(f">TRAIN__{d.pdb_id}_{d.chain_id}\n{d.seq}\n")   # the 2,055-chain pool
+... easy-cluster --min-seq-id 0.30 -c 0.8 --cov-mode 1
+leaked_keys.update(m for m in members if m.startswith("BENCH__"))
+clean_units = [... if f"BENCH__{src}__{pid}_{c[0]}" not in leaked_keys and pid not in overlap_exact]
+```
+
+and only `clean_units` were scored: **174 of 420 COACH420 structures survived** (recovered from
+`phase236_summary.json`'s per-seed rates, the smallest consistent denominator). So the project's
+COACH420 figures are of two kinds:
+
+| line | COACH420 scored | training pool | screened? |
+|---|---|---|---|
+| 236, 246, 247 | 174 of 420 | 2,055 | **yes**, benchmark-side, Phase 15 |
+| **86, 253, 254** | **the full 420** (413 with a ligand) | **7,178** | **no** |
+
+Phase 390 corrects the second line, which is the one carrying the headline localization result.
+The first line does not need this correction; it had its own, which is precisely why Phase 24's
+header calls it "an easier, non-comparable subset".
+
+One caveat on that screen, for the record: it was single-pass. A benchmark-side screen is less
+exposed to Phase 387's non-idempotence than a training-side one, because removing queries does not
+change which training chains exist — but it does change the input set, and `easy-cluster`
+membership is not invariant to that, so a surviving query could in principle attach differently on
+a re-clustering. Not tested here.
