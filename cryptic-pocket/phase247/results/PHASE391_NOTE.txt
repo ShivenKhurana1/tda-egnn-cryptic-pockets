@@ -20,3 +20,31 @@ with no rescoring, are in phase391/out/phase391_published_splits.json. No struct
 recoverable: per-structure hits were never saved.
 
 See phase391/RESULTS391.md.
+
+PHASE 392 RESCORE (exact, from this phase's own 32 checkpoints -- no retraining)
+================================================================================
+GATE 1 PASSED: all 100 published figures reproduced at 1e-9, so these ARE the published models.
+All four gates passed. Removing Phase 391's 6 residual-leaked structures moves every arm by
+<= 0.0023.
+
+8-seed ensemble            all 1142   residual-free 1136
+  no-topo                    0.5166        0.5158
+  full                       0.5622        0.5607
+  geom                       0.5630        0.5607
+  geom+topo                  0.5814        0.5801
+
+PER-BENCHMARK, residual-free, with a 5,000-draw structure bootstrap (never previously available
+for this phase -- per-structure hits were not saved by the original run, and now are, in
+phase392/out/phase392_247_per_structure_hits.json):
+                           COACH420 173   HOLO4K 963
+  no-topo                      0.5145        0.5161
+  full                         0.5087        0.5701
+  geom                         0.5549        0.5618
+  geom+topo                    0.5202        0.5909
+
+  geom - full        COACH420 +0.0462 [-0.0173, +0.1040]  |  HOLO4K -0.0083 [-0.0301, +0.0145]
+  geom+topo - geom   COACH420 -0.0347 [-0.0925, +0.0231]  |  HOLO4K +0.0291 [+0.0093, +0.0488]
+
+See phase392/RESULTS392.md for all three scales side by side. The headline there: neither
+`geom - full` nor `geom+topo - geom` is monotone in embedding scale, and both are carried entirely
+by HOLO4K, which is 85% of the pooled set.

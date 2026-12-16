@@ -241,7 +241,21 @@ model change shrinks.
 > top of geometry is a clear gain (+0.0353 [+0.0135, +0.0571]). HOLO4K is 85% of the pooled set, so
 > the pooled conclusions are mostly HOLO4K's. ~~Phases 246/247 saved no checkpoints and cannot be rescored exactly~~ — **wrong, corrected by
 > Phase 392: both save 32 checkpoints, spliced from Phase 236's training cell, so both were
-> rescored exactly.** Two bookkeeping facts also resolved: the published `n_structures` 1,149 is the
+> rescored exactly.**
+>
+> **Phase 392 rescored both, and the cross-scale picture does not support the line's own premise.**
+> All eight gates passed; `GATE 1 PASSED -- these ARE the published checkpoints`, 100 figures at
+> 1e-9 each, both scales. Removing the 6 residual-leaked structures moves every arm by ≤0.0023, so
+> all three scales are confirmed clean. With the structure bootstrap — never previously available
+> for 246/247, because per-structure hits were not saved, and now are — **the localization residual
+> `geom+topo − geom` is not monotone in scale**: pooled **+0.0255\*** at 35M, +0.0062 at 650M,
+> **+0.0194\*** at 3B, and on COACH420 alone it is *negative* at 35M (−0.0289) and 3B (−0.0347).
+> `geom − full` peaks at 650M (**+0.0493\***) and is **exactly +0.0000 at 3B**. Both effects are
+> carried entirely by HOLO4K, 85% of the pooled set. Phases 246/247 asked whether the localization
+> residual becomes confirmed at scale as the classification residual did; on this evidence it does
+> not, consistently. One clean fact: the sequence-only arm on COACH420 rises from 0.3931 at 35M to
+> 0.5202 and 0.5145, which is where 35M's large side-channel gains came from. See
+> `phase392/RESULTS392.md`. Two bookkeeping facts also resolved: the published `n_structures` 1,149 is the
 > grouped count against 1,142 scored (7 have no ligand atoms, named in `RESULTS391.md`), and 22 PDB
 > entries are scored under *both* benchmarks, so the pooled rate double-counts them.
 >
