@@ -11,8 +11,8 @@ import ast, glob, json, sys
 from pathlib import Path
 
 PHASE = sys.argv[1]
-assert PHASE in ("246", "247")
-SCALE = "650m" if PHASE == "246" else "3b"
+assert PHASE in ("236", "246", "247")
+SCALE = {"236": "35m", "246": "650m", "247": "3b"}[PHASE]
 HERE = Path(__file__).resolve().parent
 CP = HERE.parents[0]
 
@@ -55,7 +55,7 @@ is a retrain.
 Decision rule, fixed in `phase393/prereg393.md` before any model existed: the cross-scale range of
 pooled `geom+topo - geom` is 0.0193, so |new - old| >= 0.0193 at either scale means the
 non-monotonicity is within run noise; < 0.0097 at both means it survives.
-''' % ("a" if PHASE == "246" else "b", SCALE, PHASE))
+''' % ({"246": "a", "247": "b", "236": "c"}[PHASE], SCALE, PHASE))
 
 md("## Cell 1 - Install (verbatim)")
 code(s(2))

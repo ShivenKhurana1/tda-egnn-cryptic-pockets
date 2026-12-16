@@ -110,3 +110,56 @@ survives.
   the old checkpoints are loaded rather than retrained.
 - Phase 24's objection is untouched: 174 of 420 and 968 of 4,009.
 - DCC is 4 Å to a ligand centre of mass.
+
+---
+
+# Addendum — Phase 236 at 35M (written after seeing the 650M and 3B results, before 236 runs)
+
+§6 above said Phase 236 was **not** retrained and that the decision rule was written not to need it.
+The user asked for it after the first two landed, so it is now included. **Everything in this
+addendum is post-hoc with respect to the original pre-registration** — the thresholds below were
+fixed before the 236 kernel ran, but after I had seen 650M and 3B, and that is a weaker guarantee
+than §§1–6 carry. It is stated plainly rather than presented as if planned from the start.
+
+The builder was generalised rather than copied, and the generalisation was **verified not to change
+the 246 notebook** (md5 identical before and after), so the two completed runs are untouched.
+
+## What is at stake at 35M
+
+Phase 236 carries the strongest claims in this line, and several are now suspect by analogy:
+
+| claim at 35M (Phase 392, residual-free) | value | why it matters |
+|---|---|---|
+| pooled `geom+topo − geom` | **+0.0255 [+0.0053, +0.0467]** | largest of the three scales; one end of the pattern |
+| COACH420 `geom − full` | **+0.0694 [+0.0116, +0.1272]** | the **only** starred COACH420 contrast in the line; its 3B twin flipped by 0.0925 |
+| COACH420 `geom+topo − geom` | −0.0289 | the "topology hurts on COACH420" reading; its 3B twin already flipped |
+| COACH420 `full − no-topo` | **+0.1040 [+0.0405, +0.1734]** | largest effect anywhere in the line |
+| COACH420 `geom − no-topo` | **+0.1734 [+0.1040, +0.2428]** | ditto |
+| COACH420 `no-topo` arm rate | **0.3931** | 0.12 below 650M (0.5202) and 3B (0.5145); the stated *cause* of the two rows above |
+
+## Verdicts, thresholds fixed now
+
+- **V1 — pooled `geom+topo − geom`.** Same 0.0193 threshold as §4. Already answered for the
+  cross-scale question by 3B's 0.0220, so this adds a third data point on run variance rather than
+  re-deciding it.
+- **V2 — does COACH420 `geom − full` keep its sign?** The one starred COACH420 contrast. I am
+  **genuinely unsure**: +0.0694 is large, but the identical contrast at 3B moved 0.0925 and mirrored
+  its sign exactly.
+- **V3 — the sharpest test: does the COACH420 `no-topo` rate of 0.3931 reproduce?** This is a single
+  arm rate, not a contrast, and the 0.12 gap to the larger scales is far outside anything measured
+  so far — arm-level |new − old| maxed at 0.0202 across 650M and 3B. **If the fresh run returns
+  ~0.52, then 35M's two largest effects were a training-run artifact rather than a scale effect,
+  and the explanation I gave for them — that the sequence-only baseline is simply low at 35M — is
+  wrong.** If it returns ~0.39, that explanation stands.
+- **V4 — three scales × two runs.** With 236 done, every scale has both runs. Report which contrasts
+  keep their sign across **all six** cells. This is the deliverable: the set of claims in this line
+  that survive both benchmark resampling and retraining.
+
+## The expectation I am held to
+
+**I expect V3 to reproduce** — 0.3931 ± ~0.03 — because the diagnostic z-scores at 650M were all
+under 1 old-SD and arm rates have been the most stable quantity measured. I expect V1 to land in
+the same 0.01–0.02 band as the other two scales, and I will not predict V2.
+
+**Cost:** the original run was 96.8 min of training plus 6.1 min of inference, so ~1.9 GPU-hours
+with 16-seed scoring.
