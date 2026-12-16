@@ -255,7 +255,23 @@ model change shrinks.
 > residual becomes confirmed at scale as the classification residual did; on this evidence it does
 > not, consistently. One clean fact: the sequence-only arm on COACH420 rises from 0.3931 at 35M to
 > 0.5202 and 0.5145, which is where 35M's large side-channel gains came from. See
-> `phase392/RESULTS392.md`. Two bookkeeping facts also resolved: the published `n_structures` 1,149 is the
+> `phase392/RESULTS392.md`.
+>
+> **Phase 393 retrained both scales with fresh seeds and the cross-scale pattern does not survive.**
+> Seeds 8–15 trained from scratch; the published seeds 0–7 **loaded into the same kernel and
+> re-scored**, reproducing all 100 published figures at 1e-9 — so a retrain keeps a hard
+> reproduction gate and old-versus-new differs only in the training run. Pooled
+> `geom+topo − geom` moves +0.0062 → **−0.0044** at 650M and +0.0194 → **+0.0414** at 3B:
+> |difference| 0.0106 and **0.0220** against a pre-registered threshold of 0.0193, the published
+> cross-scale range itself. **The non-monotonicity is within training-run noise and is not
+> established.** Over all 30 contrasts the median |new − old| is **0.0185** and the maximum 0.0925
+> (COACH420 at 3B, where `geom − full` goes +0.0462 → −0.0462). Five contrasts change sign between
+> runs, including two of the observations Phase 392 reported. **Only side-channel-versus-sequence
+> contrasts keep their sign across both runs at both scales** — nothing comparing geometry against
+> topology, or geometry+topology against geometry, does. Two consequences for the whole line: the
+> structure bootstrap and run variance are independent sources of roughly ±0.02 each, and no
+> interval in Phases 391–392 combines them, so all of them are narrower than the true uncertainty.
+> See `phase393/RESULTS393.md`. Two bookkeeping facts also resolved: the published `n_structures` 1,149 is the
 > grouped count against 1,142 scored (7 have no ligand atoms, named in `RESULTS391.md`), and 22 PDB
 > entries are scored under *both* benchmarks, so the pooled rate double-counts them.
 >

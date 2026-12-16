@@ -61,11 +61,17 @@ residual:**
 | 650M | +0.0062 [−0.0132, +0.0264] | +0.0462 [−0.0058, +0.0925] | −0.0010 [−0.0218, +0.0208] |
 | 3B | **+0.0194 [+0.0009, +0.0379]** | −0.0347 [−0.0925, +0.0231] | **+0.0291 [+0.0093, +0.0488]** |
 
+> **CORRECTION (Phase 393).** The non-monotonicity below is **within training-run noise and is not
+> established.** Retraining 650M and 3B with seeds 8–15 moves pooled `geom+topo − geom` by −0.0106
+> and **+0.0220**; the pre-registered threshold was the cross-scale range itself, 0.0193. Over all
+> 30 contrasts the median |new − old| is 0.0185. The claim that the effect is "carried entirely by
+> HOLO4K" also rests on COACH420 signs that flip on retraining at 3B. See `phase393/RESULTS393.md`.
+
 **Neither effect is monotone in scale, and both are carried entirely by HOLO4K.** Phases 246/247
 were built to ask whether the localization residual becomes confirmed at scale the way the
 classification residual did. On the structure bootstrap the answer is **no, not consistently**: it
 clears zero pooled at 35M and 3B but not at 650M, and on COACH420 it is *negative* at 35M and 3B.
-Geometry's advantage over topology likewise peaks at 650M and is **exactly zero at 3B**.
+Geometry's advantage over topology likewise peaks at 650M and is **exactly zero at 3B** (also a one-run coincidence: the fresh run gives −0.0352, all 16 seeds −0.0220).
 
 HOLO4K is 85% of the pooled set, so every pooled conclusion in this line is HOLO4K's conclusion.
 
@@ -85,8 +91,12 @@ and 0.5145** at the larger embeddings. That is where 35M's large `full − no-to
 `geom − no-topo` (+0.1734) on COACH420 came from, and why they shrink to +0.0116/−0.0058 and
 +0.0462/+0.0405 at 650M and 3B: the baseline rose, not the side channels' value.
 
-At 3B on COACH420, `full` (0.5087) sits **below** `no-topo` (0.5145) — topology costs a little
-there, though the interval (−0.0058 [−0.0694, +0.0578]) does not establish it.
+~~At 3B on COACH420, `full` (0.5087) sits **below** `no-topo` (0.5145) — topology costs a little
+there, though the interval (−0.0058 [−0.0694, +0.0578]) does not establish it.~~
+
+> **CORRECTION (Phase 393).** Retrained with fresh seeds, `full − no-topo` on COACH420 at 3B is
+> **+0.0694**, not −0.0058. The sign is not reproducible across training runs, so this was a
+> single-run artifact. Saying the interval did not establish it understated the problem.
 
 ## 3. V4 — underpowered, and one interval that must not be read
 

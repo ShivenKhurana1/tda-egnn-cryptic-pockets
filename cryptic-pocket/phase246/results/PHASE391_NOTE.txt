@@ -48,3 +48,27 @@ phase392/out/phase392_246_per_structure_hits.json):
 See phase392/RESULTS392.md for all three scales side by side. The headline there: neither
 `geom - full` nor `geom+topo - geom` is monotone in embedding scale, and both are carried entirely
 by HOLO4K, which is 85% of the pooled set.
+
+PHASE 393 TRAINING-RUN VARIANCE (seeds 8-15 trained fresh; published 0-7 loaded and re-scored in the
+same kernel, reproducing all 100 published figures at 1e-9, so old and new differ only in the run)
+================================================================================================
+Pooled `geom+topo - geom`, residual-free 1136:  old (seeds 0-7) +0.0062 | new (seeds 8-15) -0.0044
+                                                difference -0.0106
+
+Pre-registered rule (phase393/prereg393.md): the published cross-scale range of this contrast is
+0.0193, so |new - old| >= 0.0193 at EITHER scale puts the cross-scale pattern inside run noise.
+3B gives +0.0220. VERDICT: the non-monotonicity across embedding scale is NOT ESTABLISHED.
+
+Median |new - old| over all 30 contrasts: 0.0185 (mean 0.0249, max 0.0925 on COACH420 at 3B).
+Retraining the same configuration moves a typical contrast about as far as the whole effect that
+was being read across three scales.
+
+Best point estimates, 16-seed ensemble (NOT a correction to the published figures, which stand as
+what seeds 0-7 give):
+  no-topo 0.5440   full 0.5519   geom 0.5845   geom+topo 0.5915
+
+What survives both runs at both scales: only side-channel-vs-sequence-alone contrasts
+(`full - no-topo`, `geom - no-topo`, `geom+topo - full`). NOTHING comparing geometry against
+topology, or geometry+topology against geometry, keeps its sign.
+
+See phase393/RESULTS393.md.
