@@ -32,3 +32,27 @@ pooled row is mostly HOLO4K. Also: 22 PDB entries are scored under BOTH benchmar
 1,142 double-counts them.
 
 See phase391/RESULTS391.md.
+
+PHASE 393c TRAINING-RUN VARIANCE (seeds 8-15 trained fresh; published 0-7 loaded and re-scored in
+the same kernel, reproducing all 100 published figures at 1e-9)
+================================================================================================
+Pooled `geom+topo - geom`, residual-free 1136:  old +0.0255 | new +0.0414 | difference +0.0158
+16-seed ensemble: +0.0317.  Across scales the differences are +0.0158 (35M), -0.0106 (650M),
++0.0220 (3B); only 3B crosses the pre-registered 0.0193, so the cross-scale non-monotonicity is
+within run noise, but with 16 seeds the residual is POSITIVE at all three scales.
+
+COACH420 `no-topo` arm rate: 0.3931 -> 0.4393 (16-seed 0.4277). The low 35M sequence-only baseline
+on COACH420 is REAL (it stays 0.06-0.10 below 650M and 3B on a fresh run) but less extreme than
+published, and 35M's large side-channel gains shrink with it:
+  COACH420 geom - no-topo   +0.1734 -> +0.0867   (16-seed +0.1329)
+  COACH420 full - no-topo   +0.1040 -> +0.0751   (16-seed +0.0694)
+  COACH420 geom - full      +0.0694 -> +0.0116   (16-seed +0.0636)  <- sign held, magnitude -83%
+
+Best point estimates, 16-seed ensemble (NOT a correction to the published figures):
+  no-topo 0.5088   full 0.5467   geom 0.5581   geom+topo 0.5898
+
+Of 15 contrasts x 3 scales x 2 runs, only 7 keep their sign in all six cells, and all 7 are a side
+channel beating SEQUENCE ALONE. Every comparison BETWEEN side channels fails. The one contrast
+both stable and never small is `geom - no-topo` (>= +0.0231 everywhere).
+
+See phase393/RESULTS393.md, section "Phase 393c".

@@ -1,0 +1,109 @@
+[{"stream_name":"stderr","time":6.4684219800000005,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.468471634,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.282054175,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.282081747,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.282086481,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.282090152,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.839391764,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.8394297040000005,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.83943461,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.839438475,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.827346444,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":16.385349943,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":16.740018784,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":30.013481654,"data":"  Building wheel for biopython (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":73.071424796,"data":"GPU: Tesla T4 (probe PASS)\n"}
+,{"stream_name":"stdout","time":73.071455177,"data":"device cuda | node dim 541 | train 1441 | val 308 | test 307\n"}
+,{"stream_name":"stdout","time":75.303325529,"data":"training chains with geometry: 2,055 (dropped 1); node dim 558 = 507 + 34 + 17\n"}
+,{"stream_name":"stdout","time":115.756284907,"data":"fetched 2,003/2,003 in 0.7 min\n"}
+,{"stream_name":"stdout","time":302.451346428,"data":"\n"}
+,{"stream_name":"stdout","time":302.451380534,"data":"true centers recovered: 2,055/2,055 (3.1 min) | geometry mismatches: 0 | no ligand: 0\n"}
+,{"stream_name":"stdout","time":302.451385852,"data":"training chains with recovered true centers: 2,055\n"}
+,{"stream_name":"stdout","time":302.451390552,"data":"deployment training: 1891 train / 164 val  (matches Phase 15/18's 2,056-chain setup)\n"}
+,{"stream_name":"stdout","time":483.635241928,"data":"  [no-topo  ] seed 8: val PR 0.4807  val DCC 0.3171  [3.0m]\n"}
+,{"stream_name":"stdout","time":671.069000492,"data":"  [no-topo  ] seed 9: val PR 0.4907  val DCC 0.3415  [6.1m]\n"}
+,{"stream_name":"stdout","time":866.762546013,"data":"  [no-topo  ] seed 10: val PR 0.4851  val DCC 0.3171  [9.4m]\n"}
+,{"stream_name":"stdout","time":1078.58660509,"data":"  [no-topo  ] seed 11: val PR 0.4906  val DCC 0.3049  [12.9m]\n"}
+,{"stream_name":"stdout","time":1314.865055127,"data":"  [no-topo  ] seed 12: val PR 0.4781  val DCC 0.3293  [16.9m]\n"}
+,{"stream_name":"stdout","time":1469.694891892,"data":"  [no-topo  ] seed 13: val PR 0.4803  val DCC 0.3293  [19.4m]\n"}
+,{"stream_name":"stdout","time":1665.088170406,"data":"  [no-topo  ] seed 14: val PR 0.4912  val DCC 0.3293  [22.7m]\n"}
+,{"stream_name":"stdout","time":1860.461074039,"data":"  [no-topo  ] seed 15: val PR 0.4761  val DCC 0.3171  [26.0m]\n"}
+,{"stream_name":"stdout","time":2040.051698622,"data":"  [full     ] seed 8: val PR 0.5660  val DCC 0.3963  [28.9m]\n"}
+,{"stream_name":"stdout","time":2243.225466436,"data":"  [full     ] seed 9: val PR 0.5661  val DCC 0.4146  [32.3m]\n"}
+,{"stream_name":"stdout","time":2431.11072284,"data":"  [full     ] seed 10: val PR 0.5649  val DCC 0.3659  [35.5m]\n"}
+,{"stream_name":"stdout","time":2610.786437568,"data":"  [full     ] seed 11: val PR 0.5670  val DCC 0.4207  [38.5m]\n"}
+,{"stream_name":"stdout","time":2773.606964641,"data":"  [full     ] seed 12: val PR 0.5738  val DCC 0.4146  [41.2m]\n"}
+,{"stream_name":"stdout","time":2960.715357524,"data":"  [full     ] seed 13: val PR 0.5671  val DCC 0.3963  [44.3m]\n"}
+,{"stream_name":"stdout","time":3107.271651973,"data":"  [full     ] seed 14: val PR 0.5552  val DCC 0.4451  [46.7m]\n"}
+,{"stream_name":"stdout","time":3278.552517468,"data":"  [full     ] seed 15: val PR 0.5568  val DCC 0.4024  [49.6m]\n"}
+,{"stream_name":"stdout","time":3442.331583469,"data":"  [geom     ] seed 8: val PR 0.5774  val DCC 0.4329  [52.3m]\n"}
+,{"stream_name":"stdout","time":3613.73459908,"data":"  [geom     ] seed 9: val PR 0.5696  val DCC 0.4329  [55.2m]\n"}
+,{"stream_name":"stdout","time":3793.246958734,"data":"  [geom     ] seed 10: val PR 0.5769  val DCC 0.4268  [58.2m]\n"}
+,{"stream_name":"stdout","time":3964.486990437,"data":"  [geom     ] seed 11: val PR 0.5825  val DCC 0.4146  [61.0m]\n"}
+,{"stream_name":"stdout","time":4152.404659702,"data":"  [geom     ] seed 12: val PR 0.5815  val DCC 0.4390  [64.2m]\n"}
+,{"stream_name":"stdout","time":4311.010952452,"data":"  [geom     ] seed 13: val PR 0.5726  val DCC 0.4268  [66.8m]\n"}
+,{"stream_name":"stdout","time":4519.509232383,"data":"  [geom     ] seed 14: val PR 0.5826  val DCC 0.3720  [70.3m]\n"}
+,{"stream_name":"stdout","time":4719.87103497,"data":"  [geom     ] seed 15: val PR 0.5788  val DCC 0.4207  [73.6m]\n"}
+,{"stream_name":"stdout","time":4887.637805212,"data":"  [geom+topo] seed 8: val PR 0.6013  val DCC 0.4390  [76.4m]\n"}
+,{"stream_name":"stdout","time":5071.564569421,"data":"  [geom+topo] seed 9: val PR 0.5940  val DCC 0.4695  [79.5m]\n"}
+,{"stream_name":"stdout","time":5247.14456992,"data":"  [geom+topo] seed 10: val PR 0.5820  val DCC 0.4329  [82.4m]\n"}
+,{"stream_name":"stdout","time":5422.276703096,"data":"  [geom+topo] seed 11: val PR 0.5903  val DCC 0.4207  [85.3m]\n"}
+,{"stream_name":"stdout","time":5572.388900937,"data":"  [geom+topo] seed 12: val PR 0.5909  val DCC 0.3963  [87.8m]\n"}
+,{"stream_name":"stdout","time":5764.276118039,"data":"  [geom+topo] seed 13: val PR 0.5927  val DCC 0.4146  [91.0m]\n"}
+,{"stream_name":"stdout","time":5989.639492963,"data":"  [geom+topo] seed 14: val PR 0.5944  val DCC 0.4512  [94.8m]\n"}
+,{"stream_name":"stdout","time":6177.814973929,"data":"  [geom+topo] seed 15: val PR 0.5871  val DCC 0.4329  [97.9m]\n"}
+,{"stream_name":"stdout","time":6189.368185409,"data":"{'no-topo': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 'full': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 'geom': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 'geom+topo': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]}\n"}
+,{"stream_name":"stdout","time":6200.864234349,"data":"benchmark chains: 2,082 cached, 2,082 with geometry (dropped 0 for every arm)\n"}
+,{"stream_name":"stdout","time":6848.693011135,"data":"inference (8 seeds x 4 arms x 1149 structures) in 10.8 min\n"}
+,{"stream_name":"stdout","time":6856.849648993,"data":"OLD seeds 0-7, 100 checks against the published figures: all match\n"}
+,{"stream_name":"stdout","time":6856.849705462,"data":"GATE 1 PASSED -- this kernel's scoring IS the published one\n"}
+,{"stream_name":"stdout","time":6856.849711407,"data":"GATE 2 PASSED {'no-topo': 16, 'full': 16, 'geom': 16, 'geom+topo': 16}\n"}
+,{"stream_name":"stdout","time":6856.849715681,"data":"pool 2055 | bench chains 2082 | grouped 1149 | scored 1142 (174 + 968) | no-rate match True | 6 leaked present True\n"}
+,{"stream_name":"stdout","time":6856.849720232,"data":"GATE 3 PASSED\n"}
+,{"stream_name":"stdout","time":6860.165743648,"data":"\n"}
+,{"stream_name":"stdout","time":6860.165814138,"data":"diagnostic -- new 8-seed mean vs old, in units of the OLD per-seed SD:\n"}
+,{"stream_name":"stdout","time":6860.165821771,"data":"  no-topo    old 0.4441 (sd 0.0137) | new 0.4261 | -1.31 SD\n"}
+,{"stream_name":"stdout","time":6860.165826661,"data":"  full       old 0.4990 (sd 0.0191) | new 0.5009 | +0.10 SD\n"}
+,{"stream_name":"stdout","time":6860.165831164,"data":"  geom       old 0.5296 (sd 0.0213) | new 0.5298 | +0.01 SD\n"}
+,{"stream_name":"stdout","time":6860.165835726,"data":"  geom+topo  old 0.5347 (sd 0.0208) | new 0.5529 | +0.87 SD\n"}
+,{"stream_name":"stdout","time":6862.0786532,"data":"8-seed ensemble pooled DCC, residual-free\n"}
+,{"stream_name":"stdout","time":6862.078693783,"data":"  arm            old 0-7    new 8-15   new - old      all 16\n"}
+,{"stream_name":"stdout","time":6862.078698673,"data":"  no-topo         0.5062      0.4912     -0.0150      0.5088\n"}
+,{"stream_name":"stdout","time":6862.078702436,"data":"  full            0.5317      0.5493     +0.0176      0.5467\n"}
+,{"stream_name":"stdout","time":6862.078706066,"data":"  geom            0.5537      0.5528     -0.0009      0.5581\n"}
+,{"stream_name":"stdout","time":6862.078709676,"data":"  geom+topo       0.5792      0.5942     +0.0150      0.5898\n"}
+,{"stream_name":"stdout","time":6862.078713321,"data":"\n"}
+,{"stream_name":"stdout","time":6862.078716621,"data":"contrasts: the run-to-run difference is the point of this phase\n"}
+,{"stream_name":"stdout","time":6862.078720276,"data":"  subset          comparison                 n        old        new   new - old     all 16\n"}
+,{"stream_name":"stdout","time":6862.078723976,"data":"  clean           geom+topo - geom        1136    +0.0255    +0.0414     +0.0158    +0.0317   indeterminate\n"}
+,{"stream_name":"stdout","time":6862.078727756,"data":"  clean           geom - full             1136    +0.0220    +0.0035     -0.0185    +0.0114\n"}
+,{"stream_name":"stdout","time":6862.078731469,"data":"  clean           full - no-topo          1136    +0.0255    +0.0581     +0.0326    +0.0379\n"}
+,{"stream_name":"stdout","time":6862.078735105,"data":"  clean           geom - no-topo          1136    +0.0475    +0.0616     +0.0141    +0.0493\n"}
+,{"stream_name":"stdout","time":6862.078738715,"data":"  clean           geom+topo - full        1136    +0.0475    +0.0449     -0.0026    +0.0431\n"}
+,{"stream_name":"stdout","time":6862.078742396,"data":"  clean_coach420  geom+topo - geom         173    -0.0289    +0.0405     +0.0694    -0.0116\n"}
+,{"stream_name":"stdout","time":6862.078746044,"data":"  clean_coach420  geom - full              173    +0.0694    +0.0116     -0.0578    +0.0636\n"}
+,{"stream_name":"stdout","time":6862.078749694,"data":"  clean_coach420  full - no-topo           173    +0.1040    +0.0751     -0.0289    +0.0694\n"}
+,{"stream_name":"stdout","time":6862.078753287,"data":"  clean_coach420  geom - no-topo           173    +0.1734    +0.0867     -0.0867    +0.1329\n"}
+,{"stream_name":"stdout","time":6862.078756942,"data":"  clean_coach420  geom+topo - full         173    +0.0405    +0.0520     +0.0116    +0.0520\n"}
+,{"stream_name":"stdout","time":6862.078775906,"data":"  clean_holo4k    geom+topo - geom         963    +0.0353    +0.0415     +0.0062    +0.0395\n"}
+,{"stream_name":"stdout","time":6862.078779741,"data":"  clean_holo4k    geom - full              963    +0.0135    +0.0021     -0.0114    +0.0021\n"}
+,{"stream_name":"stdout","time":6862.078783471,"data":"  clean_holo4k    full - no-topo           963    +0.0114    +0.0550     +0.0436    +0.0322\n"}
+,{"stream_name":"stdout","time":6862.07878725,"data":"  clean_holo4k    geom - no-topo           963    +0.0249    +0.0571     +0.0322    +0.0343\n"}
+,{"stream_name":"stdout","time":6862.078790938,"data":"  clean_holo4k    geom+topo - full         963    +0.0488    +0.0436     -0.0052    +0.0415\n"}
+,{"stream_name":"stdout","time":6862.078795504,"data":"\n"}
+,{"stream_name":"stdout","time":6862.078799144,"data":"V2  all 8-of-16 subsets, geom+topo - geom on the residual-free 1136\n"}
+,{"stream_name":"stdout","time":6862.342656721,"data":"  fast path vs the verbatim scorer, 12 checks: max |difference| 0.00e+00\n"}
+,{"stream_name":"stdout","time":6958.889051137,"data":"  12870 subsets | mean +0.0315 | sd 0.0075 | min +0.0044 | max +0.0616 | positive 1.000\n"}
+,{"stream_name":"stdout","time":6958.889096282,"data":"  disjoint halves: old +0.0255 | new +0.0414 | difference +0.0158\n"}
+,{"stream_name":"stdout","time":6958.889103118,"data":"  NOTE: subsets share trained models, so their sd UNDERSTATES true run variance.\n"}
+,{"stream_name":"stdout","time":6958.889108849,"data":"\n"}
+,{"stream_name":"stdout","time":6958.889113162,"data":"wrote phase393_236_variance.json, per_structure_hits.json, contrasts.csv\n"}
+,{"stream_name":"stderr","time":6965.16503767,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6965.165084007,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6965.300646878,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6965.3006971,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6966.011411237,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6966.09669913,"data":"[NbConvertApp] Writing 55446 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6968.576951782,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6969.223244998,"data":"[NbConvertApp] Writing 476153 bytes to __results__.html\n"}
+]
