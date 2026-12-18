@@ -17,9 +17,15 @@ OUT = HERE / "394a"; OUT.mkdir(exist_ok=True)
 
 # --- regenerate 266b's notebook from its own builder, with only the stale path fixed -------------
 src = (CP / "phase266/build_nb266b.py").read_text()
+# build_nb266b.py now resolves the archived notebook itself (see the 25-builder path fix), so this
+# in-memory patch is only needed if an older copy is in the tree. Applied conditionally, never blindly.
 old = 'nb97 = json.load(open(HERE.parents[1] / "phase97_esm3b_coach420_train.ipynb"))'
-assert src.count(old) == 1
-src = src.replace(old, 'nb97 = json.load(open(Path(%r) / "phase97_esm3b_coach420_train.ipynb"))' % str(ARCH))
+if old in src:
+    src = src.replace(old, 'nb97 = json.load(open(Path(%r) / "phase97_esm3b_coach420_train.ipynb"))' % str(ARCH))
+    print("patched the stale archived-notebook path in memory")
+else:
+    assert "archived scripts" in src, "build_nb266b.py neither has the old path nor the fallback"
+    print("build_nb266b.py resolves the archived notebook itself; no path patch needed")
 tmp = Path("/private/tmp/claude-502/s/015024508289/scratchpad/nb266b"); tmp.mkdir(parents=True, exist_ok=True)
 g = {"__file__": str(CP / "phase266/build_nb266b.py"), "__name__": "__main__"}
 _argv = sys.argv; sys.argv = ["build_nb266b.py", str(tmp)]
@@ -41,12 +47,19 @@ assert ex["verified_zero_leaked"] == {"csb98": 0, "cb16": 0}
          n_pool_after=6927, n_finetune_after=673), indent=1) + "\n")
 
 # --- patch the one cell that applies Phase 266a's exclusions --------------------------------------
-anchor = 'print(f"Phase 266a exclusions: dropped {_n0 - len(clean[\'order_keys\'])} of {_n0} pool chains; {len(clean[\'order_keys\'])} remain")'
-hit = [i for i, c in enumerate(nb["cells"]) if c["cell_type"] == "code" and anchor in "".join(c["source"])]
-assert len(hit) == 1, "the Phase 266a exclusion line is not in exactly one cell: %r" % hit
+# The exclusion MUST land before the dataset is built from order_keys. Version 1 appended it to the
+# end of this cell, which also builds the 92/8 split, so the model would have trained on all 7,004
+# while G1/G2 reported 6,927 on an object nothing read afterwards. Anchor on the 266a assert instead.
+ANCHOR = 'assert 0 < _n0 - len(clean["order_keys"]) < 0.6 * _n0'
+hit = [i for i, c in enumerate(nb["cells"]) if c["cell_type"] == "code" and ANCHOR in "".join(c["source"])]
+assert len(hit) == 1, "the Phase 266a assert is not in exactly one cell: %r" % hit
 i = hit[0]
 s = "".join(nb["cells"][i]["source"])
-assert 'assert 0 < _n0 - len(clean["order_keys"]) < 0.6 * _n0' in s
+assert s.count(ANCHOR) == 1
+_before, _after = s.split(ANCHOR, 1)
+# everything that consumes order_keys must be on the far side of the insertion
+assert 'for k in clean["order_keys"]:' in _after, "the dataset build is not after the anchor"
+assert "RandomState(42)" in _after, "the split is not after the anchor"
 add = '''
 # ---- Phase 394a: the Phase 386 pool exclusion, applied ON TOP of Phase 266a's ----
 _p386 = json.loads(r"""%s""")
@@ -64,7 +77,19 @@ print("GATE 2 (pool side)", "PASSED -- all 77 were present and were removed" if 
 print("GATE 1 (pool side)", "PASSED -- pool is exactly 6927" if gate1a else "FAILED, pool is %%d" %% _n2)
 assert gate1a and gate2a, "prereg394.md section 4: no model is trained unless G1 and G2 pass"
 ''' % json.dumps(dict(pool_drop=POOL_DROP))
-nb["cells"][i]["source"] = s + add
+nb["cells"][i]["source"] = _before + ANCHOR + add + _after
+
+# --- B: the split-size gate, placed where `splits` exists --------------------------------------
+NODEDIM = 'print(f"node dim {dataset[0].x.size(1)} = {N_PRE} + {TOPO_DIM} + {GEOM_DIM}; train {len(splits[\'train\'])} / val {len(splits[\'val\'])}")'
+s2 = "".join(nb["cells"][i]["source"])
+assert s2.count(NODEDIM) == 1, "the node-dim print is not in this cell exactly once"
+g3a = NODEDIM + '''
+# ---- GATE 3a: the pool the model actually trains on ----
+gate3a = (len(dataset) == 6927 and len(splits["train"]) + len(splits["val"]) == 6927)
+print("GATE 3a", "PASSED -- the dataset and the split both hold exactly 6927 chains"
+      if gate3a else "FAILED -- dataset %d, train+val %d" % (len(dataset), len(splits["train"]) + len(splits["val"])))
+assert gate3a, "prereg394.md section 4: the exclusion did not reach the trained dataset"'''
+nb["cells"][i]["source"] = s2.replace(NODEDIM, g3a)
 
 for c in nb["cells"]:
     if c["cell_type"] == "code" and 'WORK / "phase266_geom_stats.pt"' in c["source"]:
@@ -83,17 +108,19 @@ assert t.count('cache/pretrain266_') == 1 and t.count('phase266_train_log.json')
 t2 = (t.replace("cache/pretrain266_", "cache/pretrain394a_")
        .replace("phase266_train_log.json", "phase394a_train_log.json"))
 assert "pretrain394a_" in t2 and "pretrain266_" not in t2
-g3 = '''
-# ---- GATE 3: protocol identity, asserted against values read out of this very notebook ----
-gate3 = (BEST_LAMBDA == 0.1 and SIDE_DIM == 51 and TOPO_DIM == 34 and GEOM_DIM == 17
-         and N_PRE == 2587 and len(splits["train"]) + len(splits["val"]) == 6927)
+# Version 1 put this in its own cell before the training cell, where BEST_LAMBDA does not yet exist
+# (NameError, which crashed the run before GATE 3a could report). Put it after the assignment instead.
+LAM = "BEST_LAMBDA = 0.1"
+assert t2.count(LAM) == 1, "BEST_LAMBDA is not assigned exactly once in the training cell"
+g3b = LAM + '''
+# ---- GATE 3b: protocol identity, read out of this very notebook ----
+gate3b = (BEST_LAMBDA == 0.1 and SIDE_DIM == 51 and TOPO_DIM == 34 and GEOM_DIM == 17 and N_PRE == 2587
+          and len(splits["train"]) + len(splits["val"]) == 6927 and ARM == "full")
 print("lambda %s | side %d (%d topo + %d geom) | N_PRE %d | train %d / val %d | arm %s"
       % (BEST_LAMBDA, SIDE_DIM, TOPO_DIM, GEOM_DIM, N_PRE, len(splits["train"]), len(splits["val"]), ARM))
-print("GATE 3", "PASSED -- protocol identical to Phase 266b on the reduced pool" if gate3 else "FAILED")
-assert gate3, "prereg394.md section 4"
-'''
-nb["cells"].insert(j, {"cell_type": "code", "execution_count": None, "metadata": {}, "outputs": [], "source": g3.strip("\n")})
-nb["cells"][j + 1]["source"] = t2
+print("GATE 3b", "PASSED -- protocol identical to Phase 266b on the reduced pool" if gate3b else "FAILED")
+assert gate3b, "prereg394.md section 4"'''
+nb["cells"][j]["source"] = t2.replace(LAM, g3b)
 nb["cells"].insert(0, {"cell_type": "markdown", "metadata": {},
     "source": "# Phase 394a - Phase 266b's 3B pretrain on the Phase 386 pool (6,927 chains)\n\n"
               "Phase 266b verbatim from its own builder, with exactly two changes: the Phase 386 pool\n"

@@ -1,0 +1,54 @@
+[{"stream_name":"stderr","time":5.885753252,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.885792966,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.707952542,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.707978163,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.707983219,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.707987239,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.253195962,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.253222082,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.253226564,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.2532301310000005,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":74.502932107,"data":"N_PRE 2587 TOPO_DIM 34 chains 7513 x dtype torch.float16\n"}
+,{"stream_name":"stdout","time":74.835065063,"data":"Phase 266a exclusions: dropped 174 of 7178 pool chains; 7004 remain\n"}
+,{"stream_name":"stdout","time":75.808878216,"data":"geometry chunk a: 2503/2505 accepted\n"}
+,{"stream_name":"stdout","time":76.780062095,"data":"geometry chunk b: 2503/2504 accepted\n"}
+,{"stream_name":"stdout","time":77.832174513,"data":"geometry chunk c: 2504/2504 accepted\n"}
+,{"stream_name":"stdout","time":78.220302707,"data":"GPU: Tesla T4 (probe PASS)\n"}
+,{"stream_name":"stdout","time":78.220335141,"data":"clean training chains 7,004; missing from 3B blob 0; missing geometry 0; using 7,004\n"}
+,{"stream_name":"stdout","time":81.212915254,"data":"node dim 2638 = 2587 + 34 + 17; train 6444 / val 560\n"}
+,{"stream_name":"stdout","time":81.212950094,"data":"Phase 386 exclusions: dropped 77 of 7004; 6927 remain\n"}
+,{"stream_name":"stdout","time":81.212955633,"data":"  chains in the drop list that were NOT in the pool: 0 []\n"}
+,{"stream_name":"stdout","time":81.212959981,"data":"GATE 2 (pool side) PASSED -- all 77 were present and were removed\n"}
+,{"stream_name":"stdout","time":81.212964444,"data":"GATE 1 (pool side) PASSED -- pool is exactly 6927\n"}
+,{"stream_name":"stderr","time":85.882539312,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":85.88354845,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":85.883563745,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":85.883570226,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":85.8835761,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":85.883592768,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":85.883596441,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":85.883599856,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":85.883603447,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":85.883610223,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":85.883612556,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":85.883614966,"data":"Exception encountered at \"In [5]\":\n"}
+,{"stream_name":"stderr","time":85.883617257,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":85.883619494,"data":"NameError                                 Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":85.883621731,"data":"/tmp/ipykernel_23/295320694.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":85.883624157,"data":"      1 # ---- GATE 3: protocol identity, asserted against values read out of this very notebook ----\n"}
+,{"stream_name":"stderr","time":85.883626478,"data":"----\u003e 2 gate3 = (BEST_LAMBDA == 0.1 and SIDE_DIM == 51 and TOPO_DIM == 34 and GEOM_DIM == 17\n"}
+,{"stream_name":"stderr","time":85.883628917,"data":"      3          and N_PRE == 2587 and len(splits[\"train\"]) + len(splits[\"val\"]) == 6927)\n"}
+,{"stream_name":"stderr","time":85.883631465,"data":"      4 print(\"lambda %s | side %d (%d topo + %d geom) | N_PRE %d | train %d / val %d | arm %s\"\n"}
+,{"stream_name":"stderr","time":85.883633925,"data":"      5       % (BEST_LAMBDA, SIDE_DIM, TOPO_DIM, GEOM_DIM, N_PRE, len(splits[\"train\"]), len(splits[\"val\"]), ARM))\n"}
+,{"stream_name":"stderr","time":85.883636368,"data":"\n"}
+,{"stream_name":"stderr","time":85.883638466,"data":"NameError: name 'BEST_LAMBDA' is not defined\n"}
+,{"stream_name":"stderr","time":85.883640804,"data":"\n"}
+,{"stream_name":"stderr","time":88.10029218,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":88.100337176,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":88.241395882,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":88.241444881,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":88.9526395,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":89.029731025,"data":"[NbConvertApp] Writing 24744 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":91.468350168,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":92.062298061,"data":"[NbConvertApp] Writing 362503 bytes to __results__.html\n"}
+]
