@@ -14,9 +14,14 @@ from pathlib import Path
 
 ROOT_OUT = Path(sys.argv[1]).resolve()
 HERE = Path(__file__).resolve().parent
-nb149 = json.load(open(HERE.parents[1] / "phase149_cryptobench_35m_transfer_eval.ipynb"))
+nb149 = json.load(open(next((_p for _p in (HERE.parents[1] / "phase149_cryptobench_35m_transfer_eval.ipynb",
+                                   HERE.parents[1] / "archived scripts" / "phase149_cryptobench_35m_transfer_eval.ipynb",
+                                   HERE.parents[2] / "archived scripts" / "phase149_cryptobench_35m_transfer_eval.ipynb") if _p.exists()),
+                     HERE.parents[1] / "phase149_cryptobench_35m_transfer_eval.ipynb")))
 s149 = lambda i: "".join(nb149["cells"][i]["source"])
-nb129 = json.load(open(HERE.parents[1] / "phase129_cryptobench_esm3b_transfer.ipynb"))
+nb129 = json.load(open(next((_p for _p in (HERE.parents[1] / "phase129_cryptobench_esm3b_transfer.ipynb",
+                                   HERE.parents[1] / "archived scripts" / "phase129_cryptobench_esm3b_transfer.ipynb") if _p.exists()),
+                     HERE.parents[1] / "phase129_cryptobench_esm3b_transfer.ipynb")))
 s129 = lambda i: "".join(nb129["cells"][i]["source"])
 
 C = []

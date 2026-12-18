@@ -6,7 +6,10 @@ set this project has already reported a number on. GPU kernel (ESM2-3B)."""
 import json
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
-nb48 = json.load(open(HERE.parents[1] / "phase48_cryptobench_ingestion_esm3b.ipynb"))
+nb48 = json.load(open(next((_p for _p in (HERE.parents[1] / "phase48_cryptobench_ingestion_esm3b.ipynb",
+                                   HERE.parents[1] / "archived scripts" / "phase48_cryptobench_ingestion_esm3b.ipynb",
+                                   HERE.parents[2] / "archived scripts" / "phase48_cryptobench_ingestion_esm3b.ipynb") if _p.exists()),
+                     HERE.parents[1] / "phase48_cryptobench_ingestion_esm3b.ipynb")))
 s48 = lambda i: "".join(nb48["cells"][i]["source"])
 
 C = []

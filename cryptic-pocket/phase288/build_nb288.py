@@ -20,7 +20,10 @@ from pathlib import Path
 ROOT_OUT = Path(sys.argv[1]).resolve()
 RESUME_FROM = int(sys.argv[2]) if len(sys.argv) > 2 else None   # resume: global_attn arm only, seeds RESUME_FROM..7 (12h kernel cap cut the first run at 2/8)
 HERE = Path(__file__).resolve().parent
-nb22 = json.load(open(HERE.parents[1] / "phase22_topology_localization_variance.ipynb"))
+nb22 = json.load(open(next((_p for _p in (HERE.parents[1] / "phase22_topology_localization_variance.ipynb",
+                                   HERE.parents[1] / "archived scripts" / "phase22_topology_localization_variance.ipynb",
+                                   HERE.parents[2] / "archived scripts" / "phase22_topology_localization_variance.ipynb") if _p.exists()),
+                     HERE.parents[1] / "phase22_topology_localization_variance.ipynb")))
 s22 = lambda i: "".join(nb22["cells"][i]["source"])
 
 C = []

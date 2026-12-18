@@ -9,7 +9,10 @@ from pathlib import Path
 TAG = sys.argv[1]; OUT_DIR = Path(sys.argv[2]).resolve()
 ARMS = {"a": ["no-topo", "full"], "b": ["geom", "geom+topo"]}[TAG]
 HERE = Path(__file__).resolve().parent
-nb53 = json.load(open(HERE.parents[1] / "phase53_scaled3_coach420.ipynb"))
+nb53 = json.load(open(next((_p for _p in (HERE.parents[1] / "phase53_scaled3_coach420.ipynb",
+                                   HERE.parents[1] / "archived scripts" / "phase53_scaled3_coach420.ipynb",
+                                   HERE.parents[2] / "archived scripts" / "phase53_scaled3_coach420.ipynb") if _p.exists()),
+                     HERE.parents[1] / "phase53_scaled3_coach420.ipynb")))
 s53 = lambda i: "".join(nb53["cells"][i]["source"])
 
 C = []

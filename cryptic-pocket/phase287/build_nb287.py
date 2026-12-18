@@ -35,7 +35,10 @@ from pathlib import Path
 
 ROOT_OUT = Path(sys.argv[1]).resolve()
 HERE = Path(__file__).resolve().parent
-nb154 = json.load(open(HERE.parents[1] / "phase154_cryptobench_depth_sweep.ipynb"))
+nb154 = json.load(open(next((_p for _p in (HERE.parents[1] / "phase154_cryptobench_depth_sweep.ipynb",
+                                   HERE.parents[1] / "archived scripts" / "phase154_cryptobench_depth_sweep.ipynb",
+                                   HERE.parents[2] / "archived scripts" / "phase154_cryptobench_depth_sweep.ipynb") if _p.exists()),
+                     HERE.parents[1] / "phase154_cryptobench_depth_sweep.ipynb")))
 s154 = lambda i: "".join(nb154["cells"][i]["source"])
 
 C = []

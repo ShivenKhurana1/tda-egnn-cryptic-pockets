@@ -9,7 +9,10 @@ from pathlib import Path
 ARM = sys.argv[1]; ROOT_OUT = Path(sys.argv[2]).resolve()
 SLUG = {"full": "fu", "geom": "ge", "geom+topo": "gt"}[ARM]
 HERE = Path(__file__).resolve().parent
-nb129 = json.load(open(HERE.parents[1] / "phase129_cryptobench_esm3b_transfer.ipynb"))
+nb129 = json.load(open(next((_p for _p in (HERE.parents[1] / "phase129_cryptobench_esm3b_transfer.ipynb",
+                                   HERE.parents[1] / "archived scripts" / "phase129_cryptobench_esm3b_transfer.ipynb",
+                                   HERE.parents[2] / "archived scripts" / "phase129_cryptobench_esm3b_transfer.ipynb") if _p.exists()),
+                     HERE.parents[1] / "phase129_cryptobench_esm3b_transfer.ipynb")))
 s129 = lambda i: "".join(nb129["cells"][i]["source"])
 
 C = []

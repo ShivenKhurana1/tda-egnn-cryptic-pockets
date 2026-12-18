@@ -45,7 +45,10 @@ from pathlib import Path
 ARM = "full"; ROOT_OUT = Path(sys.argv[1]).resolve(); SLUG = "286"
 LOCAL_RADIUS = 10.0  # Angstroms; matches this project's existing EGCL edge-cutoff radius (Methods), not tuned
 HERE = Path(__file__).resolve().parent
-nb129 = json.load(open(HERE.parents[1] / "phase129_cryptobench_esm3b_transfer.ipynb"))
+nb129 = json.load(open(next((_p for _p in (HERE.parents[1] / "phase129_cryptobench_esm3b_transfer.ipynb",
+                                   HERE.parents[1] / "archived scripts" / "phase129_cryptobench_esm3b_transfer.ipynb",
+                                   HERE.parents[2] / "archived scripts" / "phase129_cryptobench_esm3b_transfer.ipynb") if _p.exists()),
+                     HERE.parents[1] / "phase129_cryptobench_esm3b_transfer.ipynb")))
 s129 = lambda i: "".join(nb129["cells"][i]["source"])
 
 C = []

@@ -15,7 +15,10 @@ from pathlib import Path
 
 ARM = "full"; ROOT_OUT = Path(sys.argv[1]).resolve(); SLUG = "266b"
 HERE = Path(__file__).resolve().parent
-nb97 = json.load(open(HERE.parents[1] / "phase97_esm3b_coach420_train.ipynb"))
+nb97 = json.load(open(next((_p for _p in (HERE.parents[1] / "phase97_esm3b_coach420_train.ipynb",
+                                   HERE.parents[1] / "archived scripts" / "phase97_esm3b_coach420_train.ipynb",
+                                   HERE.parents[2] / "archived scripts" / "phase97_esm3b_coach420_train.ipynb") if _p.exists()),
+                     HERE.parents[1] / "phase97_esm3b_coach420_train.ipynb")))
 s97 = lambda i: "".join(nb97["cells"][i]["source"])
 
 C = []

@@ -11,7 +11,10 @@ RCSB structures. Uses the ORIGINAL Phase 48 blob's topology mu/sd/keep-mask (loa
 import json
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
-nb48 = json.load(open(HERE.parents[1] / "phase48_cryptobench_ingestion_esm3b.ipynb"))
+nb48 = json.load(open(next((_p for _p in (HERE.parents[1] / "phase48_cryptobench_ingestion_esm3b.ipynb",
+                                   HERE.parents[1] / "archived scripts" / "phase48_cryptobench_ingestion_esm3b.ipynb",
+                                   HERE.parents[2] / "archived scripts" / "phase48_cryptobench_ingestion_esm3b.ipynb") if _p.exists()),
+                     HERE.parents[1] / "phase48_cryptobench_ingestion_esm3b.ipynb")))
 s48 = lambda i: "".join(nb48["cells"][i]["source"])
 
 C = []
