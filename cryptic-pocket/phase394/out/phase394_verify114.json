@@ -1,0 +1,11 @@
+{
+ "n_pool_drop": 77,
+ "n_ft_drop": 27,
+ "n_csb": 98,
+ "n_cb16": 16,
+ "n_chains_with_witnesses": 77,
+ "n_witnesses": 97,
+ "survivors": [],
+ "gate4": true,
+ "gate5": true
+}
