@@ -313,3 +313,12 @@ positional-argument bug that `phase378` caught in the `homflags` join fix before
 figure, and `phase385/RESULTS385.md` section 6 (a JSON key collision that wrote an arm's figures where
 the reference's belonged; console output was correct, the artifact was not, and both scripts were
 re-run).
+
+## Addendum (Phase 396) — the cryptic instrument has measured run variance now
+
+Phase 396 V4: disjoint 4+4 seed halves of one training run differ by **+0.0789 [+0.0261, +0.1404]**
+top-3 on the cryptic 114, clearing zero, against this line's **+0.02 adopt bar**. That is an upper
+bound (4-seed halves are noisier than the 8-seed ensembles the arms used), but even halved it is 2x
+the bar. Every null in this file was selected or judged on that bar with no run-variance term.
+The clean-114 figure is **0.6491 +/- 0.0877** (Phase 396 V1), narrowing the clean-37 +/-0.16 by 46%;
+the 37 were a **hard** subset, scoring 0.5946 where the full 114 scores 0.6491.

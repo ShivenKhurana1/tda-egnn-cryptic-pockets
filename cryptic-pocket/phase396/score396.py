@@ -4,7 +4,7 @@
 The 114 cryptic chains are ALL homology-clean against this model's training data, so the primary
 figure is read on 114 chains rather than the 37 the published model allowed.
 
-usage: score396.py <p394_records.pkl> <p327_records.pkl> <out.json>
+usage: score396.py <p394_records.pkl> <p327_records.pkl> <out.json> <phase394b_all_preds.pt>
   argv[1] -- records built from phase394b_all_preds.pt (the retrain)
   argv[2] -- records built from phase322e_all_preds.pt (the published model), for the paired contrast
 """
@@ -117,19 +117,53 @@ print("  published clean-37 was about +/-0.16 -> narrowed by %.0f%%"
 
 # ---------------------------------------------------------------- V4  run variance, 4+4 halves
 print("\n=== V4  training-run variance on the cryptic instrument, disjoint 4+4 seed halves ===")
+# `per` is per-residue STRUCTURE data from chain_parse, not per-seed predictions, and records327
+# bakes the 8-seed mean into `p`. So reconstruct the per-seed values from the dump, and GATE that
+# reconstruction against records327's own averaging before trusting any half of it.
+import torch                                                                      # noqa: E402
+E = torch.load(sys.argv[4], map_location="cpu", weights_only=False)["stack3"]["seeds"]
+SET = {"CryptoBench test": "test", "benchmark set": "csb_cryptic"}
+
+
+def _dep(v):
+    return np.concatenate([v["p"][None]] + [np.asarray(v[f], np.float32)
+                                            for f in ("ps", "pa") if f in v and len(v[f])]).mean(0)
+
+
+def seed_p(r, seeds):
+    st = SET[r["source"]]
+    pdb, ch = r["key"].rsplit("_", 1)
+    k = (pdb, ch)
+    if k not in E[0][st]:
+        cand = [kk for kk in E[0][st] if kk[0].lower() == pdb.lower() and kk[1] == ch]
+        if not cand: return None
+        k = cand[0]
+    return np.mean([_dep(E[s][st][k]) for s in seeds], 0)
+
+
+worst, nchk = 0.0, 0
+for r in G394["strict"] + G394["test other"]:
+    q = seed_p(r, range(8))
+    if q is None: continue
+    worst = max(worst, float(np.abs(q - np.asarray(r["p"], float)).max())); nchk += 1
+gC = worst < 1e-6 and nchk == len(G394["strict"]) + len(G394["test other"])
+print("  reconstructed 8-seed mean vs the pickle's p: %d chains, max |dp| %.3g" % (nchk, worst))
+print("  GATE C", "PASSED -- the per-seed reconstruction matches records327 exactly" if gC
+      else "FAILED -- reconstruction does not reproduce the stored 8-seed mean")
+assert gC
+
+
 def half_metrics(rows, seeds):
     out = []
     for r in rows:
-        per = np.asarray(r["per"], float)
-        p = per[list(seeds)].mean(0) if per.ndim == 2 else np.asarray(r["p"], float)
+        p = seed_p(r, seeds)
         J = judge(dict(r, p=p), pockets(p, r["cen"], *ADOPTED))
         out.append(bool(any(j["dcc"] <= 8.0 for j in J[:DEPTH])))
     return out
 
-per0 = np.asarray(G394["strict"][0]["per"], float)
-print("  per-seed array shape for the first chain: %s" % (per0.shape,))
+
 V4 = {}
-if per0.ndim == 2 and per0.shape[0] == 8:
+if True:
     for g, rows in (("cryptic 114", G394["strict"]), ("test-other 166", G394["test other"])):
         a = half_metrics(rows, (0, 1, 2, 3)); b_ = half_metrics(rows, (4, 5, 6, 7))
         ma, mb = float(np.mean(a)), float(np.mean(b_))
@@ -142,11 +176,33 @@ if per0.ndim == 2 and per0.shape[0] == 8:
               % (g, ma, mb, ma - mb, np.percentile(bs, 2.5), np.percentile(bs, 97.5)))
     print("  NOTE: a 4-seed half is noisier than the 8-seed ensembles the refuted arms used, so this")
     print("        is an UPPER BOUND on their run variance, as prereg394.md section 5 states.")
-else:
-    print("  per-seed probabilities not stored per chain; V4 not computable from this pickle")
+# ------------------------------------------------- paired published-vs-retrained, split 37 / 77
+# Both models are scored on the SAME 114 chains with the same labels and pockets, so this is a
+# within-chain design. The 37 were homology-clean for BOTH models; the 77 were leaked for the
+# published model and are clean for this one. If the drop concentrates in the 77, that isolates the
+# leakage advantage with a paired test -- stronger than Phase 374's between-group comparison.
+print("\n=== Paired: published model vs the clean-114 retrain, same chains ===")
+OLD_STRICT = [r for r in OLDR if r["group"] == "strict"]
+OLDM = {c["key"]: c for c in metrics(OLD_STRICT)}
+NEWM = {c["key"]: c for c in NEW["strict"]}
+shared = [k for k in NEWM if k in OLDM]
+PAIR = {}
+for lbl, keys in (("all 114", shared),
+                  ("the 37 (clean for both)", [k for k in shared if NEWM[k]["clean_for_published"]]),
+                  ("the 77 (leaked -> clean)", [k for k in shared if not NEWM[k]["clean_for_published"]])):
+    d = np.array([float(NEWM[k]["hit3"]) - float(OLDM[k]["hit3"]) for k in keys])
+    rng = np.random.RandomState(SEED)
+    bs = d[rng.randint(0, len(d), (B, len(d)))].mean(1)
+    lo, hi = float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5))
+    PAIR[lbl] = dict(n=len(keys), old=float(np.mean([OLDM[k]["hit3"] for k in keys])),
+                     new=float(np.mean([NEWM[k]["hit3"] for k in keys])), diff=float(d.mean()),
+                     lo=lo, hi=hi, clears=not (lo <= 0 <= hi))
+    print("  %-26s n=%3d  published %.4f -> retrained %.4f  diff %+.4f [%+.4f,%+.4f] %s"
+          % (lbl, len(keys), PAIR[lbl]["old"], PAIR[lbl]["new"], d.mean(), lo, hi,
+             "*" if not (lo <= 0 <= hi) else ""))
 
-json.dump(dict(adopted=ADOPTED, depth=DEPTH, b=B, pub37=PUB37,
-               gates=dict(a=bool(gA), b=bool(gB), n_diff=diff, max_dp=maxdp),
+json.dump(dict(paired=PAIR, adopted=ADOPTED, depth=DEPTH, b=B, pub37=PUB37,
+               gates=dict(a=bool(gA), b=bool(gB), c=bool(gC), recon_max_dp=worst, n_diff=diff, max_dp=maxdp),
                v1=V1, v2=dict(inside=bool(inside), same37=m37, same37_lo=lo37, same37_hi=hi37,
                               n37=len(sub37), other77=m77, n77=len(sub77)),
                v3=dict(halfwidth=c114["halfwidth"]), v4=V4,
