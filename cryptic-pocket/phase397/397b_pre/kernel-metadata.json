@@ -1,0 +1,20 @@
+{
+ "id": "blackpearls1/phase397b-pretrain-runvar",
+ "title": "phase397b-pretrain-runvar",
+ "code_file": "phase397b_pretrain_runvar.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": "true",
+ "enable_gpu": "true",
+ "enable_internet": "true",
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": [
+  "blackpearls1/tda-egnn-phase96-esm-dihedral-esm3b-v3",
+  "blackpearls1/phase251-clean-centers",
+  "blackpearls1/phase250a-geometry-scale3",
+  "blackpearls1/phase250b-geometry-scale3",
+  "blackpearls1/phase250c-geometry-scale3",
+  "blackpearls1/phase266a-pool-exclusions"
+ ]
+}
