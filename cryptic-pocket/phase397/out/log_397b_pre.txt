@@ -1,0 +1,43 @@
+[{"stream_name":"stderr","time":7.952162543,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.952203863,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.929444163,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.929473609,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.92947975,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.929484537,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.541941628,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.541993301,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.541999531,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.542004327,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":89.792298141,"data":"N_PRE 2587 TOPO_DIM 34 chains 7513 x dtype torch.float16\n"}
+,{"stream_name":"stdout","time":90.459874024,"data":"Phase 266a exclusions: dropped 174 of 7178 pool chains; 7004 remain\n"}
+,{"stream_name":"stdout","time":90.45991244,"data":"Phase 386 exclusions: dropped 77 of 7004; 6927 remain\n"}
+,{"stream_name":"stdout","time":90.459916977,"data":"  chains in the drop list that were NOT in the pool: 0 []\n"}
+,{"stream_name":"stdout","time":90.45992037,"data":"GATE 2 (pool side) PASSED -- all 77 were present and were removed\n"}
+,{"stream_name":"stdout","time":90.459923844,"data":"GATE 1 (pool side) PASSED -- pool is exactly 6927\n"}
+,{"stream_name":"stdout","time":91.621036993,"data":"geometry chunk a: 2503/2505 accepted\n"}
+,{"stream_name":"stdout","time":93.536835085,"data":"geometry chunk b: 2503/2504 accepted\n"}
+,{"stream_name":"stdout","time":95.088929571,"data":"geometry chunk c: 2504/2504 accepted\n"}
+,{"stream_name":"stdout","time":95.534346464,"data":"GPU: Tesla T4 (probe PASS)\n"}
+,{"stream_name":"stdout","time":95.53438555,"data":"clean training chains 6,927; missing from 3B blob 0; missing geometry 0; using 6,927\n"}
+,{"stream_name":"stdout","time":98.760932603,"data":"node dim 2638 = 2587 + 34 + 17; train 6373 / val 554\n"}
+,{"stream_name":"stdout","time":98.76096832100001,"data":"GATE 3a PASSED -- the dataset and the split both hold exactly 6927 chains\n"}
+,{"stream_name":"stdout","time":99.693273872,"data":"lambda 0.1 | side 51 (34 topo + 17 geom) | N_PRE 2587 | train 6373 / val 554 | arm full\n"}
+,{"stream_name":"stdout","time":99.693315194,"data":"GATE 3b PASSED -- protocol identical to Phase 266b on the reduced pool\n"}
+,{"stream_name":"stdout","time":628.832266676,"data":"  [full] seed 8: val PR 0.5777  val DCC 0.4224  [8.8m]\n"}
+,{"stream_name":"stdout","time":1071.794960336,"data":"  [full] seed 9: val PR 0.5789  val DCC 0.4296  [16.2m]\n"}
+,{"stream_name":"stdout","time":1515.101779838,"data":"  [full] seed 10: val PR 0.5742  val DCC 0.4224  [23.6m]\n"}
+,{"stream_name":"stdout","time":1988.138781371,"data":"  [full] seed 11: val PR 0.5749  val DCC 0.4260  [31.5m]\n"}
+,{"stream_name":"stdout","time":2432.000874163,"data":"  [full] seed 12: val PR 0.5806  val DCC 0.3953  [38.9m]\n"}
+,{"stream_name":"stdout","time":2935.2170672,"data":"  [full] seed 13: val PR 0.5796  val DCC 0.4224  [47.3m]\n"}
+,{"stream_name":"stdout","time":3350.087476667,"data":"  [full] seed 14: val PR 0.5847  val DCC 0.4350  [54.2m]\n"}
+,{"stream_name":"stdout","time":3763.630720242,"data":"  [full] seed 15: val PR 0.5730  val DCC 0.4278  [61.1m]\n"}
+,{"stream_name":"stdout","time":3763.631656008,"data":"done; checkpoints in cache/\n"}
+,{"stream_name":"stderr","time":3770.13045074,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3770.130488565,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3770.323376048,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3770.32342115,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3771.180491819,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3771.281713548,"data":"[NbConvertApp] Writing 24699 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3773.906089516,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3774.526979561,"data":"[NbConvertApp] Writing 363718 bytes to __results__.html\n"}
+]
