@@ -183,6 +183,7 @@ json.dump(dict(adopted=ADOPTED, depth=DEPTH, b=B, bar=BAR, ref_hit3=REF_HIT3, re
                           recon=bool(gR), recon_max_dp=worst_r, g4=bool(g4), ref3=r3, ref1=r1),
                arms=OUT, v3=dict(armA=aA, armB=aB, b_ge_a=bool(aB >= aA)),
                v4=dict(p396=P396, spread=spread, inside=bool(abs(P396) <= spread)),
-               per_chain={k: v["cryptic 114"] for k, v in RUNS.items()}),
+               per_chain={k: v["cryptic 114"] for k, v in RUNS.items()},
+               per_chain_other={k: v["test-other 166"] for k, v in RUNS.items()}),
           open(sys.argv[3], "w"), indent=1)
 print("\nwrote %s" % sys.argv[3])

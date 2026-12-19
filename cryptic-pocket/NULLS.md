@@ -322,3 +322,32 @@ bound (4-seed halves are noisier than the 8-seed ensembles the arms used), but e
 the bar. Every null in this file was selected or judged on that bar with no run-variance term.
 The clean-114 figure is **0.6491 +/- 0.0877** (Phase 396 V1), narrowing the clean-37 +/-0.16 by 46%;
 the 37 were a **hard** subset, scoring 0.5946 where the full 114 scores 0.6491.
+
+---
+
+## Addendum — Phase 397: measured run variance, and what it does and does not license
+
+Phase 396 reported a 4+4 seed-half difference of +0.0789 on the cryptic 114 and I read it as an upper
+bound suggesting the +0.02 adopt bar sat inside the noise. Phase 397 measured it like-for-like, 8-vs-8,
+on two arms (finetune-only, and full two-stage). The result corrects that reading in both directions:
+
+* **Net differences are much smaller than 0.0789**: +0.0263 (finetune-only) and +0.0088 (two-stage) on
+  cryptic success@3. On the pre-registered rule the first clears the bar and the second does not.
+* **But the net is a lossy statistic at this n.** One chain is 0.0088 on the cryptic 114. Both arms flip
+  **exactly 7 of 114** chains on success@3 and **exactly 19 of 166** on test-other success@1; their nets
+  differ only in how the flips cancel. The stable, transferable quantity is the churn: **reseeding one
+  protocol moves 5–11% of chains on every population measured.**
+* **Test-other is the least stable population, not the most.** 11.4% churn at rank 1 in both arms, and
+  the only two paired contrasts that exclude zero are both on test-other. In this design excluding zero
+  means the run-to-run difference is real.
+
+**What this does NOT license.** The adopt bar is +0.02 **on the CV 760** (§1), and Phase 397 measured
+only the cryptic 114 and test-other 166 — neither arm ran CV. At n=760 one chain is 0.0013. So the
+twenty refutations in §2–§4 are **not** shown to be underpowered by run variance; the churn rate makes
+that a live concern, but **run variance on the CV 760 is unmeasured.** Every interval in §2–§4 still
+lacks a run-variance term, as the Phase 396 addendum states, and that remains the honest caveat.
+
+**One same-population statement that does hold.** Phase 382's learned scorer gained +0.0175 and +0.0263
+at rank 1 on strict114; reseeding alone moves rank 1 on strict114 by 0.0000 and −0.0263. Same
+population, metric and depth. That gain is the size of a reseed on that instrument — which explains the
+non-adoption rather than overturning it.
