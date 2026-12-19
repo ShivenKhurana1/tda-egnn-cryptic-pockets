@@ -101,7 +101,8 @@ out.mkdir(parents=True, exist_ok=True)
 name = "%s.ipynb" % slug.replace("-", "_")
 (out / name).write_text(json.dumps(nb, indent=1))
 meta = dict(id="blackpearls1/%s" % slug, title=slug, code_file=name, language="python",
-            kernel_type="notebook", is_private="true", enable_gpu="true", enable_internet="true",
+            kernel_type="notebook", is_private="true", enable_gpu="true", enable_tpu=False,
+            enable_internet="true", machine_shape="NvidiaTeslaT4",
             dataset_sources=[], competition_sources=[], kernel_sources=sources)
 (out / "kernel-metadata.json").write_text(json.dumps(meta, indent=1))
 print("wrote %s (%.1f KB, %d cells)" % (out / name, (out / name).stat().st_size / 1024, len(cells)))
