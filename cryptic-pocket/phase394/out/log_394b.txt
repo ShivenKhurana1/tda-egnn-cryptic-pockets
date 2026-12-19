@@ -1,0 +1,65 @@
+[{"stream_name":"stderr","time":5.761828477,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.761869661,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.538430591,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.538457316,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.538461986,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.538467236,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.080748199,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.080774897,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.080779377,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.080783034,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.068586265,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":15.626424324,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":15.930254877,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":28.94372473,"data":"  Building wheel for biopython (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":65.959221079,"data":"GPU: Tesla T4 (probe PASS)\n"}
+,{"stream_name":"stdout","time":65.959287626,"data":"device cuda | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182\n"}
+,{"stream_name":"stdout","time":66.890544085,"data":"pool geometry stats loaded; pretrain n_train 6927\n"}
+,{"stream_name":"stdout","time":67.368631475,"data":"Phase 386 finetune exclusion: train 700 -\u003e 673 (dropped 27 of 27)\n"}
+,{"stream_name":"stdout","time":67.368662133,"data":"  listed chains NOT found in the train split: 0 []\n"}
+,{"stream_name":"stdout","time":67.368666553,"data":"GATE 2 (finetune side) PASSED -- all 27 present and removed from a 700-chain split\n"}
+,{"stream_name":"stdout","time":67.368670383,"data":"GATE 1 (finetune side) PASSED -- train is exactly 673\n"}
+,{"stream_name":"stdout","time":67.368674135,"data":"node dim 2638 = 2587 + 34 + 17; splits {'train': 673, 'val': 60, 'test': 182}\n"}
+,{"stream_name":"stdout","time":98.96071487,"data":"fetched 915/915 structures\n"}
+,{"stream_name":"stdout","time":434.070829656,"data":"all 915 chains reproduce the stored main labels exactly\n"}
+,{"stream_name":"stdout","time":434.070884432,"data":"positives main 12,939 -\u003e official 16,053 (+24.1%); chains changed 428\n"}
+,{"stream_name":"stdout","time":434.070890496,"data":"  train 673 chains: positives 9,496 -\u003e 11,698\n"}
+,{"stream_name":"stdout","time":434.070894919,"data":"  val   60 chains: positives 846 -\u003e 1,220\n"}
+,{"stream_name":"stdout","time":434.070899258,"data":"  test  182 chains: positives 2,597 -\u003e 3,135\n"}
+,{"stream_name":"stdout","time":434.070920748,"data":"POS_WEIGHT 20.728 -\u003e 16.488\n"}
+,{"stream_name":"stdout","time":437.681317621,"data":"  fold 0: 172 chains, 51,984 residues, 2,998 positives\n"}
+,{"stream_name":"stdout","time":437.681348416,"data":"  fold 1: 186 chains, 59,809 residues, 3,426 positives\n"}
+,{"stream_name":"stdout","time":437.681353125,"data":"  fold 2: 187 chains, 56,603 residues, 3,291 positives\n"}
+,{"stream_name":"stdout","time":437.681356585,"data":"  fold 3: 188 chains, 57,350 residues, 3,203 positives\n"}
+,{"stream_name":"stderr","time":440.846102412,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":440.846776932,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":440.846799599,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":440.846805735,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":440.846810432,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":440.846814981,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":440.846818831,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":440.84683388,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":440.846837407,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":440.846842342,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":440.84684924,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":440.846851693,"data":"Exception encountered at \"In [4]\":\n"}
+,{"stream_name":"stderr","time":440.846854057,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":440.846856439,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":440.846861667,"data":"/tmp/ipykernel_23/389700416.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":440.846864275,"data":"      6     ch = [d for d in CV if d.fold == f]\n"}
+,{"stream_name":"stderr","time":440.846866494,"data":"      7     print(f\"  fold {f}: {len(ch)} chains, {sum(d.num_nodes for d in ch):,} residues, {sum(int(d.y.sum()) for d in ch):,} positives\")\n"}
+,{"stream_name":"stderr","time":440.846869015,"data":"----\u003e 8 assert len(CV) == 760\n"}
+,{"stream_name":"stderr","time":440.846871247,"data":"      9 \n"}
+,{"stream_name":"stderr","time":440.846873429,"data":"     10 # ---- Phase 277 external sets: re-attach structures so the frozen language-model branches can embed them ----\n"}
+,{"stream_name":"stderr","time":440.846875785,"data":"\n"}
+,{"stream_name":"stderr","time":440.846877958,"data":"AssertionError: \n"}
+,{"stream_name":"stderr","time":440.846880128,"data":"\n"}
+,{"stream_name":"stderr","time":442.953810775,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":442.953845195,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":443.085070568,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":443.085109068,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":443.797251303,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":443.877149733,"data":"[NbConvertApp] Writing 53791 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":446.329467923,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":447.013427338,"data":"[NbConvertApp] Writing 534106 bytes to __results__.html\n"}
+]

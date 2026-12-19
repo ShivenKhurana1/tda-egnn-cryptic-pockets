@@ -57,6 +57,17 @@ dataset = [d for d in dataset if not (d.split == "train" and (str(d.pdb_id).lowe
 ''' % json.dumps(dict(finetune_drop=FT_DROP))
 cells[4]["source"] = s4.replace(anchor, add)
 
+# --- 2b. 322e asserts len(CV) == 760 (= 700 train + 60 val). The 27 Phase 386 drops make that false
+# by construction. CV is used ONLY to assign CryptoBench folds, and no fold is read by this kernel's
+# training loop (ARMS = [("stack3", {})], 8 seeds, no CV), so the count is vestigial here -- but state
+# the arithmetic rather than swapping in an opaque 733.
+_cvi = [i for i, c in enumerate(cells) if c["cell_type"] == "code" and "assert len(CV) == 760" in "".join(c["source"])]
+assert len(_cvi) == 1, _cvi
+_cvs = "".join(cells[_cvi[0]]["source"])
+assert "for d in CV: d.fold" in _cvs and "fit_es" not in _cvs, "CV is used for more than fold assignment here"
+rep(_cvi[0], "assert len(CV) == 760",
+    'assert len(CV) == 760 - 27, "expected 760 minus the 27 Phase 386 finetune drops, got %d" % len(CV)')
+
 # --- 3. G4/G5 cell, inserted before the training cell ---------------------------------------------
 g45 = r'''
 # ---- GATE 4: the scored sets are the expected ones ----
