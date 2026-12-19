@@ -43,12 +43,19 @@ def nse_of(r, pk):
     return 1.0, True
 
 def nse_perm(r, pk, rng):
-    if not pk: return 1.0
+    """Permutation null for the SAME pockets. Returns the GEOMETRIC mean, not the arithmetic one.
+
+    Version 1 used the arithmetic mean and GATE 4 failed: a random ranking scored lift +0.205 when it
+    must score 0, because lift is log2(null / x) and for one random draw x,
+    E[log2(mean/x)] = log2(E x) - E[log2 x] > 0 by Jensen. The geometric mean makes
+    E[log2(geo/x)] = 0 under the null by construction, which is what the gate demands."""
+    if not pk: return 1.0, 1.0
     v = []
     for _ in range(NPERM):
         order = rng.permutation(len(pk))
         v.append(nse_of(r, [pk[i] for i in order])[0])
-    return float(np.mean(v))
+    v = np.asarray(v, float)
+    return float(np.exp(np.log(np.maximum(v, 1e-12)).mean())), float(v.mean())
 
 def per_chain(rows, maker):
     """NSE, lift, censoring, top-3 hit and residue AUC for every chain, from ONE pocket list each."""
@@ -58,7 +65,7 @@ def per_chain(rows, maker):
         pk = maker(r)
         J = judge(r, pk)
         v, cens = nse_of(r, pk)
-        vp = nse_perm(r, pk, rng)
+        vp, vp_arith = nse_perm(r, pk, rng)
         lift = 0.0 if (v >= 1.0 and vp >= 1.0) else float(np.log2(max(vp, 1e-9) / max(v, 1e-9)))
         y = r["y"].astype(bool); p = r["p"]
         if y.any() and not y.all():
@@ -67,7 +74,7 @@ def per_chain(rows, maker):
             auc = float((ranks[y].sum() - n1 * (n1 + 1) / 2) / (n1 * n0))
         else:
             auc = float("nan")
-        out.append(dict(key=r["key"], n=len(p), n_site=int(y.sum()), nse=v, perm=vp, lift=lift,
+        out.append(dict(key=r["key"], n=len(p), n_site=int(y.sum()), nse=v, perm=vp, perm_arith=vp_arith, lift=lift,
                         censored=bool(cens), hit3=bool(any(j["dcc"] <= 8.0 for j in J[:3])),
                         hit1=bool(any(j["dcc"] <= 8.0 for j in J[:1])), auc=auc, npk=len(pk)))
     return out
@@ -86,6 +93,12 @@ def diff_boot(a, b_, b=B, seed=SEED):
     d = (a[rng.randint(0, len(a), (b, len(a)))].mean(1) - b_[rng.randint(0, len(b_), (b, len(b_)))].mean(1))
     return float(a.mean() - b_.mean()), float(np.percentile(d, 2.5)), float(np.percentile(d, 97.5))
 
+def _rerank(pk, alpha):
+    """The same pockets, re-ordered by score / n**alpha. alpha=0 is the adopted summed-probability
+    order, alpha=1 ranks by mean probability, alpha=0.5 sits between."""
+    return sorted(pk, key=lambda q: -(q["score"] / (len(q["idx"]) ** alpha)))
+
+
 def _shuffled(pk, r):
     """The adopted pockets in a chain-deterministic random order: the no-ranking-information control.
     np.array() on a list of dicts is not safe, so permute indices and index the list."""
@@ -97,6 +110,11 @@ def _shuffled(pk, r):
 MAKERS = {
     "stack3 adopted":   lambda r: pockets(r["p"], r["cen"], *ADOPTED),
     "stack3 rich geom": lambda r: pockets(r["p"], r["cen"], *RICH),
+    # stack3 adopted ranks by SUMMED probability, which favours large pockets -- and NSE charges for
+    # residues inspected. These two re-rank the SAME pockets to test whether that is the mechanism
+    # behind its negative lift. Nothing else differs: same generator, same pockets, same chains.
+    "rank by mean prob": lambda r: _rerank(pockets(r["p"], r["cen"], *ADOPTED), 1.0),
+    "rank by prob/sqrt": lambda r: _rerank(pockets(r["p"], r["cen"], *ADOPTED), 0.5),
     "P2Rank raw":       lambda r: p2rank_pockets(r, False),
     "P2Rank rescored":  lambda r: p2rank_pockets(r, True),
     "prob top-20 blob": lambda r: top20(r),
@@ -123,8 +141,17 @@ print("GATE 3", "PASSED -- NSE in (0,1] and censoring == (NSE==1.0) for all %d c
 
 rl = float(np.mean([c["lift"] for c in PC["random ranking"]["strict114"]]))
 gate4 = abs(rl) < 0.05
-print("random-ranking lift on strict114: %+.4f" % rl)
-print("GATE 4", "PASSED" if gate4 else "FAILED -- a random ranking should be its own null")
+print("random-ranking lift, with a chain bootstrap -- bias or sampling noise?")
+g4rows = []
+for pz in POP:
+    lv = [c["lift"] for c in PC["random ranking"][pz]]
+    m, lo, hi = boot(lv)
+    g4rows.append(dict(pop=pz, n=len(lv), lift=m, lo=lo, hi=hi, covers0=bool(lo <= 0 <= hi)))
+    print("  %-16s n=%3d  lift %+.4f [%+.4f,%+.4f]  %s"
+          % (pz, len(lv), m, lo, hi, "covers 0" if lo <= 0 <= hi else "EXCLUDES 0"))
+gate4 = all(r["covers0"] for r in g4rows)
+print("GATE 4", "PASSED -- every population's control covers zero" if gate4
+      else "FAILED -- the control is biased on: %s" % [r["pop"] for r in g4rows if not r["covers0"]])
 assert gate1 and gate3, "prereg395.md section 4"
 
 # ------------------------------------------------------------------ V1 power
@@ -160,6 +187,10 @@ for p in ("strict114", "strict_clean37", "testother_clean", "cv760"):
     print("  %-16s n=%3d  median length %4.0f  spearman(len, hit@3) %+.3f  spearman(len, NSE) %+.3f"
           % (p, len(c), np.median(n), spearmanr(n, [float(x["hit3"]) for x in c]).statistic,
              spearmanr(n, [x["nse"] for x in c]).statistic))
+print("  (lift, which is null-normalised, should be the size-robust one:)")
+for p in ("strict114", "testother_clean", "cv760"):
+    c = PC["stack3 adopted"][p]
+    print("    %-16s spearman(len, lift) %+.3f" % (p, spearmanr([x["n"] for x in c], [x["lift"] for x in c]).statistic))
 a = [x["n"] for x in PC["stack3 adopted"]["strict_clean37"]]; b_ = [x["n"] for x in PC["stack3 adopted"]["testother_clean"]]
 e, lo, hi = diff_boot(a, b_)
 print("  clean-37 minus test-other median/mean length: %+.0f residues [%+.0f,%+.0f]" % (e, lo, hi))
@@ -177,7 +208,33 @@ for m in MAKERS:
         bench.append(dict(model=m, pop=p, n=len(c), nse=v, nse_lo=lo, nse_hi=hi, lift=lift, cens=cens, s3=s3))
         print("  %-18s%-17s%7d%9.4f%+9.3f%8.3f%9.4f" % (m, p, len(c), v, lift, cens, s3))
 
-json.dump(dict(adopted=ADOPTED, rich=RICH, nperm=NPERM, b=B,
+# ------------------------------------------------------- paired contrasts (same chains, same pockets)
+print("\n=== Paired contrasts: NSE and success@3 move in OPPOSITE directions for the ranking ===")
+def paired(a_name, b_name, pz, key):
+    A = {c["key"]: c for c in PC[a_name][pz]}; Bq = {c["key"]: c for c in PC[b_name][pz]}
+    ks = [k for k in A if k in Bq]
+    d = np.array([A[k][key] - Bq[k][key] for k in ks], float)
+    d = d[~np.isnan(d)]
+    rng = np.random.RandomState(SEED)
+    bs = d[rng.randint(0, len(d), (B, len(d)))].mean(1)
+    return float(d.mean()), float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5)), len(d)
+
+pairs = [("stack3 adopted", "random ranking"), ("rank by mean prob", "stack3 adopted"),
+         ("stack3 rich geom", "stack3 adopted"), ("stack3 adopted", "P2Rank rescored"),
+         ("stack3 adopted", "prob top-20 blob")]
+contrasts = []
+for a_name, b_name in pairs:
+    print("  %s  minus  %s" % (a_name, b_name))
+    for pz in ("strict_clean37", "strict114", "cv760"):
+        en, ln, hn, n = paired(a_name, b_name, pz, "nse")
+        es, ls, hs, _ = paired(a_name, b_name, pz, "hit3")
+        contrasts.append(dict(a=a_name, b=b_name, pop=pz, n=n, dnse=en, dnse_lo=ln, dnse_hi=hn,
+                              ds3=es, ds3_lo=ls, ds3_hi=hs))
+        print("    %-16s n=%3d  dNSE %+.4f [%+.4f,%+.4f] %-9s | dsucc@3 %+.4f [%+.4f,%+.4f] %s"
+              % (pz, n, en, ln, hn, "*" if not (ln <= 0 <= hn) else "", es, ls, hs,
+                 "*" if not (ls <= 0 <= hs) else ""))
+
+json.dump(dict(contrasts=contrasts, gate4_rows=g4rows, adopted=ADOPTED, rich=RICH, nperm=NPERM, b=B,
                gates=dict(g1=bool(gate1), g3=bool(gate3), g4=bool(gate4)),
                v1=rows, benchmark=bench,
                per_chain={m: {p: PC[m][p] for p in PC[m]} for m in ("stack3 adopted",)}),
