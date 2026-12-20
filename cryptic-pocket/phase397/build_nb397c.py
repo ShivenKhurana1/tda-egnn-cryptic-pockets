@@ -38,19 +38,29 @@ before = txt(ti)
 
 # ---- G1 at build time: the pretrain template must still be the published 266b one.
 assert '"pretrain266_full_seed{seed}.pt"' in before, "the Phase 266b pretrain template changed"
-assert "ck = locate(ckf.format(seed=seed))" in before, "the checkpoint load line changed"
+assert "ck = locate(ckf.format(seed=seed)); preds = {}" in before, "the checkpoint load line changed"
 # ---- the fold loop and the ES split rule must be untouched by this phase.
 assert "for f in range(4):" in before and "np.random.RandomState(1000 * seed + f)" in before
 
 rep(ti, "for seed in range(8):",
     "for seed in range(8, 16):            # Phase 397c: fresh FINETUNE seeds, published 266b pretrain")
-rep(ti, "ck = locate(ckf.format(seed=seed))",
-    "ck = locate(ckf.format(seed=seed % 8))   # Phase 397c: 266b produced seeds 0-7 only")
+# Phase 397c build error: appending an inline comment to a line that carries a SECOND statement
+# silently deleted it (`; preds = {}`), and the cell still compiled. Patch the WHOLE statement,
+# tail included, and put the note on its own line.
+rep(ti, "        ck = locate(ckf.format(seed=seed)); preds = {}\n",
+    "        # Phase 397c: 266b produced seeds 0-7 only, so reuse them under the fresh finetune seeds\n"
+    "        ck = locate(ckf.format(seed=seed % 8)); preds = {}\n")
 rep(ti, 'WORK / "phase322b_cv_preds.pt"', 'WORK / "phase397c_cv_preds.pt"')
 
 after = txt(ti)
 assert "for seed in range(8, 16):" in after and "for seed in range(8):" not in after
-assert "ckf.format(seed=seed % 8)" in after
+assert "ck = locate(ckf.format(seed=seed % 8)); preds = {}" in after, "the per-seed preds reset was lost"
+assert after.count("preds = {}") == before.count("preds = {}"), "preds reset count changed"
+# every line this phase rewrote must still end in the same statement count as the original
+for _o, _n in (("for seed in range(8):", "for seed in range(8, 16):"),):
+    _bl = [l for l in before.split("\n") if _o in l][0]
+    _al = [l for l in after.split("\n") if _n in l][0]
+    assert _bl.split("#")[0].count(";") == _al.split("#")[0].count(";"), (_bl, _al)
 assert "phase322b_cv_preds.pt" not in after and "phase397c_cv_preds.pt" in after
 assert "for f in range(4):" in after and "np.random.RandomState(1000 * seed + f)" in after
 
