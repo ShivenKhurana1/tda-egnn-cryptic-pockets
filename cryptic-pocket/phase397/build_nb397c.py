@@ -75,7 +75,8 @@ cells[0]["source"] = ("# Phase 397c - CV 760 run variance: the Phase 322b instru
 
 meta["id"] = "blackpearls1/phase397c-cv-runvar"
 meta["title"] = "phase397c-cv-runvar"
-for k in ("enable_gpu", "enable_tpu", "machine_shape", "kernel_sources"):
+meta["code_file"] = "phase397c_cv_runvar.ipynb"
+for k in ("enable_gpu", "enable_tpu", "machine_shape", "kernel_sources", "code_file"):
     assert k in meta, k
 json.dump(meta, open(OUT / "kernel-metadata.json", "w"), indent=1)
 
