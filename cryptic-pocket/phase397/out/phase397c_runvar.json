@@ -1,0 +1,7722 @@
+{
+ "adopted": [
+  "grow",
+  30,
+  12.0,
+  3
+ ],
+ "depth": 3,
+ "b": 5000,
+ "bar": 0.02,
+ "pub3": 0.6947368421052632,
+ "pub1": 0.5223684210526316,
+ "gates": {
+  "seeds": true,
+  "shortcut": true,
+  "shortcut_max_dp": 0.0,
+  "g4": true,
+  "pub3_recomputed": 0.6947368421052632,
+  "pub1_recomputed": 0.5223684210526316
+ },
+ "v1": {
+  "success@3": {
+   "published": 0.6947368421052632,
+   "reseeded": 0.6842105263157895,
+   "diff": -0.010526315789473684,
+   "lo": -0.030263157894736843,
+   "hi": 0.009210526315789473,
+   "clears": false,
+   "absdiff": 0.010526315789473684,
+   "n": 760
+  },
+  "success@1": {
+   "published": 0.5223684210526316,
+   "reseeded": 0.5092105263157894,
+   "diff": -0.013157894736842105,
+   "lo": -0.035526315789473684,
+   "hi": 0.009210526315789473,
+   "clears": false,
+   "absdiff": 0.013157894736842105,
+   "n": 760
+  }
+ },
+ "v2": {
+  "success@3": {
+   "gained": 24,
+   "lost": 32,
+   "net": -8,
+   "churn": 56,
+   "churn_frac": 0.07368421052631578
+  },
+  "success@1": {
+   "gained": 33,
+   "lost": 43,
+   "net": -10,
+   "churn": 76,
+   "churn_frac": 0.1
+  }
+ },
+ "v3": {
+  "up": 24,
+  "down": 32,
+  "skew": 0.14285714285714285,
+  "asymmetric": false
+ },
+ "v4": {
+  "published 0-7": {
+   "apo": [
+    0.3977622365339901,
+    0.3907492293283069,
+    0.36562708586209114,
+    0.3894901918678858,
+    0.34599269509005326,
+    0.39050184542827343,
+    0.390430481271351,
+    0.38699427757464205
+   ],
+   "allstruct": [
+    0.4137758419431885,
+    0.41232698469459417,
+    0.40798494528734325,
+    0.4057622821985379,
+    0.3856035596701394,
+    0.42429422627109936,
+    0.4114029682258448,
+    0.4033443991885419
+   ],
+   "apo_mean": 0.3821935053695742,
+   "all_mean": 0.4080619009349112
+  },
+  "reseeded 8-15": {
+   "apo": [
+    0.3875484427933454,
+    0.37986787008296935,
+    0.3686474869533547,
+    0.38684132286718526,
+    0.36777622974149565,
+    0.35652668873610566,
+    0.37928725157107984,
+    0.39053382420801996
+   ],
+   "allstruct": [
+    0.4073185484891946,
+    0.42054031319109675,
+    0.4111855154956345,
+    0.40404783349682405,
+    0.4151529272837986,
+    0.3845263050897971,
+    0.4017614201481784,
+    0.423655967499718
+   ],
+   "apo_mean": 0.37712863961919446,
+   "all_mean": 0.4085236038367802
+  }
+ },
+ "verdict_bar_inside_noise": false,
+ "per_chain": {
+  "published": [
+   {
+    "key": "1a4u_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1a8d_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1ad1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1ak1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1b0i_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1bfn_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1bhs_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1byi_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1c3k_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1cuz_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1dc6_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1dkl_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1dpj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1dqz_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1dte_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1e3g_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1e5l_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1ecc_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1efh_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1esw_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1ezl_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1f47_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1f8a_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1fd9_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1fdp_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1ffh_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1fl1_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1fvr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1fwk_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1g24_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1gqn_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1gqz_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1h3g_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1hav_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1hbq_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1hp1_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1ht6_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1i0r_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1iwl_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1j8f_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1jpm_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1k0n_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1k1x_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1k4k_D",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1k7k_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1kg5_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1kn9_D",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1ks9_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1l0w_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1lju_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1lug_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1m1z_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1mac_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1mhn_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1ms4_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1muf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1mwk_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1mwr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1n05_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1naw_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1nbf_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1nko_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1nn6_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1nok_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1nul_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1nwh_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1nzo_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1o73_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1of3_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1oib_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1omx_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1os2_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1p74_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1pfz_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1pt7_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1pta_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1px5_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1py3_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1qht_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1qrz_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1r8j_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1rf5_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1rkm_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1rq2_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1rxd_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1s2l_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1s8c_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1sh0_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1sjs_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1snd_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1sul_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1t8t_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1t9r_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1thv_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1tpl_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1tqd_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1tqn_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1u4p_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1uiu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1un1_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1urp_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1vju_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1vk4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1vr2_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1wam_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1wjg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1wxe_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1wyc_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1x0m_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1xhx_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1xqz_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1xt3_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1y6i_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1yhv_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1yl5_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1ys0_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1z7g_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1z90_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2a88_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2air_H",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2akr_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2b0j_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2b23_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2b7c_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2bei_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2biv_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2bva_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2by3_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2c3v_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2c6g_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2cam_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2ci4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2ckq_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2cl3_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2d0t_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2dh4_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2e1c_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2e2o_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2e3k_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2e3m_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2e64_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2e8y_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2epl_X",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2exx_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2ffy_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2fim_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2fjy_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2fk7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2fn9_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2fp1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2frs_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2fyu_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2g5l_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2gcb_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2gme_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2gzr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2h6d_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2h7g_X",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2h98_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2he7_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2heu_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2hf0_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2hig_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2hq8_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2hyy_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2i1w_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2i6a_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2j5i_J",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2jdw_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2jfp_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2jfy_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2jgv_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2jlq_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2nvp_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2nxj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2o8y_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2oa6_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2ofm_X",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2oqu_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2po4_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2pry_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2psf_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2pwo_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2qg5_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2qsu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2r57_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2rl7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2v8j_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2vrk_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2w5h_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2w6r_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2w9t_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2wet_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2wgb_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2wvh_X",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2wvy_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2x2s_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2x36_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2x87_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2xbp_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2xc1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2xe6_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2xq0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2xtp_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2xur_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2y7a_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2yd5_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2yjr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2ywb_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2yx7_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2yyg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2yz7_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2yzg_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2z15_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2z6w_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2zco_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2zf3_F",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2zgu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2zsu_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2zvy_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3a06_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3a7g_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3aar_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3asy_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3b49_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3b7w_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3bif_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3bl7_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3blj_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3bn9_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3brk_X",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3bv9_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3cab_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3cbj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3chf_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3cj1_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3cjj_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3cvm_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3d0r_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3db3_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3dfa_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3dfj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3dlm_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3dpc_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3e9p_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3eom_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3f0f_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3f99_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3f9f_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3ffe_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3fix_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3fq8_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3fut_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3g56_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3g8a_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3gar_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3gl0_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3h11_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3hi6_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3hsj_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3iec_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3ih2_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3ikw_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3iun_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3jxs_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3kje_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3l15_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3l28_F",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3lck_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3lo7_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3me0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3mo4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3mo7_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3mp4_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3mwk_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3n2w_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3naq_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3nax_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3nsh_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3nsu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3odn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3ofj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3ogu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3oic_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3oy6_U",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3p08_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3p6e_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3pgs_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3pid_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3psg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3px7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3q6u_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3qas_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3qr9_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3qwa_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3qwd_J",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3r5s_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3rbh_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3rj3_F",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3rmy_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3rwo_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3s6w_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3seb_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3sr3_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3ssx_R",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3tpe_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3u49_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3u6k_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3umi_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3vc7_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3vdm_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3vho_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3via_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3vjb_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3vjz_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3vsk_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3vu2_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3vw1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3vzc_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3w59_D",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3wdw_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3wmg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3wxl_D",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3x13_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3zhz_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4a6p_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4aal_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4akd_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4brr_E",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4by5_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4c6b_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4d1n_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4d2o_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4d8l_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4dmz_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4e00_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4ei8_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4eiz_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4ekf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4esh_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4f0i_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4f4i_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4f5h_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4f7d_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4gf1_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4gi3_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4goj_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4goy_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4gvr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4hc4_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4hon_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4hr7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4hzr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4i36_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4i8y_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4ian_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4iws_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4j2p_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4jmi_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4jyc_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4k76_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4k86_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4klx_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4ku8_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4l7k_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4la5_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4lg4_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4ljp_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4m23_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4m66_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4m7p_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4mow_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4mqe_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4mzi_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4n4a_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4n5g_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4n8j_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4nai_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4nb3_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4nfc_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4ni8_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4nog_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4nqt_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4nqv_F",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4o7d_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4ok2_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4omg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4os8_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4oyz_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4pfs_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4pnt_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4pu0_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4pun_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4pvr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4pwn_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4qas_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4qc1_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4qfk_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4r1m_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4r40_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4r7t_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4rf5_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4rie_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4rjz_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4rks_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4rpi_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4rvs_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4tqr_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4trm_E",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4tsn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4twi_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4tyv_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4u0m_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4ud4_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4wbh_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4wjx_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4x1o_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4xbx_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4xg2_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4xmq_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4xrg_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4xv1_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4xzp_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4ydr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4yeg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4z49_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4z4l_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4z7c_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4zcs_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5a03_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ae0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ajo_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ar2_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5azq_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5bca_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5c74_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5caa_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5cae_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ck1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5csq_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ct4_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5cxg_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5cxy_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5d27_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5dcw_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ddt_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5dov_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5duo_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5dv9_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5dzp_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ed0_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ell_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5eo7_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5f12_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5f2m_D",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5f3k_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5f46_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5f5j_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5f7q_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5fio_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5fsu_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ftk_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ggc_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ggs_Z",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5giz_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5gl7_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5gmo_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5gw7_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5h61_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5h9k_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5hgx_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5hi5_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5hke_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5hq8_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5hsm_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5i59_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5i5d_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ics_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ihb_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ilk_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5iox_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5jht_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5k3a_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5k7k_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5kop_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5l02_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5l45_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5lcc_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5lgr_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5lor_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5lqj_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5lso_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5lxh_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5mbt_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5mca_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5mf2_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5mkb_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5nch_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5nia_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5nin_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5nr9_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ny2_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5nz1_G",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5nzm_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5nzx_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5o1m_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5ojx_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5op0_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5rar_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5t2v_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5t7t_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5th0_E",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5tqv_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5u95_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5un3_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5uzv_Z",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5v1y_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5v2k_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5v49_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5w5d_F",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5wm0_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5x1o_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5x6z_D",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5xcw_X",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5xvv_E",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ytb_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5z0a_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5z43_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5z67_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5z6c_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5za4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ze7_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5zic_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5zrn_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5zv0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6a45_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6aa3_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6ace_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6aib_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6aqe_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6bn5_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6bzi_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6c4g_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6c4t_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6cfs_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6cjf_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6co1_F",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6csw_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6cwm_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6cww_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6cy1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6czp_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6dau_E",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6ddl_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6dtr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6dz8_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6eif_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6esn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6ezr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6f4m_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6f56_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6fp0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6g80_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6g9z_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6gso_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6h1o_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6h6k_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6her_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6hl0_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6hr4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6hrv_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6i1s_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6i5g_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6ih8_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6inf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6irx_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6iu0_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6j1h_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6j35_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6jak_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6jhm_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6jnj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6jp2_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6ksu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6kx4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6kyq_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6l1i_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6l61_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6lgy_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6lio_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6llg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6ltf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6m9a_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6mkx_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6nfl_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6oah_F",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6opb_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6owy_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6p5b_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6pj6_U",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6pk5_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6plf_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6pnt_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6puv_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6pvg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6q6j_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6q7q_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6q8z_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6qb5_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6qfl_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6qlb_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6qpe_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6ro0_G",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6rwd_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6rxd_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6s3p_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6slk_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6spo_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6sui_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6sz4_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6tbt_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6tn3_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6two_AAA",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6tyo_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6u9c_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6up2_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6ur2_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6uw3_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6vtg_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6w3c_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6x41_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6x84_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6xl4_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6xqx_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6xue_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6ydk_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6z6z_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6zdc_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7aa2_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7alf_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7aqb_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7aut_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7av9_AAA",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7b6q_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7bhj_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7bn2_BBB",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7bp1_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7btc_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7c1u_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ceh_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ciu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7clu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7crm_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7ctd_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7cyr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7d48_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7djn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7ec1_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7egu_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7ejw_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7el8_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ery_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7etx_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7f0o_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ft3_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7g8e_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7gos_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7jhk_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7jrb_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7js3_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7k4w_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7knd_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7kql_T",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7l1z_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7l5l_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7l8q_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7lpu_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7m2g_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7moi_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7n6z_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7nbz_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7nte_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7oap_EEE",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7opp_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7oue_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7oum_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7p75_AAA",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7pa0_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7piz_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7pld_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7poq_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7psj_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7qlu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7qni_AAA",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7r00_AAA",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7r51_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7raw_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7rx7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7s2n_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7s5g_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7se6_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7sfg_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7skt_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7so5_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7t4z_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ujr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7uvw_N",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7vda_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7vtz_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7vvv_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7wmy_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7wyo_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7xzn_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ymf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7yv0_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ywj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7yx7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7zzx_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8a74_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8abu_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8azb_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8bbc_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8bdi_I",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8bp9_BBB",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8c3u_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8cfb_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8cn8_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8cql_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8duf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8e1j_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8elm_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8evv_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8ezs_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8fmu_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8g25_H",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8ghc_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8gw3_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8h0n_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8h6p_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8hs6_H",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8hyn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8i7x_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8ixp_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8iy0_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8j1k_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8jis_R",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8jqk_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8ogr_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8oqp_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8pfp_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8pzm_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8r43_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8s32_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8sc0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8slb_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8sxw_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8t2l_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8vdy_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8wl5_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "9bhr_B",
+    "hit3": true,
+    "hit1": false
+   }
+  ],
+  "reseeded": [
+   {
+    "key": "1a4u_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1a8d_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1ad1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1ak1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1b0i_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1bfn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1bhs_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1byi_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1c3k_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1cuz_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1dc6_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1dkl_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1dpj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1dqz_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1dte_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1e3g_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1e5l_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1ecc_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1efh_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1esw_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1ezl_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1f47_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1f8a_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1fd9_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1fdp_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1ffh_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1fl1_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1fvr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1fwk_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1g24_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1gqn_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1gqz_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1h3g_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1hav_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1hbq_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1hp1_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1ht6_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1i0r_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1iwl_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1j8f_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1jpm_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1k0n_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1k1x_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1k4k_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1k7k_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1kg5_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1kn9_D",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1ks9_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1l0w_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1lju_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1lug_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1m1z_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1mac_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1mhn_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1ms4_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1muf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1mwk_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1mwr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1n05_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1naw_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1nbf_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1nko_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1nn6_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1nok_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1nul_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1nwh_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1nzo_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1o73_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1of3_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1oib_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1omx_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1os2_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1p74_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1pfz_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1pt7_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1pta_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1px5_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1py3_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1qht_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1qrz_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1r8j_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1rf5_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1rkm_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1rq2_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1rxd_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1s2l_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1s8c_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1sh0_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1sjs_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1snd_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1sul_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1t8t_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1t9r_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1thv_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1tpl_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1tqd_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1tqn_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1u4p_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1uiu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1un1_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1urp_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1vju_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1vk4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1vr2_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1wam_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1wjg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1wxe_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1wyc_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1x0m_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1xhx_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1xqz_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1xt3_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1y6i_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "1yhv_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "1yl5_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1ys0_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1z7g_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "1z90_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2a88_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2air_H",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2akr_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2b0j_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2b23_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2b7c_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2bei_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2biv_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2bva_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2by3_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2c3v_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2c6g_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2cam_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2ci4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2ckq_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2cl3_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2d0t_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2dh4_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2e1c_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2e2o_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2e3k_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2e3m_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2e64_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2e8y_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2epl_X",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2exx_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2ffy_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2fim_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2fjy_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2fk7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2fn9_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2fp1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2frs_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2fyu_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2g5l_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2gcb_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2gme_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2gzr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2h6d_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2h7g_X",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2h98_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2he7_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2heu_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2hf0_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2hig_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2hq8_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2hyy_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2i1w_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2i6a_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2j5i_J",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2jdw_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2jfp_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2jfy_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2jgv_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2jlq_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2nvp_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2nxj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2o8y_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2oa6_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2ofm_X",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2oqu_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2po4_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2pry_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2psf_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2pwo_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2qg5_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2qsu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2r57_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2rl7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2v8j_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2vrk_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2w5h_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2w6r_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2w9t_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2wet_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2wgb_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2wvh_X",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2wvy_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2x2s_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2x36_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2x87_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2xbp_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2xc1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2xe6_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2xq0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2xtp_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2xur_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2y7a_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2yd5_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2yjr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2ywb_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2yx7_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2yyg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2yz7_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2yzg_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "2z15_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2z6w_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2zco_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2zf3_F",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2zgu_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "2zsu_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "2zvy_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3a06_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3a7g_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3aar_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3asy_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3b49_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3b7w_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3bif_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3bl7_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3blj_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3bn9_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3brk_X",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3bv9_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3cab_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3cbj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3chf_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3cj1_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3cjj_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3cvm_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3d0r_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3db3_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3dfa_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3dfj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3dlm_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3dpc_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3e9p_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3eom_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3f0f_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3f99_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3f9f_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3ffe_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3fix_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3fq8_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3fut_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3g56_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3g8a_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3gar_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3gl0_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3h11_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3hi6_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3hsj_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3iec_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3ih2_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3ikw_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3iun_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3jxs_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3kje_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3l15_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3l28_F",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3lck_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3lo7_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3me0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3mo4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3mo7_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3mp4_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3mwk_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3n2w_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3naq_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3nax_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3nsh_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3nsu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3odn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3ofj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3ogu_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3oic_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3oy6_U",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3p08_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3p6e_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3pgs_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3pid_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3psg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3px7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3q6u_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3qas_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3qr9_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3qwa_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3qwd_J",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3r5s_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3rbh_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3rj3_F",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "3rmy_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3rwo_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3s6w_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3seb_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3sr3_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3ssx_R",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3tpe_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3u49_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3u6k_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3umi_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3vc7_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3vdm_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3vho_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3via_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3vjb_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3vjz_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3vsk_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3vu2_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3vw1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3vzc_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3w59_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3wdw_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3wmg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "3wxl_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3x13_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "3zhz_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4a6p_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4aal_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4akd_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4brr_E",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4by5_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4c6b_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4d1n_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4d2o_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4d8l_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4dmz_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4e00_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4ei8_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4eiz_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4ekf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4esh_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4f0i_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4f4i_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4f5h_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4f7d_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4gf1_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4gi3_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4goj_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4goy_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4gvr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4hc4_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4hon_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4hr7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4hzr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4i36_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4i8y_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4ian_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4iws_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4j2p_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4jmi_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4jyc_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4k76_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4k86_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4klx_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4ku8_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4l7k_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4la5_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4lg4_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4ljp_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4m23_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4m66_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4m7p_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4mow_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4mqe_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4mzi_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4n4a_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4n5g_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4n8j_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4nai_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4nb3_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4nfc_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4ni8_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4nog_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4nqt_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4nqv_F",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4o7d_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4ok2_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4omg_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4os8_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4oyz_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4pfs_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4pnt_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4pu0_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4pun_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4pvr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4pwn_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4qas_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4qc1_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4qfk_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4r1m_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4r40_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4r7t_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4rf5_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4rie_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4rjz_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4rks_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4rpi_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4rvs_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4tqr_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4trm_E",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4tsn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4twi_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4tyv_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4u0m_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4ud4_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4wbh_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4wjx_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4x1o_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4xbx_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4xg2_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4xmq_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4xrg_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4xv1_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4xzp_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4ydr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4yeg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4z49_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "4z4l_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "4z7c_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "4zcs_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5a03_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ae0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ajo_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ar2_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5azq_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5bca_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5c74_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5caa_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5cae_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ck1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5csq_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ct4_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5cxg_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5cxy_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5d27_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5dcw_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ddt_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5dov_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5duo_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5dv9_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5dzp_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ed0_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ell_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5eo7_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5f12_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5f2m_D",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5f3k_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5f46_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5f5j_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5f7q_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5fio_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5fsu_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ftk_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ggc_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ggs_Z",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5giz_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5gl7_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5gmo_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5gw7_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5h61_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5h9k_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5hgx_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5hi5_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5hke_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5hq8_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5hsm_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5i59_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5i5d_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ics_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5ihb_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ilk_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5iox_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5jht_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5k3a_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5k7k_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5kop_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5l02_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5l45_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5lcc_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5lgr_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5lor_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5lqj_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5lso_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5lxh_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5mbt_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5mca_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5mf2_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5mkb_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5nch_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5nia_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5nin_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5nr9_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ny2_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5nz1_G",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5nzm_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5nzx_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5o1m_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5ojx_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5op0_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5rar_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5t2v_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5t7t_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5th0_E",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5tqv_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5u95_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5un3_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5uzv_Z",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5v1y_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5v2k_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5v49_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5w5d_F",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5wm0_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5x1o_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5x6z_D",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5xcw_X",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5xvv_E",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5ytb_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5z0a_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5z43_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5z67_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5z6c_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5za4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5ze7_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "5zic_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "5zrn_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "5zv0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6a45_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6aa3_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6ace_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6aib_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6aqe_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6bn5_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6bzi_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6c4g_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6c4t_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6cfs_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6cjf_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6co1_F",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6csw_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6cwm_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6cww_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6cy1_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6czp_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6dau_E",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6ddl_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6dtr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6dz8_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6eif_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6esn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6ezr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6f4m_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6f56_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6fp0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6g80_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6g9z_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6gso_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6h1o_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6h6k_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6her_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6hl0_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6hr4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6hrv_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6i1s_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6i5g_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6ih8_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6inf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6irx_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6iu0_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6j1h_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6j35_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6jak_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6jhm_D",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6jnj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6jp2_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6ksu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6kx4_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6kyq_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6l1i_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6l61_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6lgy_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6lio_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6llg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6ltf_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6m9a_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6mkx_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6nfl_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6oah_F",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6opb_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6owy_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6p5b_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6pj6_U",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6pk5_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6plf_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6pnt_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6puv_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6pvg_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6q6j_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6q7q_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6q8z_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6qb5_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6qfl_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6qlb_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6qpe_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6ro0_G",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6rwd_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6rxd_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6s3p_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6slk_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6spo_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6sui_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6sz4_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6tbt_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6tn3_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6two_AAA",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6tyo_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6u9c_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6up2_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6ur2_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6uw3_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6vtg_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6w3c_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6x41_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6x84_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6xl4_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6xqx_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6xue_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "6ydk_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "6z6z_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "6zdc_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7aa2_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7alf_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7aqb_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7aut_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7av9_AAA",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7b6q_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7bhj_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7bn2_BBB",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7bp1_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7btc_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7c1u_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ceh_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ciu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7clu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7crm_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7ctd_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7cyr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7d48_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7djn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7ec1_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7egu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ejw_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7el8_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ery_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7etx_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7f0o_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ft3_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7g8e_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7gos_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7jhk_D",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7jrb_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7js3_D",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7k4w_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7knd_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7kql_T",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7l1z_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7l5l_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7l8q_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7lpu_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7m2g_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7moi_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7n6z_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7nbz_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7nte_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7oap_EEE",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7opp_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7oue_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7oum_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7p75_AAA",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7pa0_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7piz_C",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7pld_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7poq_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7psj_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7qlu_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7qni_AAA",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7r00_AAA",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7r51_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7raw_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7rx7_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7s2n_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7s5g_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7se6_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7sfg_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7skt_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7so5_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7t4z_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ujr_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7uvw_N",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7vda_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7vtz_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7vvv_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7wmy_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "7wyo_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7xzn_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ymf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7yv0_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7ywj_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "7yx7_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "7zzx_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8a74_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8abu_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8azb_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8bbc_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8bdi_I",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8bp9_BBB",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8c3u_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8cfb_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8cn8_C",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8cql_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8duf_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8e1j_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8elm_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8evv_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8ezs_B",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8fmu_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8g25_H",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8ghc_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8gw3_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8h0n_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8h6p_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8hs6_H",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8hyn_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8i7x_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8ixp_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8iy0_B",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8j1k_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8jis_R",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8jqk_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8ogr_B",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8oqp_C",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8pfp_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8pzm_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8r43_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8s32_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8sc0_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8slb_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8sxw_A",
+    "hit3": true,
+    "hit1": false
+   },
+   {
+    "key": "8t2l_A",
+    "hit3": false,
+    "hit1": false
+   },
+   {
+    "key": "8vdy_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "8wl5_A",
+    "hit3": true,
+    "hit1": true
+   },
+   {
+    "key": "9bhr_B",
+    "hit3": false,
+    "hit1": false
+   }
+  ]
+ }
+}

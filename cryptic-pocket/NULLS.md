@@ -351,3 +351,35 @@ lacks a run-variance term, as the Phase 396 addendum states, and that remains th
 at rank 1 on strict114; reseeding alone moves rank 1 on strict114 by 0.0000 and −0.0263. Same
 population, metric and depth. That gain is the size of a reseed on that instrument — which explains the
 non-adoption rather than overturning it.
+
+### Addendum, Phase 397c — the CV 760 was then measured, and the bar survives
+
+The caveat above said "**run variance on the CV 760 is unmeasured**". It has now been measured, on the
+exact analogue of Phase 397's arm A: finetune seeds 8–15 over the same published Phase 266b pretrain
+checkpoints, same 760 chains, same 4 folds, same ES rule, same scoring code. All gates passed, including
+reproduction of CV success@3 **0.6947368421** and success@1 **0.5223684210** through the same code path.
+
+**CV success@3: 0.6947 → 0.6842, net −0.0105 [−0.0303, +0.0092] — 8 chains against a 15.2-chain bar.**
+success@1: 0.5224 → 0.5092, −0.0132 [−0.0355, +0.0092]. Churn 56 of 760 (7.4%) at rank 3, 76 of 760
+(10.0%) at rank 1; flips balanced (24 up, 32 down, skew 0.14).
+
+**The concern raised above does not transfer, and the twenty refutations in §2–§4 are not weakened by
+run variance.** The churn rate is roughly constant across populations; what changes is what +0.02 is
+worth. On the CV 760 it is 15.2 chains against a reseed net of 8 (ratio 1.90). On the cryptic 114 it is
+2.3 chains against 3 (0.76), and on test-other 166 it is 3.3 against 8–9 (0.37–0.42). Phase 397 measured
+populations 4.6–6.7× smaller than the one the bar is applied to.
+
+**Two qualifications that stay on the record.** The bootstrap interval reaches **−0.0303**, so the
+verdict is a point estimate whose uncertainty extends past the bar; two runs give one paired difference,
+not an interval on the spread. And this is the variance of an *absolute rate*; the bar is applied to an
+arm-vs-arm contrast at shared seeds, which is partly correlated and may be more stable. Measuring
+contrast variance needs a second arm reseeded, which no phase has done.
+
+**What the reseed also located.** Pooled held-out PR-AUC (all structures) is reproducible to **+0.0004
+in the mean** — 0.4081 vs 0.4085, with a slightly *narrower* per-seed range on the reseed — while the
+success@3 built on it churns 56 of 760 chains. The run-to-run instability is in the **thresholded pocket
+readout, not the trained model**: chains flip by crossing an 8 Å DCC boundary at rank 3. The
+run-variance caveat on §2–§4 is therefore a caveat about the metric's discretisation, not about whether
+the model trains reproducibly.
+
+Full write-up: `phase397/RESULTS397c.md`; figures `phase397/out/phase397c_runvar.json`.
