@@ -383,3 +383,47 @@ run-variance caveat on §2–§4 is therefore a caveat about the metric's discre
 the model trains reproducibly.
 
 Full write-up: `phase397/RESULTS397c.md`; figures `phase397/out/phase397c_runvar.json`.
+
+### Addendum, Phase 398 — the pocket stage is closed, and one earlier worry of mine was overstated
+
+Phases 379, 380, 381 and 382 each swept one axis of the pocket stage on a single training run and each
+landed just short of the +0.02 bar. Phase 398 re-ran Phase 380's 168 geometry cells on **two** CV runs
+and re-checked the cryptic set on **three**. All five gates passed, including reproduction of the
+published cryptic (0.6929824561403509), published CV (0.6947368421052632) and Phase 397c reseeded CV
+(0.6842105263157895) figures through the same code path.
+
+**Geometry is guard-bound.** 84 of 168 cells pass the Phase 327 guard on both runs; of those, **exactly
+one** has a positive mean Delta success@3, at **+0.0053** — half the adopted cell's own CV reseed net.
+`grow_K60_d16_m2` does clear the bar reproducibly (+0.0237 and +0.0289, R1+R2+R3 all passed) and is
+rejected **by the guard's precision limb alone**: precision 0.3284 -> 0.2081 (a 37% relative drop) while
+mean pocket size doubles, for a pool-reach rise of only 0.7118 -> 0.7382. It buys hits by showing more
+residues. The size limb would have let it through.
+
+**Ranking is pool-exhausted.** At the adopted geometry on the clean-pool cryptic runs, pool reach
+**equals** success@3 exactly on two of three runs (B 0.6491/0.6491, C 0.6754/0.6754; D 0.6579/0.6842,
+A 0.6930/0.7018). Phase 379 saw this on one run; it now holds exactly on two, with a largest gap of 3
+chains. **Phase 381's 16 ranking rules and Phase 382's learned scorer were searching a pool with nothing
+left in it.** That is the explanation for those near-misses, and it does not overturn them.
+
+**A correction to the Phase 397 addendum's implication, and to my own framing.** Phase 398 predicted
+that single-run sweeping admitted at least 5x more cells than replication-gated sweeping. The measured
+ratio is **0/0**: the guard blocks every cell on *both* runs, so **the single-run protocol of Phases
+379-382 would have reached the same conclusion on this grid.** The run-variance concern is real for a
+*contrast near the bar*; it did not change any decision in the geometry sweep. Replication's only
+contribution here was to show the one positive admissible cell is positive on both runs, which at
++0.0053 changes nothing.
+
+**NSE is MORE run-variable than top-3, not less** — relative spread across B, C, D of **0.0564 vs
+0.0203**, nearly 3x. I had predicted the opposite from Phase 397c V4, reasoning that the instability
+lives in the distance threshold. That was a misreading: success@3 is a step function most chains sit far
+from the edge of, so discretisation *stabilises* the population mean, while NSE is continuous in pocket
+membership and union size and inherits probability noise on every chain (its censoring rate also moves,
+0.149 to 0.184). Phase 395's recommendation of lift for cross-population comparison stands; **nothing
+recommends NSE for cross-run comparison**, and `phase395/RESULTS395.md` should be read with that added.
+
+**Consequence for where headroom can be.** Geometry is at the optimum of the admissible region and
+ranking has a ceiling of zero on two of three clean runs. Any real improvement to the cryptic figure has
+to come from the probabilities themselves, not from how they are grouped or ordered: on runs B and C the
+candidate pool contains no hit at all for 35 and 37 of the 114 chains.
+
+Full write-up: `phase398/RESULTS398.md`; figures `phase398/out/phase398_sweep.json`.

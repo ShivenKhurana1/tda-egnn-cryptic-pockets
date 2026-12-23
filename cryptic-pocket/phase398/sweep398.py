@@ -45,8 +45,18 @@ print("scaffold:", {g: len(v) for g, v in GS.items()})
 from pockets327 import pockets, judge                                    # noqa: E402
 
 
-def load(p):
-    return torch.load(p, map_location="cpu", weights_only=False)["preds"]["stack3"]
+def load_eval(p):
+    """The eval dumps (322e, 394b, 397a, 397bs) are keyed ["stack3"]["seeds"]."""
+    d = torch.load(p, map_location="cpu", weights_only=False)
+    assert list(d) == ["stack3"] and "seeds" in d["stack3"], (p, list(d))
+    return d["stack3"]["seeds"]
+
+
+def load_cv(p):
+    """The CV dumps (322b, 397c) are keyed ["preds"]["stack3"]; records327.py reads them that way."""
+    d = torch.load(p, map_location="cpu", weights_only=False)
+    assert "preds" in d and "stack3" in d["preds"], (p, list(d))
+    return d["preds"]["stack3"]
 
 
 def _dep(v):
@@ -79,7 +89,8 @@ def cv_p(E, r, seeds):
     return None if k is None else np.mean([_cv_dep(E[s][k]) for s in seeds], 0)
 
 
-EA, EB, EC, ED, EP, EQ = (load(sys.argv[i]) for i in range(3, 9))
+EA, EB, EC, ED = (load_eval(sys.argv[i]) for i in range(3, 7))
+EP, EQ = (load_cv(sys.argv[i]) for i in (7, 8))
 
 # ---------------------------------------------------------------- G4  seeds
 seeds = {n: sorted(E) for n, E in (("A", EA), ("B", EB), ("C", EC), ("D", ED), ("P", EP), ("Q", EQ))}
