@@ -1,0 +1,60 @@
+[{"stream_name":"stderr","time":8.167145928,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.167252732,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.354289782,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.354324608,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.354330508,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.354334938,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.107389258,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.107427641,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.107432685,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.107436742,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":61.412627617,"data":"CryptoBench train 700  val 60  test 182\n"}
+,{"stream_name":"stdout","time":143.924506776,"data":"POOL7004 7004 + EXTRA335 335 = 7339\n"}
+,{"stream_name":"stdout","time":143.924612234,"data":"GATE 1 PASSED: pool partition is 7,004 trained-on + 335 never trained on\n"}
+,{"stream_name":"stdout","time":144.03767836,"data":"\n"}
+,{"stream_name":"stdout","time":144.037716418,"data":"CV chains resolved to a sequence: 760 of 760; missing none\n"}
+,{"stream_name":"stdout","time":144.037722094,"data":"fold sizes over the CV 760: [(0, 181), (1, 193), (2, 191), (3, 195)]\n"}
+,{"stream_name":"stdout","time":144.037726791,"data":"distinct UniProt accessions: 760  UniProt accessions spanning \u003e1 fold: 0\n"}
+,{"stream_name":"stdout","time":144.037732339,"data":"GATE 3: PASSED\n"}
+,{"stream_name":"stdout","time":197.41437766,"data":"benchmark cryptic apo sequences: 98\n"}
+,{"stream_name":"stdout","time":201.018505287,"data":"\n"}
+,{"stream_name":"stdout","time":201.018541339,"data":"clustering:\n"}
+,{"stream_name":"stdout","time":217.81098441,"data":"  X: 8319 sequences -\u003e 7506 clusters\n"}
+,{"stream_name":"stdout","time":233.973908037,"data":"  Y: 8379 sequences -\u003e 7545 clusters\n"}
+,{"stream_name":"stdout","time":234.002049127,"data":"\n"}
+,{"stream_name":"stdout","time":234.002084126,"data":"GATE 2 -- clustering X against Phase 374's stored flags\n"}
+,{"stream_name":"stdout","time":234.002088469,"data":"  reading (a): cbtest 50/182 (374: 49)  csb 82/98 (374: 82)\n"}
+,{"stream_name":"stdout","time":234.002091832,"data":"  reading (b): cbtest 27/182 (374: 26)  csb 73/98 (374: 73)\n"}
+,{"stream_name":"stdout","time":234.002095421,"data":"  mismatching chains: {'a_cbtest': 1, 'a_csb': 0, 'b_cbtest': 1, 'b_csb': 0} {'a_cbtest': ['1evy_A'], 'b_cbtest': ['1evy_A']}\n"}
+,{"stream_name":"stdout","time":234.002098661,"data":"  the strict 16: 4/16 leaked (374: 4)\n"}
+,{"stream_name":"stdout","time":234.002101618,"data":"GATE 2: FAILED\n"}
+,{"stream_name":"stderr","time":237.726853496,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":237.728183814,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":237.728202468,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":237.728209638,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":237.728214133,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":237.728218251,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":237.728222043,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":237.728225651,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":237.728229231,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":237.728274189,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":237.728293115,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":237.728297892,"data":"Exception encountered at \"In [7]\":\n"}
+,{"stream_name":"stderr","time":237.728301749,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":237.728305876,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":237.728309961,"data":"/tmp/ipykernel_16/3493629376.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":237.728314159,"data":"     33 gate2 = bool(not any(mm.values()) and sum(xb_cbt.values()) == 26 and sum(xb_csb.values()) == 73 and sum(x16.values()) == 4)\n"}
+,{"stream_name":"stderr","time":237.728318501,"data":"     34 print(\"GATE 2:\", \"PASSED -- this kernel's clustering IS Phase 374's instrument\" if gate2 else \"FAILED\")\n"}
+,{"stream_name":"stderr","time":237.728323117,"data":"---\u003e 35 assert gate2, \"clustering X does not reproduce Phase 374; nothing below is comparable to anything published\"\n"}
+,{"stream_name":"stderr","time":237.728327589,"data":"\n"}
+,{"stream_name":"stderr","time":237.72833089,"data":"AssertionError: clustering X does not reproduce Phase 374; nothing below is comparable to anything published\n"}
+,{"stream_name":"stderr","time":237.728335313,"data":"\n"}
+,{"stream_name":"stderr","time":240.96012295,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":240.960163811,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":241.185227308,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":241.185257,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":242.06162924,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":242.157497055,"data":"[NbConvertApp] Writing 77700 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":245.276667255,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":246.057326364,"data":"[NbConvertApp] Writing 424834 bytes to __results__.html\n"}
+]
