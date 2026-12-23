@@ -1,0 +1,69 @@
+[{"stream_name":"stderr","time":8.393545016000001,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.393601165,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.645764182,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.64580016,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.645806433,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.645832465,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.448478159,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.448516185999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.448521704000001,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.448525834,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":56.312758474,"data":"CryptoBench train 700  val 60  test 182\n"}
+,{"stream_name":"stdout","time":100.569829926,"data":"POOL7004 7004 + EXTRA335 335 = 7339\n"}
+,{"stream_name":"stdout","time":100.569873717,"data":"GATE 1 PASSED: pool partition is 7,004 trained-on + 335 never trained on\n"}
+,{"stream_name":"stdout","time":100.680389131,"data":"\n"}
+,{"stream_name":"stdout","time":100.680427509,"data":"CV chains resolved to a sequence: 760 of 760; missing none\n"}
+,{"stream_name":"stdout","time":100.680434047,"data":"fold sizes over the CV 760: [(0, 181), (1, 193), (2, 191), (3, 195)]\n"}
+,{"stream_name":"stdout","time":100.680439501,"data":"distinct UniProt accessions: 760  UniProt accessions spanning \u003e1 fold: 0\n"}
+,{"stream_name":"stdout","time":100.680444623,"data":"GATE 3: PASSED\n"}
+,{"stream_name":"stdout","time":189.70313063,"data":"benchmark cryptic apo sequences: 98\n"}
+,{"stream_name":"stdout","time":193.011911989,"data":"mmseqs version: 79655858e784fa74dbf2ceea97910208720dbdee\n"}
+,{"stream_name":"stdout","time":193.011950972,"data":"\n"}
+,{"stream_name":"stdout","time":193.011956717,"data":"clustering:\n"}
+,{"stream_name":"stdout","time":212.654939608,"data":"  X: 8319 sequences -\u003e 7506 clusters\n"}
+,{"stream_name":"stdout","time":229.995075839,"data":"  X2: 8319 sequences -\u003e 7506 clusters\n"}
+,{"stream_name":"stdout","time":247.424207427,"data":"  Y: 8379 sequences -\u003e 7545 clusters\n"}
+,{"stream_name":"stdout","time":247.424252237,"data":"\n"}
+,{"stream_name":"stdout","time":247.424267967,"data":"GATE 2b -- is easy-cluster deterministic? same binary, same 8319 sequences, twice:\n"}
+,{"stream_name":"stdout","time":247.424272936,"data":"  clusters: X 7506, X2 7506\n"}
+,{"stream_name":"stdout","time":247.424277588,"data":"  sequences whose cluster membership differs between the two runs: 0 []\n"}
+,{"stream_name":"stdout","time":247.424282616,"data":"GATE 2b: PASSED -- deterministic, so any drift from Phase 374 is the unpinned mmseqs version\n"}
+,{"stream_name":"stdout","time":247.453331675,"data":"\n"}
+,{"stream_name":"stdout","time":247.453396398,"data":"GATE 2 -- clustering X against Phase 374's stored flags\n"}
+,{"stream_name":"stdout","time":247.453402907,"data":"  reading (a): cbtest 50/182 (374: 49)  csb 82/98 (374: 82)\n"}
+,{"stream_name":"stdout","time":247.4534065,"data":"  reading (b): cbtest 27/182 (374: 26)  csb 73/98 (374: 73)\n"}
+,{"stream_name":"stdout","time":247.453410439,"data":"  mismatching chains: {'a_cbtest': 1, 'a_csb': 0, 'b_cbtest': 1, 'b_csb': 0} {'a_cbtest': ['1evy_A'], 'b_cbtest': ['1evy_A']}\n"}
+,{"stream_name":"stdout","time":247.453414482,"data":"  the strict 16: 4/16 leaked (374: 4)\n"}
+,{"stream_name":"stdout","time":247.453417939,"data":"GATE 2 (relaxed, post-hoc): PASSED -- every cryptic-side chain agrees with Phase 374; cbtest differs by 1\n"}
+,{"stream_name":"stdout","time":247.490298757,"data":"\n"}
+,{"stream_name":"stdout","time":247.490340429,"data":"V1 -- fold leakage inside the CV 760\n"}
+,{"stream_name":"stdout","time":247.490345589,"data":"  CV chains with a homolog in a different fold: 61/760 = 0.0803\n"}
+,{"stream_name":"stdout","time":247.490349605,"data":"  by fold: {0: 16, 1: 17, 2: 15, 3: 13}\n"}
+,{"stream_name":"stdout","time":247.490353632,"data":"  CV clusters holding \u003e1 CV chain: 53\n"}
+,{"stream_name":"stdout","time":247.490358012,"data":"\n"}
+,{"stream_name":"stdout","time":247.49036193,"data":"V2 -- POOL7004 leakage into the CV 760\n"}
+,{"stream_name":"stdout","time":247.490365793,"data":"  reading (b), the 7,004 the checkpoints trained on: 494/760 = 0.6500\n"}
+,{"stream_name":"stdout","time":247.490369508,"data":"  reading (a), + the 335 never trained on:           642/760 = 0.8447\n"}
+,{"stream_name":"stdout","time":247.490373531,"data":"  comparator, CryptoBench test against the same pool: 26/182 = 0.1429\n"}
+,{"stream_name":"stdout","time":247.490377132,"data":"  by fold: {0: 111, 1: 124, 2: 125, 3: 134}\n"}
+,{"stream_name":"stdout","time":247.49038073,"data":"\n"}
+,{"stream_name":"stdout","time":247.490384353,"data":"  CV chains clustering with a reporting-instrument chain (cbtest or csb): 48/760\n"}
+,{"stream_name":"stdout","time":247.490387552,"data":"\n"}
+,{"stream_name":"stdout","time":247.490390138,"data":"  CV chains clean of BOTH fold and pool leakage: 226/760\n"}
+,{"stream_name":"stdout","time":247.490392944,"data":"  clean by fold: {0: 59, 1: 55, 2: 58, 3: 54}\n"}
+,{"stream_name":"stdout","time":247.523630875,"data":"\n"}
+,{"stream_name":"stdout","time":247.523658749,"data":"X -\u003e Y drift from adding 60 val sequences (diagnostic, not a gate):\n"}
+,{"stream_name":"stdout","time":247.523663956,"data":"  clusters 7506 -\u003e 7545\n"}
+,{"stream_name":"stdout","time":247.523667826,"data":"  flags that moved: {'a_cbtest': 0, 'a_csb': 0, 'b_cbtest': 0, 'b_csb': 0} {}\n"}
+,{"stream_name":"stdout","time":247.523671782,"data":"  reading (b) totals: cbtest 27 -\u003e 27, csb 73 -\u003e 73\n"}
+,{"stream_name":"stdout","time":247.523675667,"data":"\n"}
+,{"stream_name":"stdout","time":247.523679003,"data":"saved -\u003e phase399_cv_homology.json\n"}
+,{"stream_name":"stderr","time":254.329750865,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":254.329792562,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":254.554041098,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":254.554070751,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":255.457296028,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":255.56152436,"data":"[NbConvertApp] Writing 79743 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":258.812517587,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":259.614885958,"data":"[NbConvertApp] Writing 431274 bytes to __results__.html\n"}
+]

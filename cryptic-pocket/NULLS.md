@@ -24,8 +24,11 @@ Fixed before any of these phases ran, and unchanged throughout:
 
 Two populations matter for reading everything below. **Strict clean 37** is the homology-clean cryptic
 set after Phase 374/376: 37 of the 114 cryptic chains have no training-side homolog at 30% identity.
-**CV 760** is the Phase 96 pool proteins used for selection; it is not cryptic and has never been
-homology-screened at all.
+**CV 760** is the population used for selection. ~~The Phase 96 pool proteins; it is not cryptic and has
+never been homology-screened at all.~~ **Corrected by Phase 399:** the CV 760 is **CryptoBench train (700)
+plus val (60)**, apo chains, built in `records327.py` from `cryptobench_dataset.json` and scored
+held-out-by-fold on CryptoBench's own published 4-fold partition. They are not Phase 96 pool chains. They
+are now screened: see the Phase 399 addendum below.
 
 Current deliverable on those populations: strict 114 top-3 **0.693**, strict clean 37 top-3 **0.622**
 [0.459, 0.784], per-chain residue AUC 0.740-0.753, test-other 166 top-3 **0.777**.
@@ -427,3 +430,51 @@ to come from the probabilities themselves, not from how they are grouped or orde
 candidate pool contains no hit at all for 35 and 37 of the 114 chains.
 
 Full write-up: `phase398/RESULTS398.md`; figures `phase398/out/phase398_sweep.json`.
+
+---
+
+## Phase 399 addendum — the selection instrument, screened
+
+The sentence above said the CV 760 had never been homology-screened. Phase 399 screened it, at the same
+criterion as every other population here (mmseqs2 `--min-seq-id 0.30 -c 0.8 --cov-mode 1`).
+
+**The rates.**
+
+| query | leaked | rate |
+|---|---|---|
+| CV 760, homolog in a **different fold** | 61/760 | 0.0803 |
+| CV 760, homolog in **POOL7004** (what the checkpoints pretrained on) | **494/760** | **0.6500** |
+| CV 760, reading (a), + the 335 never trained on | 642/760 | 0.8447 |
+| CryptoBench test against the same pool, for comparison | 26/182 | 0.1429 |
+| CV 760 clean of **both** fold and pool leakage | 226/760 | — |
+
+**Two-thirds of the instrument every selection in this file was made on has a pretraining-pool homolog,
+against one-seventh of the instrument the results are reported on.** That is Phase 266a's design showing
+through: it removed pool chains homologous to CryptoBench **val/test** and was never asked to protect
+train, which is what the CV 760 mostly is.
+
+**It changes nothing measurable, and the sign of the effect refutes a standing assumption.** At the adopted
+geometry, removing the leaked chains moves CV success@3 **up**, not down: +0.0267 (run P) and +0.0107 (run
+Q) on the pool-clean 266, +0.0173 and +0.0011 on the 226 clean of both, −0.0023 and −0.0018 on the
+fold-clean 699. No interval excludes zero and the two runs disagree by more than the effect, so the reading
+is **no effect**; but every point estimate has the opposite sign to the one this project's "leaked chains
+are easier" assumption predicts. On the cryptic instrument Phase 374 found leaked chains scoring 0.727
+against 0.622 clean. On the selection instrument, pool homology confers no advantage at all.
+
+**The nulls are therefore bounded, not overturned.** Phase 398's 168-cell geometry grid re-run on the 226
+clean chains gives **0 survivors and 0 changed pass/fail decisions**; five cells flip on the guard and none
+becomes a survivor. `grow_K60_d16_m2` still clears the bar on both runs (+0.0398, +0.0221) and still fails
+on precision alone. The arms of Phases 335, 341 and 350 were **not** re-run — their dumps are not on this
+machine — so V3's bound is what covers them, not a re-decision.
+
+**The clean subset is not a better instrument.** At n = 226 the +0.02 bar is 4.5 chains while the adopted
+cell's own run-to-run spread there is 0.0266, about six chains — the bar inside the noise, as on the cryptic
+114. On the full 760 the ratio is 1.90 and the bar survives (Phase 397c). Selection stays on the full 760.
+
+**One caveat on every homology flag in this repository.** Every homology phase installs mmseqs2 from
+`https://mmseqs.com/latest/`, which is not pinned. Phase 399 proved `easy-cluster` is deterministic (the
+same binary, the same 8,319 sequences, twice: 7,506 clusters both times, zero membership differences), so
+re-running Phase 374's exact input twelve days later and getting 7,506 clusters instead of 7,512 is the
+**version**, not chance. One CryptoBench test chain (`1evy_A`, `preformed`) moves. csb and the strict 16
+match chain for chain, so **no cryptic figure in this file is affected** — but these flags are reproducible
+to about one chain in 182, not exactly.
