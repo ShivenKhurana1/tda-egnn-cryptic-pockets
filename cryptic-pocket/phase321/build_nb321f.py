@@ -23,11 +23,21 @@ src = lambda i: text(cells[i])
 def rep(s, old, new):
     assert s.count(old) == 1, old[:80]
     return s.replace(old, new)
+
+# Phase 404: the spliced cell fetches CryptoBench's folds.json from an OSF file id, which is not
+# content-addressed -- OSF serves the current revision of an id. Pin the revision and assert the
+# contents, so a new revision fails the build instead of silently repartitioning the folds.
+FOLDS_OLD = 'cb_folds = fetch_json("https://osf.io/download/5s93p/")'
+FOLDS_NEW = ('cb_folds = fetch_json("https://osf.io/download/5s93p/?revision=1")' + "\n" + 'assert sorted(cb_folds) == ["test", "train-0", "train-1", "train-2", "train-3"], "folds.json keys changed"\nassert [len(cb_folds["train-%d" % _f]) for _f in range(4)] == [219, 222, 222, 222], "folds.json contents changed"')
+def pin_folds(s):
+    if "5s93p/?revision=1" in s:
+        return s
+    return rep(s, FOLDS_OLD, FOLDS_NEW)
 find = lambda key: next(i for i in range(len(cells)) if key in src(i))
 cells[0]["source"] = "# Phase 321f - final model, sibling-averaged inference on test, PocketMiner, cryptic-site benchmark and prospective sets\n"
 
 # ---- external attachments: the blocks Phase 311 and 313c appended to the fold cell, verbatim ----
-i = find("fold_of = {pid: int(k.split"); base = src(i)
+i = find("fold_of = {pid: int(k.split"); base = pin_folds(src(i))
 b311 = text(c311[i]); b313 = text(c313[i]); assert b311.startswith(base) and b313.startswith(base)
 cells[i]["source"] = base + b311[len(base):] + b313[len(base):]
 

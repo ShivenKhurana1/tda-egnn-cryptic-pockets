@@ -15,10 +15,20 @@ src = lambda i: cells[i]["source"] if isinstance(cells[i]["source"], str) else "
 def rep(s, old, new):
     assert s.count(old) == 1, old
     return s.replace(old, new)
+
+# Phase 404: the spliced cell fetches CryptoBench's folds.json from an OSF file id, which is not
+# content-addressed -- OSF serves the current revision of an id. Pin the revision and assert the
+# contents, so a new revision fails the build instead of silently repartitioning the folds.
+FOLDS_OLD = 'cb_folds = fetch_json("https://osf.io/download/5s93p/")'
+FOLDS_NEW = ('cb_folds = fetch_json("https://osf.io/download/5s93p/?revision=1")' + "\n" + 'assert sorted(cb_folds) == ["test", "train-0", "train-1", "train-2", "train-3"], "folds.json keys changed"\nassert [len(cb_folds["train-%d" % _f]) for _f in range(4)] == [219, 222, 222, 222], "folds.json contents changed"')
+def pin_folds(s):
+    if "5s93p/?revision=1" in s:
+        return s
+    return rep(s, FOLDS_OLD, FOLDS_NEW)
 find = lambda key: next(i for i in range(len(cells)) if key in src(i))
 cells[0]["source"] = "# Phase 313c - final model (stack3) on prospective cryptic sites (holo structures released after CryptoBench)\n"
 
-i = find("fold_of = {pid: int(k.split"); cells[i]["source"] = src(i) + r'''
+i = find("fold_of = {pid: int(k.split"); cells[i]["source"] = pin_folds(src(i)) + r'''
 
 # ---- Phase 313b prospective set: re-attach structures so the frozen language-model branches can embed them (Phase 311 pattern) ----
 AAB = blob["aa_alphabet"]; onehot_seq = lambda d: "".join(AAB[j] for j in d.x[:, :21].argmax(1).tolist())

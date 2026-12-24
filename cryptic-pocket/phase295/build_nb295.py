@@ -40,7 +40,12 @@ for i in range(1, 7):
     (md if nb291["cells"][i]["cell_type"] == "markdown" else code)(src(i))
 md("## Cell 4 - Fold assignment (CryptoBench folds.json) for the 760 train+val chains")
 code(r'''
-cb_folds = fetch_json("https://osf.io/download/5s93p/")
+# CryptoBench folds.json, OSF file 66c328d97352852f68dbead5 revision 1: 17826 bytes,
+# sha256 ced97a50b55504007216165167a1b3995312434ee50f7f93f8728fca3c6ac67d. The OSF file id is
+# not content-addressed, so the revision is pinned and the contents asserted below.
+cb_folds = fetch_json("https://osf.io/download/5s93p/?revision=1")
+assert sorted(cb_folds) == ["test", "train-0", "train-1", "train-2", "train-3"], "folds.json keys changed"
+assert [len(cb_folds["train-%d" % _f]) for _f in range(4)] == [219, 222, 222, 222], "folds.json contents changed"
 fold_of = {pid: int(k.split("-")[1]) for k, v in cb_folds.items() if k.startswith("train-") for pid in v}
 CV = [d for d in dataset if d.split in ("train", "val")]
 for d in CV: d.fold = fold_of[str(d.pdb_id)]
