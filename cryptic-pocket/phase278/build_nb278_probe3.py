@@ -9,7 +9,7 @@ from pathlib import Path
 C = []
 code = lambda s: C.append({"cell_type": "code", "execution_count": None, "metadata": {}, "outputs": [], "source": s.strip("\n")})
 code(r'''
-!curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj -C /tmp bin/micromamba
+!curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/2.9.0 | tar -xvj -C /tmp bin/micromamba
 !chmod +x /tmp/bin/micromamba
 !/tmp/bin/micromamba --version
 ''')

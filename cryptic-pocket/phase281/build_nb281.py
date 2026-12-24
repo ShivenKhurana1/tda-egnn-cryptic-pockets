@@ -18,7 +18,7 @@ entries_json = (HERE / "md_pilot_entries.json").read_text()
 C = []
 code = lambda s: C.append({"cell_type": "code", "execution_count": None, "metadata": {}, "outputs": [], "source": s.strip("\n")})
 
-code("!curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj -C /tmp bin/micromamba\n!chmod +x /tmp/bin/micromamba\n!/tmp/bin/micromamba --version")
+code("!curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/2.9.0 | tar -xvj -C /tmp bin/micromamba\n!chmod +x /tmp/bin/micromamba\n!/tmp/bin/micromamba --version")
 code("!/tmp/bin/micromamba create -y -q -p /tmp/mm_env -c conda-forge -c nvidia python=3.11 openmm cudatoolkit=11.8 pdbfixer numpy scipy 2>&1 | tail -20")
 
 driver = r'''
