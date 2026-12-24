@@ -145,7 +145,7 @@ for pid, chain in CSB_APO:
 print("benchmark cryptic apo sequences:", len(csb), "of", len(CSB_APO))
 
 # --- COACH420, from the source Phase 53/251/387 used --------------------------------------------
-coach = parse_ds("https://raw.githubusercontent.com/rdk/p2rank-datasets/master/coach420.ds")
+coach = parse_ds("https://raw.githubusercontent.com/rdk/p2rank-datasets/0236ecb38cbb60b89849a1ea36fbd9ee93f3e906/coach420.ds")
 print("COACH420 entries:", len(coach))
 t0 = time.time()
 with ThreadPoolExecutor(max_workers=24) as ex:
@@ -164,7 +164,7 @@ print("COACH420 sequences recovered: %d of %d  [%.1f min]" % (len(coach_seqs), l
 
 code(r'''
 # --- HOLO4K: all 4,009 entries, every chain, no sample ------------------------------------------
-holo_ds = parse_ds("https://raw.githubusercontent.com/rdk/p2rank-datasets/master/holo4k.ds")
+holo_ds = parse_ds("https://raw.githubusercontent.com/rdk/p2rank-datasets/0236ecb38cbb60b89849a1ea36fbd9ee93f3e906/holo4k.ds")
 holo_ids = sorted({pid for pid, _ in holo_ds})
 print("HOLO4K entries in the .ds file: %d  (unique PDB ids: %d)" % (len(holo_ds), len(holo_ids)))
 

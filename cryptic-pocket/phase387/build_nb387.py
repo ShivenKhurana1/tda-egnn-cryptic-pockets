@@ -97,7 +97,7 @@ def parse_ds(url):
         out.append((name[:4].upper(), name[4:].upper() or None))
     return out
 
-coach = parse_ds("https://raw.githubusercontent.com/rdk/p2rank-datasets/master/coach420.ds")
+coach = parse_ds("https://raw.githubusercontent.com/rdk/p2rank-datasets/0236ecb38cbb60b89849a1ea36fbd9ee93f3e906/coach420.ds")
 print("COACH420 entries:", len(coach))
 need = sorted({pid for pid, _ in coach})
 

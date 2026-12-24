@@ -117,7 +117,7 @@ def seq_of(chain, minlen=1):
     return "".join(AA3_TO_1.get(r.get_resname().strip().upper(), "X") for r in res)
 
 # --- COACH420: the .ds names carry an explicit chain letter, so keys are unambiguous -------------
-raw = urllib.request.urlopen("https://raw.githubusercontent.com/rdk/p2rank-datasets/master/coach420.ds",
+raw = urllib.request.urlopen("https://raw.githubusercontent.com/rdk/p2rank-datasets/0236ecb38cbb60b89849a1ea36fbd9ee93f3e906/coach420.ds",
                              timeout=120).read().decode().splitlines()
 coach = []
 for ln in raw:
