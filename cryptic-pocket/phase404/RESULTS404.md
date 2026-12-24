@@ -93,3 +93,10 @@ builders take their output directory as an argument.
   dataset itself, a larger exposure than the folds) and `37ztm` (Phase 294), plus UniRef50
   (Phases 296, 314a, 324) and BioLiP (Phases 342a, 351), which are rolling releases with no revision
   parameter at all.
+
+  > **Phase 405 correction.** `ta2ju` and `37ztm` are now pinned to OSF revision 1 with content
+  > assertions, verified byte-identical to the committed copies and against a bit-exact rebuild of
+  > all 760 CV label vectors. The Phase attributions for UniRef50 and BioLiP above are wrong — one
+  > builder fetches each (`phase314/build_nb314a.py:46`, `phase342/build_nb342a.py:56`); the 296/324
+  > hits are the ProtT5 model name and Phase 351's is prose. Still unpinned, and larger than anything
+  > pinned in Phases 400-405: 29 HuggingFace model loads across 6 ids, no `revision=` on any.

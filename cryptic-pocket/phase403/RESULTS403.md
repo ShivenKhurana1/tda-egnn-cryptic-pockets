@@ -89,6 +89,17 @@ previously named** — so micromamba was not "the last" one, as I had told the u
   > bytes, asserted in the five builders that can reach the fetch. It reproduces Phase 397c's
   > 181 / 193 / 191 / 195 split exactly, so the pin changed no figure. `ta2ju` and `37ztm` remain.
 
+  > **Phase 405 correction.** `ta2ju` and `37ztm` are pinned too: OSF revision 1, sha256
+  > `79519369a1d32b63...` and `680f9d2d62917f60...`, asserted in all three authoring builders and
+  > inherited by four more. Both downloads are byte-identical to the copies committed here, and the
+  > pinned `dataset.json` reproduces all 760 CV label vectors element for element, so the pin changed
+  > no figure. Also: the Phase attributions in the two bullets above are wrong. Phase 296 and 324's
+  > `uniref50` hits are the HuggingFace model name `Rostlab/prot_t5_xl_half_uniref50-enc`, not a
+  > UniRef50 download, and Phase 351's BioLiP mention is prose about Phase 342a's artifact. Exactly
+  > one builder fetches each: `phase314/build_nb314a.py:46` and `phase342/build_nb342a.py:56`.
+  > Phase 405's sweep also found a class this one missed entirely, because it looked only at URLs:
+  > 29 HuggingFace model loads across 6 ids, none pinned to a revision.
+
 Already immutable and needing nothing: the Zenodo record URL (`records/19099155`, versioned by
 Zenodo), P2Rank 2.5.1, the pinned MMseqs2 and foldseek releases, RCSB structure downloads (keyed by
 PDB id), and the two commit-pinned GitHub datasets.
