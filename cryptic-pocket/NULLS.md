@@ -91,6 +91,26 @@ the clean 37 the best guard-passing reach is 0.811 against 0.568 - and then noth
 it. Phase 381's rule family closes 6.8-7.9% of the gap at the rich geometries; Phase 382's learned scorer
 closes **5.3%** of a 0.493 rank-1 gap out-of-fold.
 
+> **Phase 408 (`0af6267`) quantified the cause this paragraph names, and added what it did not say.**
+> The three-pocket budget is a property of `pockets()`: the candidate set is the **K most probable
+> residues**, K = 30 adopted. Varying only K, pool reach on the clean 37 climbs 0.6216 (K=30) ->
+> 0.7027 (40) -> 0.7838 (120) -> **0.8378** (480), and on strict 114 to **0.8860**, while **hit@3
+> stays flat** (0.6216 -> 0.6486; 0.6930 -> 0.7018). So the bottleneck is coverage at K = 30 and
+> **ranking at K >= 80** — and Phases 381 and 382 swept ranking at K = 30, where no ranking problem
+> existed. Their "no" is sound at the adopted configuration and **says nothing about K = 120**; that
+> is a scope limit on the two rows above, not a reversal.
+>
+> Two further facts, neither previously recorded. **The guard's precision limb is what forbids every
+> expansion**: pooled top-3 precision fails from K = 40 on both populations (clean 37 by 0.0105,
+> 0.2230 against 0.2335) while the size limb passes until K = 320, at a mean top-3 pocket of 11.6
+> residues — not the bloated pocket the guard was written to prevent. And **the probabilities are not
+> the limit**: on a chain the model hits, its most probable residue is a site residue (median rank 1);
+> on a chain it misses, a site residue still sits at median rank 32 of 191. Of the 14 unreachable
+> clean chains, 6 are already candidates at K = 30 (a centroid failure, matching Phase 406's
+> criterion B), 7 more arrive by K <= 480, and **exactly 1 of 37** has no site residue in the top 480.
+> Separately, P2Rank reaches 5 of those 14 and 15 of strict 114's 34, giving union coverage of
+> **0.7568** and **0.8333** — the two generators are complementary, not nested.
+
 **Phase 382 is the sharpest of these, because it is the one with a dissociation.** The same learned
 scorer, same geometry, same fold structure, at rank 1:
 
