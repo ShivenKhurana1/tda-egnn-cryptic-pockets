@@ -55,9 +55,9 @@ def fetch_json(url, tries=5):
 APO_PATHS = {}; CB = []; BAD = []
 # PocketMiner (Phase 277a graphs; PocketMiner's own cleaned apo files, chain choice as in Phase 277a/311)
 import io
-PMBASE = "https://raw.githubusercontent.com/Mickdub/gvp/pocket_pred/data/pm-dataset"
+PMBASE = "https://raw.githubusercontent.com/Mickdub/gvp/187062df3c94127e991669768009141a08fd5d8b/data/pm-dataset"
 pm_ids = [str(x) for x in np.load(io.BytesIO(urllib.request.urlopen(f"{PMBASE}/test_apo_ids_with_chainids.npy", timeout=60).read()))]
-pm_files = [f["name"] for f in fetch_json("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=pocket_pred")]
+pm_files = [f["name"] for f in fetch_json("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=187062df3c94127e991669768009141a08fd5d8b")]
 def pm_match(idc):
     pid, ch = idc[:4], idc[4:]
     cands = [f for f in pm_files if f.lower().startswith(pid.lower())]

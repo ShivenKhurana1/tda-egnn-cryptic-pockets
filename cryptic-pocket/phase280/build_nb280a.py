@@ -47,7 +47,7 @@ print("CryptoBench val+test chains:", len(cb_valtest))
 ''')
 code(r'''
 # --- protected set 2: PocketMiner's 35-protein test set (same fetch as Phase 277a/277c) ---
-BASE_PM = "https://raw.githubusercontent.com/Mickdub/gvp/pocket_pred/data/pm-dataset"
+BASE_PM = "https://raw.githubusercontent.com/Mickdub/gvp/187062df3c94127e991669768009141a08fd5d8b/data/pm-dataset"
 def fetch_bytes(url, tries=4):
     for a in range(tries):
         try:
@@ -59,7 +59,7 @@ WORK = Path("/kaggle/working"); (WORK).mkdir(parents=True, exist_ok=True)
 (WORK / "test_ids.npy").write_bytes(fetch_bytes(f"{BASE_PM}/test_apo_ids_with_chainids.npy"))
 test_ids = [str(x) for x in np.load(WORK / "test_ids.npy")]
 import urllib.request as ur
-api = json.loads(ur.urlopen("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=pocket_pred", timeout=30).read())
+api = json.loads(ur.urlopen("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=187062df3c94127e991669768009141a08fd5d8b", timeout=30).read())
 pm_files = [f["name"] for f in api]
 
 def match_file(idc):

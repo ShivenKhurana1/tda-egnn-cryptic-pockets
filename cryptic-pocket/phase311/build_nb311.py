@@ -27,9 +27,9 @@ import io, gzip as _gz
 AAB = blob["aa_alphabet"]; onehot_seq = lambda d: "".join(AAB[j] for j in d.x[:, :21].argmax(1).tolist())
 EXT = {"pocketminer": torch.load(locate("phase277_pocketminer_graphs.pt"), map_location="cpu", weights_only=False)["dataset"],
        "csb_cryptic": torch.load(locate("phase277b_csb_cryptic_graphs.pt"), map_location="cpu", weights_only=False)["dataset"]}
-PMBASE = "https://raw.githubusercontent.com/Mickdub/gvp/pocket_pred/data/pm-dataset"
+PMBASE = "https://raw.githubusercontent.com/Mickdub/gvp/187062df3c94127e991669768009141a08fd5d8b/data/pm-dataset"
 pm_ids = [str(x) for x in np.load(io.BytesIO(urllib.request.urlopen(f"{PMBASE}/test_apo_ids_with_chainids.npy", timeout=60).read()))]
-pm_files = [f["name"] for f in fetch_json("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=pocket_pred")]
+pm_files = [f["name"] for f in fetch_json("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=187062df3c94127e991669768009141a08fd5d8b")]
 def pm_match(idc):                                  # Phase 277a match_file, verbatim logic
     pid, ch = idc[:4], idc[4:]
     cands = [f for f in pm_files if f.lower().startswith(pid.lower())]

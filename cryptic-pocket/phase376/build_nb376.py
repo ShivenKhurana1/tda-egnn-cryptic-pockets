@@ -76,7 +76,7 @@ code('CSB_APO = %s\nPM_OLD = json.loads(r"""%s""")\nCSB_OLD = json.loads(r"""%s"
 code(r'''
 # --- PocketMiner test sequences: Phase 277a/277c's own derivation, verbatim in behaviour ---
 WORK = Path("/kaggle/working"); RAW = Path("/tmp/raw376"); RAW.mkdir(parents=True, exist_ok=True)
-BASE = "https://raw.githubusercontent.com/Mickdub/gvp/pocket_pred/data/pm-dataset"
+BASE = "https://raw.githubusercontent.com/Mickdub/gvp/187062df3c94127e991669768009141a08fd5d8b/data/pm-dataset"
 
 def fetch_bytes(url, tries=4):
     for a in range(tries):
@@ -87,7 +87,7 @@ def fetch_bytes(url, tries=4):
 
 (WORK / "test_ids376.npy").write_bytes(fetch_bytes(BASE + "/test_apo_ids_with_chainids.npy"))
 test_ids = [str(x) for x in np.load(WORK / "test_ids376.npy")]
-api = json.loads(ur.urlopen("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=pocket_pred", timeout=30).read())
+api = json.loads(ur.urlopen("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=187062df3c94127e991669768009141a08fd5d8b", timeout=30).read())
 files = [f["name"] for f in api]
 
 def match_file(idc):

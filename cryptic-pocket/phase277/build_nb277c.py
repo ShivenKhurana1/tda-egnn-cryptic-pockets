@@ -49,7 +49,7 @@ code(r'''
 # --- PocketMiner test-set sequences (35 proteins; re-derive from their own cleaned apo structures, same parse as Phase 277a) ---
 import urllib.request as ur
 WORK = Path("/kaggle/working"); RAW = Path("/tmp/hom_raw"); RAW.mkdir(parents=True, exist_ok=True)
-BASE = "https://raw.githubusercontent.com/Mickdub/gvp/pocket_pred/data/pm-dataset"
+BASE = "https://raw.githubusercontent.com/Mickdub/gvp/187062df3c94127e991669768009141a08fd5d8b/data/pm-dataset"
 
 def fetch_bytes(url, tries=4):
     for a in range(tries):
@@ -61,7 +61,7 @@ def fetch_bytes(url, tries=4):
 test_ids = np.load(WORK / "test_ids.npy") if (WORK / "test_ids.npy").exists() else None
 (WORK / "test_ids.npy").write_bytes(fetch_bytes(f"{BASE}/test_apo_ids_with_chainids.npy"))
 test_ids = [str(x) for x in np.load(WORK / "test_ids.npy")]
-api = json.loads(ur.urlopen("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=pocket_pred", timeout=30).read())
+api = json.loads(ur.urlopen("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=187062df3c94127e991669768009141a08fd5d8b", timeout=30).read())
 files = [f["name"] for f in api]
 
 def match_file(idc):

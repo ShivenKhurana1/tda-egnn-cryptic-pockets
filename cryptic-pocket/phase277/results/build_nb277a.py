@@ -41,7 +41,7 @@ from scipy.spatial import cKDTree
 warnings.filterwarnings("ignore")
 
 WORK = Path("/kaggle/working"); RAW = Path("/tmp/pm_raw"); RAW.mkdir(parents=True, exist_ok=True)
-BASE = "https://raw.githubusercontent.com/Mickdub/gvp/pocket_pred/data/pm-dataset"
+BASE = "https://raw.githubusercontent.com/Mickdub/gvp/187062df3c94127e991669768009141a08fd5d8b/data/pm-dataset"
 
 GPU_OK = False
 if torch.cuda.is_available():
@@ -68,7 +68,7 @@ labels = np.load(WORK / "test_label_dictionary.npy", allow_pickle=True).item()
 print(f"test proteins: {len(test_ids)}  |  label dict entries: {len(labels)}")
 
 import urllib.request as ur
-api = json.loads(ur.urlopen("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=pocket_pred", timeout=30).read())
+api = json.loads(ur.urlopen("https://api.github.com/repos/Mickdub/gvp/contents/data/pm-dataset/apo-structures?ref=187062df3c94127e991669768009141a08fd5d8b", timeout=30).read())
 files = [f["name"] for f in api]
 print(f"apo-structures files available: {len(files)}")
 
