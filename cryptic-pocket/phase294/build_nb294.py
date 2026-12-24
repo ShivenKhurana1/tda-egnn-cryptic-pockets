@@ -38,7 +38,12 @@ for i in range(1, 7):
     (md if nb291["cells"][i]["cell_type"] == "markdown" else code)(src(i))
 md("## Cell 4 - Known non-cryptic binding residues (CryptoBench noncryptic-pockets.json)")
 code(r'''
-NC = fetch_json("https://osf.io/download/37ztm/")
+# CryptoBench noncryptic-pockets.json, OSF file 66c32918467db4bc475da14e revision 1: 18879987 bytes, sha256
+# 680f9d2d62917f60b753a4b96b4e384ddf9bb1c5d8268e5ac90cbdb8da9e9c72. The OSF file id is not content-addressed,
+# so the revision is pinned and the contents asserted below.
+NC = fetch_json("https://osf.io/download/37ztm/?revision=1")
+assert len(NC) == 665, "noncryptic-pockets.json pdb id count changed"
+assert sum(len(_e) for _e in NC.values()) == 14493, "noncryptic-pockets.json entry count changed"
 n_nc = 0
 for d in dataset:
     pid, cid = str(d.pdb_id), str(d.chain_id)

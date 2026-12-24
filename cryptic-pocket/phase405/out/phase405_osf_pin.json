@@ -1,0 +1,82 @@
+{
+ "v1": {
+  "dataset": {
+   "committed": {
+    "md5": "753201b8b2e54301d67943c845567970",
+    "sha256": "79519369a1d32b63efd86b907013cacb5e02a68e4d711cdde20a23cdfe16ba7c",
+    "size": 8386019
+   },
+   "downloads": {
+    "bare": {
+     "md5": "753201b8b2e54301d67943c845567970",
+     "sha256": "79519369a1d32b63efd86b907013cacb5e02a68e4d711cdde20a23cdfe16ba7c",
+     "size": 8386019
+    },
+    "rev1": {
+     "md5": "753201b8b2e54301d67943c845567970",
+     "sha256": "79519369a1d32b63efd86b907013cacb5e02a68e4d711cdde20a23cdfe16ba7c",
+     "size": 8386019
+    }
+   },
+   "osf": {
+    "md5": "753201b8b2e54301d67943c845567970",
+    "sha256": "79519369a1d32b63efd86b907013cacb5e02a68e4d711cdde20a23cdfe16ba7c",
+    "size": 8386019
+   }
+  },
+  "noncryptic": {
+   "committed": {
+    "md5": "04f8ca369a5d599a445d25ee4b22d32f",
+    "sha256": "680f9d2d62917f60b753a4b96b4e384ddf9bb1c5d8268e5ac90cbdb8da9e9c72",
+    "size": 18879987
+   },
+   "downloads": {
+    "bare": {
+     "md5": "04f8ca369a5d599a445d25ee4b22d32f",
+     "sha256": "680f9d2d62917f60b753a4b96b4e384ddf9bb1c5d8268e5ac90cbdb8da9e9c72",
+     "size": 18879987
+    },
+    "rev1": {
+     "md5": "04f8ca369a5d599a445d25ee4b22d32f",
+     "sha256": "680f9d2d62917f60b753a4b96b4e384ddf9bb1c5d8268e5ac90cbdb8da9e9c72",
+     "size": 18879987
+    }
+   },
+   "osf": {
+    "md5": "04f8ca369a5d599a445d25ee4b22d32f",
+    "sha256": "680f9d2d62917f60b753a4b96b4e384ddf9bb1c5d8268e5ac90cbdb8da9e9c72",
+    "size": 18879987
+   }
+  },
+  "verdict": "PASSED"
+ },
+ "v2": {
+  "cv_labels": {
+   "checked": 760,
+   "mismatches": [],
+   "missing_entry": [],
+   "n_cv": 760,
+   "n_mismatch": 0,
+   "n_missing": 0
+  },
+  "labels348": {
+   "committed_sha256": "35522fe00ecaed8c08ec096685773253e9ae1213b5a20b17b0cd9049c50a625c",
+   "identical": true,
+   "produced_sha256": "35522fe00ecaed8c08ec096685773253e9ae1213b5a20b17b0cd9049c50a625c"
+  },
+  "verdict": "PASSED"
+ },
+ "v4": {
+  "dataset_entries": 5493,
+  "dataset_ids_used_by_records": 942,
+  "dataset_pdb_ids": 1107,
+  "noncryptic_entries": 14493,
+  "noncryptic_ids_touching_cv": 448,
+  "noncryptic_ids_unused_by_cv": 217,
+  "noncryptic_pdb_ids": 665
+ },
+ "verdicts": {
+  "V1": "PASSED",
+  "V2": "PASSED"
+ }
+}

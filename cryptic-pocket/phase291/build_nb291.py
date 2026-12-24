@@ -51,7 +51,13 @@ def fetch_json(url, tries=5):
         except Exception as e:
             print("retry", url, e); time.sleep(10 * (i + 1))
     raise RuntimeError(url)
-cb_dataset = fetch_json("https://osf.io/download/ta2ju/")
+# CryptoBench dataset.json, OSF file 66c328c87352852f68dbeac4 revision 1: 8386019 bytes, sha256
+# 79519369a1d32b63efd86b907013cacb5e02a68e4d711cdde20a23cdfe16ba7c. The OSF file id is not content-addressed,
+# so the revision is pinned and the contents asserted below.
+cb_dataset = fetch_json("https://osf.io/download/ta2ju/?revision=1")
+assert len(cb_dataset) == 1107, "dataset.json pdb id count changed"
+assert sum(len(_e) for _e in cb_dataset.values()) == 5493, "dataset.json entry count changed"
+assert all(sum(1 for _x in _e if _x["is_main_holo_structure"]) == 1 for _e in cb_dataset.values()), "dataset.json main-holo structure changed"
 
 RAW = Path("/tmp/pdb_raw"); RAW.mkdir(parents=True, exist_ok=True)
 def fetch(pid):                                   # Phase 48 cell 6, verbatim order: cif first, then pdb

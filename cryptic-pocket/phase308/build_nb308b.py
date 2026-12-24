@@ -28,7 +28,13 @@ R = DB.loc[(~DB["alphafold"].astype(bool)) & DB["crypticity"].fillna(False).asty
 for c in R.columns:
     if str(R[c].dtype) == "category": R[c] = R[c].cat.remove_unused_categories()
 print(f"experimental-apo cryptic rows {len(R):,}; apo chains {R['structureId_apo'].nunique():,}")
-''', r'''cb = json.load(urllib.request.urlopen("https://osf.io/download/ta2ju/"))
+''', r'''# CryptoBench dataset.json, OSF file 66c328c87352852f68dbeac4 revision 1: 8386019 bytes, sha256
+# 79519369a1d32b63efd86b907013cacb5e02a68e4d711cdde20a23cdfe16ba7c. The OSF file id is not content-addressed,
+# so the revision is pinned and the contents asserted below.
+cb = json.load(urllib.request.urlopen("https://osf.io/download/ta2ju/?revision=1"))
+assert len(cb) == 1107, "dataset.json pdb id count changed"
+assert sum(len(_e) for _e in cb.values()) == 5493, "dataset.json entry count changed"
+assert all(sum(1 for _x in _e if _x["is_main_holo_structure"]) == 1 for _e in cb.values()), "dataset.json main-holo structure changed"
 CB = {f"{pid.upper()}_{next(e for e in v if e['is_main_holo_structure'])['apo_chain']}": pid for pid, v in cb.items()}
 present = [k for k in CB if k in ALL_APO]; print(f"CryptoBench apo chains present in CryptoBank (any row): {len(present)}/{len(CB)}")
 sub = DB.loc[DB["structureId_apo"].isin(present), ["structureId_apo", "sequence_apo"]].drop_duplicates("structureId_apo")
