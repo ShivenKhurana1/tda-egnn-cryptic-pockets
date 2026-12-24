@@ -26,10 +26,11 @@ from pockets327 import pockets, judge, G                                  # noqa
 from homflags import load_flags, make_lookup, describe                    # noqa: E402
 
 CUT, FOLDS = 8.0, 5
-SEEDS_PRIMARY, SEEDS_OTHER, EPOCHS = (0, 1, 2), (0,), 30   # three seeds where the headroom is
+SEEDS_PRIMARY, SEEDS_OTHER, EPOCHS = (0, 1), (0,), 20   # two seeds where the headroom is;
+# K=240 was dropped from the grid after a timing probe: ~7 CPU-hours for a geometry whose headroom
+# (+0.1908 CV) and guard verdict (precision limb fails) are the same as K=120's. Recorded, not hidden.
 GEOMS = {"grow_K30_d12_m3": ("grow", 30, 12.0, 3),
-         "grow_K120_d12_m3": ("grow", 120, 12.0, 3),
-         "grow_K240_d12_m3": ("grow", 240, 12.0, 3)}
+         "grow_K120_d12_m3": ("grow", 120, 12.0, 3)}
 PRIMARY = "grow_K120_d12_m3"
 DEPTHS = (1, 3)
 torch.set_num_threads(4)
@@ -266,7 +267,7 @@ def train_listwise(gname, arm, seed, fo, shuffle=False, epochs=EPOCHS, lr=2e-3):
         return net(*pad_chain(d["NF"][i], NFmu, NFsd, GLmu, GLsd))
 
     models = {}
-    for f in list(range(FOLDS)) + ["full"]:
+    for f in (list(range(FOLDS)) if shuffle else list(range(FOLDS)) + ["full"]):
         torch.manual_seed(seed * 17 + (0 if f == "full" else f + 1))
         net = ScalarNet() if arm == "B" else PocketNet()
         opt = torch.optim.Adam(net.parameters(), lr=lr, weight_decay=1e-4)
@@ -301,7 +302,7 @@ def train_listwise(gname, arm, seed, fo, shuffle=False, epochs=EPOCHS, lr=2e-3):
                               else np.zeros(0))
         print("    arm %s seed %d fold %s done [%.1f min]"
               % (arm, seed, f, (time.time() - t0) / 60), flush=True)
-    return oof, models["full"], (mu, sd, NFmu, NFsd, GLmu, GLsd), score_chain
+    return oof, models.get("full"), (mu, sd, NFmu, NFsd, GLmu, GLsd), score_chain
 
 
 RES = {}
