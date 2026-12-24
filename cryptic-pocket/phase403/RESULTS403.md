@@ -85,6 +85,10 @@ previously named** — so micromamba was not "the last" one, as I had told the u
   serves the *current* revision of a file id; the id is not a content hash. `5s93p` is CryptoBench's
   fold partition, which defines the CV 760's four folds.
 
+  > **Phase 404 correction.** `5s93p` is pinned: OSF revision 1, sha256 `ced97a50b555...`, 17,826
+  > bytes, asserted in the five builders that can reach the fetch. It reproduces Phase 397c's
+  > 181 / 193 / 191 / 195 split exactly, so the pin changed no figure. `ta2ju` and `37ztm` remain.
+
 Already immutable and needing nothing: the Zenodo record URL (`records/19099155`, versioned by
 Zenodo), P2Rank 2.5.1, the pinned MMseqs2 and foldseek releases, RCSB structure downloads (keyed by
 PDB id), and the two commit-pinned GitHub datasets.
