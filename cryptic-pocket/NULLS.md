@@ -110,6 +110,23 @@ closes **5.3%** of a 0.493 rank-1 gap out-of-fold.
 > criterion B), 7 more arrive by K <= 480, and **exactly 1 of 37** has no site residue in the top 480.
 > Separately, P2Rank reaches 5 of those 14 and 15 of strict 114's 34, giving union coverage of
 > **0.7568** and **0.8333** — the two generators are complementary, not nested.
+>
+> **Phase 409 (`5b42ef9`) closed the scope limit above, and the two nulls survive it.** Both published
+> scripts were re-run with K = 40/80/120/240 added to their grid (the published grids and both output
+> files reproduce **byte-identically** with the override unset). At K = 120 the oracle headroom at
+> depth 3 is **+0.1434** on CV, +0.1404 on strict 114 and +0.1351 on the clean 37 — about sixteen times
+> what exists at K = 30. Against that, the best of Phase 381's sixteen label-free rules gains
+> **+0.0026 on CV** (1.8% of it, nothing clearing the bar at any K), and Phase 382's learned scorer is
+> **negative at depth 3 at every geometry** (logreg −0.0013 to −0.0053; HGB −0.0026 to −0.0053),
+> positive only at rank 1 (+0.0171, +0.0237) — the same dissociation Phase 382 found, at a budget four
+> times larger and with 7,511 training pockets instead of 2,301.
+>
+> So the rows above are confirmed rather than rescoped, and for a stronger reason than they could give
+> themselves: not "there was nothing to rank" but **"these features cannot tell a cryptic site from a
+> decoy pocket."** Beyond K = 40 coverage and the shipped metric move in *opposite* directions — CV
+> reach 0.7118 -> 0.8776 while success@3 falls 0.7105 -> 0.6868. Every K >= 40 cell also fails the
+> guard's precision limb on CV, so none was adoptable in any case, as Phase 409 pre-registered before
+> computing anything.
 
 **Phase 382 is the sharpest of these, because it is the one with a dissociation.** The same learned
 scorer, same geometry, same fold structure, at rank 1:
