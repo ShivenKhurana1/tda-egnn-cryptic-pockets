@@ -80,3 +80,9 @@ notebook — the URL — and the notebooks were then restored from git.
   > lists are byte-identical at `master`, at that commit and at the single 2018 commit that
   > introduced them, and reproduce the published 420 / 4,009 counts, so the pin changed no figure.
   > Two moving sources remain: the `Mickdub/gvp` `pocket_pred` branch and `micro.mamba.pm/.../latest`.
+  >
+  > **Phase 402 correction.** The `Mickdub/gvp` `pocket_pred` branch is pinned too, in all eight
+  > builders, to commit `187062df3c94127e991669768009141a08fd5d8b`: the ids array, the label
+  > dictionary and the `apo-structures` listing are identical at the branch tip, at that commit and
+  > at the single 2023 data commit, and reproduce the published 35 / 35 / 61 counts, so the pin
+  > changed no figure. One moving source remains: `micro.mamba.pm/.../latest` (Phases 278, 281).
