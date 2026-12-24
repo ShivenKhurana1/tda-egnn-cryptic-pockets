@@ -13,6 +13,14 @@ physical descriptions of crypticity this project has been able to compute.**
 Fixed before any of these phases ran, and unchanged throughout:
 
 * **Primary metric** top-3 pocket success at DCC <= 8 A. Goal 0.80.
+  > **Audited by Phase 406.** The DCC is measured to the mean centroid of *all* labelled site residues, so a
+  > multi-lobe site is scored against a point that may lie on neither lobe. 29.8% of the cryptic 114 and ~46% of
+  > CV and test-other have multi-lobe sites at 8 A single-linkage; only **3 chains in the whole project** are
+  > unhittable (centroid > 8 A from every residue of its own site) and **none of them is in the clean 37**.
+  > Against a nearest-lobe rule the all-114 success@3 is understated by **+0.061 [+0.009, +0.114]** while the
+  > clean-37 figure is **unchanged (+0.000)**. The published rule is kept as the primary metric, since nothing
+  > external reports the repaired one; the nearest-lobe figure is a reported companion. Note it is not a
+  > relaxation: it fails 2 chains on the 114 and 1 on the clean 37 that the published rule passes.
 * **Adopt bar** +0.02 on the CV 760, which is the selection instrument. Phase 341 used an absolute
   equivalent (CV 0.715 against a 0.695 baseline).
 * **Guard** (Phase 327) mean top-3 pocket size <= 25 **and** pooled top-3 site precision >= 0.8 x p20,
@@ -32,6 +40,14 @@ are now screened: see the Phase 399 addendum below.
 
 Current deliverable on those populations: strict 114 top-3 **0.693**, strict clean 37 top-3 **0.622**
 [0.459, 0.784], per-chain residue AUC 0.740-0.753, test-other 166 top-3 **0.777**.
+
+> **Phase 406, the hit criterion.** Under a multi-site-aware rule (DCC to the nearest lobe centroid instead of to
+> the mean of the whole site) these become strict 114 **0.754**, strict clean 37 **0.622** (unchanged), test-other
+> 166 **0.795**, CV 760 **0.730**. Under a pure membership rule (the pocket contains a site residue) they are
+> 0.851 / 0.730 / 0.868 / 0.837, which is an upper bound on criterion generosity rather than a better
+> measurement, since membership ignores pocket size. The selected grouping configuration is `("grow", 30, 12.0)`
+> under both rules, and Phase 398's pool exhaustion is unchanged on the clean 37: **14 of 37 chains have no hit
+> at any depth under either criterion**, so that finding is not a scoring artefact.
 
 ## 1. The nulls in one table
 
