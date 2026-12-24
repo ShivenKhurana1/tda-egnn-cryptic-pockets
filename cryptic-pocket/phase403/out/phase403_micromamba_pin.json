@@ -1,0 +1,61 @@
+{
+ "V1_serves_published_version": true,
+ "V2_latest_has_moved": true,
+ "conda_forge_recorded_size": 6988090,
+ "fallback_url": "https://conda.anaconda.org/conda-forge/linux-64/micromamba-2.9.0-0.tar.bz2",
+ "per_ref": {
+  "2.9.0": {
+   "binary_bytes": 18292808,
+   "binary_sha256": "366cd9cd8be14df1ab8ed50352a82111082a36686b2d389fdb79a92c3fafb3e3",
+   "elf64_x86_64": true,
+   "members": 58,
+   "tarball_bytes": 6988090,
+   "tarball_sha256": "8761c382127e6363bd9e0a2451aa3ef90d071a79133f736e2f759a3bf13040dd",
+   "version_strings_in_binary": [
+    "1.0.17",
+    "1.0.8",
+    "1.1.2",
+    "1.1.3",
+    "1.1.4",
+    "1.22.2",
+    "1.3.1",
+    "1.3.14",
+    "1.3.2",
+    "1.3.36",
+    "1.3.6",
+    "1.4.1",
+    "1.5.7",
+    "1.68.1",
+    "2.5.8",
+    "2.9.0"
+   ]
+  },
+  "latest": {
+   "binary_bytes": 19122904,
+   "binary_sha256": "b813cc5aee0d6a09b0367083d3938228f7ac4fd67f24d4b7210758d28e176593",
+   "elf64_x86_64": true,
+   "members": 58,
+   "tarball_bytes": 7349399,
+   "tarball_sha256": "ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad",
+   "version_strings_in_binary": [
+    "1.0.8",
+    "1.1.2",
+    "1.1.3",
+    "1.1.4",
+    "1.11.1",
+    "1.22.3",
+    "1.3.14",
+    "1.3.2",
+    "1.3.36",
+    "1.3.6",
+    "1.4.1",
+    "1.6.0",
+    "1.71.0",
+    "2.10.0",
+    "2.5.8"
+   ]
+  }
+ },
+ "pinned_url": "https://micro.mamba.pm/api/micromamba/linux-64/2.9.0",
+ "pinned_version": "2.9.0"
+}

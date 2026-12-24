@@ -86,3 +86,10 @@ notebook — the URL — and the notebooks were then restored from git.
   > dictionary and the `apo-structures` listing are identical at the branch tip, at that commit and
   > at the single 2023 data commit, and reproduce the published 35 / 35 / 61 counts, so the pin
   > changed no figure. One moving source remains: `micro.mamba.pm/.../latest` (Phases 278, 281).
+  >
+  > **Phase 403 correction.** micromamba is pinned to 2.9.0 in Phases 278 and 281 — and unlike the
+  > three pins above, this reference *had* moved: `latest` now serves 2.10.0-1 where Phase 281's log
+  > recorded 2.9.0, so a rerun would not have reproduced the published environment. A sweep run
+  > afterwards also found three moving sources none of these phases had named: UniRef50
+  > (Phases 296, 314a, 324), BioLiP (Phases 342a, 351) and the OSF file links
+  > (Phases 291, 294, 295, 308b). "One moving source remains" above was wrong.
