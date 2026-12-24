@@ -74,3 +74,9 @@ notebook — the URL — and the notebooks were then restored from git.
   COACH420 and HOLO4K chain lists are fetched from `p2rank-datasets/**master**` (Phases 387, 388, 389),
   the PocketMiner dataset from the `Mickdub/gvp` **`pocket_pred` branch** (8 builders), and micromamba
   from `micro.mamba.pm/.../**latest**` (Phases 278, 281). P2Rank itself is already pinned, at 2.5.1.
+
+  > **Phase 401 correction.** The COACH420 and HOLO4K lists are no longer among these: all four fetch
+  > lines are pinned to `p2rank-datasets` commit `0236ecb38cbb60b89849a1ea36fbd9ee93f3e906`. Both
+  > lists are byte-identical at `master`, at that commit and at the single 2018 commit that
+  > introduced them, and reproduce the published 420 / 4,009 counts, so the pin changed no figure.
+  > Two moving sources remain: the `Mickdub/gvp` `pocket_pred` branch and `micro.mamba.pm/.../latest`.

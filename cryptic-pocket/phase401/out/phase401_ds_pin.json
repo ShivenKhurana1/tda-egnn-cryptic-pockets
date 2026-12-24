@@ -1,0 +1,40 @@
+{
+ "V1_content_identity": true,
+ "V2_count_reproduction": true,
+ "file_introducing_commit": "e25657650e9f",
+ "granularity": {
+  "coach420": {
+   "unique_pdb": 420,
+   "with_chain": 420,
+   "without_chain": 0
+  },
+  "holo4k": {
+   "unique_pdb": 4009,
+   "with_chain": 0,
+   "without_chain": 4009
+  }
+ },
+ "parsed_list_md5": {
+  "coach420": "c8dcfe7deb4bc6d0db1b3da5f3d7fea3",
+  "holo4k": "3ea1ebde3a559f82b0414df3eecb07af"
+ },
+ "pinned_commit": "0236ecb38cbb60b89849a1ea36fbd9ee93f3e906",
+ "pinned_counts": {
+  "coach420_entries": 420,
+  "holo4k_entries": 4009,
+  "holo4k_unique": 4009
+ },
+ "published_counts": {
+  "coach420_entries": 420,
+  "holo4k_entries": 4009,
+  "holo4k_unique": 4009
+ },
+ "sha256": {
+  "coach420@0236ecb38cbb60b89849a1ea36fbd9ee93f3e906": "4c33519448ae2df7107cf780cb0d8b38d02f3697173e0071c3751b3411c02bdd",
+  "coach420@e25657650e9f": "4c33519448ae2df7107cf780cb0d8b38d02f3697173e0071c3751b3411c02bdd",
+  "coach420@master": "4c33519448ae2df7107cf780cb0d8b38d02f3697173e0071c3751b3411c02bdd",
+  "holo4k@0236ecb38cbb60b89849a1ea36fbd9ee93f3e906": "442a1abb07ee5ff93721262ba270600d1acdf7a75b50eb4c1eb773bd32c9dda0",
+  "holo4k@e25657650e9f": "442a1abb07ee5ff93721262ba270600d1acdf7a75b50eb4c1eb773bd32c9dda0",
+  "holo4k@master": "442a1abb07ee5ff93721262ba270600d1acdf7a75b50eb4c1eb773bd32c9dda0"
+ }
+}
