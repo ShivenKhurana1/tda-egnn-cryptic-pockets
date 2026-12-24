@@ -186,7 +186,7 @@ md("## Cell 9 - ARM A: cluster, flag, iterate to a fixpoint")
 code(r'''
 MM = None
 try:
-    subprocess.run("curl -sL https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -o /tmp/mm.tar.gz "
+    subprocess.run("curl -sL https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -o /tmp/mm.tar.gz "
                    "&& tar xzf /tmp/mm.tar.gz -C /tmp", shell=True, check=True, timeout=900)
     c = Path("/tmp/mmseqs/bin/mmseqs")
     if c.exists(): os.chmod(c, 0o755); MM = str(c)

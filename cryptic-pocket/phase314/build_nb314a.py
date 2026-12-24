@@ -41,7 +41,7 @@ with open(TMP / "q.fa", "w") as f:
 print(f"chains {len(SEQ)}, unique sequences {len(UNI)}, residues {sum(map(len, UNI)):,}; non-standard letters {sum(c not in 'ACDEFGHIKLMNPQRSTVWY' for s in UNI for c in s)}")
 ''',
 r'''MMD = TMP / "mm"; MMD.mkdir(exist_ok=True)
-subprocess.run(f"wget -q https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
+subprocess.run(f"wget -q https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
 MM = str(MMD / "mmseqs/bin/mmseqs"); print(subprocess.run([MM, "version"], capture_output=True, text=True).stdout)
 URL = "https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/uniref50.fasta.gz"
 DB = TMP / "db"; DB.mkdir(exist_ok=True); t = time.time()

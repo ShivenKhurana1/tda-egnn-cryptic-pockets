@@ -36,7 +36,7 @@ for d in cb:
 print("CryptoBench chains:", len(cbseq))
 del cb
 
-subprocess.run("curl -sL https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -o /tmp/mm.tar.gz && tar xzf /tmp/mm.tar.gz -C /tmp", shell=True, check=True, timeout=600)
+subprocess.run("curl -sL https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -o /tmp/mm.tar.gz && tar xzf /tmp/mm.tar.gz -C /tmp", shell=True, check=True, timeout=600)
 mm = "/tmp/mmseqs/bin/mmseqs"; os.chmod(mm, 0o755)
 W = Path("/tmp/cbleak"); shutil.rmtree(W, ignore_errors=True); W.mkdir()
 lines = [f">POOL__{k[0]}_{k[1]}\n{s}\n" for k, s in pool.items()] + [f">CB__{k[0]}_{k[1]}__{k[2]}\n{s}\n" for k, s in cbseq.items()]

@@ -131,10 +131,12 @@ assert len(csb) == 98, "Phase 374 recovered 98 of the 99"
 
 code(r'''
 # --- mmseqs2, the settings every homology phase in this project has used --------------------------
-subprocess.run("curl -sL https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -o /tmp/mm.tar.gz && tar xzf /tmp/mm.tar.gz -C /tmp",
+subprocess.run("curl -sL https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -o /tmp/mm.tar.gz && tar xzf /tmp/mm.tar.gz -C /tmp",
                shell=True, check=True, timeout=600)
 MM = "/tmp/mmseqs/bin/mmseqs"; os.chmod(MM, 0o755)
-# every homology phase here installs from mmseqs.com/latest, which is NOT pinned. Record what ran.
+# Pinned to release 20-ae60e by Phase 400. The run this phase's results come from used the
+# unpinned mmseqs.com/latest; the version printout below is kept, and the published notebook in
+# phase399/399/ still carries the unpinned URL, because it is the record of what actually ran.
 MMVER = subprocess.run([MM, "version"], capture_output=True, text=True).stdout.strip()
 print("mmseqs version:", MMVER or "(not reported)")
 

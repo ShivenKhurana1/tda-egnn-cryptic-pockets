@@ -73,7 +73,7 @@ for g in groups:
                     max_rmsd_local=float(np.nanmax(num["rmsd_local"][g])), med_rmsd=float(np.nanmedian(num["rmsd"][g])))
 print(f"apo chains {len(OUT):,}; with labels {sum(bool(v['labels']) for v in OUT.values()):,} [{time.time()-t:.0f}s]")
 ''', r'''FS = Path("/kaggle/tmp/mm"); FS.mkdir(exist_ok=True)
-subprocess_ok = __import__("subprocess").run(f"wget -q https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -O {FS}/m.tgz && tar xzf {FS}/m.tgz -C {FS}", shell=True).returncode == 0
+subprocess_ok = __import__("subprocess").run(f"wget -q https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -O {FS}/m.tgz && tar xzf {FS}/m.tgz -C {FS}", shell=True).returncode == 0
 MM = str(FS / "mmseqs/bin/mmseqs"); print("mmseqs ok:", subprocess_ok)
 with open(FS / "q.fa", "w") as f:
     for k, v in OUT.items():

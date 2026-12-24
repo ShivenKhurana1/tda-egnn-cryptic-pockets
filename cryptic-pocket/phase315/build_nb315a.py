@@ -96,8 +96,8 @@ t_ = time.time()
 with ProcessPoolExecutor(max_workers=4) as ex: n_bad = sum(ex.map(write_chains, sorted(CH), chunksize=16))
 print(f"chain PDB files written, failures {n_bad} [{(time.time()-t_)/60:.1f}m]", flush=True)
 FS = None
-for flavour in ("avx2", "sse2"):
-    subprocess.run(f"wget -q https://mmseqs.com/foldseek/foldseek-linux-{flavour}.tar.gz -O {FSD}/fs.tgz && tar xzf {FSD}/fs.tgz -C {FSD}", shell=True)
+for flavour in ("avx2", "sse41"):   # release 11-b853a93 ships sse41, not sse2
+    subprocess.run(f"wget -q https://github.com/steineggerlab/foldseek/releases/download/11-b853a93/foldseek-linux-{flavour}.tar.gz -O {FSD}/fs.tgz && tar xzf {FSD}/fs.tgz -C {FSD}", shell=True)
     if subprocess.run([str(FSD / "foldseek/bin/foldseek"), "version"], capture_output=True).returncode == 0: FS = str(FSD / "foldseek/bin/foldseek"); break
 assert FS, "foldseek unavailable"
 subprocess.run([FS, "structureto3didescriptor", "-v", "0", "--threads", "4", "--chain-name-mode", "1", str(FSIN), str(FSD / "out.tsv")], check=True)

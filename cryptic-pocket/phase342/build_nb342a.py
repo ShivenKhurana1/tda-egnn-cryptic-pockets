@@ -35,7 +35,7 @@ print("input at", IN)
 print(sorted(os.listdir(IN))[:5], len(os.listdir(IN / "queries")), "query structures")
 t0 = time.time()
 sh = lambda c: subprocess.run(c, shell=True, check=True, text=True)
-sh("cd /kaggle/temp && wget -q https://mmseqs.com/foldseek/foldseek-linux-avx2.tar.gz && tar xzf foldseek-linux-avx2.tar.gz")
+sh("cd /kaggle/temp && wget -q https://github.com/steineggerlab/foldseek/releases/download/11-b853a93/foldseek-linux-avx2.tar.gz && tar xzf foldseek-linux-avx2.tar.gz")
 FS = "/kaggle/temp/foldseek/bin/foldseek"
 sh(f"{FS} version")
 print("foldseek ready", time.time() - t0)

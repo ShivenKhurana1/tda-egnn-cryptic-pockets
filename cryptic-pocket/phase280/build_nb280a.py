@@ -128,7 +128,7 @@ for e in candidates:
 print("candidate (preformed/neither) sequences:", len(cand_seq), "of", len(seen), "unique keys")
 ''')
 code(r'''
-subprocess.run("curl -sL https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -o /tmp/mm.tar.gz && tar xzf /tmp/mm.tar.gz -C /tmp", shell=True, check=True, timeout=600)
+subprocess.run("curl -sL https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -o /tmp/mm.tar.gz && tar xzf /tmp/mm.tar.gz -C /tmp", shell=True, check=True, timeout=600)
 mm = "/tmp/mmseqs/bin/mmseqs"; os.chmod(mm, 0o755)
 W = Path("/tmp/hom280"); shutil.rmtree(W, ignore_errors=True); W.mkdir()
 lines = []

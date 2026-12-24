@@ -73,7 +73,7 @@ OLD_E = {k.split("_")[0].lower() for k in OLD}
 print(f"old pool chains {len(OLD):,} ({len(OLD_E):,} entries, {sum(e in IDS for e in OLD_E):,} of them in the new entry set); CryptoBench {len(CB)}; prospective {len(PRO)}")
 ''',
 r'''MMD = TMP / "mm"; MMD.mkdir(exist_ok=True)
-subprocess.run(f"wget -q https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
+subprocess.run(f"wget -q https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
 MM = str(MMD / "mmseqs/bin/mmseqs"); TH = str(os.cpu_count())
 UID = {s: f"N{i}" for i, s in enumerate(sorted(U))}; SEQ_OF = {v: k for k, v in UID.items()}
 with open(MMD / "all.fa", "w") as f:

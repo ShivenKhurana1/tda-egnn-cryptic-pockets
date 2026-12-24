@@ -86,7 +86,7 @@ print(f"pretraining pool chains with a sequence: {len(POOL)} of {len(pkeys)} cle
 md("## Cell 4 - MMseqs2 easy-search (Phase 313b settings) and the pre-registered flags")
 code(r'''
 MMD = Path("/tmp/mm"); MMD.mkdir(exist_ok=True)
-subprocess.run(f"curl -sL https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -o {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}",
+subprocess.run(f"curl -sL https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -o {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}",
                shell=True, check=True, timeout=900)
 MM = str(MMD / "mmseqs/bin/mmseqs"); os.chmod(MM, 0o755)
 (MMD / "q.fa").write_text("".join(f">{k}\n{s}\n" for k, s in Q.items()))

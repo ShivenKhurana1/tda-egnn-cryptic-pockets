@@ -46,7 +46,7 @@ import gc; gc.collect(); print(f"pretraining pool chains with sequence: {len(POO
 
 import subprocess
 MMD = Path("/tmp/mm"); MMD.mkdir(exist_ok=True)
-subprocess.run(f"wget -q https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
+subprocess.run(f"wget -q https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
 with open(MMD / "q.fa", "w") as f:
     for k, v in CH.items(): f.write(f">{k}\n{v['seq']}\n")
 def search(name, targets):

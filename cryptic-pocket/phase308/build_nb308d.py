@@ -40,7 +40,7 @@ CH = {k: v for k, v in Z["chains"].items() if len(v["labels"]) >= 3 and v["seq"]
 print(f"CryptoBank candidates (>= 3 labels, 30-1500 aa): {len(CH):,} chains in {len({v['cluster95'] for v in CH.values()}):,} clusters")
 import subprocess
 MMD = Path("/tmp/mm"); MMD.mkdir(exist_ok=True)
-subprocess.run(f"wget -q https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
+subprocess.run(f"wget -q https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
 with open(MMD / "q.fa", "w") as f:
     for k, v in CH.items(): f.write(f">{k}\n{v['seq']}\n")
 with open(MMD / "t.fa", "w") as f:

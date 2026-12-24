@@ -49,7 +49,7 @@ print(f"new chains whose (pdb, chain) is already in the old pool: {len(dup)}")
 # >= 80% of either sequence to any old chain (the old pool's own redundancy threshold)
 import subprocess, os
 MMD = Path("/kaggle/tmp/mm"); MMD.mkdir(parents=True, exist_ok=True)
-subprocess.run(f"wget -q https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
+subprocess.run(f"wget -q https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
 MM = str(MMD / "mmseqs/bin/mmseqs")
 VALK = set(VAL_KEYS); assert all(isinstance(d.seq, str) and len(d.seq) == d.num_nodes for d in dataset + NEW)
 with open(MMD / "new.fa", "w") as f:

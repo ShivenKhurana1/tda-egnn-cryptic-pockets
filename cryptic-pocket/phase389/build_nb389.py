@@ -165,7 +165,7 @@ for pid, chain in CSB_APO:
     if s: csb[f"{pid}_{chain}"] = s
 print("benchmark cryptic apo sequences:", len(csb), "of", len(CSB_APO))
 
-subprocess.run("curl -sL https://mmseqs.com/latest/mmseqs-linux-avx2.tar.gz -o /tmp/mm.tar.gz && tar xzf /tmp/mm.tar.gz -C /tmp",
+subprocess.run("curl -sL https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -o /tmp/mm.tar.gz && tar xzf /tmp/mm.tar.gz -C /tmp",
                shell=True, check=True, timeout=600)
 mm = "/tmp/mmseqs/bin/mmseqs"; os.chmod(mm, 0o755)
 RUNS = 0

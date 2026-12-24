@@ -53,8 +53,8 @@ from Bio.PDB import PDBIO, Select
 from Bio import Align
 FSD = Path("/tmp/fs"); FSD.mkdir(exist_ok=True); FSIN = FSD / "in"; FSIN.mkdir(exist_ok=True)
 FS = None
-for flavour in ("avx2", "sse2"):
-    subprocess.run(f"wget -q https://mmseqs.com/foldseek/foldseek-linux-{flavour}.tar.gz -O {FSD}/fs.tgz && tar xzf {FSD}/fs.tgz -C {FSD}", shell=True)
+for flavour in ("avx2", "sse41"):   # release 11-b853a93 ships sse41, not sse2
+    subprocess.run(f"wget -q https://github.com/steineggerlab/foldseek/releases/download/11-b853a93/foldseek-linux-{flavour}.tar.gz -O {FSD}/fs.tgz && tar xzf {FSD}/fs.tgz -C {FSD}", shell=True)
     if subprocess.run([str(FSD / "foldseek/bin/foldseek"), "version"], capture_output=True).returncode == 0: FS = str(FSD / "foldseek/bin/foldseek"); break
 assert FS, "foldseek unavailable"; print("foldseek", flavour)
 for d in dataset:
