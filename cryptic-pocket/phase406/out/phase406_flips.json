@@ -1,0 +1,72 @@
+{
+ "cv_depth1": {
+  "A": 397,
+  "D": 425,
+  "gain_A_to_D": 33,
+  "loss_D_vs_A": 5,
+  "n": 760
+ },
+ "cv_depth3": {
+  "A": 528,
+  "D": 555,
+  "gain_A_to_D": 28,
+  "loss_D_vs_A": 1,
+  "n": 760
+ },
+ "strict114_depth1": {
+  "A": 57,
+  "D": 66,
+  "gain_A_to_D": 10,
+  "loss_D_vs_A": 1,
+  "n": 114
+ },
+ "strict114_depth3": {
+  "A": 79,
+  "D": 86,
+  "gain_A_to_D": 9,
+  "loss_D_vs_A": 2,
+  "n": 114
+ },
+ "strict_clean_depth1": {
+  "A": 17,
+  "D": 16,
+  "gain_A_to_D": 0,
+  "loss_D_vs_A": 1,
+  "n": 37
+ },
+ "strict_clean_depth3": {
+  "A": 23,
+  "D": 23,
+  "gain_A_to_D": 1,
+  "loss_D_vs_A": 1,
+  "n": 37
+ },
+ "testother166_depth1": {
+  "A": 95,
+  "D": 98,
+  "gain_A_to_D": 6,
+  "loss_D_vs_A": 3,
+  "n": 166
+ },
+ "testother166_depth3": {
+  "A": 129,
+  "D": 132,
+  "gain_A_to_D": 3,
+  "loss_D_vs_A": 0,
+  "n": 166
+ },
+ "testother_clean_depth1": {
+  "A": 83,
+  "D": 86,
+  "gain_A_to_D": 5,
+  "loss_D_vs_A": 2,
+  "n": 144
+ },
+ "testother_clean_depth3": {
+  "A": 113,
+  "D": 116,
+  "gain_A_to_D": 3,
+  "loss_D_vs_A": 0,
+  "n": 144
+ }
+}
