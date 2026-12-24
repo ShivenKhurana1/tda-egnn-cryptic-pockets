@@ -1,0 +1,55 @@
+{
+ "V1_bytes_match_osf": true,
+ "V2_reproduces_397c": true,
+ "cv_distinct_pdbs": 760,
+ "cv_pdbs_missing_from_file": [],
+ "cv_records": 760,
+ "file_pdb_ids": 1107,
+ "hashes_downloaded": {
+  "bare": {
+   "bytes": 17826,
+   "md5": "536fe2cc06d9cb0713791b756ebcf5f9",
+   "sha256": "ced97a50b55504007216165167a1b3995312434ee50f7f93f8728fca3c6ac67d"
+  },
+  "rev1": {
+   "bytes": 17826,
+   "md5": "536fe2cc06d9cb0713791b756ebcf5f9",
+   "sha256": "ced97a50b55504007216165167a1b3995312434ee50f7f93f8728fca3c6ac67d"
+  }
+ },
+ "keys": [
+  "test",
+  "train-0",
+  "train-1",
+  "train-2",
+  "train-3"
+ ],
+ "osf": {
+  "file_id": "66c328d97352852f68dbead5",
+  "md5": "536fe2cc06d9cb0713791b756ebcf5f9",
+  "name": "folds.json",
+  "revision_count": 1,
+  "sha256": "ced97a50b55504007216165167a1b3995312434ee50f7f93f8728fca3c6ac67d",
+  "size": 17826
+ },
+ "pdb_ids_per_key": {
+  "test": 222,
+  "train-0": 219,
+  "train-1": 222,
+  "train-2": 222,
+  "train-3": 222
+ },
+ "pinned_fold_sizes": [
+  181,
+  193,
+  191,
+  195
+ ],
+ "pinned_url": "https://osf.io/download/5s93p/?revision=1",
+ "published_fold_sizes": [
+  181,
+  193,
+  191,
+  195
+ ]
+}
