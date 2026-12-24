@@ -28,6 +28,19 @@ GEOMS = {"grow_K30_d12_m3": ("grow", 30, 12.0, 3),     # adopted since Phase 327
          "grow_K30_d12_m2": ("grow", 30, 12.0, 2),     # Phase 380 candidate B
          "grow_K30_d6_m2":  ("grow", 30, 6.0, 2),      # Phase 380 candidate A
          "grow_K60_d6_m2":  ("grow", 60, 6.0, 2)}      # largest guard-passing headroom
+# Phase 409: optional high-K override. Unset, the published grid above and every published number
+# are unchanged; set, it REPLACES the grid but always keeps the adopted cell so ADOPTED_GEOM resolves.
+# Format: "name=method,K,d,min_size;name2=..."  e.g. "grow_K120_d12_m3=grow,120,12.0,3"
+import os as _os
+_ov = _os.environ.get("P409_GEOMS")
+if _ov:
+    _g = {"grow_K30_d12_m3": ("grow", 30, 12.0, 3)}
+    for _spec in [s for s in _ov.split(";") if s.strip()]:
+        _nm, _rest = _spec.split("=", 1)
+        _m, _K, _d, _ms = _rest.split(",")
+        _g[_nm.strip()] = (_m.strip(), int(_K), float(_d), int(_ms))
+    GEOMS = _g
+    print("P409_GEOMS override active: " + " ".join(sorted(GEOMS)), flush=True)
 ADOPTED_GEOM, ADOPTED_RULE, PUB_DEPTH = "grow_K30_d12_m3", "sum", 3
 DEPTHS = (1, 3, 6, 12)
 B, SEED = 10000, 0
