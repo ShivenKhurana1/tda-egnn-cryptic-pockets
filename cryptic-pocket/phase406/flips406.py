@@ -1,3 +1,12 @@
+#!/usr/bin/env python3
+"""Phase 406 addendum: criterion D is not a relaxation of criterion A.
+
+D measures distance to the NEAREST LOBE centroid, A to the mean of all site residues. For a two-lobe site the
+mean sits between the lobes, so a pocket parked in the middle -- on neither lobe -- passes A and fails D. This
+counts the chains each criterion gains and loses against the other, which a net difference hides.
+
+usage: flips406.py <p327_records.pkl>
+"""
 import json, sys
 from pathlib import Path
 import numpy as np
