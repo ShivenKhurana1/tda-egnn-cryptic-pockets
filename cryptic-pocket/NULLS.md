@@ -478,3 +478,10 @@ re-running Phase 374's exact input twelve days later and getting 7,506 clusters 
 **version**, not chance. One CryptoBench test chain (`1evy_A`, `preformed`) moves. csb and the strict 16
 match chain for chain, so **no cryptic figure in this file is affected** — but these flags are reproducible
 to about one chain in 182, not exactly.
+>
+> **Corrected by Phase 400.** The builders are now pinned to MMseqs2 release **20-ae60e**, and that release
+> reproduces Phase 374's published flags **exactly**: 7,512 clusters and zero chain-level differences in all
+> four flag sets. Release 19-ab57c gives the same. So the one-chain tolerance above is a property of the
+> rolling master builds that `mmseqs.com/latest` serves, not of the release line, and it no longer applies
+> going forward. The flags in this file remain the ones an unpinned binary produced; Phase 400 shows the pin
+> agrees with them rather than displacing them. The input is md5 `0c24272e7afa3ed49338017304a07a3e`.

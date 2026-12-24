@@ -47,7 +47,7 @@ elif cmd == "output":
         tok = r.get("nextPageToken")
         if not tok: break
     print("files:", [f.get("fileName") for f in files])
-    out = CP / "phase399/out"; out.mkdir(exist_ok=True)
+    out = CP / "phase400/out"; out.mkdir(exist_ok=True)
     for f in files:
         if f.get("fileName", "").endswith(".json"):
             urllib.request.urlretrieve(f["url"], out / f["fileName"])

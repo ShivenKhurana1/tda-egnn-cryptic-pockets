@@ -27,6 +27,12 @@ both readings and the strict 16 matched at 4/16, which is why the relaxed gate p
 cryptic figure is affected.** Pinning the version is a one-line change and is not made here, because
 changing the instrument mid-audit would be worse than recording its tolerance.
 
+> **Phase 400 made the change and measured it.** Pinned to release **20-ae60e**, which reproduces Phase
+> 374's flags exactly (7,512 clusters, zero differing chains in all four flag sets); release 19-ab57c does
+> too. The drift measured here belongs to `mmseqs.com/latest`'s master builds, not to the release line, so
+> this phase's relaxed GATE 2 would have passed strictly on a pinned binary. Phase 400 also records the
+> input's md5, `0c24272e7afa3ed49338017304a07a3e`, which this phase did not.
+
 Adding the 60 val sequences moved **no** flag at all (`a_cbtest 0, a_csb 0, b_cbtest 0, b_csb 0`).
 
 ## V1 — fold leakage: 61 of 760, and it explains nothing

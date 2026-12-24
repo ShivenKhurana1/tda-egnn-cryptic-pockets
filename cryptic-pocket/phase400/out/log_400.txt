@@ -1,0 +1,64 @@
+[{"stream_name":"stderr","time":8.803161025,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.803216462,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.051174319,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.051208457,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.051214782,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.051219813,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.913423186,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.913461309,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.9134679,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.913473143000001,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":62.732542435,"data":"CryptoBench train 700  val 60  test 182\n"}
+,{"stream_name":"stdout","time":118.932220931,"data":"POOL7004 7004 + EXTRA335 335 = 7339\n"}
+,{"stream_name":"stdout","time":118.932254936,"data":"GATE 1 PASSED: pool partition is 7,004 trained-on + 335 never trained on\n"}
+,{"stream_name":"stdout","time":119.058199564,"data":"\n"}
+,{"stream_name":"stdout","time":119.058239847,"data":"CV chains resolved to a sequence: 760 of 760; missing none\n"}
+,{"stream_name":"stdout","time":119.058247612,"data":"fold sizes over the CV 760: [(0, 181), (1, 193), (2, 191), (3, 195)]\n"}
+,{"stream_name":"stdout","time":119.058253747,"data":"distinct UniProt accessions: 760  UniProt accessions spanning \u003e1 fold: 0\n"}
+,{"stream_name":"stdout","time":119.058260687,"data":"GATE 3: PASSED\n"}
+,{"stream_name":"stdout","time":178.537253952,"data":"benchmark cryptic apo sequences: 98\n"}
+,{"stream_name":"stdout","time":178.735303975,"data":"installing mmseqs:\n"}
+,{"stream_name":"stdout","time":182.724559067,"data":"  latest from mmseqs.com, sha256 58eca354d7a71855 (not pinnable)\n"}
+,{"stream_name":"stdout","time":183.278435804,"data":"  r20    release 20-ae60e  sha256 170e3e73e73449c4  OK\n"}
+,{"stream_name":"stdout","time":184.398099874,"data":"  r19    release 19-ab57c  sha256 f085b64d1cf72e9c  OK\n"}
+,{"stream_name":"stdout","time":184.772123801,"data":"  latest reports version 79655858e784fa74dbf2ceea97910208720dbdee\n"}
+,{"stream_name":"stdout","time":184.772158104,"data":"  r20    reports version ae60ef6964f3de689139bcfe290d9fad18f70b06\n"}
+,{"stream_name":"stdout","time":184.772165232,"data":"  r19    reports version ab57c0b9cd8893f1063e391c94cc845a3179bab1\n"}
+,{"stream_name":"stdout","time":184.772171087,"data":"GATE 2: PASSED -- both pinned tarballs match their recorded sha256; all three report a version\n"}
+,{"stream_name":"stdout","time":184.972484244,"data":"\n"}
+,{"stream_name":"stdout","time":184.97254845,"data":"input: 8319 sequences, md5 0c24272e7afa3ed49338017304a07a3e   \u003c- V4, recorded so a future phase can prove its input is this one\n"}
+,{"stream_name":"stdout","time":184.972574695,"data":"\n"}
+,{"stream_name":"stdout","time":184.972579913,"data":"clustering the same file with each binary:\n"}
+,{"stream_name":"stdout","time":202.494139889,"data":"  latest -\u003e 7506 clusters\n"}
+,{"stream_name":"stdout","time":230.032298511,"data":"  r20    -\u003e 7512 clusters\n"}
+,{"stream_name":"stdout","time":253.434602337,"data":"  r19    -\u003e 7512 clusters\n"}
+,{"stream_name":"stdout","time":253.493520239,"data":"\n"}
+,{"stream_name":"stdout","time":253.493564832,"data":"binary  clusters |  a_csb  b_csb | a_cbtest b_cbtest | strict16\n"}
+,{"stream_name":"stdout","time":253.493571756,"data":"374         7512 |     82     73 |       49       26 |       4\n"}
+,{"stream_name":"stdout","time":253.493577622,"data":"latest      7506 |     82     73 |       50       27 |       4\n"}
+,{"stream_name":"stdout","time":253.493582861,"data":"r20         7512 |     82     73 |       49       26 |       4\n"}
+,{"stream_name":"stdout","time":253.493587851,"data":"r19         7512 |     82     73 |       49       26 |       4\n"}
+,{"stream_name":"stdout","time":253.493593493,"data":"\n"}
+,{"stream_name":"stdout","time":253.493598606,"data":"latest vs Phase 374, chain for chain: {'a_cbtest': 1, 'a_csb': 0, 'b_cbtest': 1, 'b_csb': 0}\n"}
+,{"stream_name":"stdout","time":253.493604238,"data":"    a_cbtest  ['1evy_A']\n"}
+,{"stream_name":"stdout","time":253.493609504,"data":"    b_cbtest  ['1evy_A']\n"}
+,{"stream_name":"stdout","time":253.493614583,"data":"\n"}
+,{"stream_name":"stdout","time":253.493619805,"data":"r20 vs Phase 374, chain for chain: {'a_cbtest': 0, 'a_csb': 0, 'b_cbtest': 0, 'b_csb': 0}\n"}
+,{"stream_name":"stdout","time":253.493625507,"data":"\n"}
+,{"stream_name":"stdout","time":253.49363049,"data":"r19 vs Phase 374, chain for chain: {'a_cbtest': 0, 'a_csb': 0, 'b_cbtest': 0, 'b_csb': 0}\n"}
+,{"stream_name":"stdout","time":253.493636127,"data":"\n"}
+,{"stream_name":"stdout","time":253.493641102,"data":"V1 (control -- does mmseqs.com/latest still give Phase 399's answer?): HELD\n"}
+,{"stream_name":"stdout","time":253.493646586,"data":"\n"}
+,{"stream_name":"stdout","time":253.493651774,"data":"cryptic-side flags unchanged from Phase 374? {'latest': True, 'r20': True, 'r19': True}\n"}
+,{"stream_name":"stdout","time":253.493657131,"data":"PIN -\u003e 20-ae60e\n"}
+,{"stream_name":"stdout","time":253.514153779,"data":"\n"}
+,{"stream_name":"stdout","time":253.51419122,"data":"saved -\u003e phase400_mmseqs_pin.json\n"}
+,{"stream_name":"stderr","time":259.875369641,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":259.875415331,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":260.098311476,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":260.098369488,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":261.058070821,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":261.175390706,"data":"[NbConvertApp] Writing 77900 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":264.627589379,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":265.498705907,"data":"[NbConvertApp] Writing 423641 bytes to __results__.html\n"}
+]
