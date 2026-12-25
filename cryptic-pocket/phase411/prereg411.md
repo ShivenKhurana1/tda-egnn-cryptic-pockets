@@ -56,11 +56,21 @@ Populations: cv 760 (selection), strict 114, clean 37, test-other 166 (reported,
 ## 3. Verdicts, with predictions stated before running
 
 - **V1 — can the precision limb be recovered at K = 40?** Expectation: **yes**, for `m <= 15`, because
-  precision is nearly mechanical in residues shown and the limb fails there by only 0.0105.
+  precision is nearly mechanical in residues shown.
+
+  > **Pre-run correction, before `sweep411.py` was written.** The sentence above originally read "the
+  > limb fails there by only 0.0105". That is the margin on the **clean 37** (0.2230 against 0.2335).
+  > On **CV**, the selection instrument, the margin is **0.0170** (0.2867 against 0.3037) — 62% larger.
+  > Read off `phase408/out/phase408_coverage.json`. Residues shown at K = 40 on CV is 3 x 11.6 = 34.8,
+  > so recovering the limb needs roughly a 6% cut in residues shown if no site residues are lost, which
+  > points at `m` near 10-12 rather than 15. The expectation stays "yes" but the predicted `m` is
+  > looser than the original sentence implied, and I am recording that rather than quietly widening it.
 - **V2 — does recovering it bank a gain?** Expectation: **no.** CV success@3 at the best
   guard-passing cell lands at **0.700-0.712**, i.e. +0.005 to +0.017 over the shipped 0.6947 — short of
-  the +0.02 bar. Phase 408 measured 0.7105 at K = 40 untruncated, and truncation can only cost DCC
-  hits from here, not add them.
+  the +0.02 bar. Phase 408 measured CV success@3 **0.7105** at both K = 40 and K = 60 untruncated
+  (against the shipped 0.6947), and truncation in mode `after` cannot add a DCC hit that the
+  untruncated pocket did not already have except by moving a centroid closer, so the ceiling for this
+  sweep is essentially that 0.7105.
 - **V3 — is the shipped cell improvable by truncation?** Expectation: **no.** The shipped top-3 pocket
   already averages 10.1 residues, so `m >= 10` is nearly a no-op at K = 30.
 - **V4 — how does success@3 decay in m?** Expectation: monotone decreasing, with the knee below
