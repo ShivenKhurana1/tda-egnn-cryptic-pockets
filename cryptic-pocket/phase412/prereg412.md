@@ -110,3 +110,40 @@ the sign.
 
 This phase cannot improve the ranking. Phases 409 and 410 closed that, and better probabilities do not
 fix a stage that cannot tell a site from a decoy. The claim under test is strictly about coverage.
+
+---
+
+## Amendment, after the v1 run ran out of memory (added before v2 was pushed)
+
+The v1 kernel (`kernelId 154956571`) passed every gate, completed arm F seed 0 and arm T seed 0
+folds 0-2, then died with `CUDA out of memory` at arm T seed 0 fold 3 epoch 0 on a 14.56 GiB T4.
+The cause was a defect in my training loop, not in the experiment: `train_one` ended with
+`del model, enc; torch.cuda.empty_cache()` but never released the AdamW optimizer, which held the
+six tuned ESM-2 blocks in `param_groups` and two moment tensors each in `.state` -- roughly 1.4 GiB
+stranded per arm-T fold, so the fourth fold could not allocate 20 MiB. Arm F was unaffected because
+its optimizer holds only the 1,280-parameter head, which is why all four of its folds ran.
+
+Three changes, none of which touch the experiment:
+
+1. `opt.state.clear(); opt.param_groups.clear()` and `del opt, ..., before` before
+   `torch.cuda.empty_cache()`.
+2. The dump is written after EVERY fold, carrying `folds_done`; v1 saved only after a complete
+   arm and so discarded three finished arm-T folds. Local scoring must refuse any arm with
+   `folds_done < 4`.
+3. A per-fold `torch.cuda.max_memory_allocated()` print and a `peak_gib` diagnostic, so a future
+   failure is diagnosable from the log.
+
+Unchanged: the model, revision, `N_TUNE = 6`, `EPOCHS = 10`, `SEEDS = (0, 1)`, both learning rates,
+the folds, the labels, the data order (`RandomState(1000 * seed + fold)`), the head initialisation
+and all four gates. The four cells spliced from 394b are byte-identical to v1's. I floated trimming
+to one seed when I reported the failure; I am NOT doing that, because per-fold saving removes the
+reason for it -- the loop finishes both arms of seed 0 before seed 1 starts, so a late failure now
+leaves a complete paired comparison on disk -- and because two seeds is what the pre-registration
+specifies and what makes a reach difference resolvable against Phase 397's reseed variance.
+
+Nothing in the v1 log is a result. Arm F seed 0's CV out-of-fold residue ROC-AUC 0.8541 /
+PR-AUC 0.3257 is recorded here only as the figure v2 must reproduce if the fix is inert with
+respect to arm F; arm T produced no retained prediction at all, so V1-V4 were not evaluable.
+Arm T's training loss fell 1.0729 -> 0.0415 across ten epochs against arm F's 1.1724 -> 0.9103,
+which is consistent with V4's predicted overfitting but is training loss, not held out, and is
+not evidence for or against any verdict.

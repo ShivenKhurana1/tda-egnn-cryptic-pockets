@@ -141,6 +141,7 @@ def train_one(arm, seed, fold):
     """Returns (out-of-fold probabilities for the held-out CV chains, predictions for the external
     sets, diagnostics). Arms F and T differ only in which parameters receive gradient."""
     torch.manual_seed(seed); np.random.seed(seed)
+    torch.cuda.reset_peak_memory_stats()
     enc = EsmModel.from_pretrained(PLM_NAME, revision=PLM_REV, add_pooling_layer=False)
     model = Probe(enc).to(DEVICE)
     head_hash = hashlib.sha256(model.head.weight.detach().cpu().numpy().tobytes()).hexdigest()[:16]
@@ -176,15 +177,38 @@ def train_one(arm, seed, fold):
         for d in te + CBT + CSB:
             pred[(str(d.pdb_id), str(d.chain_id))] = torch.sigmoid(model(TOKS[id(d)])).float().cpu()
     ch = changed_params(before, enc)
-    diag = dict(head_hash=head_hash, order_hashes=orders, n_changed=len(ch),
+    # Peak allocation per fold: v1 OOMed with no record of how much headroom a fold actually had.
+    peak = torch.cuda.max_memory_allocated() / 2 ** 30
+    print("    %s seed %d fold %d peak %.2f GiB allocated" % (arm, seed, fold, peak), flush=True)
+    diag = dict(head_hash=head_hash, order_hashes=orders, n_changed=len(ch), peak_gib=float(peak),
                 changed_ok=(set(ch) == want), n_trainable=int(sum(p.numel() for p in enc.parameters()
                                                                   if p.requires_grad)))
-    del model, enc; torch.cuda.empty_cache()
+    # Phase 412a v1 died here: `del model, enc` dropped the names but AdamW still held the tuned
+    # parameters in param_groups and two moment tensors each in .state, so ~1.4 GB per arm-T fold
+    # was stranded and fold 3 could not allocate. Clear the optimizer before dropping the model.
+    opt.state.clear(); opt.param_groups.clear()
+    del opt, model, enc, before
+    torch.cuda.empty_cache()
     return pred, diag
 
 
 T0 = time.time()
 RESULT = {}
+
+
+def dump():
+    """Write the whole result dict to disk. Called after EVERY fold, so a late failure keeps the
+    work already done -- v1 saved only after a complete arm and so discarded three finished
+    arm-T folds when fold 3 ran out of memory."""
+    torch.save(dict(result=RESULT, pops={k: [(str(d.pdb_id), str(d.chain_id)) for d in v]
+                                         for k, v in POPS.items()},
+                    ext_key={(str(d.pdb_id), str(d.chain_id)): tuple(d.ext_key) for d in CSB},
+                    config=dict(plm=PLM_NAME, revision=PLM_REV, n_tune=N_TUNE, epochs=EPOCHS,
+                                seeds=list(SEEDS), lr_head=LR_HEAD, lr_enc=LR_ENC,
+                                pos_weight=float(POS_WEIGHT))),
+               "/kaggle/working/phase412a_preds.pt")
+
+
 for seed in SEEDS:
     for arm in ("F", "T"):
         oof, ext, diags = {}, {}, []
@@ -197,21 +221,22 @@ for seed in SEEDS:
             for d in CBT + CSB:
                 k = (str(d.pdb_id), str(d.chain_id))
                 ext.setdefault(k, []).append(pred[k])
+            # folds_done marks a partial arm; local scoring must refuse anything below 4.
+            RESULT["%s_s%d" % (arm, seed)] = dict(
+                oof=dict(oof), ext={k: torch.stack(v).mean(0) for k, v in ext.items()},
+                diags=list(diags), folds_done=fold + 1)
+            dump()
+            print("    saved %s_s%d after fold %d [%.1f min]"
+                  % (arm, seed, fold, (time.time() - T0) / 60), flush=True)
         ext = {k: torch.stack(v).mean(0) for k, v in ext.items()}
-        RESULT["%s_s%d" % (arm, seed)] = dict(oof=oof, ext=ext, diags=diags)
+        RESULT["%s_s%d" % (arm, seed)] = dict(oof=oof, ext=ext, diags=diags, folds_done=4)
         y = np.concatenate([d.y.numpy() for d in CV if (str(d.pdb_id), str(d.chain_id)) in oof])
         p = np.concatenate([oof[(str(d.pdb_id), str(d.chain_id))].numpy() for d in CV
                             if (str(d.pdb_id), str(d.chain_id)) in oof])
         print("  arm %s seed %d: CV out-of-fold residue ROC-AUC %.4f  PR-AUC %.4f  (n=%d) [%.1f min]"
               % (arm, seed, roc_auc_score(y, p), average_precision_score(y, p), len(y),
                  (time.time() - T0) / 60), flush=True)
-        torch.save(dict(result=RESULT, pops={k: [(str(d.pdb_id), str(d.chain_id)) for d in v]
-                                             for k, v in POPS.items()},
-                        ext_key={(str(d.pdb_id), str(d.chain_id)): tuple(d.ext_key) for d in CSB},
-                        config=dict(plm=PLM_NAME, revision=PLM_REV, n_tune=N_TUNE, epochs=EPOCHS,
-                                    seeds=list(SEEDS), lr_head=LR_HEAD, lr_enc=LR_ENC,
-                                    pos_weight=float(POS_WEIGHT))),
-                   "/kaggle/working/phase412a_preds.pt")
+        dump()
 
 # ---- GATE 2: exactly the intended parameters moved ----
 g2bad = []
