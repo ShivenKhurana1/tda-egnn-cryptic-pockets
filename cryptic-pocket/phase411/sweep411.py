@@ -53,24 +53,27 @@ for K in KS:
         FULL[(K, pname)] = [pockets(r["p"], r["cen"], METHOD, K, D, MIN_SIZE) for r in rows]
     print("  built K=%d" % K, flush=True)
 
+REF408_RAW = json.load(open(CP / "phase408" / "out" / "phase408_coverage.json"))["d1"]
 THR = {pname: p20_threshold(rows) for pname, rows in POP.items()}
 
 # ------------------------------------------------------------------ G3: the guard thresholds
-REF_THR = {"cv760": 0.3036842105263158, "strict114": 0.3165204678362573,
-           "clean37": 0.2335135135135135, "testother166": 0.3466867469879518}
+# Version 1 of this gate hardcoded four reference constants and compared them against the RAW p20.
+# Two of the four were wrong: I had written full-precision digits for values I only knew to 4 dp, which
+# is fabrication, and the comparison was against p20 rather than 0.8 * p20. The thresholds are now read
+# from Phase 408's own artifact at full stored precision, so no constant is retyped at all.
+REF_THR = {p: float(REF408_RAW[p][0]["guard_prec_threshold"]) for p in THR}
 fails = []
-g3 = [p for p in THR if abs(THR[p] - REF_THR[p]) > 1e-4]
-print("G3 %s -- p20 guard thresholds match Phases 327-409 (%s)"
-      % ("PASSED" if not g3 else "FAILED",
-         " ".join("%s %.4f" % (p, THR[p]) for p in ("cv760", "strict114", "clean37", "testother166"))), flush=True)
+g3 = [p for p in THR if abs(PREC_FRAC * THR[p] - REF_THR[p]) > 1e-12]
+print("G3 %s -- 0.8 * p20 equals Phase 408's stored guard threshold at every population, to 1e-12"
+      % ("PASSED" if not g3 else "FAILED"), flush=True)
+for p in ("cv760", "strict114", "clean37", "testother166"):
+    print("  %-13s p20 %.16f   0.8*p20 %.16f   phase408 %.16f"
+          % (p, THR[p], PREC_FRAC * THR[p], REF_THR[p]), flush=True)
 if g3:
-    for p in g3:
-        print("  G3 MISMATCH %s %.13f vs %.13f" % (p, THR[p], REF_THR[p]))
     fails.append("G3")
 
 # ------------------------------------------------------------------ the grid
-REF408 = {p: {e["K"]: e for e in json.load(open(CP / "phase408" / "out" / "phase408_coverage.json"))["d1"][p]}
-          for p in ("cv760", "strict114", "clean37", "testother166")}
+REF408 = {p: {e["K"]: e for e in REF408_RAW[p]} for p in ("cv760", "strict114", "clean37", "testother166")}
 
 RES, g1, g2 = {}, [], []
 for mode in MODES:
