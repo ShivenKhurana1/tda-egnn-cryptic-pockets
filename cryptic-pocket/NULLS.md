@@ -147,6 +147,31 @@ closes **5.3%** of a 0.493 rank-1 gap out-of-fold.
 > 0.2842 against `sum` 0.6921, a gain of -0.4079, which passes the pre-registered "gains at most 0.02" and
 > fails `abs(gap) <= 0.02`. As pre-registered the control passes: permuted targets find nothing.
 
+> **Phase 411 (`95a30b7`) closed the standing guard item, and it was not the guard.** Three routes had
+> died on the same half of the Phase 327 guard — Phase 337's P2Rank union ("the added P2Rank pockets are
+> larger and dilute the top-3 residue list"), Phase 408's budget ladder (the precision limb fails from
+> K = 40 while the size limb passes to K = 320) and Phase 409's high-K ranking. Phase 411 swept the one
+> free degree of freedom nobody had: a **ceiling** on the displayed pocket (`min_size` is a floor; there
+> was no cap), truncating each selected pocket to its `m` most probable residues and recomputing Phase
+> 327's probability-weighted centroid. 280 cells, K in (30,40,60,80,120) x m in (none,25,20,15,12,10,8) x
+> two modes. **The limb is recoverable**: at K = 40, m = 15, CV precision goes from a 0.0170 deficit to a
+> 0.0004 surplus and success@3 is **0.7118, +0.0171** over the shipped 0.6947 — the best guard-passing
+> depth-3 cell measured. **It does not clear the +0.02 bar**, and the cell that would (K = 60, m = 15,
+> +0.0197) fails precision by 0.042. So the pre-registered second branch fires: **the precision limb was
+> never the binding constraint — the ranking was**, and Phases 337, 408 and 409 were not rejected by an
+> unjust guard. Three caveats kept with it: the winning cell's guard margin of 0.0004 is smaller than
+> Phase 397's reseed variance and the same cell *fails* the guard on strict114 and test-other; the cell
+> that passes everywhere (K = 40, m = 12) *loses* 0.0175 on strict114 and 0.0270 on the clean 37; and
+> truncation at the shipped K = 30 is a free cost reduction (24.9 residues shown instead of 26.7, success
+> equal or better on all four populations) that the bar still does not make adoptable. One prediction of
+> mine was refuted in an informative direction: success@3 is **not** monotone in m — truncation *adds*
+> DCC hits at every K >= 40 (K=120: 0.6921 -> 0.7066), because dropping a pocket's lowest-probability
+> members pulls its weighted centroid toward the high-probability core. A gate defect is recorded in
+> `phase411/RESULTS411.md` Section 1: G3 version 1 compared against two **invented** full-precision
+> constants and against the raw `p20` instead of `0.8 * p20`; the sweep's own guard was always correct and
+> all 280 cells are bit-identical between versions, and the gate now reads Phase 408's artifact instead
+> of retyping any constant.
+
 **Phase 382 is the sharpest of these, because it is the one with a dissociation.** The same learned
 scorer, same geometry, same fold structure, at rank 1:
 
