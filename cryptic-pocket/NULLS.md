@@ -128,6 +128,25 @@ closes **5.3%** of a 0.493 rank-1 gap out-of-fold.
 > guard's precision limb on CV, so none was adoptable in any case, as Phase 409 pre-registered before
 > computing anything.
 
+> **Phase 410 (`e7806ba`) closed the last object in this group.** Phases 380-382 and 409 all sweep or fit
+> over the same two things: 27 hand-made scalars and a monotone function of residue probability. Phase 410
+> tested the remaining one — the pocket as a **geometric set of residues** (per-residue atom counts, atomic
+> radius of gyration, burial at 6/8/10/12 A) through three E(3)-invariant message-passing layers, trained
+> with a listwise softmax over each chain's pockets. Three arms separate the two changes: A = Phase 382's
+> scalars with its classifier (reproduced exactly, 1e-12, 8 figures), B = the same scalars with the listwise
+> loss, C = the structural set with the listwise loss. On CV at K=120, depth 3, against `sum` 0.6921:
+> A 0.6895, B 0.6888, **C 0.6487**. `B - A` = **-0.0007** (the objective is worth nothing), `C - B` =
+> **-0.0401** (the representation actively hurts). Nothing beats `sum` at depth 3 at either budget or on any
+> population; **100% of the +0.1434 headroom is uncollected**. Arm C's deficit grows with the budget
+> (-0.0026 at K=30, -0.0434 at K=120) on a fixed architecture and schedule, which is the signature of
+> under-training rather than of an uninformative representation — so this closes **this encoder trained
+> this way** (~40k parameters, 20 epochs, two seeds, 760 chains, CPU), not structural pocket ranking as
+> such. Two gate notes, recorded rather than smoothed over: **G5 was pre-registered and the script never
+> implemented it** (verified by hand afterwards, all eight arm-A figures match Phase 409 to 1e-12), and
+> **G3's script form was two-sided where the pre-registration is one-sided** — the shuffled-label arm scores
+> 0.2842 against `sum` 0.6921, a gain of -0.4079, which passes the pre-registered "gains at most 0.02" and
+> fails `abs(gap) <= 0.02`. As pre-registered the control passes: permuted targets find nothing.
+
 **Phase 382 is the sharpest of these, because it is the one with a dissociation.** The same learned
 scorer, same geometry, same fold structure, at rank 1:
 
