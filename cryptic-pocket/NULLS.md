@@ -606,3 +606,38 @@ to about one chain in 182, not exactly.
 > use any of it. That is Phase 409's finding reproduced on a different featurizer, and it is now the
 > second independent demonstration that **candidate coverage and top-3 success are decoupled in this
 > system**. Nothing in this file is reversed; the ranking nulls are strengthened.
+
+> **Phase 413 (`09f5a7e`): no ranking rule converts the K = 120 coverage, and the bottleneck is now
+> located in the pocket definition itself.** The Phase 381 rule family was lifted out of
+> `sweep381.py` by text and run on the Phase 412a dump's probabilities — 16 published label-free
+> rules, 2 references and 3 cross-arm rules added by this phase, at K = 30, 40 and 120, on four arms
+> and three populations. All gates passed, GATE A reproducing all 108 `sum`-rule cells of
+> `phase412a_scored.json` to 1e-12. **The best published rule gains +0.0082 over the shipped rule on
+> CV at K = 120; nothing clears +0.02 on any arm; the best label-free rule closes 6.6% to 11.5% of
+> the oracle gap.** The pre-registered decision rule is CLOSED: 0 of 76 cells clear the bar against
+> the best `sum` cell among these arms.
+>
+> Two predictions were refuted and both matter. **`cross_sum`** — arm T's pockets ordered by arm F's
+> probabilities — gains **+0.0205 and +0.0109**, beating *both* arms' own rule, which is the
+> dissociation Phase 412a's ROC-vs-reach split implied: the frozen encoder ranks better, the tuned
+> one covers better. And **the ranking gap is not larger for the tuned arm** — 122, 122, 130 and 111
+> chains of 733, mean 0.1644 against 0.1664 — so unfreezing changes how much coverage exists, not how
+> rankable it is. `p2r_sum` is *worse* than the shipped rule on three of four arms, so an external
+> ranker does not help either; `rg` collapses to 0.08, so shape alone carries nothing.
+>
+> **A correction to how Phase 412a's headline should be read.** That entry records clean-37
+> success@3 as "0.4865 for all four arms, identical to four decimals." The post-hoc diagnostic
+> (`out/phase413_overlap.json`) shows **it is not the same 18 chains**: intersection 15, union 21, no
+> two arms agreeing exactly. The count is identical; the sets are not. Four chains — `1LKF_A`,
+> `1VJG_A`, `5e0v_A`, `5yj2_C` — are reachable by every arm and found by none, and on the
+> best-covered arm **eleven chains hold a candidate within 8 Å that no ordering of 21 rules brings
+> into the top three**.
+>
+> Three independent attacks on the same 0.14–0.18 now agree: the rule family on the stack
+> (Phase 409), the pocket representation (Phase 410), and the rule family on a second, independently
+> trained featurizer with 20 points more coverage (this phase). What is left is **what a pocket
+> candidate is**: a connected component of high-probability residues scored by a function of those
+> same probabilities cannot separate a cryptic site from any other compact high-probability blob —
+> and the only rule that helped, `cross_sum`, helped because it scored the pocket with information
+> the pocket was not built from. No cell in Phase 413 passes the guard at any K, and none of its
+> figures may be compared to a published one.
