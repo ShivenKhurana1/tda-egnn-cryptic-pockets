@@ -582,3 +582,27 @@ to about one chain in 182, not exactly.
 > rolling master builds that `mmseqs.com/latest` serves, not of the release line, and it no longer applies
 > going forward. The flags in this file remain the ones an unpinned binary produced; Phase 400 shows the pin
 > agrees with them rather than displacing them. The input is md5 `0c24272e7afa3ed49338017304a07a3e`.
+
+---
+
+> **Phase 412a (`7b18b08`): the encoder is the first thing that moves coverage — and it does not move
+> the cryptic figure.** Every route in this file from Phase 379 onward rearranges the output of a
+> frozen featurizer, and all of them are closed. Phase 412a changed the featurizer: ESM-2 650M with a
+> linear readout, arm F frozen against arm T with the top 6 of 33 blocks unfrozen, identical folds,
+> labels, epochs, seeds, data order and head initialisation, two seeds.
+>
+> **CV pool reach at K = 30 rose +0.0246** (+0.0232, +0.0259), clearing the pre-registered +0.02 rule,
+> so stage 412b is authorised. Three qualifications belong with that number. The paired evidence is
+> weak — 69 gain / 52 lose and 71 / 52, binomial p = 0.1455 and 0.1042, so **120-odd chains change
+> state to buy a net 18**; what is solid is stability, the contrast being about six times the
+> within-arm reseed spread of 0.0041 and 0.0014. Residue PR-AUC gained only +0.0095 against a
+> predicted +0.02 to +0.08, and residue **ROC-AUC fell** 0.0175. And **on the strict 114 reach
+> reverses**, −0.0219, with success@3 down 0.0482; on the clean 37 at K = 30 the gain is +0.0135, one
+> chain at n = 37. So no cryptic figure in this file moves, and the clean-37 headline would not change.
+>
+> The largest effect was not pre-registered. **At K = 120 the tuned encoder reaches a site residue for
+> 31 of the 37 homology-clean cryptic chains against 23 frozen — +0.2027 — while clean-37 success@3 is
+> 0.4865 for all four arms, identical to four decimals.** The coverage arrives and the ranking cannot
+> use any of it. That is Phase 409's finding reproduced on a different featurizer, and it is now the
+> second independent demonstration that **candidate coverage and top-3 success are decoupled in this
+> system**. Nothing in this file is reversed; the ranking nulls are strengthened.
