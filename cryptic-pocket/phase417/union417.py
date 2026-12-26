@@ -109,11 +109,16 @@ for nm in ("cv", "strict114", "clean37", "testother166"):
           flush=True)
 
 
-def run(rows, pk_lists, m):
-    """rank -> dedup -> truncate -> judge, Phase 415's order; `after` mode, no re-rank."""
+def prep(rows, pk_lists):
+    """rank -> dedup, Phase 415's order. Neither step depends on the truncation, so this is
+    done once per candidate set and reused across every m."""
+    return [dedup(by_stack(list(pk), r)) for r, pk in zip(rows, pk_lists)]
+
+
+def run(rows, kept_lists, m):
+    """truncate -> judge. Phase 411's `after` mode: the list is NOT re-ranked afterwards."""
     JS, subset_fail = [], []
-    for r, pk in zip(rows, pk_lists):
-        kept = dedup(by_stack(list(pk), r))
+    for r, kept in zip(rows, kept_lists):
         cut = [truncate(r, q, m) for q in kept]
         if len(cut) != len(kept):
             subset_fail.append("%s list length changed" % r["key"])
@@ -130,9 +135,10 @@ RES, failC, failE = {}, [], []
 t0 = time.time()
 
 # the stack arm depends only on m, not on the cell
+STACKKEPT = {nm: prep(rows, STACKPK[nm]) for nm, rows in POP.items()}
 for m in TRUNCS:
     for nm, rows in POP.items():
-        rec, sf = run(rows, STACKPK[nm], m)
+        rec, sf = run(rows, STACKKEPT[nm], m)
         RES[(nm, "-", "stack", m)] = rec
         failC += sf
 print("stack arm done (%.0f s)" % (time.time() - t0), flush=True)
@@ -158,15 +164,18 @@ for bury in BURY:
                                 failE.append("%s %s %d count %d vs %d"
                                              % (tag, r["key"], sd, len(a), k))
                         draws.append([list(a) + list(b) for a, b in zip(STACKPK[nm], rp)])
+                    kept_g = prep(rows, gp)
+                    kept_u = prep(rows, uni)
+                    kept_d = [prep(rows, d) for d in draws]
                     for m in TRUNCS:
-                        rec, sf = run(rows, gp, m)
+                        rec, sf = run(rows, kept_g, m)
                         RES[(nm, tag, "geom", m)] = rec
                         failC += sf
-                        rec, sf = run(rows, uni, m)
+                        rec, sf = run(rows, kept_u, m)
                         RES[(nm, tag, "stack+geom", m)] = rec
                         failC += sf
                         ds = []
-                        for d in draws:
+                        for d in kept_d:
                             rec2, sf2 = run(rows, d, m)
                             ds.append(rec2)
                             failC += sf2
