@@ -1,0 +1,178 @@
+{
+ "K": 120,
+ "clean37_buried_by_every_arm": [
+  "1LKF_A",
+  "1VJG_A",
+  "5e0v_A",
+  "5yj2_C"
+ ],
+ "clean37_sum": {
+  "identical": false,
+  "intersection": [
+   "1AZ5_A",
+   "1GCA_A",
+   "1GOU_A",
+   "1I9I_H",
+   "1J31_A",
+   "1OXS_C",
+   "1U73_A",
+   "1Y5Y_A",
+   "2J80_A",
+   "2w8n_A",
+   "3DC4_A",
+   "3OQ7_A",
+   "3nx1_B",
+   "5b0e_B",
+   "6KCO_A"
+  ],
+  "n_per_arm": {
+   "F_s0": 18,
+   "F_s1": 18,
+   "T_s0": 18,
+   "T_s1": 18
+  },
+  "per_arm": {
+   "F_s0": [
+    "1AF3_A",
+    "1AZ5_A",
+    "1GCA_A",
+    "1GOU_A",
+    "1I9I_H",
+    "1J31_A",
+    "1OXS_C",
+    "1U73_A",
+    "1Y5Y_A",
+    "2J80_A",
+    "2w8n_A",
+    "3DC4_A",
+    "3OQ7_A",
+    "3jzg_A",
+    "3nx1_B",
+    "4JM7_A",
+    "5b0e_B",
+    "6KCO_A"
+   ],
+   "F_s1": [
+    "1AF3_A",
+    "1AZ5_A",
+    "1BSR_A",
+    "1GCA_A",
+    "1GOU_A",
+    "1I9I_H",
+    "1J31_A",
+    "1OXS_C",
+    "1U73_A",
+    "1Y5Y_A",
+    "2J80_A",
+    "2w8n_A",
+    "3DC4_A",
+    "3OQ7_A",
+    "3nx1_B",
+    "4JM7_A",
+    "5b0e_B",
+    "6KCO_A"
+   ],
+   "T_s0": [
+    "1AZ5_A",
+    "1GCA_A",
+    "1GOU_A",
+    "1I9I_H",
+    "1J31_A",
+    "1OXS_C",
+    "1U73_A",
+    "1Y5Y_A",
+    "2J80_A",
+    "2w8n_A",
+    "3DC4_A",
+    "3OQ7_A",
+    "3jzg_A",
+    "3nx1_B",
+    "4JM7_A",
+    "5b0e_B",
+    "6E5D_A",
+    "6KCO_A"
+   ],
+   "T_s1": [
+    "1AZ5_A",
+    "1E4D_A",
+    "1GCA_A",
+    "1GOU_A",
+    "1I9I_H",
+    "1J31_A",
+    "1OXS_C",
+    "1U73_A",
+    "1Y5Y_A",
+    "2J80_A",
+    "2w8n_A",
+    "3DC4_A",
+    "3OQ7_A",
+    "3jzg_A",
+    "3nx1_B",
+    "5b0e_B",
+    "6E5D_A",
+    "6KCO_A"
+   ]
+  },
+  "reach_per_arm": {
+   "F_s0": 22,
+   "F_s1": 23,
+   "T_s0": 31,
+   "T_s1": 29
+  },
+  "reach_union": 32,
+  "union": [
+   "1AF3_A",
+   "1AZ5_A",
+   "1BSR_A",
+   "1E4D_A",
+   "1GCA_A",
+   "1GOU_A",
+   "1I9I_H",
+   "1J31_A",
+   "1OXS_C",
+   "1U73_A",
+   "1Y5Y_A",
+   "2J80_A",
+   "2w8n_A",
+   "3DC4_A",
+   "3OQ7_A",
+   "3jzg_A",
+   "3nx1_B",
+   "4JM7_A",
+   "5b0e_B",
+   "6E5D_A",
+   "6KCO_A"
+  ]
+ },
+ "cv_churn": {
+  "F_s0": {
+   "cross_n": 416,
+   "gain": 28,
+   "lose": 20,
+   "net": 8,
+   "sum_n": 408
+  },
+  "F_s1": {
+   "cross_n": 404,
+   "gain": 24,
+   "lose": 24,
+   "net": 0,
+   "sum_n": 404
+  },
+  "T_s0": {
+   "cross_n": 462,
+   "gain": 33,
+   "lose": 18,
+   "net": 15,
+   "sum_n": 447
+  },
+  "T_s1": {
+   "cross_n": 466,
+   "gain": 25,
+   "lose": 17,
+   "net": 8,
+   "sum_n": 458
+  }
+ },
+ "note": "POST-HOC, not pre-registered; identity of the found chains, and paired churn."
+}
