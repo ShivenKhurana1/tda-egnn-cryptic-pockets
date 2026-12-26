@@ -670,7 +670,50 @@ to about one chain in 182, not exactly.
 > Phase 337's P2Rank union these are the same kind of object — same `pockets()` call, same d and
 > min_size — averaging 6.5 per chain at K = 30 against 3.0.
 >
+> **[Corrected by Phase 415 (`5f2ee7e`).]** The union rows above are a property of candidate
+> count, not of complementary signal. Phase 415 added the control this entry lacked: a generator
+> whose residue ranking is a uniform random permutation. At K = 30 on CV it reaches **0.7653 —
+> equal to stack+T_s1 and above stack+T_s0** — and on the clean 37 it reaches **28 of 37 against
+> the tuned encoder's 26** and the stack's 23. Pool reach at any depth rises when more pockets are
+> scattered over a protein, whatever built them, so reach is not a usable headroom measure for a
+> pooled generator. "The generators are not nested" stands as a statement about the pocket sets;
+> "the one positive number" does not stand, and was my error.
+>
 > **What this does not show, and it is the open question.** Only the union's *reach* was computed.
 > Nothing here says whether a union-generated top three passes the guard's precision limb, which is
 > what killed Phases 337, 408, 409 and 411. The next test is exact: does a two-generator union at
 > K = 30, ranked by the stack, convert +0.0586 of reach into success@3 without breaching the guard?
+
+> **Phase 415 (`5f2ee7e`): the guard was never the blocker, and Phase 414's union reach was an
+> artifact of candidate count.** The two-generator union was scored in full at K = 30 and 40 — six
+> generators including two controls, three containment-dedup thresholds, four output-budget
+> truncations, 360 cells — with all six gates passing, including reproductions of Phase 414's grid
+> and union diagnostic to 1e-12. **Adoption: CLOSED, 0 cells.**
+>
+> **V2 was refuted, and that is the significant finding.** Phases 337, 408, 409 and 411 each died on
+> the guard's **precision** limb, and I predicted a fifth. At K = 30 with containment dedup the
+> doubled pool **passes both limbs** — precision 0.3342, 0.3321, 0.3294, 0.3284 against the threshold
+> 0.3037, higher than the stack's own 0.3337 on one arm — and the best cell shows **24.2 residues,
+> inside the 26.7 budget**. So a pooled generator is not forbidden by the guard; it simply does not
+> help. The obstacle was never the criterion. It is that extra candidates carry nothing the top three
+> can use.
+>
+> **The closest cell in many phases, and why it is not real.** `K30|stack+T_s1|dd0.5|m10` gains
+> **+0.0164** with both guard limbs passing and inside the budget — satisfying every adoption
+> criterion but the bar, missing by 0.0036. In the *identical* cell the other seed of the same arm,
+> `stack+T_s0`, gains **+0.0014**. The spread is 0.0150, three times Phase 413's resolvability floor;
+> the mean over both seeds is **+0.0068** against the random control's **+0.0024**. One seed of one
+> arm carried the whole apparent effect, and at the pre-registered reference cell (dedup 0.8, no
+> truncation) the union is outright **worse**, −0.0095 and −0.0150.
+>
+> **The random control is the phase's main instrument and it refutes Phase 414 above.** A generator
+> whose residues are ranked by a uniform random permutation adds as much coverage as the tuned
+> encoder or more: CV reach 0.7653 at K = 30, and **28 of 37 clean cryptic chains against the tuned
+> encoder's 26**. Pool reach at any depth rises when more pockets are scattered over a protein,
+> whatever built them. Reach is not a usable headroom measure for a pooled generator, and Phase 414's
+> "one positive number" has been corrected in place, there and in `RESULTS414.md`.
+>
+> With this the pocket stage is closed on every axis this project can vary while a pocket candidate
+> remains *a connected component of high-probability residues*: grouping (380), ranking rules (381,
+> 409, 413), a learned scalar scorer (382), a structural set encoder (410), the budget (408), the
+> output truncation (411), the ranking signal (414) and now the generator pool (415).

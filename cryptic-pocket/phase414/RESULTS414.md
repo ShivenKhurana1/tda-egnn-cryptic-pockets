@@ -88,6 +88,13 @@ The best cell in the whole grid, `stack -> T_s1` at K = 30, gains +0.0055 — ba
 
 ## The union diagnostic — where the headroom actually is
 
+> **Corrected by Phase 415 (`5f2ee7e`).** A signal-free generator — residues ranked by a
+> uniform random permutation — reaches 0.7653 on CV at K = 30, equal to stack+T_s1 and above
+> stack+T_s0, and 28 of 37 on the clean 37 against the tuned encoder's 26. The reach gains in
+> this section are therefore a property of candidate count, not of complementary signal, and
+> reach is not a usable headroom measure for a pooled generator. The section heading's claim
+> that this is "where the headroom actually is" does not stand.
+
 Reach only, every pocket built from the stack's top-K plus every pocket built from arm T's top-K:
 
 | population | K | stack alone | arm alone | **union** | pockets |
