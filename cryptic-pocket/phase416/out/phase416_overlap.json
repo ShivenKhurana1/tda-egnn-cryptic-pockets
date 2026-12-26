@@ -1,0 +1,52 @@
+{
+ "cell": {
+  "bury": 55,
+  "link": 3.0,
+  "m": 10,
+  "minsph": 4
+ },
+ "geom_pool_reach": 0.918918918918919,
+ "geom_recovers": [
+  "1BSR_A",
+  "1PP0_A",
+  "1R6K_A",
+  "1VJG_A",
+  "1WUV_A",
+  "2J80_A",
+  "3HIB_A",
+  "3pbf_A",
+  "5yj2_C",
+  "6E5D_A",
+  "6tx0_B",
+  "7x0f_A"
+ ],
+ "n_clean": 37,
+ "n_geom_recovers": 12,
+ "n_stack_misses": 14,
+ "rand_recovers_mean": 10.0,
+ "rand_recovers_per_draw": [
+  9,
+  10,
+  11,
+  10,
+  10
+ ],
+ "stack_pool_misses": [
+  "1BSR_A",
+  "1PP0_A",
+  "1R6K_A",
+  "1VJG_A",
+  "1WUV_A",
+  "2J80_A",
+  "3HIB_A",
+  "3ly8_A",
+  "3pbf_A",
+  "5yj2_C",
+  "6E5D_A",
+  "6tx0_B",
+  "7o1i_A",
+  "7x0f_A"
+ ],
+ "x5_held": true,
+ "x5_threshold": 3
+}
