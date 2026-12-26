@@ -717,3 +717,40 @@ to about one chain in 182, not exactly.
 > remains *a connected component of high-probability residues*: grouping (380), ranking rules (381,
 > 409, 413), a learned scalar scorer (382), a structural set encoder (410), the budget (408), the
 > output truncation (411), the ranking signal (414) and now the generator pool (415).
+
+> **Phase 416 (`9b7d57f`): the first candidate family that beats its own random control — and it
+> still does not move the cryptic figure.** A purely geometric generator was built: fpocket-style
+> alpha spheres from a Delaunay tetrahedralization of the heavy atoms, radius window [3.4, 6.2] Å, a
+> LIGSITE-style buriedness filter, single-linkage clustering, and the `m` residues nearest each
+> cavity centre. All six gates passed, GATE D proving the generator is model-free by recomputing every
+> cavity with each probability vector reversed and getting bit-identical sets, and GATE A reproducing
+> all four published success@3 figures exactly.
+>
+> **X3 is the finding.** Against a count-matched and size-matched random pocket set the geometric
+> generator wins by **+0.2516** on CV success@3 (0.6961 against 0.4445), by +0.2355 to +0.3484 across
+> all 24 parameter cells, every one outside the five-draw random spread. **This is the test
+> Phase 415's pooled-probability union failed**, where a random generator matched the real one. The
+> geometric family carries rankable signal; threshold-on-probability pooling did not.
+>
+> **X1 was refuted on CV and the refutation does not generalise.** Geometry plus the model as ranker
+> scores **0.6961 against the shipped pipeline's 0.6947** — a dead heat on the selection instrument,
+> from a generator that never sees a probability. But the tie is CV-only: **−0.0060 on test-other,
+> −0.0351 on strict 114, −0.0541 on the clean 37**. Ranking the same cavities by sphere count alone,
+> with no model, gives 0.5092 — so geometry enumerates well and discriminates badly, the model
+> discriminates well and enumerates no better than geometry.
+>
+> **Nothing is adoptable, and for the first time the blocker is the output budget alone.** The union
+> of stack and geometric pockets gains **+0.0250 and +0.0276 on CV, clearing the bar, with both guard
+> limbs passing** — and shows **35.1–35.3 residues against the adopted cell's 26.7**. The gain also
+> fails to cross to the instruments that matter: **+0.0301 on test-other, 0.0000 on the clean 37,
+> −0.0175 on strict 114**. Truncation was deliberately left out of the pre-registration and that was a
+> mistake; Phase 411's machinery is the obvious test of whether the gain survives equal output.
+>
+> **X5 held weakly and the weakness repeats Phase 415's lesson.** Of the 14 clean-37 chains the
+> stack's K=30 pool misses, geometry's pool reaches 12 — and the matched random control reaches 9, 10,
+> 11, 10, 10. Geometry's pool reach of 0.9250 on CV comes with 36.7 pockets per chain and is not
+> headroom. Reach complementarity is candidate count; success@3 complementarity is signal.
+>
+> **A defect of mine:** X5 was pre-registered and `sweep416.py` never implemented it, as with
+> Phase 410's GATE 5. It was supplied by a separately committed script (`d9782d0`) rather than folded
+> into the sweep.
