@@ -641,3 +641,36 @@ to about one chain in 182, not exactly.
 > and the only rule that helped, `cross_sum`, helped because it scored the pocket with information
 > the pocket was not built from. No cell in Phase 413 passes the guard at any K, and none of its
 > figures may be compared to a published one.
+
+> **Phase 414 (`a46e113`): cross-signal ranking adds nothing, and the headroom moves to generation.**
+> Five probability signals — the shipped stack's 8-seed mean and Phase 412a's four probe arms — were
+> crossed as generator against ranker at K = 30, 40 and 120. All six gates passed, including three
+> independent reproductions: the stack path reproduces Phase 409's published cells on the full
+> 760 / 114 / 37, and the arm path reproduces Phase 413's `sum` and `cross_sum` to 1e-12. **Zero of
+> 72 mixed cells clears +0.02 on CV with the guard passing.** The best cell in the entire grid is
+> `stack -> T_s1` at K = 30, **+0.0055** — a quarter of the bar and at Phase 413's 0.005
+> resolvability floor. Generating from the tuned probe and ranking with the stack *loses* 0.0532 and
+> 0.0505 at K = 120, because the stack generates better coverage there too (reach 0.8336 against
+> 0.7872). Cross-signal ranking is closed.
+>
+> **Two refutations reshape what the ranking stage is.** `T -> stack` beats `T -> T` by only +0.0286
+> and +0.0164, not the +0.04 predicted. And at K = 30 the arm is **not** the worse ranker of the
+> stack's own pockets: `stack -> T_s1` +0.0055, `stack -> F_s0` +0.0014, `stack -> F_s1` exactly
+> 0.0000. **A linear probe on one encoder orders the stack's pockets as well as the stack does at the
+> shipped budget.** So the ranking role is close to signal-independent at K = 30, and Phase 413's
+> `cross_sum` gain came from independence between two signals rather than from either being good.
+> That is a fourth null on the ranking stage and the most general of them: it is not that our rule is
+> wrong or our features are thin, it is that at K = 30 ordering three blobs is nearly insensitive to
+> *which* competent signal does the ordering.
+>
+> **The union diagnostic is the one positive number.** Pooling the pockets built from the stack's
+> top-K with those built from arm T's top-K, reach only: at the shipped **K = 30**, CV
+> **0.7735 against 0.7149** (+0.0586) and the clean 37 **26 of 37 against 23**; at K = 120, CV 0.8977
+> against 0.8336 and the clean 37 **33 of 37 against 29**. The generators are not nested. Unlike
+> Phase 337's P2Rank union these are the same kind of object — same `pockets()` call, same d and
+> min_size — averaging 6.5 per chain at K = 30 against 3.0.
+>
+> **What this does not show, and it is the open question.** Only the union's *reach* was computed.
+> Nothing here says whether a union-generated top three passes the guard's precision limb, which is
+> what killed Phases 337, 408, 409 and 411. The next test is exact: does a two-generator union at
+> K = 30, ranked by the stack, convert +0.0586 of reach into success@3 without breaching the guard?
