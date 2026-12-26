@@ -37,10 +37,13 @@ print("populations:", {k: len(v) for k, v in POP.items()}, flush=True)
 
 P408 = json.loads((CP / "phase408" / "out" / "phase408_coverage.json").read_text())
 THR = {}
+P408KEY = {"cv": "cv760", "strict114": "strict114", "clean37": "clean37",
+           "testother166": "testother166"}
 for nm in POP:
-    vals = {round(float(e["guard_prec_threshold"]), 12) for e in P408["d1"][nm]}
-    assert len(vals) == 1, "Phase 408 stores %d thresholds for %s" % (len(vals), nm)
-    THR[nm] = float(P408["d1"][nm][0]["guard_prec_threshold"])
+    key = P408KEY[nm]
+    vals = {round(float(e["guard_prec_threshold"]), 12) for e in P408["d1"][key]}
+    assert len(vals) == 1, "Phase 408 stores %d thresholds for %s" % (len(vals), key)
+    THR[nm] = float(P408["d1"][key][0]["guard_prec_threshold"])
 print("guard thresholds (0.8 * p20, from Phase 408):",
       json.dumps({k: round(v, 6) for k, v in sorted(THR.items())}), flush=True)
 
@@ -50,7 +53,17 @@ print("distinct chains to process:", len(ALL), flush=True)
 # ---------------------------------------------------------------- the sphere cache, built once
 t0 = time.time()
 CACHE, failB, nB = {}, [], 0
-for i, (k, r) in enumerate(sorted(ALL.items())):
+# The Delaunay pass costs ~100 s; it depends on nothing that this sweep varies, so it is cached to
+# the session scratchpad. GATE B runs only when the cache is built, and its verdict is stored with it.
+import pickle                                                              # noqa: E402
+CF = Path("/private/tmp/claude-502/s/015024508289/scratchpad/phase416_spheres.pkl")
+if CF.exists():
+    _blob = pickle.loads(CF.read_bytes())
+    CACHE, failB, nB = _blob["cache"], list(_blob["failB"]), int(_blob["nB"])
+    assert set(CACHE) == set(ALL), "the cached sphere set does not match this population"
+    print("sphere cache loaded from %s (%d chains, GATE B sampled %d)" % (CF, len(CACHE), nB),
+          flush=True)
+for i, (k, r) in enumerate([] if CACHE else sorted(ALL.items())):
     c, rad, nb, A = CAV.spheres(r)
     # GATE B: a kept alpha sphere contains no heavy atom (Delaunay's empty-sphere property)
     if nB < 200 and len(c):
@@ -65,8 +78,11 @@ for i, (k, r) in enumerate(sorted(ALL.items())):
         print("  spheres %4d/%d  (%.0f s)" % (i + 1, len(ALL), time.time() - t0), flush=True)
 print("GATE B %s -- %d chains sampled, no atom inside a kept alpha sphere"
       % ("PASSED" if not failB else "FAILED", nB), flush=True)
-print("sphere cache built in %.0f s; mean spheres/chain %.0f"
-      % (time.time() - t0, np.mean([len(v[0]) for v in CACHE.values()])), flush=True)
+if not CF.exists():
+    CF.write_bytes(pickle.dumps(dict(cache=CACHE, failB=failB, nB=nB), protocol=4))
+    print("sphere cache built in %.0f s and stored at %s" % (time.time() - t0, CF), flush=True)
+print("mean alpha spheres per chain: %.0f"
+      % np.mean([len(v[0]) for v in CACHE.values()]), flush=True)
 
 # GATE D: the generator is model-free -- reversing every probability changes nothing
 failD = []

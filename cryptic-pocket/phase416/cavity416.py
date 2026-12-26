@@ -73,7 +73,11 @@ def to_pockets(cen, groups, m):
 
 
 def cavities(r, bury, link, m, minsph, cache=None):
-    c, rad, nb, A = cache if cache is not None else spheres(r)
+    """cache, when given, is the (centres, buriedness) pair the sweep stores per chain."""
+    if cache is not None:
+        c, nb = cache
+    else:
+        c, _rad, nb, _A = spheres(r)
     return to_pockets(r["cen"], cluster(c, nb, bury, link, minsph), m)
 
 
