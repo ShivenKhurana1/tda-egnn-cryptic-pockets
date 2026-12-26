@@ -65,8 +65,8 @@ Four arms:
 ## 2. The budget, stated exactly
 
 A cell meets budget iff its `shown3` is **at or below that population's own reference
-`shown3`**: CV 26.6973684210526, strict 114 26.6491228070175, clean 37 25.7567567567568,
-test-other 166 26.5843373493976. This is stricter than Phase 416's flat 26.7 and is the
+`shown3`**: CV 26.6986842105263, strict 114 26.6491228070175, clean 37 25.7567567567568,
+test-other 166 26.5783132530120. This is stricter than Phase 416's flat 26.7 and is the
 honest form of "equal output budget" — three of the four populations show fewer than 26.7.
 
 ## 3. Gates (all must pass or no figure is reported)
@@ -117,7 +117,7 @@ A cell is **adoptable** iff, on CV 760, all four hold:
 
 1. gain over the shipped 0.6947368421052632 is **≥ +0.02**;
 2. both guard limbs pass (size3 ≤ 25.0, prec3 ≥ 0.3036842105263158 from Phase 408);
-3. `shown3` ≤ 26.6973684210526 (§2);
+3. `shown3` ≤ 26.6986842105263 (§2);
 4. **the gain exceeds the matched-random union's gain at the same cell and `m_t` by at
    least +0.02.** Condition 4 is new to this phase and comes from Phase 415's refuted
    claim: a pooled generator must beat its own count-matched control, not just the
@@ -141,3 +141,13 @@ remaining route is the one that changes the input — Phase 383's test-time conf
   so Phase 397's reseed variance of up to 0.0263 does not apply to the stack arm. It does
   bound how much a single-cell CV difference of ~0.02 should be trusted, which is why
   condition 4 exists.
+
+## 7. Correction, before any code ran
+
+The four budget constants in §2 were first typed from Phase 416's two-decimal printout. Two
+were wrong: CV was written 26.6973684210526 (actual **26.6986842105263**) and test-other
+26.5843373493976 (actual **26.5783132530120**); strict 114 and clean 37 were right. Corrected
+here from the full-precision values stored in `phase416/out/phase416_cavity.json`, which agree
+to 1e-13 with Phase 411's `after|K30|mnone|<pop>` `shown`. The script computes these from the
+reference rather than trusting the literals, and GATE A asserts the agreement, so a third
+transcription error cannot reach a result. Nothing had been computed when this was fixed.
