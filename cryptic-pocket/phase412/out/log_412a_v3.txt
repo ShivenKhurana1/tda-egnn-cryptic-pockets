@@ -1,0 +1,648 @@
+[{"stream_name":"stderr","time":7.817703968,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.817743962,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.878661754,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.878718697,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.878724562,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.878728826,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.517425494,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.517452276,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.517457225,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.517461081,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":19.304120153,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":19.8612731,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":20.216581964,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":34.301123548,"data":"  Building wheel for biopython (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":80.858040831,"data":"GPU: Tesla T4 (probe PASS)\n"}
+,{"stream_name":"stdout","time":80.858070728,"data":"device cuda | node dim 2621 | pos_weight 20.73 | train 700 | val 60 | test 182\n"}
+,{"stream_name":"stdout","time":81.950495666,"data":"pool geometry stats loaded; pretrain n_train 6927\n"}
+,{"stream_name":"stdout","time":82.463885723,"data":"Phase 386 finetune exclusion: train 700 -\u003e 673 (dropped 27 of 27)\n"}
+,{"stream_name":"stdout","time":82.463936616,"data":"  listed chains NOT found in the train split: 0 []\n"}
+,{"stream_name":"stdout","time":82.463943505,"data":"GATE 2 (finetune side) PASSED -- all 27 present and removed from a 700-chain split\n"}
+,{"stream_name":"stdout","time":82.46394786,"data":"GATE 1 (finetune side) PASSED -- train is exactly 673\n"}
+,{"stream_name":"stdout","time":82.463952268,"data":"node dim 2638 = 2587 + 34 + 17; splits {'train': 673, 'val': 60, 'test': 182}\n"}
+,{"stream_name":"stdout","time":99.745453505,"data":"fetched 915/915 structures\n"}
+,{"stream_name":"stdout","time":440.165402667,"data":"all 915 chains reproduce the stored main labels exactly\n"}
+,{"stream_name":"stdout","time":440.165455466,"data":"positives main 12,939 -\u003e official 16,053 (+24.1%); chains changed 428\n"}
+,{"stream_name":"stdout","time":440.165460259,"data":"  train 673 chains: positives 9,496 -\u003e 11,698\n"}
+,{"stream_name":"stdout","time":440.165463478,"data":"  val   60 chains: positives 846 -\u003e 1,220\n"}
+,{"stream_name":"stdout","time":440.165466655,"data":"  test  182 chains: positives 2,597 -\u003e 3,135\n"}
+,{"stream_name":"stdout","time":440.165477037,"data":"POS_WEIGHT 20.728 -\u003e 16.488\n"}
+,{"stream_name":"stdout","time":442.810868331,"data":"  fold 0: 172 chains, 51,984 residues, 2,998 positives\n"}
+,{"stream_name":"stdout","time":442.810902728,"data":"  fold 1: 186 chains, 59,809 residues, 3,426 positives\n"}
+,{"stream_name":"stdout","time":442.810912515,"data":"  fold 2: 187 chains, 56,603 residues, 3,291 positives\n"}
+,{"stream_name":"stdout","time":442.81092823,"data":"  fold 3: 188 chains, 57,350 residues, 3,203 positives\n"}
+,{"stream_name":"stdout","time":459.441158538,"data":"external pocketminer: 34/34 chains re-attached with an exact sequence match; failures []\n"}
+,{"stream_name":"stdout","time":501.233115717,"data":"external csb_cryptic: 99/99 chains re-attached with an exact sequence match; failures []\n"}
+,{"stream_name":"stdout","time":558.258642607,"data":"prospective: 48/48 chains re-attached with an exact sequence match; failures []\n"}
+,{"stream_name":"stdout","time":559.06427346,"data":"pop cv      chains  733  residues  225746  positives  12918  rate 0.057224\n"}
+,{"stream_name":"stdout","time":559.066600268,"data":"pop cbtest  chains  182  residues   54992  positives   3135  rate 0.057008\n"}
+,{"stream_name":"stdout","time":559.069060804,"data":"pop csb     chains   99  residues   21762  positives   1533  rate 0.070444\n"}
+,{"stream_name":"stdout","time":559.070036852,"data":"GATE 3 PASSED -- cv 733 (760 minus the 27 Phase 386 drops), cbtest 182, csb 99\n"}
+,{"stream_name":"stdout","time":559.074171335,"data":"GATE 1 PASSED -- fold sizes [172, 186, 187, 188] from the pinned folds.json\n"}
+,{"stream_name":"stderr","time":562.599159994,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":562.599185892,"data":"\n"}
+,{"stream_name":"stderr","time":562.599196859,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":564.21181428,"data":"sequences from the one-hot node features for 1014 chains; max length 1094\n"}
+,{"stream_name":"stdout","time":565.089439081,"data":"tokenised; chains needing more than one chunk: 4\n"}
+,{"stream_name":"stdout","time":565.090911363,"data":"GPU baseline before any model: 0.008 GiB\n"}
+,{"stream_name":"stderr","time":583.134017467,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":583.134052076,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":583.134058116,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":583.134063221,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":583.134068174,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":583.134073186,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":583.134078115,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":583.134083137,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":583.134088051,"data":"\n"}
+,{"stream_name":"stderr","time":583.134092777,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":583.134097542,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":583.134102912,"data":"\n"}
+,{"stream_name":"stderr","time":583.134107631,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":583.134125802,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":583.13412998,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":583.134133829,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":583.134137782,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":583.134141569,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":583.134145451,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":583.134149385,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":583.134153336,"data":"\n"}
+,{"stream_name":"stderr","time":583.13415698,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":583.134160784,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":587.094512459,"data":"/tmp/ipykernel_23/3589461390.py:134: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":587.094561966,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":587.094570205,"data":"  loss.backward(); opt.step(); tot += float(loss)\n"}
+,{"stream_name":"stderr","time":587.094575475,"data":"\n"}
+,{"stream_name":"stderr","time":587.094583105,"data":"/tmp/ipykernel_23/3589461390.py:134: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":587.094585783,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":587.094588262,"data":"  loss.backward(); opt.step(); tot += float(loss)\n"}
+,{"stream_name":"stdout","time":671.69243417,"data":"    F seed 0 fold 0 epoch  0 loss 1.1724 [1.8 min]\n"}
+,{"stream_name":"stdout","time":760.270343264,"data":"    F seed 0 fold 0 epoch  1 loss 1.0260 [3.3 min]\n"}
+,{"stream_name":"stdout","time":848.525837845,"data":"    F seed 0 fold 0 epoch  2 loss 0.9810 [4.7 min]\n"}
+,{"stream_name":"stdout","time":936.735257322,"data":"    F seed 0 fold 0 epoch  3 loss 0.9608 [6.2 min]\n"}
+,{"stream_name":"stdout","time":1025.390317414,"data":"    F seed 0 fold 0 epoch  4 loss 0.9437 [7.7 min]\n"}
+,{"stream_name":"stdout","time":1113.738894102,"data":"    F seed 0 fold 0 epoch  5 loss 0.9321 [9.1 min]\n"}
+,{"stream_name":"stdout","time":1201.984869174,"data":"    F seed 0 fold 0 epoch  6 loss 0.9260 [10.6 min]\n"}
+,{"stream_name":"stdout","time":1290.244154341,"data":"    F seed 0 fold 0 epoch  7 loss 0.9209 [12.1 min]\n"}
+,{"stream_name":"stdout","time":1378.407510647,"data":"    F seed 0 fold 0 epoch  8 loss 0.9139 [13.6 min]\n"}
+,{"stream_name":"stdout","time":1466.569988557,"data":"    F seed 0 fold 0 epoch  9 loss 0.9103 [15.0 min]\n"}
+,{"stream_name":"stdout","time":1533.377508353,"data":"    F seed 0 fold 0 peak 2.59 GiB allocated\n"}
+,{"stream_name":"stdout","time":1534.043232397,"data":"    F seed 0 fold 0 residual 0.017 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":1534.086875247,"data":"    saved F_s0 after fold 0 [16.1 min]\n"}
+,{"stream_name":"stderr","time":1534.415339903,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":1534.415386035,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":1534.415392405,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1534.415396577,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1534.415400095,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1534.415403748,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1534.415407295,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1534.415411192,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1534.415415208,"data":"\n"}
+,{"stream_name":"stderr","time":1534.415419132,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1534.41542332,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1534.41542791,"data":"\n"}
+,{"stream_name":"stderr","time":1534.415432057,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":1534.415436532,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":1534.415440344,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1534.415443989,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1534.41544763,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1534.415451592,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1534.415455425,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1534.415459626,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1534.415463539,"data":"\n"}
+,{"stream_name":"stderr","time":1534.415467675,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1534.415471445,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1620.714664063,"data":"    F seed 0 fold 1 epoch  0 loss 1.1567 [17.6 min]\n"}
+,{"stream_name":"stdout","time":1705.685018756,"data":"    F seed 0 fold 1 epoch  1 loss 1.0206 [19.0 min]\n"}
+,{"stream_name":"stdout","time":1790.370813004,"data":"    F seed 0 fold 1 epoch  2 loss 0.9793 [20.4 min]\n"}
+,{"stream_name":"stdout","time":1874.88938722,"data":"    F seed 0 fold 1 epoch  3 loss 0.9577 [21.8 min]\n"}
+,{"stream_name":"stdout","time":1959.36979383,"data":"    F seed 0 fold 1 epoch  4 loss 0.9442 [23.2 min]\n"}
+,{"stream_name":"stdout","time":2043.838803686,"data":"    F seed 0 fold 1 epoch  5 loss 0.9339 [24.6 min]\n"}
+,{"stream_name":"stdout","time":2128.287125644,"data":"    F seed 0 fold 1 epoch  6 loss 0.9257 [26.1 min]\n"}
+,{"stream_name":"stdout","time":2212.784909982,"data":"    F seed 0 fold 1 epoch  7 loss 0.9196 [27.5 min]\n"}
+,{"stream_name":"stdout","time":2297.248963289,"data":"    F seed 0 fold 1 epoch  8 loss 0.9155 [28.9 min]\n"}
+,{"stream_name":"stdout","time":2381.696179274,"data":"    F seed 0 fold 1 epoch  9 loss 0.9114 [30.3 min]\n"}
+,{"stream_name":"stdout","time":2452.132217887,"data":"    F seed 0 fold 1 peak 2.59 GiB allocated\n"}
+,{"stream_name":"stdout","time":2452.787990561,"data":"    F seed 0 fold 1 residual 0.017 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":2452.820944121,"data":"    saved F_s0 after fold 1 [31.5 min]\n"}
+,{"stream_name":"stderr","time":2453.150743414,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":2453.150774268,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":2453.150803733,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":2453.15080901,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2453.15081285,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2453.150817096,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2453.150820622,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2453.150824916,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2453.150829035,"data":"\n"}
+,{"stream_name":"stderr","time":2453.150832543,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2453.150836088,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":2453.150840126,"data":"\n"}
+,{"stream_name":"stderr","time":2453.150843539,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":2453.150847426,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":2453.150850905,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":2453.150854332,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2453.15085775,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2453.150861195,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2453.150864634,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2453.150868121,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2453.15087158,"data":"\n"}
+,{"stream_name":"stderr","time":2453.150876799,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2453.150885195,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":2541.05894964,"data":"    F seed 0 fold 2 epoch  0 loss 1.1644 [32.9 min]\n"}
+,{"stream_name":"stdout","time":2627.335384211,"data":"    F seed 0 fold 2 epoch  1 loss 1.0205 [34.4 min]\n"}
+,{"stream_name":"stdout","time":2713.995340473,"data":"    F seed 0 fold 2 epoch  2 loss 0.9783 [35.8 min]\n"}
+,{"stream_name":"stdout","time":2800.473235465,"data":"    F seed 0 fold 2 epoch  3 loss 0.9551 [37.3 min]\n"}
+,{"stream_name":"stdout","time":2886.856870091,"data":"    F seed 0 fold 2 epoch  4 loss 0.9405 [38.7 min]\n"}
+,{"stream_name":"stdout","time":2973.384091759,"data":"    F seed 0 fold 2 epoch  5 loss 0.9312 [40.1 min]\n"}
+,{"stream_name":"stdout","time":3059.594164495,"data":"    F seed 0 fold 2 epoch  6 loss 0.9231 [41.6 min]\n"}
+,{"stream_name":"stdout","time":3145.911489838,"data":"    F seed 0 fold 2 epoch  7 loss 0.9178 [43.0 min]\n"}
+,{"stream_name":"stdout","time":3232.155528211,"data":"    F seed 0 fold 2 epoch  8 loss 0.9135 [44.5 min]\n"}
+,{"stream_name":"stdout","time":3318.236555034,"data":"    F seed 0 fold 2 epoch  9 loss 0.9105 [45.9 min]\n"}
+,{"stream_name":"stdout","time":3387.028209163,"data":"    F seed 0 fold 2 peak 2.59 GiB allocated\n"}
+,{"stream_name":"stdout","time":3387.683267497,"data":"    F seed 0 fold 2 residual 0.017 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":3387.722888447,"data":"    saved F_s0 after fold 2 [47.0 min]\n"}
+,{"stream_name":"stderr","time":3388.035937286,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":3388.035971268,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":3388.035976322,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3388.035980474,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3388.035984923,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3388.035989252,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3388.035993491,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3388.035997462,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3388.036002173,"data":"\n"}
+,{"stream_name":"stderr","time":3388.036006053,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3388.036010345,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3388.036015257,"data":"\n"}
+,{"stream_name":"stderr","time":3388.036019233,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":3388.036023616,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":3388.036027496,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3388.036032008,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3388.03603601,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3388.03604003,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3388.03604375,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3388.036047768,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3388.036051665,"data":"\n"}
+,{"stream_name":"stderr","time":3388.036055556,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3388.036059172,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":3475.222992545,"data":"    F seed 0 fold 3 epoch  0 loss 1.1716 [48.5 min]\n"}
+,{"stream_name":"stdout","time":3561.131179193,"data":"    F seed 0 fold 3 epoch  1 loss 1.0352 [49.9 min]\n"}
+,{"stream_name":"stdout","time":3646.756248806,"data":"    F seed 0 fold 3 epoch  2 loss 0.9912 [51.4 min]\n"}
+,{"stream_name":"stdout","time":3732.327734747,"data":"    F seed 0 fold 3 epoch  3 loss 0.9703 [52.8 min]\n"}
+,{"stream_name":"stdout","time":3817.908891212,"data":"    F seed 0 fold 3 epoch  4 loss 0.9553 [54.2 min]\n"}
+,{"stream_name":"stdout","time":3903.521188556,"data":"    F seed 0 fold 3 epoch  5 loss 0.9451 [55.6 min]\n"}
+,{"stream_name":"stdout","time":3989.11040722,"data":"    F seed 0 fold 3 epoch  6 loss 0.9372 [57.1 min]\n"}
+,{"stream_name":"stdout","time":4074.842089329,"data":"    F seed 0 fold 3 epoch  7 loss 0.9327 [58.5 min]\n"}
+,{"stream_name":"stdout","time":4160.607389783,"data":"    F seed 0 fold 3 epoch  8 loss 0.9280 [59.9 min]\n"}
+,{"stream_name":"stdout","time":4246.545548968,"data":"    F seed 0 fold 3 epoch  9 loss 0.9232 [61.4 min]\n"}
+,{"stream_name":"stdout","time":4316.552943925,"data":"    F seed 0 fold 3 peak 2.59 GiB allocated\n"}
+,{"stream_name":"stdout","time":4317.210702549,"data":"    F seed 0 fold 3 residual 0.017 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":4317.254464612,"data":"    saved F_s0 after fold 3 [62.5 min]\n"}
+,{"stream_name":"stdout","time":4317.382764568,"data":"  arm F seed 0: CV out-of-fold residue ROC-AUC 0.8541  PR-AUC 0.3257  (n=225746) [62.5 min]\n"}
+,{"stream_name":"stderr","time":4317.744262623,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":4317.744291571,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":4317.744296332,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":4317.744299949,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4317.744303271,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4317.744310045,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4317.744312975,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4317.744327353,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4317.744331228,"data":"\n"}
+,{"stream_name":"stderr","time":4317.744335051,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4317.744339074,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":4317.744343217,"data":"\n"}
+,{"stream_name":"stderr","time":4317.744346973,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":4317.74435076,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":4317.744362867,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":4317.744366138,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4317.744369469,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4317.744376902,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4317.74437963,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4317.744381807,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4317.744384193,"data":"\n"}
+,{"stream_name":"stderr","time":4317.744389172,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4317.744391529,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":4458.779191747,"data":"    T seed 0 fold 0 epoch  0 loss 1.0729 [64.9 min]\n"}
+,{"stream_name":"stdout","time":4598.149116453,"data":"    T seed 0 fold 0 epoch  1 loss 0.7807 [67.2 min]\n"}
+,{"stream_name":"stdout","time":4737.595780309,"data":"    T seed 0 fold 0 epoch  2 loss 0.5665 [69.5 min]\n"}
+,{"stream_name":"stdout","time":4876.763174158,"data":"    T seed 0 fold 0 epoch  3 loss 0.3681 [71.9 min]\n"}
+,{"stream_name":"stdout","time":5015.905402106,"data":"    T seed 0 fold 0 epoch  4 loss 0.2334 [74.2 min]\n"}
+,{"stream_name":"stdout","time":5155.392974842,"data":"    T seed 0 fold 0 epoch  5 loss 0.1505 [76.5 min]\n"}
+,{"stream_name":"stdout","time":5294.513747316,"data":"    T seed 0 fold 0 epoch  6 loss 0.0980 [78.8 min]\n"}
+,{"stream_name":"stdout","time":5433.854609935,"data":"    T seed 0 fold 0 epoch  7 loss 0.0711 [81.1 min]\n"}
+,{"stream_name":"stdout","time":5573.328851437,"data":"    T seed 0 fold 0 epoch  8 loss 0.0536 [83.5 min]\n"}
+,{"stream_name":"stdout","time":5712.787150806,"data":"    T seed 0 fold 0 epoch  9 loss 0.0415 [85.8 min]\n"}
+,{"stream_name":"stdout","time":5780.593446023,"data":"    T seed 0 fold 0 peak 4.32 GiB allocated\n"}
+,{"stream_name":"stdout","time":5781.303659107,"data":"    T seed 0 fold 0 residual 0.469 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":5781.365941386,"data":"    saved T_s0 after fold 0 [86.9 min]\n"}
+,{"stream_name":"stderr","time":5781.704305786,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":5781.704337999,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":5781.70434451,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":5781.704349692,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5781.704354036,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5781.70435826,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5781.704362369,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5781.704366581,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5781.704370649,"data":"\n"}
+,{"stream_name":"stderr","time":5781.704374587,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":5781.704378638,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":5781.704383212,"data":"\n"}
+,{"stream_name":"stderr","time":5781.704387204,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":5781.704391561,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":5781.704395649,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":5781.704399815,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5781.704404,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5781.704413432,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5781.704434742,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5781.704440285,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5781.704444982,"data":"\n"}
+,{"stream_name":"stderr","time":5781.704449757,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":5781.704454472,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":5916.687131259,"data":"    T seed 0 fold 1 epoch  0 loss 1.0770 [89.2 min]\n"}
+,{"stream_name":"stdout","time":6050.330024519,"data":"    T seed 0 fold 1 epoch  1 loss 0.7860 [91.4 min]\n"}
+,{"stream_name":"stdout","time":6183.652082634,"data":"    T seed 0 fold 1 epoch  2 loss 0.5610 [93.6 min]\n"}
+,{"stream_name":"stdout","time":6317.038880724,"data":"    T seed 0 fold 1 epoch  3 loss 0.3596 [95.9 min]\n"}
+,{"stream_name":"stdout","time":6450.373094676,"data":"    T seed 0 fold 1 epoch  4 loss 0.2223 [98.1 min]\n"}
+,{"stream_name":"stdout","time":6583.683897904,"data":"    T seed 0 fold 1 epoch  5 loss 0.1492 [100.3 min]\n"}
+,{"stream_name":"stdout","time":6717.134749621,"data":"    T seed 0 fold 1 epoch  6 loss 0.1044 [102.5 min]\n"}
+,{"stream_name":"stdout","time":6850.446437481,"data":"    T seed 0 fold 1 epoch  7 loss 0.0796 [104.8 min]\n"}
+,{"stream_name":"stdout","time":6984.102624893,"data":"    T seed 0 fold 1 epoch  8 loss 0.0487 [107.0 min]\n"}
+,{"stream_name":"stdout","time":7117.322317103,"data":"    T seed 0 fold 1 epoch  9 loss 0.0260 [109.2 min]\n"}
+,{"stream_name":"stdout","time":7188.264711183,"data":"    T seed 0 fold 1 peak 4.32 GiB allocated\n"}
+,{"stream_name":"stdout","time":7188.953660945,"data":"    T seed 0 fold 1 residual 0.469 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":7189.01871169,"data":"    saved T_s0 after fold 1 [110.4 min]\n"}
+,{"stream_name":"stderr","time":7189.33100139,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":7189.331035419,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":7189.33104221,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":7189.331047705,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7189.331053523,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7189.331059356,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7189.33106456,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7189.331070041,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7189.331075339,"data":"\n"}
+,{"stream_name":"stderr","time":7189.33108045,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":7189.331085419,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":7189.331090528,"data":"\n"}
+,{"stream_name":"stderr","time":7189.331095527,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":7189.331100992,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":7189.331106435,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":7189.331111652,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7189.331117041,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7189.331122374,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7189.331127864,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7189.331133824,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7189.331139242,"data":"\n"}
+,{"stream_name":"stderr","time":7189.331143873,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":7189.331148928,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":7326.59013126,"data":"    T seed 0 fold 2 epoch  0 loss 1.0786 [112.7 min]\n"}
+,{"stream_name":"stdout","time":7462.236435277,"data":"    T seed 0 fold 2 epoch  1 loss 0.7826 [115.0 min]\n"}
+,{"stream_name":"stdout","time":7597.655501164,"data":"    T seed 0 fold 2 epoch  2 loss 0.5531 [117.2 min]\n"}
+,{"stream_name":"stdout","time":7733.525781578,"data":"    T seed 0 fold 2 epoch  3 loss 0.3520 [119.5 min]\n"}
+,{"stream_name":"stdout","time":7869.144404237,"data":"    T seed 0 fold 2 epoch  4 loss 0.2265 [121.7 min]\n"}
+,{"stream_name":"stdout","time":8005.042039009,"data":"    T seed 0 fold 2 epoch  5 loss 0.1715 [124.0 min]\n"}
+,{"stream_name":"stdout","time":8140.99367068,"data":"    T seed 0 fold 2 epoch  6 loss 0.1174 [126.3 min]\n"}
+,{"stream_name":"stdout","time":8276.876632692,"data":"    T seed 0 fold 2 epoch  7 loss 0.0804 [128.5 min]\n"}
+,{"stream_name":"stdout","time":8413.029825441,"data":"    T seed 0 fold 2 epoch  8 loss 0.0562 [130.8 min]\n"}
+,{"stream_name":"stdout","time":8549.242656847,"data":"    T seed 0 fold 2 epoch  9 loss 0.0406 [133.1 min]\n"}
+,{"stream_name":"stdout","time":8618.831090782,"data":"    T seed 0 fold 2 peak 4.32 GiB allocated\n"}
+,{"stream_name":"stdout","time":8619.509333841,"data":"    T seed 0 fold 2 residual 0.469 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":8619.579711556,"data":"    saved T_s0 after fold 2 [134.2 min]\n"}
+,{"stream_name":"stderr","time":8619.88749195,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":8619.887523902,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":8619.887548614,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":8619.887556769,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8619.88756262,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8619.8875682,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8619.887573488,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8619.887579301,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8619.887585477,"data":"\n"}
+,{"stream_name":"stderr","time":8619.887590867,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":8619.887596545,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":8619.887602443,"data":"\n"}
+,{"stream_name":"stderr","time":8619.887607837,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":8619.887613528,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":8619.887618587,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":8619.887624659,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8619.887629784,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8619.887636101,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8619.887641512,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8619.887647198,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8619.887652613,"data":"\n"}
+,{"stream_name":"stderr","time":8619.887657857,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":8619.887663089,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":8756.200728867,"data":"    T seed 0 fold 3 epoch  0 loss 1.0873 [136.5 min]\n"}
+,{"stream_name":"stdout","time":8891.357684773,"data":"    T seed 0 fold 3 epoch  1 loss 0.7835 [138.8 min]\n"}
+,{"stream_name":"stdout","time":9026.442204959,"data":"    T seed 0 fold 3 epoch  2 loss 0.5542 [141.0 min]\n"}
+,{"stream_name":"stdout","time":9161.457233894,"data":"    T seed 0 fold 3 epoch  3 loss 0.3480 [143.3 min]\n"}
+,{"stream_name":"stdout","time":9296.65294505,"data":"    T seed 0 fold 3 epoch  4 loss 0.2181 [145.5 min]\n"}
+,{"stream_name":"stdout","time":9431.511882391,"data":"    T seed 0 fold 3 epoch  5 loss 0.1475 [147.8 min]\n"}
+,{"stream_name":"stdout","time":9566.414236947,"data":"    T seed 0 fold 3 epoch  6 loss 0.0970 [150.0 min]\n"}
+,{"stream_name":"stdout","time":9701.522630371,"data":"    T seed 0 fold 3 epoch  7 loss 0.0721 [152.3 min]\n"}
+,{"stream_name":"stdout","time":9836.740568275,"data":"    T seed 0 fold 3 epoch  8 loss 0.0540 [154.5 min]\n"}
+,{"stream_name":"stdout","time":9971.724219848,"data":"    T seed 0 fold 3 epoch  9 loss 0.0344 [156.8 min]\n"}
+,{"stream_name":"stdout","time":10042.043087621,"data":"    T seed 0 fold 3 peak 4.32 GiB allocated\n"}
+,{"stream_name":"stdout","time":10042.746902431,"data":"    T seed 0 fold 3 residual 0.469 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":10042.823889579,"data":"    saved T_s0 after fold 3 [158.0 min]\n"}
+,{"stream_name":"stdout","time":10042.923223286,"data":"  arm T seed 0: CV out-of-fold residue ROC-AUC 0.8309  PR-AUC 0.3293  (n=225746) [158.0 min]\n"}
+,{"stream_name":"stderr","time":10043.30169133,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":10043.301720956,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":10043.301727276,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10043.301731685,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10043.301735918,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10043.301740096,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10043.301744599,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10043.301748861,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10043.301752977,"data":"\n"}
+,{"stream_name":"stderr","time":10043.301756971,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10043.301761079,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":10043.301765581,"data":"\n"}
+,{"stream_name":"stderr","time":10043.301769616,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":10043.301780274,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":10043.301784472,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10043.301802535,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10043.301807347,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10043.301812347,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10043.30181661,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10043.301821536,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10043.301826554,"data":"\n"}
+,{"stream_name":"stderr","time":10043.301830896,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10043.301835306,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":10133.060817891,"data":"    F seed 1 fold 0 epoch  0 loss 1.1749 [159.5 min]\n"}
+,{"stream_name":"stdout","time":10221.562888914,"data":"    F seed 1 fold 0 epoch  1 loss 1.0272 [160.9 min]\n"}
+,{"stream_name":"stdout","time":10309.902491292,"data":"    F seed 1 fold 0 epoch  2 loss 0.9819 [162.4 min]\n"}
+,{"stream_name":"stdout","time":10397.950807871,"data":"    F seed 1 fold 0 epoch  3 loss 0.9587 [163.9 min]\n"}
+,{"stream_name":"stdout","time":10485.910728534,"data":"    F seed 1 fold 0 epoch  4 loss 0.9453 [165.3 min]\n"}
+,{"stream_name":"stdout","time":10573.918405118,"data":"    F seed 1 fold 0 epoch  5 loss 0.9325 [166.8 min]\n"}
+,{"stream_name":"stdout","time":10662.347937095,"data":"    F seed 1 fold 0 epoch  6 loss 0.9261 [168.3 min]\n"}
+,{"stream_name":"stdout","time":10750.992732428,"data":"    F seed 1 fold 0 epoch  7 loss 0.9180 [169.8 min]\n"}
+,{"stream_name":"stdout","time":10839.626939409,"data":"    F seed 1 fold 0 epoch  8 loss 0.9152 [171.2 min]\n"}
+,{"stream_name":"stdout","time":10927.836731057,"data":"    F seed 1 fold 0 epoch  9 loss 0.9118 [172.7 min]\n"}
+,{"stream_name":"stdout","time":10994.55707171,"data":"    F seed 1 fold 0 peak 2.59 GiB allocated\n"}
+,{"stream_name":"stdout","time":10995.189579827,"data":"    F seed 1 fold 0 residual 0.017 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":10995.280138927,"data":"    saved F_s1 after fold 0 [173.8 min]\n"}
+,{"stream_name":"stderr","time":10995.587592403,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":10995.587617516,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":10995.587623665,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10995.587628457,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10995.587633122,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10995.587637975,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10995.587642275,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10995.587646338,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10995.587650739,"data":"\n"}
+,{"stream_name":"stderr","time":10995.587656489,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10995.58766485,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":10995.587668668,"data":"\n"}
+,{"stream_name":"stderr","time":10995.587671435,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":10995.587674522,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":10995.587677352,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10995.587680224,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10995.587683037,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10995.587685807,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10995.587688576,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10995.58769141,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10995.587694187,"data":"\n"}
+,{"stream_name":"stderr","time":10995.587696897,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10995.587699656,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":11081.769778961,"data":"    F seed 1 fold 1 epoch  0 loss 1.1610 [175.3 min]\n"}
+,{"stream_name":"stdout","time":11166.69974385,"data":"    F seed 1 fold 1 epoch  1 loss 1.0244 [176.7 min]\n"}
+,{"stream_name":"stdout","time":11251.384124336,"data":"    F seed 1 fold 1 epoch  2 loss 0.9813 [178.1 min]\n"}
+,{"stream_name":"stdout","time":11335.861486964,"data":"    F seed 1 fold 1 epoch  3 loss 0.9580 [179.5 min]\n"}
+,{"stream_name":"stdout","time":11420.284459122,"data":"    F seed 1 fold 1 epoch  4 loss 0.9432 [180.9 min]\n"}
+,{"stream_name":"stdout","time":11504.620280864,"data":"    F seed 1 fold 1 epoch  5 loss 0.9325 [182.3 min]\n"}
+,{"stream_name":"stdout","time":11588.946558583,"data":"    F seed 1 fold 1 epoch  6 loss 0.9265 [183.7 min]\n"}
+,{"stream_name":"stdout","time":11673.292371222,"data":"    F seed 1 fold 1 epoch  7 loss 0.9197 [185.1 min]\n"}
+,{"stream_name":"stdout","time":11757.736233372,"data":"    F seed 1 fold 1 epoch  8 loss 0.9159 [186.5 min]\n"}
+,{"stream_name":"stdout","time":11842.192056638,"data":"    F seed 1 fold 1 epoch  9 loss 0.9126 [188.0 min]\n"}
+,{"stream_name":"stdout","time":11912.648686099,"data":"    F seed 1 fold 1 peak 2.59 GiB allocated\n"}
+,{"stream_name":"stdout","time":11913.282788387,"data":"    F seed 1 fold 1 residual 0.017 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":11913.382463438,"data":"    saved F_s1 after fold 1 [189.1 min]\n"}
+,{"stream_name":"stderr","time":11913.707490639,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":11913.707515538,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":11913.707521135,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":11913.707558134,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11913.707565893,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11913.707570983,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11913.707575208,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11913.707579383,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11913.707583602,"data":"\n"}
+,{"stream_name":"stderr","time":11913.707587608,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":11913.707591851,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":11913.707601683,"data":"\n"}
+,{"stream_name":"stderr","time":11913.707604847,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":11913.707607879,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":11913.707610676,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":11913.707613479,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11913.707616346,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11913.707619156,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11913.707621957,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11913.707624765,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11913.707627561,"data":"\n"}
+,{"stream_name":"stderr","time":11913.707630298,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":11913.707633065,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":12001.550573018,"data":"    F seed 1 fold 2 epoch  0 loss 1.1614 [190.6 min]\n"}
+,{"stream_name":"stdout","time":12087.937429246,"data":"    F seed 1 fold 2 epoch  1 loss 1.0213 [192.0 min]\n"}
+,{"stream_name":"stdout","time":12173.9604613,"data":"    F seed 1 fold 2 epoch  2 loss 0.9787 [193.5 min]\n"}
+,{"stream_name":"stdout","time":12260.452932973,"data":"    F seed 1 fold 2 epoch  3 loss 0.9545 [194.9 min]\n"}
+,{"stream_name":"stdout","time":12346.599153,"data":"    F seed 1 fold 2 epoch  4 loss 0.9412 [196.4 min]\n"}
+,{"stream_name":"stdout","time":12432.589477184,"data":"    F seed 1 fold 2 epoch  5 loss 0.9311 [197.8 min]\n"}
+,{"stream_name":"stdout","time":12518.666041459,"data":"    F seed 1 fold 2 epoch  6 loss 0.9247 [199.2 min]\n"}
+,{"stream_name":"stdout","time":12604.871723729,"data":"    F seed 1 fold 2 epoch  7 loss 0.9177 [200.7 min]\n"}
+,{"stream_name":"stdout","time":12691.147046373,"data":"    F seed 1 fold 2 epoch  8 loss 0.9123 [202.1 min]\n"}
+,{"stream_name":"stdout","time":12777.557640752,"data":"    F seed 1 fold 2 epoch  9 loss 0.9085 [203.5 min]\n"}
+,{"stream_name":"stdout","time":12846.590858942,"data":"    F seed 1 fold 2 peak 2.59 GiB allocated\n"}
+,{"stream_name":"stdout","time":12847.308222567,"data":"    F seed 1 fold 2 residual 0.017 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":12847.417754054,"data":"    saved F_s1 after fold 2 [204.7 min]\n"}
+,{"stream_name":"stderr","time":12847.771645562,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":12847.771724918,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":12847.77173214,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":12847.771736908,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":12847.771741563,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":12847.771746149,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":12847.771750772,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":12847.771755364,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":12847.771760008,"data":"\n"}
+,{"stream_name":"stderr","time":12847.771764371,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":12847.771769017,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":12847.771776725,"data":"\n"}
+,{"stream_name":"stderr","time":12847.771785252,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":12847.771788753,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":12847.771791911,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":12847.771795684,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":12847.771813502,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":12847.771819296,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":12847.771824692,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":12847.771830051,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":12847.771834715,"data":"\n"}
+,{"stream_name":"stderr","time":12847.771861943,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":12847.77186576,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":12935.214460266,"data":"    F seed 1 fold 3 epoch  0 loss 1.1726 [206.2 min]\n"}
+,{"stream_name":"stdout","time":13021.18298388,"data":"    F seed 1 fold 3 epoch  1 loss 1.0347 [207.6 min]\n"}
+,{"stream_name":"stdout","time":13107.130638509,"data":"    F seed 1 fold 3 epoch  2 loss 0.9930 [209.0 min]\n"}
+,{"stream_name":"stdout","time":13192.821402756,"data":"    F seed 1 fold 3 epoch  3 loss 0.9701 [210.5 min]\n"}
+,{"stream_name":"stdout","time":13278.3994028,"data":"    F seed 1 fold 3 epoch  4 loss 0.9537 [211.9 min]\n"}
+,{"stream_name":"stdout","time":13364.030440067,"data":"    F seed 1 fold 3 epoch  5 loss 0.9448 [213.3 min]\n"}
+,{"stream_name":"stdout","time":13449.659852948,"data":"    F seed 1 fold 3 epoch  6 loss 0.9379 [214.7 min]\n"}
+,{"stream_name":"stdout","time":13535.255946276,"data":"    F seed 1 fold 3 epoch  7 loss 0.9317 [216.2 min]\n"}
+,{"stream_name":"stdout","time":13620.840184928,"data":"    F seed 1 fold 3 epoch  8 loss 0.9283 [217.6 min]\n"}
+,{"stream_name":"stdout","time":13706.418882087,"data":"    F seed 1 fold 3 epoch  9 loss 0.9230 [219.0 min]\n"}
+,{"stream_name":"stdout","time":13775.97439908,"data":"    F seed 1 fold 3 peak 2.59 GiB allocated\n"}
+,{"stream_name":"stdout","time":13776.609278867,"data":"    F seed 1 fold 3 residual 0.017 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":13776.724047104,"data":"    saved F_s1 after fold 3 [220.2 min]\n"}
+,{"stream_name":"stdout","time":13776.83094914,"data":"  arm F seed 1: CV out-of-fold residue ROC-AUC 0.8546  PR-AUC 0.3252  (n=225746) [220.2 min]\n"}
+,{"stream_name":"stderr","time":13777.266996654,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":13777.267033031,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":13777.267037039,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":13777.267040151,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":13777.267043169,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":13777.267046584,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":13777.267049468,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":13777.267052361,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":13777.267055808,"data":"\n"}
+,{"stream_name":"stderr","time":13777.267073299,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":13777.267078669,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":13777.267083883,"data":"\n"}
+,{"stream_name":"stderr","time":13777.267088559,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":13777.267093501,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":13777.267097586,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":13777.267101743,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":13777.267105856,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":13777.267109988,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":13777.267131333,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":13777.267134156,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":13777.267136395,"data":"\n"}
+,{"stream_name":"stderr","time":13777.267138468,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":13777.267140623,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":13918.147511064,"data":"    T seed 1 fold 0 epoch  0 loss 1.0738 [222.6 min]\n"}
+,{"stream_name":"stdout","time":14057.317860709,"data":"    T seed 1 fold 0 epoch  1 loss 0.7726 [224.9 min]\n"}
+,{"stream_name":"stdout","time":14196.789491539,"data":"    T seed 1 fold 0 epoch  2 loss 0.5594 [227.2 min]\n"}
+,{"stream_name":"stdout","time":14335.701125002,"data":"    T seed 1 fold 0 epoch  3 loss 0.3551 [229.5 min]\n"}
+,{"stream_name":"stdout","time":14475.124376685,"data":"    T seed 1 fold 0 epoch  4 loss 0.2256 [231.8 min]\n"}
+,{"stream_name":"stdout","time":14614.556844293,"data":"    T seed 1 fold 0 epoch  5 loss 0.1563 [234.2 min]\n"}
+,{"stream_name":"stdout","time":14753.903615114,"data":"    T seed 1 fold 0 epoch  6 loss 0.1029 [236.5 min]\n"}
+,{"stream_name":"stdout","time":14893.339646202,"data":"    T seed 1 fold 0 epoch  7 loss 0.0635 [238.8 min]\n"}
+,{"stream_name":"stdout","time":15032.867580825,"data":"    T seed 1 fold 0 epoch  8 loss 0.0418 [241.1 min]\n"}
+,{"stream_name":"stdout","time":15172.148898419,"data":"    T seed 1 fold 0 epoch  9 loss 0.0268 [243.5 min]\n"}
+,{"stream_name":"stdout","time":15239.95871355,"data":"    T seed 1 fold 0 peak 4.32 GiB allocated\n"}
+,{"stream_name":"stdout","time":15240.699851099,"data":"    T seed 1 fold 0 residual 0.469 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":15240.849766267,"data":"    saved T_s1 after fold 0 [244.6 min]\n"}
+,{"stream_name":"stderr","time":15241.215423629,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":15241.215453272,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":15241.215460546,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":15241.215466384,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":15241.215472011,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":15241.215477541,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":15241.215482923,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":15241.215487881,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":15241.215494008,"data":"\n"}
+,{"stream_name":"stderr","time":15241.215499529,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":15241.215505084,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":15241.215511419,"data":"\n"}
+,{"stream_name":"stderr","time":15241.215519833,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":15241.215526758,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":15241.215560805,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":15241.21556682,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":15241.215584891,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":15241.215588788,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":15241.21559235,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":15241.215595917,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":15241.215599456,"data":"\n"}
+,{"stream_name":"stderr","time":15241.215602955,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":15241.215606653,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":15376.487906542,"data":"    T seed 1 fold 1 epoch  0 loss 1.0772 [246.9 min]\n"}
+,{"stream_name":"stdout","time":15510.413693455,"data":"    T seed 1 fold 1 epoch  1 loss 0.7906 [249.1 min]\n"}
+,{"stream_name":"stdout","time":15644.204518729,"data":"    T seed 1 fold 1 epoch  2 loss 0.5679 [251.3 min]\n"}
+,{"stream_name":"stdout","time":15777.940437634,"data":"    T seed 1 fold 1 epoch  3 loss 0.3606 [253.5 min]\n"}
+,{"stream_name":"stdout","time":15911.817836086,"data":"    T seed 1 fold 1 epoch  4 loss 0.2253 [255.8 min]\n"}
+,{"stream_name":"stdout","time":16045.637240395,"data":"    T seed 1 fold 1 epoch  5 loss 0.1532 [258.0 min]\n"}
+,{"stream_name":"stdout","time":16179.299604955,"data":"    T seed 1 fold 1 epoch  6 loss 0.1023 [260.2 min]\n"}
+,{"stream_name":"stdout","time":16313.325011901,"data":"    T seed 1 fold 1 epoch  7 loss 0.0632 [262.5 min]\n"}
+,{"stream_name":"stdout","time":16446.78854965,"data":"    T seed 1 fold 1 epoch  8 loss 0.0435 [264.7 min]\n"}
+,{"stream_name":"stdout","time":16580.600868188,"data":"    T seed 1 fold 1 epoch  9 loss 0.0336 [266.9 min]\n"}
+,{"stream_name":"stdout","time":16651.82006637,"data":"    T seed 1 fold 1 peak 4.32 GiB allocated\n"}
+,{"stream_name":"stdout","time":16652.516621178,"data":"    T seed 1 fold 1 residual 0.469 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":16652.646298113,"data":"    saved T_s1 after fold 1 [268.1 min]\n"}
+,{"stream_name":"stderr","time":16652.980330702,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":16652.980360564,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":16652.980367513,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":16652.980382583,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":16652.980388523,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":16652.980393304,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":16652.980399068,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":16652.980404519,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":16652.980409599,"data":"\n"}
+,{"stream_name":"stderr","time":16652.980415654,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":16652.980420914,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":16652.980426651,"data":"\n"}
+,{"stream_name":"stderr","time":16652.980432179,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":16652.980438187,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":16652.980443145,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":16652.98046179,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":16652.98046658,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":16652.980470502,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":16652.980474201,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":16652.980477273,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":16652.980480324,"data":"\n"}
+,{"stream_name":"stderr","time":16652.980483605,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":16652.980486804,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":16790.392482564,"data":"    T seed 1 fold 2 epoch  0 loss 1.0708 [270.4 min]\n"}
+,{"stream_name":"stdout","time":16926.347078974,"data":"    T seed 1 fold 2 epoch  1 loss 0.7823 [272.7 min]\n"}
+,{"stream_name":"stdout","time":17062.561329597,"data":"    T seed 1 fold 2 epoch  2 loss 0.5547 [275.0 min]\n"}
+,{"stream_name":"stdout","time":17198.42024981,"data":"    T seed 1 fold 2 epoch  3 loss 0.3541 [277.2 min]\n"}
+,{"stream_name":"stdout","time":17334.421188489,"data":"    T seed 1 fold 2 epoch  4 loss 0.2205 [279.5 min]\n"}
+,{"stream_name":"stdout","time":17470.386810729,"data":"    T seed 1 fold 2 epoch  5 loss 0.1594 [281.8 min]\n"}
+,{"stream_name":"stdout","time":17606.403817941,"data":"    T seed 1 fold 2 epoch  6 loss 0.1037 [284.0 min]\n"}
+,{"stream_name":"stdout","time":17742.258302388,"data":"    T seed 1 fold 2 epoch  7 loss 0.0702 [286.3 min]\n"}
+,{"stream_name":"stdout","time":17878.191246474,"data":"    T seed 1 fold 2 epoch  8 loss 0.0444 [288.6 min]\n"}
+,{"stream_name":"stdout","time":18014.181649526,"data":"    T seed 1 fold 2 epoch  9 loss 0.0359 [290.8 min]\n"}
+,{"stream_name":"stdout","time":18084.003819688,"data":"    T seed 1 fold 2 peak 4.32 GiB allocated\n"}
+,{"stream_name":"stdout","time":18084.691525596,"data":"    T seed 1 fold 2 residual 0.469 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":18084.830019023,"data":"    saved T_s1 after fold 2 [292.0 min]\n"}
+,{"stream_name":"stderr","time":18085.151196199,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":18085.151223971,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":18085.151229327,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":18085.151234034,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":18085.15123837,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":18085.151242856,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":18085.151247266,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":18085.151267379,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":18085.151272306,"data":"\n"}
+,{"stream_name":"stderr","time":18085.151277039,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":18085.151281901,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":18085.151287393,"data":"\n"}
+,{"stream_name":"stderr","time":18085.151292082,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":18085.151297366,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":18085.151315932,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":18085.151320083,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":18085.151323854,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":18085.151327673,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":18085.151331508,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":18085.151335396,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":18085.151339163,"data":"\n"}
+,{"stream_name":"stderr","time":18085.151342865,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":18085.151346661,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":18221.484592389,"data":"    T seed 1 fold 3 epoch  0 loss 1.0831 [294.3 min]\n"}
+,{"stream_name":"stdout","time":18356.518340386,"data":"    T seed 1 fold 3 epoch  1 loss 0.7858 [296.5 min]\n"}
+,{"stream_name":"stdout","time":18491.665552698,"data":"    T seed 1 fold 3 epoch  2 loss 0.5550 [298.8 min]\n"}
+,{"stream_name":"stdout","time":18626.90530285,"data":"    T seed 1 fold 3 epoch  3 loss 0.3516 [301.0 min]\n"}
+,{"stream_name":"stdout","time":18762.262256979,"data":"    T seed 1 fold 3 epoch  4 loss 0.2184 [303.3 min]\n"}
+,{"stream_name":"stdout","time":18897.468256351,"data":"    T seed 1 fold 3 epoch  5 loss 0.1434 [305.5 min]\n"}
+,{"stream_name":"stdout","time":19032.65298127,"data":"    T seed 1 fold 3 epoch  6 loss 0.0935 [307.8 min]\n"}
+,{"stream_name":"stdout","time":19167.883979205,"data":"    T seed 1 fold 3 epoch  7 loss 0.0602 [310.0 min]\n"}
+,{"stream_name":"stdout","time":19303.188256063,"data":"    T seed 1 fold 3 epoch  8 loss 0.0365 [312.3 min]\n"}
+,{"stream_name":"stdout","time":19438.276589703,"data":"    T seed 1 fold 3 epoch  9 loss 0.0271 [314.6 min]\n"}
+,{"stream_name":"stdout","time":19508.420919598,"data":"    T seed 1 fold 3 peak 4.32 GiB allocated\n"}
+,{"stream_name":"stdout","time":19509.225221177,"data":"    T seed 1 fold 3 residual 0.469 GiB after free (baseline 0.008)\n"}
+,{"stream_name":"stdout","time":19509.382413348,"data":"    saved T_s1 after fold 3 [315.7 min]\n"}
+,{"stream_name":"stdout","time":19509.513912347,"data":"  arm T seed 1: CV out-of-fold residue ROC-AUC 0.8323  PR-AUC 0.3368  (n=225746) [315.7 min]\n"}
+,{"stream_name":"stdout","time":19509.639520254,"data":"GATE 2 PASSED -- arm F's encoder is bit-identical after training and arm T moved exactly the top 6 blocks plus the final layer norm\n"}
+,{"stream_name":"stdout","time":19509.640438092,"data":"GATE 4 PASSED -- per-epoch chain order and head initialisation are identical between arms at every seed and fold\n"}
+,{"stream_name":"stdout","time":19509.641252837,"data":"GATES ALL PASSED\n"}
+,{"stream_name":"stdout","time":19509.642081979,"data":"trainable encoder parameters, arm T: 118067200\n"}
+,{"stream_name":"stdout","time":19509.643198049,"data":"done [315.7 min]\n"}
+,{"stream_name":"stderr","time":19516.222750154,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19516.222786212,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19516.402231408,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19516.402264967,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19517.214321507,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":19517.359332643,"data":"[NbConvertApp] Writing 321289 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":19520.082596561,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19520.782996012,"data":"[NbConvertApp] Writing 671070 bytes to __results__.html\n"}
+]
