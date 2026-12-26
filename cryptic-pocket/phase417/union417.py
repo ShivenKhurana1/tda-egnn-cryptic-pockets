@@ -109,10 +109,19 @@ for nm in ("cv", "strict114", "clean37", "testother166"):
           flush=True)
 
 
-def prep(rows, pk_lists):
-    """rank -> dedup, Phase 415's order. Neither step depends on the truncation, so this is
-    done once per candidate set and reused across every m."""
-    return [dedup(by_stack(list(pk), r)) for r, pk in zip(rows, pk_lists)]
+def prep(rows, pk_lists, dd=True):
+    """rank, then dedup when the arm uses it. Neither step depends on the truncation, so this is
+    done once per candidate set and reused across every m.
+
+    `dd` exists because Phase 416 deduped its UNION arm and did NOT dedup its geometry-alone arm
+    (sweep416.py lines `RES[(nm, tag, "geom", "stack")]` vs `RES[(nm, tag, "stack+geom",
+    "stack")]`). Version 1 of this script applied dedup to both and GATE B caught it: all 40
+    stored failures were on the geometry-alone arm, with n_pockets 34.48 against Phase 416's
+    36.72, while every union cell reproduced bit-identically. Matching Phase 416 per arm keeps
+    GATE B a real reproduction.
+    """
+    out = [by_stack(list(pk), r) for r, pk in zip(rows, pk_lists)]
+    return [dedup(q) for q in out] if dd else out
 
 
 def run(rows, kept_lists, m):
@@ -164,7 +173,7 @@ for bury in BURY:
                                 failE.append("%s %s %d count %d vs %d"
                                              % (tag, r["key"], sd, len(a), k))
                         draws.append([list(a) + list(b) for a, b in zip(STACKPK[nm], rp)])
-                    kept_g = prep(rows, gp)
+                    kept_g = prep(rows, gp, dd=False)       # Phase 416 does not dedup this arm
                     kept_u = prep(rows, uni)
                     kept_d = [prep(rows, d) for d in draws]
                     for m in TRUNCS:
@@ -207,8 +216,8 @@ for nm in POP:
                 if abs(got[f] - want[f]) > 1e-12:
                     failB.append("%s %s %s %s %.13f vs Phase416 %.13f"
                                  % (nm, tag, arm, f, got[f], want[f]))
-print("GATE B %s -- %d untruncated cells against Phase 416"
-      % ("PASSED" if not failB else "FAILED", len(POP) * len(TAGS) * 2), flush=True)
+print("GATE B %s -- %d untruncated cells against Phase 416 (%d mismatches)"
+      % ("PASSED" if not failB else "FAILED", len(POP) * len(TAGS) * 2, len(failB)), flush=True)
 
 # GATE D: the stack arm against Phase 411's published `after|K30` truncations
 P411 = json.loads((CP / "phase411" / "out" / "phase411_truncate.json").read_text())["results"]
