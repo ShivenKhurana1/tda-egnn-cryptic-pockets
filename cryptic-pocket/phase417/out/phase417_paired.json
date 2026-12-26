@@ -1,0 +1,227 @@
+{
+ "declared": "POST-HOC: not in prereg417.md. The adoption rule there is unpaired; this is the paired test of the same three cells it selected.",
+ "cells": {
+  "b55_l3_m12_s4|m8": {
+   "cv": {
+    "n": 760,
+    "union": 0.718421052631579,
+    "shipped": 0.6947368421052632,
+    "trunc_stack": 0.6855263157894737,
+    "vs_shipped": {
+     "gained": 52,
+     "lost": 34,
+     "n_discordant": 86,
+     "p": 0.06615259746138928
+    },
+    "vs_trunc_stack": {
+     "gained": 51,
+     "lost": 26,
+     "n_discordant": 77,
+     "p": 0.005870707889737202
+    }
+   },
+   "strict114": {
+    "n": 114,
+    "union": 0.6491228070175439,
+    "shipped": 0.6929824561403509,
+    "trunc_stack": 0.6666666666666666,
+    "vs_shipped": {
+     "gained": 3,
+     "lost": 8,
+     "n_discordant": 11,
+     "p": 0.2265625
+    },
+    "vs_trunc_stack": {
+     "gained": 4,
+     "lost": 6,
+     "n_discordant": 10,
+     "p": 0.75390625
+    }
+   },
+   "testother166": {
+    "n": 166,
+    "union": 0.7650602409638554,
+    "shipped": 0.7771084337349398,
+    "trunc_stack": 0.7771084337349398,
+    "vs_shipped": {
+     "gained": 5,
+     "lost": 7,
+     "n_discordant": 12,
+     "p": 0.7744140625
+    },
+    "vs_trunc_stack": {
+     "gained": 5,
+     "lost": 7,
+     "n_discordant": 12,
+     "p": 0.7744140625
+    }
+   },
+   "clean37": {
+    "n": 37,
+    "union": 0.5945945945945946,
+    "shipped": 0.6216216216216216,
+    "trunc_stack": 0.5945945945945946,
+    "vs_shipped": {
+     "gained": 1,
+     "lost": 2,
+     "n_discordant": 3,
+     "p": 1.0
+    },
+    "vs_trunc_stack": {
+     "gained": 1,
+     "lost": 1,
+     "n_discordant": 2,
+     "p": 1.0
+    }
+   }
+  },
+  "b55_l4_m10_s4|m9": {
+   "cv": {
+    "n": 760,
+    "union": 0.718421052631579,
+    "shipped": 0.6947368421052632,
+    "trunc_stack": 0.6842105263157895,
+    "vs_shipped": {
+     "gained": 49,
+     "lost": 31,
+     "n_discordant": 80,
+     "p": 0.05666442634512114
+    },
+    "vs_trunc_stack": {
+     "gained": 48,
+     "lost": 22,
+     "n_discordant": 70,
+     "p": 0.002547564898253958
+    }
+   },
+   "strict114": {
+    "n": 114,
+    "union": 0.6578947368421053,
+    "shipped": 0.6929824561403509,
+    "trunc_stack": 0.6666666666666666,
+    "vs_shipped": {
+     "gained": 3,
+     "lost": 7,
+     "n_discordant": 10,
+     "p": 0.34375
+    },
+    "vs_trunc_stack": {
+     "gained": 4,
+     "lost": 5,
+     "n_discordant": 9,
+     "p": 1.0
+    }
+   },
+   "testother166": {
+    "n": 166,
+    "union": 0.7831325301204819,
+    "shipped": 0.7771084337349398,
+    "trunc_stack": 0.7771084337349398,
+    "vs_shipped": {
+     "gained": 3,
+     "lost": 2,
+     "n_discordant": 5,
+     "p": 1.0
+    },
+    "vs_trunc_stack": {
+     "gained": 3,
+     "lost": 2,
+     "n_discordant": 5,
+     "p": 1.0
+    }
+   },
+   "clean37": {
+    "n": 37,
+    "union": 0.5945945945945946,
+    "shipped": 0.6216216216216216,
+    "trunc_stack": 0.5945945945945946,
+    "vs_shipped": {
+     "gained": 1,
+     "lost": 2,
+     "n_discordant": 3,
+     "p": 1.0
+    },
+    "vs_trunc_stack": {
+     "gained": 1,
+     "lost": 1,
+     "n_discordant": 2,
+     "p": 1.0
+    }
+   }
+  },
+  "b55_l4_m10_s4|m8": {
+   "cv": {
+    "n": 760,
+    "union": 0.7157894736842105,
+    "shipped": 0.6947368421052632,
+    "trunc_stack": 0.6855263157894737,
+    "vs_shipped": {
+     "gained": 49,
+     "lost": 33,
+     "n_discordant": 82,
+     "p": 0.09703091129729906
+    },
+    "vs_trunc_stack": {
+     "gained": 46,
+     "lost": 23,
+     "n_discordant": 69,
+     "p": 0.007620521855025697
+    }
+   },
+   "strict114": {
+    "n": 114,
+    "union": 0.6491228070175439,
+    "shipped": 0.6929824561403509,
+    "trunc_stack": 0.6666666666666666,
+    "vs_shipped": {
+     "gained": 3,
+     "lost": 8,
+     "n_discordant": 11,
+     "p": 0.2265625
+    },
+    "vs_trunc_stack": {
+     "gained": 4,
+     "lost": 6,
+     "n_discordant": 10,
+     "p": 0.75390625
+    }
+   },
+   "testother166": {
+    "n": 166,
+    "union": 0.7831325301204819,
+    "shipped": 0.7771084337349398,
+    "trunc_stack": 0.7771084337349398,
+    "vs_shipped": {
+     "gained": 3,
+     "lost": 2,
+     "n_discordant": 5,
+     "p": 1.0
+    },
+    "vs_trunc_stack": {
+     "gained": 3,
+     "lost": 2,
+     "n_discordant": 5,
+     "p": 1.0
+    }
+   },
+   "clean37": {
+    "n": 37,
+    "union": 0.5945945945945946,
+    "shipped": 0.6216216216216216,
+    "trunc_stack": 0.5945945945945946,
+    "vs_shipped": {
+     "gained": 1,
+     "lost": 2,
+     "n_discordant": 3,
+     "p": 1.0
+    },
+    "vs_trunc_stack": {
+     "gained": 1,
+     "lost": 1,
+     "n_discordant": 2,
+     "p": 1.0
+    }
+   }
+  }
+ }
+}
