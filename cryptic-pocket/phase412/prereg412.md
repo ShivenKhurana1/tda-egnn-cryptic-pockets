@@ -147,3 +147,42 @@ respect to arm F; arm T produced no retained prediction at all, so V1-V4 were no
 Arm T's training loss fell 1.0729 -> 0.0415 across ten epochs against arm F's 1.1724 -> 0.9103,
 which is consistent with V4's predicted overfitting but is training loss, not held out, and is
 not evidence for or against any verdict.
+
+---
+
+## Second amendment, after the v2 run ran out of memory at the same place
+
+v2's per-fold save worked (arm F seed 0 complete, 733 out-of-fold chains; arm T seed 0 three of
+four folds, 545 chains, both preserved) and v2's peak-memory diagnostic then showed that my v1
+diagnosis was only part of the story. Peak allocation per fold:
+
+| fold | arm F | arm T |
+|---|---|---|
+| 0 | 2.59 | 6.80 |
+| 1 | 5.07 | 9.74 |
+| 2 | 7.56 | 12.68 |
+| 3 | 7.47 | OOM |
+
+**Arm F grows too**, by 2.49 GiB a fold -- which is ESM-2 650M in fp32 (652M x 4 B = 2.43 GiB), not
+optimizer state, and arm F's optimizer holds only a 1,280-parameter head. So the retained object is
+the encoder itself. Arm T's 2.94 GiB a fold is that plus gradients for the 118M tuned parameters
+(0.47 GiB): 2.90 against 2.94 observed. v2's `opt.state.clear()` did work -- the moment tensors are
+gone from the arithmetic -- but it was not the dominant term, and in v1 I had no per-fold
+measurement, so "arm F completed all four folds" was consistent with the optimizer story without
+establishing it. That inference was underdetermined and I should have said so.
+
+`nn.Module` graphs are reference cycles. CPython's refcounting never frees a cycle and
+`torch.cuda.empty_cache()` only returns blocks that are already free, so neither released the
+encoder; arm F's drop at fold 3 (7.56 -> 7.47) is the generational collector running on its own.
+The fix is `gc.collect()`, twice, before `empty_cache()`, with `prm.grad = None` to drop the
+gradient term deterministically.
+
+**GATE 5, new in v3**: after the free, the residual allocation must be within 0.5 GiB of the
+baseline captured before any model was built, asserted at every fold. If the encoder is still held,
+the run now dies at the first fold, about 18 minutes in, rather than after 2.4 hours.
+
+Unchanged again: the model, revision, `N_TUNE`, `EPOCHS`, `SEEDS = (0, 1)`, both learning rates,
+the folds, the labels, the data order, the head initialisation and gates 1-4. The four cells
+spliced from 394b are byte-identical to v1's and v2's. Arm F seed 0's CV out-of-fold residue
+ROC-AUC 0.8541 / PR-AUC 0.3257 reproduced exactly between v1 and v2, which is the evidence that
+these are memory-management changes and not changes to the computation; v3 must reproduce it again.

@@ -137,6 +137,9 @@ def order_hash(order):
     return hashlib.sha256(",".join(str(i) for i in order).encode()).hexdigest()[:16]
 
 
+import gc
+
+
 def train_one(arm, seed, fold):
     """Returns (out-of-fold probabilities for the held-out CV chains, predictions for the external
     sets, diagnostics). Arms F and T differ only in which parameters receive gradient."""
@@ -187,13 +190,29 @@ def train_one(arm, seed, fold):
     # parameters in param_groups and two moment tensors each in .state, so ~1.4 GB per arm-T fold
     # was stranded and fold 3 could not allocate. Clear the optimizer before dropping the model.
     opt.state.clear(); opt.param_groups.clear()
-    del opt, model, enc, before
+    for prm in enc.parameters():
+        prm.grad = None
+    del opt, model, enc, before, groups, lossf
+    # v2's per-fold peak diagnostic showed BOTH arms growing ~2.49 GiB per fold -- the size of
+    # ESM-2 650M in fp32 -- so the retained object is the encoder itself, not the optimizer state
+    # v2 cleared. nn.Module graphs are reference cycles, which refcounting never frees and
+    # empty_cache() cannot touch; only the cycle collector can. Two passes, cycles with finalizers
+    # needing more than one.
+    gc.collect(); gc.collect()
     torch.cuda.empty_cache()
+    resid = torch.cuda.memory_allocated() / 2 ** 30
+    print("    %s seed %d fold %d residual %.3f GiB after free (baseline %.3f)"
+          % (arm, seed, fold, resid, BASE_MEM), flush=True)
+    # GATE 5: fail at the first fold rather than after hours, if a fold does not give its memory back.
+    assert resid <= BASE_MEM + 0.5, ("GATE 5 FAILED -- %.3f GiB still held after fold %d of arm %s "
+                                     "(baseline %.3f)" % (resid, fold, arm, BASE_MEM))
     return pred, diag
 
 
 T0 = time.time()
 RESULT = {}
+BASE_MEM = torch.cuda.memory_allocated() / 2 ** 30
+print('GPU baseline before any model: %.3f GiB' % BASE_MEM, flush=True)
 
 
 def dump():
