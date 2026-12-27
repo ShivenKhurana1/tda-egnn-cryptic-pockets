@@ -54,17 +54,26 @@ def main():
 
     for b in builders:
         rel = str(b.relative_to(CP))
-        out = ROOT / b.parent.name
-        r = subprocess.run([sys.executable, str(b), str(out)], capture_output=True, text=True, timeout=1800)
-        if r.returncode != 0:
-            skipped.append((rel, (r.stderr.strip().split("\n") or [""])[-1][:150]))
-            continue
-        built.append(rel)
+        # four builders take "<650m|3b> <output_dir>"; the rest take "<output_dir>"
+        argsets = ([["650m"], ["3b"]] if "usage: build_nb" in b.read_text()
+                   and "<650m|3b>" in b.read_text() else [[]])
+        okc = 0
+        for extra in argsets:
+            out = ROOT / b.parent.name / ("_".join(extra) or "out")
+            r = subprocess.run([sys.executable, str(b)] + extra + [str(out)],
+                               capture_output=True, text=True, timeout=1800)
+            if r.returncode != 0:
+                skipped.append(("%s %s" % (rel, " ".join(extra)),
+                                (r.stderr.strip().split("\n") or [""])[-1][:150]))
+            else:
+                okc += 1
+        if okc:
+            built.append(rel)
 
     for nb_path in sorted(ROOT.rglob("*.ipynb")):
         nb = json.load(open(nb_path))
         name = nb_path.name
-        seen_hf = False
+        seen_hf, consts = False, {}
         for ci, c in enumerate(nb["cells"]):
             if c.get("cell_type") != "code":
                 continue
@@ -77,6 +86,11 @@ def main():
                 continue
             if "HF_REV" in src and "HF_REV = dict(" in src:
                 seen_hf = True
+            for st in ast.walk(tree):                       # module-level string constants, for the Name case
+                if isinstance(st, ast.Assign) and isinstance(st.value, ast.Constant) \
+                        and isinstance(st.value.value, str) and len(st.targets) == 1 \
+                        and isinstance(st.targets[0], ast.Name):
+                    consts[st.targets[0].id] = st.value.value
             v = Loads()
             v.visit(tree)
             for ln, rev in v.calls:
@@ -84,11 +98,20 @@ def main():
                 if rev is None:
                     c2.append("%s cell %d line %d: no revision=" % (name, ci, ln))
                     continue
-                if not seen_hf:
+                uses_hf = isinstance(rev.value, ast.Subscript) and isinstance(rev.value.value, ast.Name) \
+                    and rev.value.value.id == "HF_REV"
+                if uses_hf and not seen_hf:
                     c3.append("%s cell %d line %d: HF_REV not defined in this or an earlier cell" % (name, ci, ln))
                 if isinstance(rev.value, ast.Constant):
                     if rev.value.value not in SHAS:
                         c4.append("%s cell %d: revision %r is not a surveyed sha" % (name, ci, rev.value.value))
+                elif isinstance(rev.value, ast.Name):
+                    # Phase 412a pins through its own constant (PLM_REV) rather than HF_REV. Resolve the name
+                    # to its assignment in this notebook and require the value to be a surveyed sha.
+                    val = consts.get(rev.value.id)
+                    if val not in SHAS:
+                        c4.append("%s cell %d: revision name %s resolves to %r, not a surveyed sha"
+                                  % (name, ci, rev.value.id, val))
                 elif not (isinstance(rev.value, ast.Subscript)
                           and isinstance(rev.value.value, ast.Name) and rev.value.value.id == "HF_REV"):
                     c4.append("%s cell %d: revision is neither a surveyed sha nor HF_REV[...]" % (name, ci))

@@ -176,8 +176,14 @@ md("## Cell 5 - Backbone dihedrals (Phase 48, verbatim)")
 code(s48(14))
 md("## Cell 6 - ESM2-3B embeddings (Phase 48, with the CPU path made explicit)")
 e16 = s48(16)
-e16 = e16.replace("esm = AutoModel.from_pretrained(ESM_NAME).half().to(DEVICE).eval()   # fp16: inference-only, no grads needed",
+# Phase 407: the spliced Phase 48 cell loads twice -- the tokenizer first, then the model. Only the model
+# line was ever replaced, so the tokenizer stayed unpinned and HF_REV landed after it. HF_REV is defined
+# at the tokenizer line because that is the first load in the cell, so both loads sit in its scope.
+e16 = e16.replace("tok = AutoTokenizer.from_pretrained(ESM_NAME)",
                   'HF_REV = dict([("facebook/esm2_t33_650M_UR50D", "08e4846e537177426273712802403f7ba8261b6c"), ("facebook/esm2_t36_3B_UR50D", "476b639933c8baad5ad09a60ac1a87f987b656fc"), ("westlake-repl/SaProt_650M_PDB", "6f7468fdd0cdffe7e780bd4f57fa291df6b01867"), ("Rostlab/prot_t5_xl_half_uniref50-enc", "94a6abc029ae13029317b140b7424e012bf8dfbf"), ("Rostlab/ProstT5", "d7d097d5bf9a993ab8f68488b4681d6ca70db9e5"), ("ElnaggarLab/ankh-large", "74b371dbfa3ee0a05d32ae74df0c2e0b82d6b9a6")])   # Phase 407: HuggingFace repositories are mutable; pin the commit, not the branch\n'
+                  "tok = AutoTokenizer.from_pretrained(ESM_NAME, revision=HF_REV[ESM_NAME])")
+assert "from_pretrained(ESM_NAME, revision=HF_REV[ESM_NAME])" in e16, "Phase 48 tokenizer line no longer matches"
+e16 = e16.replace("esm = AutoModel.from_pretrained(ESM_NAME).half().to(DEVICE).eval()   # fp16: inference-only, no grads needed",
                   'ESM_DTYPE = torch.float16 if DEVICE.type == "cuda" else torch.float32   # fp16 matmul is not usable on CPU\n'
                   "try: esm = AutoModel.from_pretrained(ESM_NAME, revision=HF_REV[ESM_NAME], torch_dtype=ESM_DTYPE, low_cpu_mem_usage=True).to(DEVICE).eval()\n"
                   'except Exception as _e:\n'

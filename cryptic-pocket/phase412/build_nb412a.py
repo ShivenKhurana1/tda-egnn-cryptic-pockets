@@ -45,7 +45,12 @@ import hashlib
 from sklearn.metrics import average_precision_score, roc_auc_score
 
 PLM_NAME = "facebook/esm2_t33_650M_UR50D"
-PLM_REV  = "08e4846e537177426273712802403f7ba8261b6c"      # Phase 407 survey: HEAD, weights byte-identical to first upload
+PLM_REV  = "08e4846e537177426273712802403f7ba8261b6c"      # Phase 407 survey: HEAD of the 650M repo. The comment here used to say "weights
+#                                                            # byte-identical to first upload", which is wrong:
+#                                                            # pytorch_model.bin was rewritten 2022-12-01. This
+#                                                            # sha is the commit that ADDED model.safetensors
+#                                                            # (2023-03-21), which transformers prefers and
+#                                                            # which has never been rewritten.
 N_TUNE   = 6                                               # top blocks that receive gradient in arm T
 EPOCHS   = 10
 SEEDS    = (0, 1)
