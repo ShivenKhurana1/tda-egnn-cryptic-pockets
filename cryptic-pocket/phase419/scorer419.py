@@ -449,7 +449,7 @@ for nm, rows in POP.items():
         fails.append("GATE A2: %s reference s3 %.13f vs published %.13f" % (nm, REF[nm]["s3"], PUB[nm]))
 print("GATE A2 %s -- the adopted configuration against the four published figures"
       % ("PASSED" if not any(f.startswith("GATE A2") for f in fails) else "FAILED"), flush=True)
-P408 = json.loads((CP / "phase408" / "out" / "phase408_diag.json").read_text())
+P408 = json.loads((CP / "phase408" / "out" / "phase408_coverage.json").read_text())
 P408KEY = {"cv": "cv760", "strict114": "strict114", "clean37": "clean37", "testother166": "testother166"}
 THR = {nm: float(P408["d1"][P408KEY[nm]][0]["guard_prec_threshold"]) for nm in POP}
 OUT["reference"] = {nm: {k: REF[nm][k] for k in ("s1", "s3", "prec3", "size3", "shown3", "reach", "n_pockets")}
