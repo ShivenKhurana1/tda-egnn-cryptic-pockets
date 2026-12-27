@@ -18,7 +18,7 @@ from pathlib import Path
 
 import numpy as np
 from Bio import Align
-from scipy.stats import spearmanr
+from scipy.stats import spearmanr, wilcoxon
 
 CP = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(CP.parent / "tool"))
@@ -151,7 +151,14 @@ def main():
         amp = amplitudes(lam, len(cen))
 
         # ---- the conformers this project would generate
-        Dfield = hca[jj] - (aca[ii] @ kabsch(aca[ii], hca[jj])[0].T + kabsch(aca[ii], hca[jj])[1])
+        # The displacement the generator would have to produce, expressed in the APO frame. Version 1 compared
+        # eigenvectors (apo frame) against a displacement measured in the holo frame, which is a frame error.
+        # Kabsch gives apo @ R.T + t ~ holo, so a mode displacement d becomes d @ R.T after superposition, and
+        # |Dholo - d @ R.T| = |Dholo @ R - d| because R is orthogonal. Both the overlaps and the subspace fit
+        # therefore run against Dholo @ R. The best-conformer and control figures use fit_site, which
+        # re-superposes each deformed structure and was never affected.
+        Rsup, tsup = kabsch(aca[ii], hca[jj])
+        Dfield = (hca[jj] - (aca[ii] @ Rsup.T + tsup)) @ Rsup
         o_all, cum_all = overlaps(U, Dfield, ii)
         o_site, cum_site = overlaps(U, Dfield[site], ii[site]) if site.any() else (np.zeros(NMODE), float("nan"))
         # the overlap null: random unit directions in place of the eigenvectors, same count, same restriction
@@ -240,8 +247,11 @@ def main():
     summ = {}
     for nm, rs in POPS:
         med = lambda f: float(np.median([r[f] for r in rs]))
+        pm = np.array([r["frac_best"] - r["frac_rand"] for r in rs])
         s = dict(n=len(rs), rmsd_site=med("rmsd_site"), best_site=med("best_site"), ceil_site=med("ceil_site"),
                  frac_best=med("frac_best"), frac_ceil=med("frac_ceil"), frac_rand=med("frac_rand"),
+                 paired_margin_median=float(np.median(pm)), paired_margin_wins=int((pm > 0).sum()),
+                 paired_margin_p=float(wilcoxon(pm).pvalue) if np.any(pm != 0) else 1.0,
                  cum_all=med("cum_all"), cum_site=med("cum_site"),
                  cum_all_rand=med("cum_all_rand"), cum_site_rand=med("cum_site_rand"),
                  margin=med("frac_best") - med("frac_rand"))
@@ -255,6 +265,10 @@ def main():
     verdict = "PROCEED" if m >= 0.25 else ("CLOSED" if m <= 0.10 else "MARGINAL")
     print()
     print("DECISION (prereg383a section 5, on clean12): margin %+.4f -> %s" % (m, verdict))
+    c = summ["clean12"]
+    print("  POST-HOC, not the pre-registered statistic: section 5 fixes the margin as a difference of medians.")
+    print("  The paired median of the per-chain differences is %+.4f, positive on %d of %d chains, Wilcoxon p=%.4f."
+          % (c["paired_margin_median"], c["paired_margin_wins"], c["n"], c["paired_margin_p"]))
     print("  subspace ceiling (bounds any sampling scheme on these modes): frac %+.4f"
           % summ["clean12"]["frac_ceil"])
 
