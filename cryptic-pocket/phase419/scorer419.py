@@ -323,12 +323,14 @@ print("GATE E %s -- geometric and probability features unchanged under permuted 
 
 # ================================================================ training
 def feat_of(e, kind):
-    if kind == "G2":
-        return e["X"]
+    """float32 always: Phase 382's lifted features() returns float64, so a bare concatenate with the
+    float32 geometry gives float64 and torch refuses it against float32 weights."""
     if kind == "G3":
-        return np.concatenate([e["X"], e["P"]], 1) if len(e["pk"]) else \
-            np.zeros((0, len(GEO) + len(FEATS)), np.float32)
-    return e["X"]                                   # G4: globals only; spheres go in separately
+        X = np.concatenate([e["X"], e["P"]], 1) if len(e["pk"]) else \
+            np.zeros((0, len(GEO) + len(FEATS)))
+    else:
+        X = e["X"]                                  # G2, and G4's globals; G4's spheres go in separately
+    return np.ascontiguousarray(X, dtype=np.float32)
 
 
 def train_arm(cell, kind):
