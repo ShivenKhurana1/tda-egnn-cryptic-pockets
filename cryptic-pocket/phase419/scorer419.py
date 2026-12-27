@@ -260,26 +260,37 @@ if mis:
 print("GATE C2 %s -- build() reproduces cavity416.cavities() on 240 chain-cells"
       % ("PASSED" if not mis else "FAILED"), flush=True)
 
-# GATE A -- G0 reproduces Phase 416's stored geometry figures
-P416 = json.loads((CP / "phase416" / "out" / "phase416_cavity.json").read_text())
-failA = []
-for nm in POP:
-    ref = None
-    for k, v in P416.get("results", P416).items():
-        if isinstance(k, str) and "b55_l3_m10_s4" in k and k.startswith(nm + "|") and "geom" in k and "stack" in k:
-            ref = v
-    if ref is None:
-        continue
-    got = measure([[j for j in jj] for jj in
-                   [[dict(dcc=x["dcc"], n=x["n"], n_site=x["n_site"]) for x in
-                     judge(e["r"], by_stack(e["pk"], e["r"]))] for e in DATA["b55_l3_m10_s4"][nm]]])
-    for f in ("s3", "prec3", "size3", "shown3"):
-        if abs(got[f] - ref[f]) > 1e-12:
-            failA.append("%s %s %.13f vs stored %.13f" % (nm, f, got[f], ref[f]))
+# GATE A -- G0 and G1 reproduce Phase 416's stored geometry figures. Phase 416 swept THREE rankers over the
+# cavities (geom|stack, geom|nsph, geom|oracle), so the nsph ranking is a reproduction target here, not a new
+# measurement; prereg419.md section 0 said otherwise and is amended.
+P416 = json.loads((CP / "phase416" / "out" / "phase416_cavity.json").read_text())["sweep"]
+RANKER = {"G0": ("stack", lambda e: np.array([float(e["r"]["p"][q["idx"]].sum()) for q in e["pk"]])),
+          "G1": ("nsph", lambda e: np.array([float(q["nsph"]) for q in e["pk"]]))}
+failA, nA = [], 0
+for arm, (tag, fn) in RANKER.items():
+    for nm in POP:
+        k = "%s|b55_l3_m10_s4|geom|%s" % (nm, tag)
+        if k not in P416:
+            failA.append("stored key missing: " + k); continue
+        ref = P416[k]
+        JS = [[e["J"][i] for i in np.argsort(-fn(e), kind="stable")]
+              for e in DATA["b55_l3_m10_s4"][nm]]
+        got = measure(JS)
+        for f in ("s3", "s1", "prec3", "size3", "shown3", "reach"):
+            nA += 1
+            if abs(got[f] - ref[f]) > 1e-12:
+                failA.append("%s %s %s %.13f vs stored %.13f" % (arm, nm, f, got[f], ref[f]))
+assert nA == 48, "GATE A compared %d cells, expected 48 -- a silent no-op would otherwise pass" % nA
 if failA:
     fails.append("GATE A: " + "; ".join(failA[:4]))
-print("GATE A %s -- G0 against Phase 416's stored geometry figures (%d comparisons)"
-      % ("PASSED" if not failA else "FAILED", 4 * len(POP)), flush=True)
+print("GATE A %s -- G0 and G1 against Phase 416's stored geom|stack and geom|nsph, %d cells"
+      % ("PASSED" if not failA else "FAILED", nA), flush=True)
+# the ranking ceiling on this cavity family, recorded with Phase 415's caveat: oracle@3 equals pool reach and
+# pool reach rises with candidate count, so it bounds a ranker but is not trustworthy "headroom"
+OUT["oracle"] = {nm: {k: P416["%s|b55_l3_m10_s4|geom|oracle" % nm][k]
+                      for k in ("s1", "s3", "prec3", "reach", "n_pockets")} for nm in POP}
+OUT["stored_geom"] = {nm: {t: {k: P416["%s|b55_l3_m10_s4|geom|%s" % (nm, t)][k] for k in ("s3", "prec3")}
+                           for t in ("stack", "nsph", "oracle")} for nm in POP}
 
 # GATE B -- the geometry-only arms never see a probability
 nb_fail = 0

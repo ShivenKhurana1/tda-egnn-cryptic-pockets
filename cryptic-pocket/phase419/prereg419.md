@@ -98,3 +98,35 @@ fpocket's published one and is not swept here, nor is lining-atom contact tried 
 centroids. A null here closes the *scoring* of this cavity family, not the family itself. Nothing in this phase
 changes a published figure; the adopted configuration stays `("grow", K=30, d=12.0, min_size=3)` unless §3 is
 satisfied in full.
+
+---
+
+## Amendment, written before any model was trained
+
+**A claim in §0 is wrong and is withdrawn.** I wrote that the generator's own geometry "has never been used to
+rank anything". It has. Phase 416's sweep carries **three** rankers over every cavity set — `geom|stack`,
+`geom|nsph` and `geom|oracle` — and the stored figures for `b55_l3_m10_s4` are:
+
+| population | `nsph` | `stack` | `oracle` |
+|---|---|---|---|
+| cv 760 | 0.509211 | 0.696053 | 0.925000 |
+| strict 114 | 0.482456 | 0.657895 | 0.938596 |
+| clean 37 | 0.432432 | 0.567568 | 0.918919 |
+| test-other 166 | 0.572289 | 0.771084 | 0.915663 |
+
+Two consequences, both applied to the script before it ran:
+
+1. **Y1 is no longer a prediction; it is a reproduction target.** The stored figures already answer it — `nsph`
+   trails probability by 0.1868 on CV, more than the 0.15 I predicted — so GATE A now checks **both** G0 and G1
+   against the stored `geom|stack` and `geom|nsph` across six statistics and four populations (48 cells), with
+   an assertion that the comparison actually happened so a silent no-op cannot pass. What this phase adds for
+   G1 is the m=9 cell, which Phase 416 did not sweep (its cells are m ∈ {10, 12, 15}).
+2. **The ranking ceiling is recorded, with the caveat that makes it readable.** `geom|oracle` reaches 0.9250 on
+   CV against probability's 0.6961, which looks like +0.2289 of ranking headroom. Phase 416's GATE F established
+   that oracle@1 equals pool reach, and Phase 415 established that pool reach rises with candidate count
+   whatever built the candidates — and these cells carry roughly 34 cavities per chain against the adopted
+   configuration's 3. So the 0.9250 bounds what a perfect ranker could do on this family; it is **not**
+   trustworthy headroom, and this phase does not treat it as such.
+
+The rest of §0's argument is unaffected: the alpha-sphere **radii** are computed by `spheres()` and discarded by
+`cavities()`, and no scorer has ever seen them. That, not the sphere count, is what G2–G4 test.
