@@ -92,7 +92,7 @@ def main():
     stored = {x["chain"]: x for x in json.load(open(CP / "phase384" / "out" / "p384_arm_a.json"))["cryptic16_rows"]}
     CACHE.mkdir(parents=True, exist_ok=True)
 
-    failA, failB, failD, failE, rows = [], [], [], [], []
+    failA, failB, failD, failE, rows, degenerate = [], [], [], [], [], []
     rho_all = []
     for key in sorted(stored):
         st = stored[key]
@@ -141,7 +141,11 @@ def main():
 
         # ---- the elastic network on the apo residue centres
         lam, U = modes(cen, NMODE)
-        assert np.isfinite(lam).all() and (lam > 1e-9).all(), "degenerate spectrum %s" % key
+        # Phase 350's own guard, carried over verbatim in sense from enm350.py:68 -- a non-positive eigenvalue
+        # makes the equal-energy amplitude undefined. p350_feats.log already records 2rfj_B as degenerate.
+        if not (np.isfinite(lam).all() and (lam > 1e-9).all()):
+            degenerate.append(key)
+            continue
         rho = float(spearmanr(msf(lam, U), burial(aper, cen)).statistic)
         rho_all.append(rho)
         amp = amplitudes(lam, len(cen))
@@ -150,6 +154,17 @@ def main():
         Dfield = hca[jj] - (aca[ii] @ kabsch(aca[ii], hca[jj])[0].T + kabsch(aca[ii], hca[jj])[1])
         o_all, cum_all = overlaps(U, Dfield, ii)
         o_site, cum_site = overlaps(U, Dfield[site], ii[site]) if site.any() else (np.zeros(NMODE), float("nan"))
+        # the overlap null: random unit directions in place of the eigenvectors, same count, same restriction
+        cum_all_r, cum_site_r = [], []
+        for sd in RAND_SEEDS:
+            g = np.random.default_rng(sd + 7919 + abs(hash(key)) % 1000)
+            V = g.standard_normal((NMODE, len(cen), 3))
+            V /= np.linalg.norm(V.reshape(NMODE, -1), axis=1)[:, None, None]
+            cum_all_r.append(overlaps(V, Dfield, ii)[1])
+            if site.any():
+                cum_site_r.append(overlaps(V, Dfield[site], ii[site])[1])
+        cum_all_rand = float(np.mean(cum_all_r))
+        cum_site_rand = float(np.mean(cum_site_r)) if cum_site_r else float("nan")
 
         best, amps_seen = (rmsd_all, rmsd_site), []
         best_site = rmsd_site
@@ -192,16 +207,16 @@ def main():
         rows.append(dict(key=key, holo=st["holo"], clean=key not in LEAKED, n=len(aseq), n_map=len(ii),
                          n_site=int(site.sum()), rmsd_all=rmsd_all, rmsd_site=rmsd_site,
                          rho_msf_burial=rho, lam1=float(lam[0]), amp1=float(amp[0]),
-                         o_all=[float(x) for x in o_all], cum_all=cum_all,
-                         o_site=[float(x) for x in o_site], cum_site=cum_site,
+                         o_all=[float(x) for x in o_all], cum_all=cum_all, cum_all_rand=cum_all_rand,
+                         o_site=[float(x) for x in o_site], cum_site=cum_site, cum_site_rand=cum_site_rand,
                          best_site=best_site, best_all=best[0], frac_best=frac(best_site),
                          ceil_site=ceil_site, ceil_all=ceil_all, frac_ceil=frac(ceil_site),
                          rand_site=[float(x) for x in rnd], frac_rand=float(np.mean([frac(x) for x in rnd]))))
         print("  %-8s n %4d map %4d site %2d | rmsd site %.2f -> best %.2f (frac %+.3f) ceil %.2f (frac %+.3f) "
-              "rand %.2f (frac %+.3f) | cum overlap all %.3f site %.3f"
+              "rand %.2f (frac %+.3f) | cum overlap all %.3f (null %.3f) site %.3f (null %.3f)"
               % (key, len(aseq), len(ii), int(site.sum()), rmsd_site, best_site, frac(best_site),
                  ceil_site, frac(ceil_site), float(np.mean(rnd)), float(np.mean([frac(x) for x in rnd])),
-                 cum_all, cum_site), flush=True)
+                 cum_all, cum_all_rand, cum_site, cum_site_rand), flush=True)
 
     # ---------------------------------------------------------------- gates
     print()
@@ -217,6 +232,7 @@ def main():
           % ("PASSED" if not failE else "FAILED", "" if not failE else " :: " + "; ".join(failE[:4])))
     ok = not (failA or failB or failD or failE) and med_rho <= -0.30
     print("GATES %s" % ("ALL PASSED" if ok else "NOT ALL PASSED"))
+    print("degenerate spectrum, skipped (Phase 350's own guard): %s" % (degenerate or "none"))
 
     # ---------------------------------------------------------------- the pre-registered readout
     print()
@@ -227,12 +243,13 @@ def main():
         s = dict(n=len(rs), rmsd_site=med("rmsd_site"), best_site=med("best_site"), ceil_site=med("ceil_site"),
                  frac_best=med("frac_best"), frac_ceil=med("frac_ceil"), frac_rand=med("frac_rand"),
                  cum_all=med("cum_all"), cum_site=med("cum_site"),
+                 cum_all_rand=med("cum_all_rand"), cum_site_rand=med("cum_site_rand"),
                  margin=med("frac_best") - med("frac_rand"))
         summ[nm] = s
         print("  %-10s n %2d | site rmsd %.2f -> best %.2f ceil %.2f | frac best %+.4f rand %+.4f margin %+.4f "
-              "ceil %+.4f | cum overlap all %.3f site %.3f"
+              "ceil %+.4f | cum overlap all %.3f (null %.3f) site %.3f (null %.3f)"
               % (nm, s["n"], s["rmsd_site"], s["best_site"], s["ceil_site"], s["frac_best"], s["frac_rand"],
-                 s["margin"], s["frac_ceil"], s["cum_all"], s["cum_site"]))
+                 s["margin"], s["frac_ceil"], s["cum_all"], s["cum_all_rand"], s["cum_site"], s["cum_site_rand"]))
 
     m = summ["clean12"]["margin"]
     verdict = "PROCEED" if m >= 0.25 else ("CLOSED" if m <= 0.10 else "MARGINAL")
@@ -245,7 +262,7 @@ def main():
     json.dump(dict(nmode=NMODE, rand_seeds=list(RAND_SEEDS), leaked=list(LEAKED),
                    gates=dict(A=not failA, B=not failB, C=med_rho <= -0.30, D=not failD, E=not failE,
                               median_rho=med_rho, failA=failA, failB=failB, failD=failD, failE=failE),
-                   rows=rows, summary=summ, margin_clean12=m, verdict=verdict),
+                   rows=rows, summary=summ, margin_clean12=m, verdict=verdict, degenerate=degenerate),
               open(OUT, "w"), indent=1)
     print("wrote", OUT)
 
