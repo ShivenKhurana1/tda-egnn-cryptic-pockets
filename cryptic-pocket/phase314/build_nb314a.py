@@ -3,7 +3,7 @@
 Conservation was never used in this project; CryptoSite (Cimermancic et al. 2016) found it among the most useful cryptic-site features,
 and every current input (four language models, topology) only sees it implicitly.
 MSA: MMseqs2 search of the graph's own sequence (one-hot order, so features align with nodes by construction) against UniRef50
-(UniProt current release, streamed into the database), sensitivity 7.5, e < 1e-3, up to 2000 hits, query included as row 0.
+(UniProt release 2026_03, pinned by Phase 418, streamed into the database), sensitivity 7.5, e < 1e-3, up to 2000 hits, query included as row 0.
 Per residue, 27 features: 20 Henikoff-weighted amino-acid frequencies; normalised Shannon entropy; Jensen-Shannon divergence against
 the BLOSUM62 background, gap-penalised (Capra & Singh 2007); the same averaged over a +-3 window (0.5 own + 0.5 window); weighted gap
 fraction; log1p(hits covering the column); frequency of the wild-type residue; log1p(total hits) per chain.
@@ -44,6 +44,24 @@ r'''MMD = TMP / "mm"; MMD.mkdir(exist_ok=True)
 subprocess.run(f"wget -q https://github.com/soedinglab/MMseqs2/releases/download/20-ae60e/mmseqs-linux-avx2.tar.gz -O {MMD}/m.tgz && tar xzf {MMD}/m.tgz -C {MMD}", shell=True, check=True)
 MM = str(MMD / "mmseqs/bin/mmseqs"); print(subprocess.run([MM, "version"], capture_output=True, text=True).stdout)
 URL = "https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/uniref50.fasta.gz"
+# Phase 418: UniRef50 is a rolling release. It has no revision parameter and no published hash of the file as it
+# was used, so this is a version assertion, not a content pin. The constants are the release Phase 314a actually
+# ran against, derived from phase314/conservation_stats.json's uniref50_n and matched against UniProt's own
+# archived release note. The live URL always serves whatever is current, so when the source has moved this gate
+# fails instead of letting a different release pass as the same one. An exact rerun would need
+# previous_releases/release-2026_03/uniref/uniref2026_03.tar.gz (136 GB); the standalone FASTA is not archived.
+UNIREF_RELEASE = "2026_03"
+UNIREF_CLUSTERS = 38840027
+import re as _re418
+def _note418(u):
+    t = subprocess.run(["curl", "-sfL", "--max-time", "60", u], capture_output=True, text=True).stdout
+    a = _re418.search(r"Release:\s*([0-9]{4}_[0-9]{2})", t); b = _re418.search(r"Number of clusters:\s*([0-9,]+)", t)
+    return (a.group(1) if a else None), (int(b.group(1).replace(",", "")) if b else None)
+_ar, _ac = _note418("https://ftp.uniprot.org/pub/databases/uniprot/previous_releases/release-" + UNIREF_RELEASE + "/uniref/uniref50.release_note")
+assert (_ar, _ac) == (UNIREF_RELEASE, UNIREF_CLUSTERS), f"archived note for {UNIREF_RELEASE} reads {_ar}/{_ac}, recorded {UNIREF_CLUSTERS}"
+_lr, _lc = _note418("https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/uniref50.release_note")
+assert _lr == UNIREF_RELEASE, f"UniRef50 has moved: the live URL serves {_lr} ({_lc} clusters), Phase 314a used {UNIREF_RELEASE} ({UNIREF_CLUSTERS}). The published conservation features cannot be reproduced from the live URL."
+print(f"UniRef50 release gate: live {_lr} == recorded {UNIREF_RELEASE}, {_lc:,} clusters", flush=True)
 DB = TMP / "db"; DB.mkdir(exist_ok=True); t = time.time()
 # stream: download | gunzip | short headers | createdb stdin (no 8.8 GB file and no long headers on disk)
 r = subprocess.run(f"set -o pipefail; curl -sfL {URL} | gunzip -c | awk '/^>/{{print \">u\" (++n); next}} {{print}}' | {MM} createdb stdin {DB}/u50 -v 1",
@@ -53,6 +71,7 @@ if r.returncode != 0 or not (DB / "u50.dbtype").exists():
     for p in DB.glob("u50*"): p.unlink()
     subprocess.run(f"curl -sfL {URL} -o {TMP}/u50.fasta.gz && {MM} createdb {TMP}/u50.fasta.gz {DB}/u50 -v 1 && rm {TMP}/u50.fasta.gz", shell=True, check=True)
 n_db = int(subprocess.run(f"wc -l < {DB}/u50.index", shell=True, capture_output=True, text=True).stdout)
+assert n_db == UNIREF_CLUSTERS, f"the database has {n_db} entries, release {UNIREF_RELEASE} has {UNIREF_CLUSTERS} clusters"
 print(f"UniRef50 database: {n_db:,} sequences [{(time.time()-t)/60:.1f}m]", flush=True)
 print(subprocess.run("df -h /kaggle/tmp; free -g", shell=True, capture_output=True, text=True).stdout)
 t = time.time()

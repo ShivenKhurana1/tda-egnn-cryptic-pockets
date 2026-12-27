@@ -1,0 +1,76 @@
+{
+ "archived_notes": {
+  "2024_01": {
+   "clusters": 63849054,
+   "release": "2024_01"
+  },
+  "2024_02": {
+   "clusters": 64363428,
+   "release": "2024_02"
+  },
+  "2024_03": {
+   "clusters": 65672468,
+   "release": "2024_03"
+  },
+  "2024_04": {
+   "clusters": 66075574,
+   "release": "2024_04"
+  },
+  "2024_05": {
+   "clusters": 66527032,
+   "release": "2024_05"
+  },
+  "2024_06": {
+   "clusters": 68360540,
+   "release": "2024_06"
+  },
+  "2025_01": {
+   "clusters": 69290910,
+   "release": "2025_01"
+  },
+  "2025_02": {
+   "clusters": 69488478,
+   "release": "2025_02"
+  },
+  "2025_03": {
+   "clusters": 70198728,
+   "release": "2025_03"
+  },
+  "2025_04": {
+   "clusters": 58875981,
+   "release": "2025_04"
+  },
+  "2026_01": {
+   "clusters": 60315044,
+   "release": "2026_01"
+  },
+  "2026_02": {
+   "clusters": 38794121,
+   "release": null
+  },
+  "2026_03": {
+   "clusters": 38840027,
+   "release": "2026_03"
+  },
+  "2026_04": {
+   "clusters": null,
+   "release": null
+  }
+ },
+ "biolip_has_upstream_identity": false,
+ "biolip_live": {
+  "content_length": 85488475,
+  "last_modified": "Fri, 25 Dec 2026 04:27:16 GMT"
+ },
+ "biolip_recorded": {
+  "chains": 389275,
+  "rows": 813433
+ },
+ "uniref50_live": {
+  "clusters": 41243524,
+  "release": "2026_04"
+ },
+ "uniref50_moved": true,
+ "uniref50_recorded_n": 38840027,
+ "uniref50_release": "2026_03"
+}

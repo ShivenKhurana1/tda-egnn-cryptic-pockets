@@ -53,6 +53,8 @@ assert nq == len(json.load(open(IN / "chains342.json"))), f"foldseek read {nq} o
 code("""
 # BioLiP: every ligand-binding site in the PDB, with the receptor sequence and the site residues renumbered from 1
 t0 = time.time()
+# Phase 418: identify the file in this run's own log, since BioLiP offers no version string of any kind
+sh("curl -sfLI --max-time 60 https://zhanggroup.org/BioLiP/download/BioLiP.txt.gz | grep -iE 'content-length|last-modified' || true")
 sh("cd /kaggle/temp && wget -q https://zhanggroup.org/BioLiP/download/BioLiP.txt.gz")
 SITES, SEQ = {}, {}
 n = 0
@@ -69,6 +71,14 @@ with gzip.open("/kaggle/temp/BioLiP.txt.gz", "rt", errors="ignore") as f:
         SEQ.setdefault(key, c[20])
         n += 1
 print(f"BioLiP rows kept {n}, chains with a small-molecule site {len(SITES)}, {time.time() - t0:.0f}s")
+# Phase 418: BioLiP publishes no release number, no dated snapshot and no archive, so the counts its own parse
+# produces are the only identity this source admits -- which means this gate can only fire after the download,
+# not before it. These are what Phase 342a ran against, from phase342/p342a_retrieval.log and
+# phase342/phase342a_stats.json. A drift fails here rather than passing as the same database.
+BIOLIP_ROWS = 813433
+BIOLIP_CHAINS = 389275
+assert (n, len(SITES)) == (BIOLIP_ROWS, BIOLIP_CHAINS), f"BioLiP has moved: this file gives {n} rows over {len(SITES)} chains, Phase 342a used {BIOLIP_ROWS} over {BIOLIP_CHAINS}. The published retrieval votes cannot be reproduced from the live URL."
+print(f"BioLiP identity gate: {n} rows, {len(SITES)} chains, both as recorded", flush=True)
 UNI = {}
 with gzip.open("/kaggle/temp/BioLiP.txt.gz", "rt", errors="ignore") as f:
     for line in f:
