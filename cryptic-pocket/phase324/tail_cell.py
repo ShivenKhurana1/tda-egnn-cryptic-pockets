@@ -10,6 +10,13 @@ assets = dict(topo_names_kept=list(blob["topo_names"]), topo_mean=np.asarray(blo
               model=dict(cls="LocalizingEGNN", h=128, L=4, dr=0.1, plm_dim=1280, plm2_dim=1024, plm4_dim=1280, use_loc_head=True),
               plms=dict(esm3b="facebook/esm2_t36_3B_UR50D", esm650="facebook/esm2_t33_650M_UR50D", prott5="Rostlab/prot_t5_xl_half_uniref50-enc",
                         saprot="westlake-repl/SaProt_650M_PDB"),
+              # Phase 407: the ids above are mutable branches. These are the commits the deployed weights come
+              # from, surveyed in phase407/out/phase407_survey.json. Both facebook ids now redirect to biohub;
+              # the redirect carries the revision, so the ids are recorded unchanged.
+              plm_revisions=dict(esm3b="476b639933c8baad5ad09a60ac1a87f987b656fc",
+                                 esm650="08e4846e537177426273712802403f7ba8261b6c",
+                                 prott5="94a6abc029ae13029317b140b7424e012bf8dfbf",
+                                 saprot="6f7468fdd0cdffe7e780bd4f57fa291df6b01867"),
               protocol="Phase 310: stack3 fine-tuned from the Phase 266b checkpoints on 700 CryptoBench train chains, early stopping on val PR "
                        "(patience 8, max 40 epochs); deployed inference = mean over apo chain, ligand-free PDB siblings and AlphaFold DB model, "
                        "then over the 8 seeds (Phase 322e)")

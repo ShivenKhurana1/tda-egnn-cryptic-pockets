@@ -115,7 +115,8 @@ SEQ = {d.cb_key: APO[d.cb_key]["seq"] for d in G}
 SA = {d.cb_key: "".join(a + b for a, b in zip(APO[d.cb_key]["seq"], APO[d.cb_key]["tdi"])) for d in G}
 
 def esm_like(name, strings, slice_two):      # ESM2-650M and SaProt: embed.esm650 / embed.saprot with the model kept loaded
-    tok = AutoTokenizer.from_pretrained(name); m = EsmModel.from_pretrained(name, add_pooling_layer=False).to(DEV).eval()
+    HF_REV = dict([("facebook/esm2_t33_650M_UR50D", "08e4846e537177426273712802403f7ba8261b6c"), ("facebook/esm2_t36_3B_UR50D", "476b639933c8baad5ad09a60ac1a87f987b656fc"), ("westlake-repl/SaProt_650M_PDB", "6f7468fdd0cdffe7e780bd4f57fa291df6b01867"), ("Rostlab/prot_t5_xl_half_uniref50-enc", "94a6abc029ae13029317b140b7424e012bf8dfbf"), ("Rostlab/ProstT5", "d7d097d5bf9a993ab8f68488b4681d6ca70db9e5"), ("ElnaggarLab/ankh-large", "74b371dbfa3ee0a05d32ae74df0c2e0b82d6b9a6")])   # Phase 407: HuggingFace repositories are mutable; pin the commit, not the branch
+    tok = AutoTokenizer.from_pretrained(name, revision=HF_REV[name]); m = EsmModel.from_pretrained(name, revision=HF_REV[name], add_pooling_layer=False).to(DEV).eval()
     res = {}
     with torch.no_grad():
         for i, (k, s_) in enumerate(strings.items(), 1):
@@ -133,8 +134,9 @@ def esm_like(name, strings, slice_two):      # ESM2-650M and SaProt: embed.esm65
     del m; return res
 
 def t5_all(name, strings):                   # ProtT5: embed.prott5 with the model kept loaded
-    tok = T5Tokenizer.from_pretrained(name, do_lower_case=False)
-    m = T5EncoderModel.from_pretrained(name, torch_dtype=torch.float16 if DEV.type == "cuda" else torch.float32).to(DEV).eval()
+    HF_REV = dict([("facebook/esm2_t33_650M_UR50D", "08e4846e537177426273712802403f7ba8261b6c"), ("facebook/esm2_t36_3B_UR50D", "476b639933c8baad5ad09a60ac1a87f987b656fc"), ("westlake-repl/SaProt_650M_PDB", "6f7468fdd0cdffe7e780bd4f57fa291df6b01867"), ("Rostlab/prot_t5_xl_half_uniref50-enc", "94a6abc029ae13029317b140b7424e012bf8dfbf"), ("Rostlab/ProstT5", "d7d097d5bf9a993ab8f68488b4681d6ca70db9e5"), ("ElnaggarLab/ankh-large", "74b371dbfa3ee0a05d32ae74df0c2e0b82d6b9a6")])   # Phase 407: HuggingFace repositories are mutable; pin the commit, not the branch
+    tok = T5Tokenizer.from_pretrained(name, revision=HF_REV[name], do_lower_case=False)
+    m = T5EncoderModel.from_pretrained(name, revision=HF_REV[name], torch_dtype=torch.float16 if DEV.type == "cuda" else torch.float32).to(DEV).eval()
                                                    # embed.prott5 takes fp16 on a GPU and fp32 on CPU; match it or the check below fails
     res = {}
     with torch.no_grad():

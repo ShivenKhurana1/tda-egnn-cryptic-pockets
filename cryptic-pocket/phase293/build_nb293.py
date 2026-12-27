@@ -57,11 +57,13 @@ print("sequences attached; longest", max(len(d.seq) for d in dataset))
 from transformers import AutoTokenizer, EsmModel
 from peft import LoraConfig, get_peft_model, get_peft_model_state_dict, set_peft_model_state_dict
 PLM_NAME = "facebook/esm2_t33_650M_UR50D"; PLM_DIM = 1280; CHUNK = 1000
-tok = AutoTokenizer.from_pretrained(PLM_NAME)
+HF_REV = dict([("facebook/esm2_t33_650M_UR50D", "08e4846e537177426273712802403f7ba8261b6c"), ("facebook/esm2_t36_3B_UR50D", "476b639933c8baad5ad09a60ac1a87f987b656fc"), ("westlake-repl/SaProt_650M_PDB", "6f7468fdd0cdffe7e780bd4f57fa291df6b01867"), ("Rostlab/prot_t5_xl_half_uniref50-enc", "94a6abc029ae13029317b140b7424e012bf8dfbf"), ("Rostlab/ProstT5", "d7d097d5bf9a993ab8f68488b4681d6ca70db9e5"), ("ElnaggarLab/ankh-large", "74b371dbfa3ee0a05d32ae74df0c2e0b82d6b9a6")])   # Phase 407: HuggingFace repositories are mutable; pin the commit, not the branch
+tok = AutoTokenizer.from_pretrained(PLM_NAME, revision=HF_REV[PLM_NAME])
 _t = tok("MKTAYIAK", return_tensors="pt")["input_ids"]; assert _t.shape[1] == 8 + 2, _t     # one token per residue + BOS/EOS
 
 def load_plm(lora):
-    m = EsmModel.from_pretrained(PLM_NAME, add_pooling_layer=False).to(DEVICE)
+    HF_REV = dict([("facebook/esm2_t33_650M_UR50D", "08e4846e537177426273712802403f7ba8261b6c"), ("facebook/esm2_t36_3B_UR50D", "476b639933c8baad5ad09a60ac1a87f987b656fc"), ("westlake-repl/SaProt_650M_PDB", "6f7468fdd0cdffe7e780bd4f57fa291df6b01867"), ("Rostlab/prot_t5_xl_half_uniref50-enc", "94a6abc029ae13029317b140b7424e012bf8dfbf"), ("Rostlab/ProstT5", "d7d097d5bf9a993ab8f68488b4681d6ca70db9e5"), ("ElnaggarLab/ankh-large", "74b371dbfa3ee0a05d32ae74df0c2e0b82d6b9a6")])   # Phase 407: HuggingFace repositories are mutable; pin the commit, not the branch
+    m = EsmModel.from_pretrained(PLM_NAME, revision=HF_REV[PLM_NAME], add_pooling_layer=False).to(DEVICE)
     if lora:
         m.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})      # activations of 16 seqs x 33 layers
         m = get_peft_model(m, LoraConfig(r=8, lora_alpha=16, lora_dropout=0.05, target_modules=["query", "key", "value"], bias="none"))

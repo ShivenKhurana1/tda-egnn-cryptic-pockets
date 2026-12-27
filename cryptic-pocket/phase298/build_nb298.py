@@ -31,8 +31,9 @@ i = find("ProtT5 embeddings for")
 setsrc(i, src(i) + r'''
 
 # ---- Ankh-large ----
-ankh_tok = AutoTokenizer.from_pretrained("ElnaggarLab/ankh-large")
-ankh = T5EncoderModel.from_pretrained("ElnaggarLab/ankh-large").to(DEVICE).eval()
+HF_REV = dict([("facebook/esm2_t33_650M_UR50D", "08e4846e537177426273712802403f7ba8261b6c"), ("facebook/esm2_t36_3B_UR50D", "476b639933c8baad5ad09a60ac1a87f987b656fc"), ("westlake-repl/SaProt_650M_PDB", "6f7468fdd0cdffe7e780bd4f57fa291df6b01867"), ("Rostlab/prot_t5_xl_half_uniref50-enc", "94a6abc029ae13029317b140b7424e012bf8dfbf"), ("Rostlab/ProstT5", "d7d097d5bf9a993ab8f68488b4681d6ca70db9e5"), ("ElnaggarLab/ankh-large", "74b371dbfa3ee0a05d32ae74df0c2e0b82d6b9a6")])   # Phase 407: HuggingFace repositories are mutable; pin the commit, not the branch
+ankh_tok = AutoTokenizer.from_pretrained("ElnaggarLab/ankh-large", revision=HF_REV["ElnaggarLab/ankh-large"])
+ankh = T5EncoderModel.from_pretrained("ElnaggarLab/ankh-large", revision=HF_REV["ElnaggarLab/ankh-large"]).to(DEVICE).eval()
 A_IDS = {c: ankh_tok.convert_tokens_to_ids(c) for c in "ACDEFGHIKLMNPQRSTVWY"}; assert ankh_tok.unk_token_id not in A_IDS.values()
 @torch.no_grad()
 def ankh_embed(seq):
@@ -87,8 +88,9 @@ for d in dataset:
                     if seq[i_] == aa[j_]: tdi[i_] = t3[j_].lower()
     d.sa_seq = "".join(x + y for x, y in zip(seq, tdi)); n_hash += tdi.count("#"); n_res += len(seq)
 print(f"3Di: {n_exact}/{len(dataset)} chains exact, residues without structure token {n_hash}/{n_res}")
-sap_tok = AutoTokenizer.from_pretrained("westlake-repl/SaProt_650M_PDB")
-sap = EsmModel.from_pretrained("westlake-repl/SaProt_650M_PDB", add_pooling_layer=False).to(DEVICE).eval()
+HF_REV = dict([("facebook/esm2_t33_650M_UR50D", "08e4846e537177426273712802403f7ba8261b6c"), ("facebook/esm2_t36_3B_UR50D", "476b639933c8baad5ad09a60ac1a87f987b656fc"), ("westlake-repl/SaProt_650M_PDB", "6f7468fdd0cdffe7e780bd4f57fa291df6b01867"), ("Rostlab/prot_t5_xl_half_uniref50-enc", "94a6abc029ae13029317b140b7424e012bf8dfbf"), ("Rostlab/ProstT5", "d7d097d5bf9a993ab8f68488b4681d6ca70db9e5"), ("ElnaggarLab/ankh-large", "74b371dbfa3ee0a05d32ae74df0c2e0b82d6b9a6")])   # Phase 407: HuggingFace repositories are mutable; pin the commit, not the branch
+sap_tok = AutoTokenizer.from_pretrained("westlake-repl/SaProt_650M_PDB", revision=HF_REV["westlake-repl/SaProt_650M_PDB"])
+sap = EsmModel.from_pretrained("westlake-repl/SaProt_650M_PDB", revision=HF_REV["westlake-repl/SaProt_650M_PDB"], add_pooling_layer=False).to(DEVICE).eval()
 @torch.no_grad()
 def saprot_embed(sa):
     L = len(sa) // 2; n = -(-L // CHUNK); size = -(-L // n); outs = []

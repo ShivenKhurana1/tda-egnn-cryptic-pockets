@@ -28,8 +28,9 @@ cells[0]["source"] = "# Phase 307 - ProstT5 (3Di and amino-acid views) as frozen
 i = find("# ---- Ankh-large ----"); s = src(i)
 a, b = s.index("# ---- Ankh-large ----"), s.index("# ---- Foldseek 3Di + SaProt ----"); s = s[:a] + s[b:]
 s = s[:s.index("# ---- holo state")] + r'''# ---- ProstT5: 3Di view and amino-acid view ----
-pt_tok = T5Tokenizer.from_pretrained("Rostlab/ProstT5", do_lower_case=False); PV = pt_tok.get_vocab()
-pt = T5EncoderModel.from_pretrained("Rostlab/ProstT5", torch_dtype=torch.float16).to(DEVICE).eval()
+HF_REV = dict([("facebook/esm2_t33_650M_UR50D", "08e4846e537177426273712802403f7ba8261b6c"), ("facebook/esm2_t36_3B_UR50D", "476b639933c8baad5ad09a60ac1a87f987b656fc"), ("westlake-repl/SaProt_650M_PDB", "6f7468fdd0cdffe7e780bd4f57fa291df6b01867"), ("Rostlab/prot_t5_xl_half_uniref50-enc", "94a6abc029ae13029317b140b7424e012bf8dfbf"), ("Rostlab/ProstT5", "d7d097d5bf9a993ab8f68488b4681d6ca70db9e5"), ("ElnaggarLab/ankh-large", "74b371dbfa3ee0a05d32ae74df0c2e0b82d6b9a6")])   # Phase 407: HuggingFace repositories are mutable; pin the commit, not the branch
+pt_tok = T5Tokenizer.from_pretrained("Rostlab/ProstT5", revision=HF_REV["Rostlab/ProstT5"], do_lower_case=False); PV = pt_tok.get_vocab()
+pt = T5EncoderModel.from_pretrained("Rostlab/ProstT5", revision=HF_REV["Rostlab/ProstT5"], torch_dtype=torch.float16).to(DEVICE).eval()
 LET = "ACDEFGHIKLMNPQRSTVWY"
 PID_AA = {c: PV["▁" + c] for c in LET}; PID_3D = {c: PV[c] for c in LET.lower()}
 assert pt_tok.unk_token_id not in PID_AA.values() and pt_tok.unk_token_id not in PID_3D.values()
