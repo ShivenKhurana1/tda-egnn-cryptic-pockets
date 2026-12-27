@@ -33,7 +33,19 @@ DEPTHS = (1, 3)
 ADOPTED = ("grow", 30, 12.0, 3)
 CELLS = {"b55_l3_m9_s4": (55, 3.0, 9, 4), "b55_l3_m10_s4": (55, 3.0, 10, 4)}
 PRIMARY = "b55_l3_m9_s4"            # the budget-matched cell (27 residues vs the adopted 26.698684)
-SPH_CAP = 64                        # G4: the most buried spheres kept per cavity (median 10, p90 31)
+# G4's budget, set by measurement, not guesswork. The dense [P,S,S,H] message tensor makes the
+# pre-registered cap=64, h=64, 20 epochs, 2 seeds grid cost 2.60 s per chain-step -- 176 hours for the two
+# cells. Measured alternatives (34 cavities/chain, 2 threads, per chain-step and for the whole grid):
+#     cap 64 h 64 ep 20 x2 seeds  2603.8 ms   175.9 h
+#     cap 32 h 64 ep 20 x2 seeds   629.4 ms    42.5 h
+#     cap 24 h 48 ep 12 x1 seed     77.0 ms     1.56 h
+#     cap 24 h 32 ep 12 x1 seed     45.3 ms     0.92 h   <- chosen
+#     cap 16 h 32 ep 12 x1 seed     23.3 ms     0.47 h
+# Recorded, not hidden, as Phase 410 recorded dropping K=240 after its own timing probe. The cap sits above
+# the median cavity (10 spheres) and truncates the top decile (p90 31); the discarded spheres still reach the
+# head through the geometric globals, which carry nsph and the radius and buriedness statistics in full.
+SPH_CAP = 24                        # G4: the most buried spheres kept per cavity (median 10, p90 31)
+H_G4, EPOCHS_G4, SEEDS_G4 = 32, 12, (0,)
 RAND_SEEDS = (4190, 4191, 4192, 4193, 4194)
 torch.set_num_threads(4)
 
@@ -128,7 +140,7 @@ def geo_feats(r, pk, A):
 class SphereNet(nn.Module):
     """G4: three E(3)-invariant message-passing layers over a cavity's alpha spheres, then mean+max."""
 
-    def __init__(self, din=3, dg=len(GEO), h=64):
+    def __init__(self, din=3, dg=len(GEO), h=H_G4):
         super().__init__()
         self.inp = nn.Sequential(nn.Linear(din, h), nn.SiLU())
         self.msg = nn.ModuleList([nn.Sequential(nn.Linear(2 * h + 2, h), nn.SiLU(), nn.Linear(h, h))
@@ -216,6 +228,7 @@ ATOMS = {r["key"]: np.vstack([np.asarray(a, np.float64) for a in r["per"]]) for 
 
 OUT = {"config": dict(cells={k: list(v) for k, v in CELLS.items()}, primary=PRIMARY, cut=CUT,
                       folds=FOLDS, epochs=EPOCHS, seeds=list(SEEDS), sph_cap=SPH_CAP,
+                      g4=dict(h=H_G4, epochs=EPOCHS_G4, seeds=list(SEEDS_G4)),
                       geo=list(GEO), n_prob_scalars=len(FEATS), adopted=list(ADOPTED)),
        "n": {k: len(v) for k, v in POP.items()}, "gates": {}, "arms": {}, "paired": {}}
 
@@ -340,6 +353,8 @@ def train_arm(cell, kind):
     hits = [[bool(j["dcc"] <= CUT) for j in e["J"]] for e in cv]
     groups = np.arange(len(cv))
     gk = GroupKFold(n_splits=FOLDS)
+    EP = EPOCHS_G4 if kind == "G4" else EPOCHS      # see the measured timing table at the top
+    SD = SEEDS_G4 if kind == "G4" else SEEDS
     oof = [None] * len(cv)
     ext = {nm: [np.zeros(len(e["pk"]), np.float64) for e in DATA[cell][nm]]
            for nm in POP if nm != "cv"}
@@ -351,13 +366,13 @@ def train_arm(cell, kind):
         per_seed_va = [np.zeros(len(cv[i]["pk"])) for i in va]
         per_seed_ext = {nm: [np.zeros(len(e["pk"])) for e in DATA[cell][nm]]
                         for nm in POP if nm != "cv"}
-        for seed in SEEDS:
+        for seed in SD:
             torch.manual_seed(seed); rng = np.random.RandomState(1000 * seed + nmod)
             net = (SphereNet() if kind == "G4" else
                    ScalarNet(len(GEO) + (len(FEATS) if kind == "G3" else 0)))
             opt = torch.optim.AdamW(net.parameters(), lr=2e-3, weight_decay=1e-4)
             use = [i for i in tr if len(cv[i]["pk"]) and any(hits[i])]
-            for ep in range(EPOCHS):
+            for ep in range(EP):
                 rng.shuffle(use)
                 net.train()
                 for i in use:
@@ -381,7 +396,7 @@ def train_arm(cell, kind):
                     gl = torch.as_tensor((feat_of(e, kind) - mu) / sd)
                     s = net(*(list(map(torch.as_tensor, sphere_tensors(e["pk"]))) + [gl])) \
                         if kind == "G4" else net(gl)
-                    per_seed_va[k] += s.numpy() / len(SEEDS)
+                    per_seed_va[k] += s.numpy() / len(SD)
                 for nm in ext:
                     for k, e in enumerate(DATA[cell][nm]):
                         if not len(e["pk"]):
@@ -389,7 +404,7 @@ def train_arm(cell, kind):
                         gl = torch.as_tensor((feat_of(e, kind) - mu) / sd)
                         s = net(*(list(map(torch.as_tensor, sphere_tensors(e["pk"]))) + [gl])) \
                             if kind == "G4" else net(gl)
-                        per_seed_ext[nm][k] += s.numpy() / len(SEEDS)
+                        per_seed_ext[nm][k] += s.numpy() / len(SD)
             del net, opt
         for k, i in enumerate(va):
             oof[i] = per_seed_va[k]

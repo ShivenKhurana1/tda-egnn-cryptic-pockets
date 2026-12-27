@@ -34,7 +34,7 @@ ADOPTED = ("grow", 30, 12.0, 3)
 CELLS = {"b55_l3_m9_s4": (55, 3.0, 9, 4), "b55_l3_m10_s4": (55, 3.0, 10, 4)}
 PRIMARY = "b55_l3_m9_s4"
 SPH_CAP = 64
-torch.set_num_threads(2)            # the full sweep is running alongside; do not starve it
+torch.set_num_threads(4)
 
 
 def _lift(path, head, tail):
@@ -64,7 +64,8 @@ GEO = ("nsph", "log_nsph", "rad_mean", "rad_max", "rad_min", "rad_std", "bury_me
 
 # the cavity build, the features, the nets and the whole training path, lifted verbatim from scorer419.py
 _g = dict(np=np, torch=torch, nn=nn, GEO=GEO, FEATS=FEATS, CUT=CUT, FOLDS=FOLDS, EPOCHS=EPOCHS,
-          SEEDS=SEEDS, SPH_CAP=SPH_CAP, GroupKFold=GroupKFold, cluster=cluster, judge=judge)
+          SEEDS=SEEDS, SPH_CAP=SPH_CAP, GroupKFold=GroupKFold, cluster=cluster, judge=judge,
+          measure=measure, by_stack=by_stack, pockets=pockets, ADOPTED=ADOPTED)
 _a = _lift("phase419/scorer419.py", "def build(r, cfg, sph):", "\n\n# ================")
 _b = _lift("phase419/scorer419.py", "def feat_of(e, kind):", "\n\n# ================")
 exec(compile(_a, "scorer419.py::build+feats+nets", "exec"), _g)            # noqa: S102

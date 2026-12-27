@@ -130,3 +130,30 @@ Two consequences, both applied to the script before it ran:
 
 The rest of §0's argument is unaffected: the alpha-sphere **radii** are computed by `spheres()` and discarded by
 `cavities()`, and no scorer has ever seen them. That, not the sphere count, is what G2–G4 test.
+
+---
+
+## Second amendment — G4's budget, cut on a measurement
+
+§1 fixed G4 at 64 spheres per cavity and the shared 20 epochs × 2 seeds. That grid was **infeasible, and I
+found out by running it rather than by estimating**: the sweep sat in G4 for 21 minutes with no output, and a
+timing probe then put one chain-step at 2.60 s — **176 hours** for the two cells. The dense `[P, S, S, H]`
+message tensor scales as S²H², which the pre-registration did not account for.
+
+| cap | h | epochs × seeds | ms / chain-step | grid |
+|---|---|---|---|---|
+| 64 | 64 | 20 × 2 | 2603.8 | 175.9 h |
+| 32 | 64 | 20 × 2 | 629.4 | 42.5 h |
+| 24 | 48 | 12 × 1 | 77.0 | 1.56 h |
+| **24** | **32** | **12 × 1** | **45.3** | **0.92 h** |
+| 16 | 32 | 12 × 1 | 23.3 | 0.47 h |
+
+**G4 now runs at cap 24, h 32, 12 epochs, one seed.** The cap sits above the median cavity (10 spheres) and
+truncates the top decile (p90 31); the discarded spheres still reach the head through the geometric globals,
+which carry `nsph` and the radius and buriedness statistics in full. G0–G3 are untouched — same cap-independent
+features, same 20 epochs, same two seeds — so the arm the phase exists to test is unchanged.
+
+This weakens G4 and therefore weakens **Y4**: a G4 that fails to beat G3 at this budget has not been shown to
+fail at the pre-registered one. The verdict will be reported with that limit attached rather than as a clean
+refutation. Recorded here, before G4 ran, in the same spirit as Phase 410 recording that it dropped K=240 after
+its own timing probe.
