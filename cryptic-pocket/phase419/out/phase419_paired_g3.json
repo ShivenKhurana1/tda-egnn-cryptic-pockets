@@ -1,0 +1,215 @@
+{
+ "cells": {
+  "b55_l3_m10_s4": {
+   "G0_vs_adopted_POSTHOC": {
+    "clean37": {
+     "gained": 1,
+     "lost": 3,
+     "n_discordant": 4,
+     "p": 0.625
+    },
+    "cv": {
+     "gained": 63,
+     "lost": 62,
+     "n_discordant": 125,
+     "p": 1.0
+    },
+    "strict114": {
+     "gained": 5,
+     "lost": 9,
+     "n_discordant": 14,
+     "p": 0.4239501953125
+    },
+    "testother166": {
+     "gained": 10,
+     "lost": 11,
+     "n_discordant": 21,
+     "p": 1.0
+    }
+   },
+   "s3": {
+    "clean37": {
+     "G0": 0.5675675675675675,
+     "G3": 0.5675675675675675,
+     "adopted": 0.6216216216216216
+    },
+    "cv": {
+     "G0": 0.6960526315789474,
+     "G3": 0.6723684210526316,
+     "adopted": 0.6947368421052632
+    },
+    "strict114": {
+     "G0": 0.6578947368421053,
+     "G3": 0.6403508771929824,
+     "adopted": 0.6929824561403509
+    },
+    "testother166": {
+     "G0": 0.7710843373493976,
+     "G3": 0.7349397590361446,
+     "adopted": 0.7771084337349398
+    }
+   },
+   "seconds": 596.6001389026642,
+   "vs_G0_POSTHOC": {
+    "clean37": {
+     "gained": 0,
+     "lost": 0,
+     "n_discordant": 0,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 26,
+     "lost": 44,
+     "n_discordant": 70,
+     "p": 0.04139142867391546
+    },
+    "strict114": {
+     "gained": 2,
+     "lost": 4,
+     "n_discordant": 6,
+     "p": 0.6875
+    },
+    "testother166": {
+     "gained": 2,
+     "lost": 8,
+     "n_discordant": 10,
+     "p": 0.109375
+    }
+   },
+   "vs_adopted_PREREGISTERED": {
+    "clean37": {
+     "gained": 1,
+     "lost": 3,
+     "n_discordant": 4,
+     "p": 0.625
+    },
+    "cv": {
+     "gained": 61,
+     "lost": 78,
+     "n_discordant": 139,
+     "p": 0.17453244937059034
+    },
+    "strict114": {
+     "gained": 7,
+     "lost": 13,
+     "n_discordant": 20,
+     "p": 0.26317596435546875
+    },
+    "testother166": {
+     "gained": 6,
+     "lost": 13,
+     "n_discordant": 19,
+     "p": 0.1670684814453125
+    }
+   }
+  },
+  "b55_l3_m9_s4": {
+   "G0_vs_adopted_POSTHOC": {
+    "clean37": {
+     "gained": 1,
+     "lost": 3,
+     "n_discordant": 4,
+     "p": 0.625
+    },
+    "cv": {
+     "gained": 67,
+     "lost": 62,
+     "n_discordant": 129,
+     "p": 0.724854366971759
+    },
+    "strict114": {
+     "gained": 5,
+     "lost": 11,
+     "n_discordant": 16,
+     "p": 0.210113525390625
+    },
+    "testother166": {
+     "gained": 10,
+     "lost": 10,
+     "n_discordant": 20,
+     "p": 1.0
+    }
+   },
+   "s3": {
+    "clean37": {
+     "G0": 0.5675675675675675,
+     "G3": 0.6216216216216216,
+     "adopted": 0.6216216216216216
+    },
+    "cv": {
+     "G0": 0.7013157894736842,
+     "G3": 0.6736842105263158,
+     "adopted": 0.6947368421052632
+    },
+    "strict114": {
+     "G0": 0.6403508771929824,
+     "G3": 0.6754385964912281,
+     "adopted": 0.6929824561403509
+    },
+    "testother166": {
+     "G0": 0.7771084337349398,
+     "G3": 0.7409638554216867,
+     "adopted": 0.7771084337349398
+    }
+   },
+   "seconds": 327.4881372451782,
+   "vs_G0_POSTHOC": {
+    "clean37": {
+     "gained": 2,
+     "lost": 0,
+     "n_discordant": 2,
+     "p": 0.5
+    },
+    "cv": {
+     "gained": 19,
+     "lost": 40,
+     "n_discordant": 59,
+     "p": 0.008641499683281734
+    },
+    "strict114": {
+     "gained": 6,
+     "lost": 2,
+     "n_discordant": 8,
+     "p": 0.2890625
+    },
+    "testother166": {
+     "gained": 3,
+     "lost": 9,
+     "n_discordant": 12,
+     "p": 0.14599609375
+    }
+   },
+   "vs_adopted_PREREGISTERED": {
+    "clean37": {
+     "gained": 3,
+     "lost": 3,
+     "n_discordant": 6,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 66,
+     "lost": 82,
+     "n_discordant": 148,
+     "p": 0.2174455477829045
+    },
+    "strict114": {
+     "gained": 10,
+     "lost": 12,
+     "n_discordant": 22,
+     "p": 0.8318119049072266
+    },
+    "testother166": {
+     "gained": 7,
+     "lost": 13,
+     "n_discordant": 20,
+     "p": 0.26317596435546875
+    }
+   }
+  }
+ },
+ "declared": "prereg419.md section 3 condition 2 (paired vs the adopted configuration) is pre-registered. The per-population breakdown against G0 on the same cavities is POST-HOC: it tests a pattern read off the point estimates after seeing them.",
+ "gates": {
+  "all_passed": true,
+  "failures": []
+ }
+}
