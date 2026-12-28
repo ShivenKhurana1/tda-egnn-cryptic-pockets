@@ -1,0 +1,15 @@
+{
+ "id": "blackpearls1/phase425a-boltz-probe",
+ "title": "phase425a boltz probe",
+ "code_file": "phase425a_boltz_probe.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "machine_shape": "NvidiaTeslaT4",
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": []
+}
