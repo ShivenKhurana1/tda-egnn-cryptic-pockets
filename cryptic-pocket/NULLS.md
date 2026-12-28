@@ -1043,3 +1043,16 @@ the 29 contaminated — no curation, no new labels, ~5.6 GPU-hours at the n^1.5 
 runs — with the minimum detectable effect computed *before* the spend, since 21-vs-29 may not carry it.
 36 of the 52 are preformed, so it is a contamination contrast and must never be reported as a
 cryptic-pocket result. Nothing adopted; the shipped pipeline is unchanged.
+
+> **[Retracted by scope426.md section 13, the power calculation it required]** The 52-chain run **cannot
+> carry the comparison and should not be bought**. MDE on the pre-registered outcome is **0.4219** against
+> Y1's 0.10; detecting 0.10 needs **434 chains per stratum**, 0.20 needs 109, 0.30 needs 49. The ICC of
+> `frac` across diffusion samples is **0.9636** (design effect 4.85 of 5), so 21 x 5 samples is an
+> effective n of **21.6** and more samples buy nothing — only more chains do. Even the full-recall
+> scenario (clean behaving like the ENM, 0.0952 +/- 0.0959; contaminated like 425b's B1, 0.3267 +/-
+> 0.5256; true difference 0.2316) has **power 0.641** under the most favourable Welch reading, and the
+> rank test is worse (true theta 0.6676 against a detectable 0.7317). **The reframe:** a contamination
+> contrast does not need *cryptic* chains, so a **pairing-only** rebuild — apo/holo pairing, 4.5 A site
+> extraction, the sibling screen, no crypticity criterion — yields **~125 clean / ~188 contaminated** from
+> the 34,276 post-cutoff entries and does reach 49 per stratum. That, or nothing: Phase 425b then stands
+> as a measurement whose dominant confound is unresolved and, on the data available, unresolvable.

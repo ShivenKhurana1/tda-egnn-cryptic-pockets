@@ -232,3 +232,92 @@ decides what Phase 425b means.
 
 And treat section 0 as the standing lesson: in this project, contamination is screened at the protein
 level or not at all.
+
+---
+
+## 13. The power calculation — section 9's precondition, computed (`mde426.py`, `out/phase426_mde.json`)
+
+Section 10's **Y3 predicted the minimum detectable effect would exceed 0.10. It holds, by a factor of
+four.**
+
+| test statistic | MDE (α .05 two-sided, power .80) |
+|---|---|
+| **two-sample t on chain-level best `frac`** (the pre-registered outcome) | **0.4219** (t-based 0.4295) |
+| same, across the SD's own 95% CI | 0.2528 … 1.2123 |
+| two-sample t on chain-level median `frac` | 0.4345 |
+| Welch, clean SD 0.10 against contaminated SD 0.53 | 0.2802 |
+| two-proportion on `frac > 0.25` | 0.3440 (0.50 → 0.16) |
+| Mann-Whitney, probability of superiority | θ = 0.7317 |
+
+Against Y1's 0.10, every one of them is out of reach. The required sample sizes:
+
+```
+to detect 0.10  ->  434 chains PER stratum        (have 21 / 29)
+to detect 0.20  ->  109                           
+to detect 0.26  ->   65                           
+to detect 0.30  ->   49                           
+```
+
+### More diffusion samples cannot rescue it
+
+The variance components from 425b's ten runs are the sharpest number here:
+
+```
+B1: sd_between 0.5354  sd_within 0.1041  ICC 0.9636  design effect 4.85 (of a possible 5.00)
+B2: sd_between 0.5643  sd_within 0.0756  ICC 0.9824  design effect 4.93
+```
+
+**Essentially all of the variance is between chains, none between diffusion samples of one chain.**
+21 chains × 5 samples = 105 values with an **effective n of 21.6**; 29 × 5 = 145 values with an
+effective n of 29.9. Raising `--diffusion_samples` buys nothing statistically. Every marginal GPU-hour
+must buy *chains*.
+
+### Even the scenario the run exists to detect is only 64% powered
+
+The most favourable reading available: if recall explains 425b entirely, the clean stratum should behave
+like the ENM — Phase 383a's clean 12 gave mean `frac_best` **0.0952, SD 0.0959** — while the
+contaminated stratum behaves like 425b's B1, mean **0.3267**, SD 0.5256. True difference **0.2316**,
+Welch SE 0.0998, **power 0.641**. A 36% chance of missing the effect the whole run is for.
+
+And that figure is optimistic twice over: it *assumes* the clean stratum's SD would be the ENM's 0.096,
+which is an assumption rather than a measurement, and the SD driving the contaminated arm rests on five
+chains (95% CI 0.315 to 1.510, so the MDE itself is uncertain by a factor of five).
+
+The rank test is worse, not better: under that scenario the true probability of superiority is
+**θ = 0.6676** against a detectable **0.7317**. Dropping the one fold failure (`3pbf_A`, `frac` −0.43 at
+pLDDT 94.6) leaves SD 0.4362 and MDE 0.3502 — and would be conditioning on the outcome, which this
+project does not do, and which no input-side filter could achieve anyway since pLDDT does not flag it.
+
+### The reframe this calculation forces
+
+**A contamination contrast does not need cryptic chains.** Section 5 rejected the 21 partly because
+only 2 are cryptic — but crypticity is irrelevant to the question *"is Boltz-2 recalling the holo
+structure?"*. Dropping the crypticity filter removes the hardest and most implementation-dependent step
+in the whole build (section 5's two implementations disagree on the deciding chain) and multiplies the
+yield:
+
+```
+34,276 post-cutoff X-ray protein entries  x  0.91% CryptoBench pairing yield  =  ~313 pairs
+   -> ~125 sibling-clean / ~188 contaminated
+   49 per stratum (detects 0.30): reachable       109 per stratum (detects 0.20): reachable
+```
+
+That 313 is a **lower bound**, because CryptoBench's 0.91% already included its own pRMSD ≥ 2 cryptic
+filter, which a pairing-only rebuild would not apply.
+
+So the build worth doing, if any, is **not** the one this phase was asked to scope. It is a
+*pairing-only* rebuild — apo/holo pairing by UniProt, 4.5 Å site extraction, the sibling screen, and no
+crypticity criterion at all — sized to ~50 per stratum, which answers the contamination question and
+nothing else.
+
+### Revised recommendation
+
+**Do not buy the 52-chain run.** Section 7 proposed it and section 13 retracts it: at 21 against 29 it
+cannot carry the comparison, and ~5.6 GPU-hours would buy a result that is uninterpretable either way.
+A null from it would mean "underpowered", not "recall is not the explanation" — which is precisely the
+failure mode this project has spent twenty phases learning to avoid.
+
+If the contamination question is worth answering, the pairing-only rebuild above is the way, and it
+should be scoped on its own terms. If it is not worth that, then **Phase 425b stands as a measurement
+whose dominant confound is unresolved and, on the data available, unresolvable** — which is a complete
+and honest end state, and the one I would record.

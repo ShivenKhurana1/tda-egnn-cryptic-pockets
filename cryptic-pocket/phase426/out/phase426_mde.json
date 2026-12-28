@@ -1,0 +1,59 @@
+{
+ "alpha": 0.05,
+ "power": 0.8,
+ "n_clean": 21,
+ "n_contaminated": 29,
+ "samples_per_chain": 5,
+ "variance_components": {
+  "B1": {
+   "k": 5,
+   "sd_between": 0.5354296162902595,
+   "sd_within": 0.10405915734052128,
+   "icc": 0.9636039379991176,
+   "design_effect": 4.85441575199647,
+   "sd_chain_best": 0.5255524099202405,
+   "sd_chain_median": 0.5412053030288688,
+   "mean_best": 0.32672515616794884
+  },
+  "B2": {
+   "k": 5,
+   "sd_between": 0.5642561184179955,
+   "sd_within": 0.07559456892206529,
+   "icc": 0.982367949520684,
+   "design_effect": 4.929471798082735,
+   "sd_chain_best": 0.5487546366937988,
+   "sd_chain_median": 0.5712194562706406,
+   "mean_best": 0.473220258122803
+  }
+ },
+ "sd_used": 0.5255524099202405,
+ "sd_ci": [
+  0.3148758651350265,
+  1.5102040885296928
+ ],
+ "sd_df": 4,
+ "sd_enm383": 0.09593872153964628,
+ "mde": {
+  "t_best": 0.4218870794315468,
+  "t_best_tdist": 0.429517525341531,
+  "t_best_sd_lo": 0.25276653025995727,
+  "t_best_sd_hi": 1.2123159940453263,
+  "t_median": 0.43445243587098464,
+  "welch_heteroscedastic": 0.2801656992756236,
+  "two_proportion": 0.3440000000000003,
+  "two_proportion_from": 0.5,
+  "two_proportion_to": 0.1559999999999997,
+  "mann_whitney_theta": 0.7317338996831871
+ },
+ "n_needed_per_stratum": {
+  "0.1": 434,
+  "0.2": 109,
+  "0.26": 65,
+  "0.3": 49
+ },
+ "full_recall_scenario": {
+  "true_difference": 0.23155233505912937,
+  "welch_se": 0.09981291989401715,
+  "power": 0.6405388054902931
+ }
+}
