@@ -1,0 +1,17 @@
+{
+ "id": "blackpearls1/phase422a-validation-timing",
+ "title": "phase422a validation timing",
+ "code_file": "phase422a_validation_timing.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "machine_shape": "NvidiaTeslaT4",
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "blackpearls1/phase422-cavity-tensors"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}
