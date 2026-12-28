@@ -1,0 +1,1402 @@
+{
+ "arms": {
+  "C10": {
+   "clean37": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.18918918918919,
+    "prec1": 0.2945945945945946,
+    "prec3": 0.24324324324324326,
+    "reach": 0.918918918918919,
+    "s1": 0.35135135135135137,
+    "s3": 0.5675675675675675,
+    "shown3": 30.0,
+    "size1": 10.0,
+    "size3": 10.0
+   },
+   "cv": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 36.71578947368421,
+    "prec1": 0.39039473684210524,
+    "prec3": 0.28868421052631577,
+    "reach": 0.925,
+    "s1": 0.49473684210526314,
+    "s3": 0.6960526315789474,
+    "shown3": 30.0,
+    "size1": 10.0,
+    "size3": 10.0
+   },
+   "random": {
+    "mean_s3": 0.4381578947368421,
+    "s3": [
+     0.45921052631578946,
+     0.4052631578947368,
+     0.45
+    ]
+   },
+   "size_dist": {
+    "max": 10,
+    "mean": 10.0,
+    "p50": 10.0,
+    "p90": 10.0
+   },
+   "strict114": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 27.42105263157895,
+    "prec1": 0.4614035087719298,
+    "prec3": 0.3152046783625731,
+    "reach": 0.9385964912280702,
+    "s1": 0.5175438596491229,
+    "s3": 0.6578947368421053,
+    "shown3": 30.0,
+    "size1": 10.0,
+    "size3": 10.0
+   },
+   "testother166": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 35.81927710843374,
+    "prec1": 0.4512048192771084,
+    "prec3": 0.3289156626506024,
+    "reach": 0.9156626506024096,
+    "s1": 0.5783132530120482,
+    "s3": 0.7710843373493976,
+    "shown3": 30.0,
+    "size1": 10.0,
+    "size3": 10.0
+   }
+  },
+  "C9": {
+   "clean37": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.18918918918919,
+    "prec1": 0.2912912912912913,
+    "prec3": 0.24724724724724725,
+    "reach": 0.8918918918918919,
+    "s1": 0.2972972972972973,
+    "s3": 0.5675675675675675,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   },
+   "cv": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 36.71578947368421,
+    "prec1": 0.4010233918128655,
+    "prec3": 0.29780701754385963,
+    "reach": 0.9276315789473685,
+    "s1": 0.48026315789473684,
+    "s3": 0.7013157894736842,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   },
+   "random": {
+    "mean_s3": 0.4390350877192983,
+    "s3": [
+     0.45526315789473687,
+     0.40789473684210525,
+     0.45394736842105265
+    ]
+   },
+   "size_dist": {
+    "max": 9,
+    "mean": 9.0,
+    "p50": 9.0,
+    "p90": 9.0
+   },
+   "strict114": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.42105263157895,
+    "prec1": 0.4775828460038986,
+    "prec3": 0.31968810916179335,
+    "reach": 0.9385964912280702,
+    "s1": 0.49122807017543857,
+    "s3": 0.6403508771929824,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   },
+   "testother166": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 35.81927710843374,
+    "prec1": 0.46586345381526106,
+    "prec3": 0.33757251227130747,
+    "reach": 0.9216867469879518,
+    "s1": 0.5843373493975904,
+    "s3": 0.7771084337349398,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   }
+  },
+  "L": {
+   "clean37": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 27.18918918918919,
+    "prec1": 0.19776714513556617,
+    "prec3": 0.19155134741442098,
+    "reach": 0.918918918918919,
+    "s1": 0.32432432432432434,
+    "s3": 0.6486486486486487,
+    "shown3": 37.108108108108105,
+    "size1": 16.945945945945947,
+    "size3": 12.36936936936937
+   },
+   "cv": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 36.71578947368421,
+    "prec1": 0.27774200472204336,
+    "prec3": 0.23912505839355885,
+    "reach": 0.9394736842105263,
+    "s1": 0.4921052631578947,
+    "s3": 0.6921052631578948,
+    "shown3": 47.882894736842104,
+    "size1": 24.521052631578947,
+    "size3": 15.9609649122807
+   },
+   "random": {
+    "mean_s3": 0.38728070175438595,
+    "s3": [
+     0.40657894736842104,
+     0.38421052631578945,
+     0.37105263157894736
+    ]
+   },
+   "size_dist": {
+    "max": 120,
+    "mean": 7.358013188073395,
+    "p50": 6.0,
+    "p90": 11.0
+   },
+   "strict114": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 27.42105263157895,
+    "prec1": 0.2906515580736544,
+    "prec3": 0.24936451448906966,
+    "reach": 0.9473684210526315,
+    "s1": 0.5,
+    "s3": 0.7105263157894737,
+    "shown3": 34.50877192982456,
+    "size1": 15.482456140350877,
+    "size3": 11.502923976608189
+   },
+   "testother166": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 35.81927710843374,
+    "prec1": 0.30502735087262306,
+    "prec3": 0.25848765432098764,
+    "reach": 0.9337349397590361,
+    "s1": 0.5,
+    "s3": 0.7409638554216867,
+    "shown3": 46.8433734939759,
+    "size1": 23.126506024096386,
+    "size3": 15.614457831325302
+   }
+  },
+  "L_mean": {
+   "clean37": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.18918918918919,
+    "prec1": 0.2840909090909091,
+    "prec3": 0.23952095808383234,
+    "reach": 0.918918918918919,
+    "s1": 0.2702702702702703,
+    "s3": 0.5675675675675675,
+    "shown3": 27.08108108108108,
+    "size1": 9.513513513513514,
+    "size3": 9.027027027027026
+   },
+   "cv": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 36.71578947368421,
+    "prec1": 0.33369088249634327,
+    "prec3": 0.29226943942133815,
+    "reach": 0.9394736842105263,
+    "s1": 0.4421052631578947,
+    "s3": 0.6947368421052632,
+    "shown3": 34.92631578947368,
+    "size1": 13.493421052631579,
+    "size3": 11.642105263157895
+   },
+   "random": {
+    "mean_s3": 0.4346491228070175,
+    "s3": [
+     0.4473684210526316,
+     0.41710526315789476,
+     0.4394736842105263
+    ]
+   },
+   "size_dist": {
+    "max": 120,
+    "mean": 7.358013188073395,
+    "p50": 6.0,
+    "p90": 11.0
+   },
+   "strict114": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.42105263157895,
+    "prec1": 0.4227871939736347,
+    "prec3": 0.3261995167414567,
+    "reach": 0.9473684210526315,
+    "s1": 0.45614035087719296,
+    "s3": 0.6929824561403509,
+    "shown3": 25.412280701754387,
+    "size1": 9.31578947368421,
+    "size3": 8.470760233918128
+   },
+   "testother166": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 35.81927710843374,
+    "prec1": 0.41793313069908816,
+    "prec3": 0.3330982190089931,
+    "reach": 0.9337349397590361,
+    "s1": 0.4879518072289157,
+    "s3": 0.7530120481927711,
+    "shown3": 34.16265060240964,
+    "size1": 11.891566265060241,
+    "size3": 11.387550200803213
+   }
+  },
+  "L_pad9": {
+   "clean37": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.18918918918919,
+    "prec1": 0.2972972972972973,
+    "prec3": 0.2552552552552553,
+    "reach": 0.8918918918918919,
+    "s1": 0.35135135135135137,
+    "s3": 0.5675675675675675,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   },
+   "cv": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 36.71578947368421,
+    "prec1": 0.41198830409356724,
+    "prec3": 0.30146198830409354,
+    "reach": 0.9236842105263158,
+    "s1": 0.49736842105263157,
+    "s3": 0.6986842105263158,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   },
+   "random": {
+    "mean_s3": 0.4390350877192983,
+    "s3": [
+     0.45526315789473687,
+     0.40789473684210525,
+     0.45394736842105265
+    ]
+   },
+   "size_dist": {
+    "max": 9,
+    "mean": 9.0,
+    "p50": 9.0,
+    "p90": 9.0
+   },
+   "strict114": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.42105263157895,
+    "prec1": 0.46393762183235865,
+    "prec3": 0.3268356075373619,
+    "reach": 0.9298245614035088,
+    "s1": 0.4824561403508772,
+    "s3": 0.6403508771929824,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   },
+   "testother166": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 35.81927710843374,
+    "prec1": 0.47121820615796517,
+    "prec3": 0.34181169120928157,
+    "reach": 0.9216867469879518,
+    "s1": 0.5903614457831325,
+    "s3": 0.7771084337349398,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   }
+  },
+  "L_pad9_mean": {
+   "clean37": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.18918918918919,
+    "prec1": 0.2972972972972973,
+    "prec3": 0.2552552552552553,
+    "reach": 0.8918918918918919,
+    "s1": 0.35135135135135137,
+    "s3": 0.5675675675675675,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   },
+   "cv": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 36.71578947368421,
+    "prec1": 0.41198830409356724,
+    "prec3": 0.30146198830409354,
+    "reach": 0.9236842105263158,
+    "s1": 0.49736842105263157,
+    "s3": 0.6986842105263158,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   },
+   "random": {
+    "mean_s3": 0.4390350877192983,
+    "s3": [
+     0.45526315789473687,
+     0.40789473684210525,
+     0.45394736842105265
+    ]
+   },
+   "size_dist": {
+    "max": 9,
+    "mean": 9.0,
+    "p50": 9.0,
+    "p90": 9.0
+   },
+   "strict114": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.42105263157895,
+    "prec1": 0.46393762183235865,
+    "prec3": 0.3268356075373619,
+    "reach": 0.9298245614035088,
+    "s1": 0.4824561403508772,
+    "s3": 0.6403508771929824,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   },
+   "testother166": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 35.81927710843374,
+    "prec1": 0.47121820615796517,
+    "prec3": 0.34181169120928157,
+    "reach": 0.9216867469879518,
+    "s1": 0.5903614457831325,
+    "s3": 0.7771084337349398,
+    "shown3": 27.0,
+    "size1": 9.0,
+    "size3": 9.0
+   }
+  },
+  "L_t45": {
+   "clean37": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 27.18918918918919,
+    "prec1": 0.19384615384615383,
+    "prec3": 0.1974479516453996,
+    "reach": 0.918918918918919,
+    "s1": 0.3783783783783784,
+    "s3": 0.6486486486486487,
+    "shown3": 40.24324324324324,
+    "size1": 17.56756756756757,
+    "size3": 13.414414414414415
+   },
+   "cv": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 36.71578947368421,
+    "prec1": 0.26985316152232547,
+    "prec3": 0.23281269841269842,
+    "reach": 0.9328947368421052,
+    "s1": 0.4881578947368421,
+    "s3": 0.6881578947368421,
+    "shown3": 51.80921052631579,
+    "size1": 26.344736842105263,
+    "size3": 17.269736842105264
+   },
+   "random": {
+    "mean_s3": 0.3846491228070175,
+    "s3": [
+     0.39210526315789473,
+     0.3828947368421053,
+     0.37894736842105264
+    ]
+   },
+   "size_dist": {
+    "max": 127,
+    "mean": 8.02300745412844,
+    "p50": 7.0,
+    "p90": 12.0
+   },
+   "strict114": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 27.42105263157895,
+    "prec1": 0.3027375201288245,
+    "prec3": 0.2545029239766082,
+    "reach": 0.9385964912280702,
+    "s1": 0.47368421052631576,
+    "s3": 0.7105263157894737,
+    "shown3": 37.5,
+    "size1": 16.342105263157894,
+    "size3": 12.500000000000002
+   },
+   "testother166": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 35.81927710843374,
+    "prec1": 0.3030007318858258,
+    "prec3": 0.2596731554914684,
+    "reach": 0.9518072289156626,
+    "s1": 0.5301204819277109,
+    "s3": 0.7771084337349398,
+    "shown3": 50.13253012048193,
+    "size1": 24.69277108433735,
+    "size3": 16.710843373493976
+   }
+  },
+  "L_t50": {
+   "clean37": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 27.18918918918919,
+    "prec1": 0.21099554234769688,
+    "prec3": 0.19284414796846575,
+    "reach": 0.918918918918919,
+    "s1": 0.3783783783783784,
+    "s3": 0.6216216216216216,
+    "shown3": 44.567567567567565,
+    "size1": 18.18918918918919,
+    "size3": 14.855855855855856
+   },
+   "cv": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 36.71578947368421,
+    "prec1": 0.26097233164944156,
+    "prec3": 0.22595355581020088,
+    "reach": 0.9342105263157895,
+    "s1": 0.4868421052631579,
+    "s3": 0.6894736842105263,
+    "shown3": 56.26447368421053,
+    "size1": 28.39078947368421,
+    "size3": 18.75482456140351
+   },
+   "random": {
+    "mean_s3": 0.3859649122807018,
+    "s3": [
+     0.39210526315789473,
+     0.3736842105263158,
+     0.39210526315789473
+    ]
+   },
+   "size_dist": {
+    "max": 136,
+    "mean": 8.837908543577981,
+    "p50": 8.0,
+    "p90": 13.0
+   },
+   "strict114": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 27.42105263157895,
+    "prec1": 0.3117736230419404,
+    "prec3": 0.2463281577843055,
+    "reach": 0.9298245614035088,
+    "s1": 0.5087719298245614,
+    "s3": 0.6929824561403509,
+    "shown3": 41.80701754385965,
+    "size1": 17.359649122807017,
+    "size3": 13.935672514619881
+   },
+   "testother166": {
+    "guard_prec_ok": false,
+    "guard_size_ok": true,
+    "n_pockets": 35.81927710843374,
+    "prec1": 0.29308776716689405,
+    "prec3": 0.2513210039630119,
+    "reach": 0.927710843373494,
+    "s1": 0.5180722891566265,
+    "s3": 0.7530120481927711,
+    "shown3": 54.72289156626506,
+    "size1": 26.49397590361446,
+    "size3": 18.240963855421686
+   }
+  },
+  "L_trunc9": {
+   "clean37": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.18918918918919,
+    "prec1": 0.359375,
+    "prec3": 0.2679372197309417,
+    "reach": 0.918918918918919,
+    "s1": 0.43243243243243246,
+    "s3": 0.6486486486486487,
+    "shown3": 24.10810810810811,
+    "size1": 8.64864864864865,
+    "size3": 8.036036036036036
+   },
+   "cv": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 36.71578947368421,
+    "prec1": 0.4500519519073772,
+    "prec3": 0.3287584792554031,
+    "reach": 0.9368421052631579,
+    "s1": 0.525,
+    "s3": 0.7026315789473684,
+    "shown3": 25.022368421052633,
+    "size1": 8.864473684210527,
+    "size3": 8.340789473684211
+   },
+   "random": {
+    "mean_s3": 0.41842105263157897,
+    "s3": [
+     0.42105263157894735,
+     0.4144736842105263,
+     0.41973684210526313
+    ]
+   },
+   "size_dist": {
+    "max": 9,
+    "mean": 6.375394208715596,
+    "p50": 6.0,
+    "p90": 9.0
+   },
+   "strict114": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 27.42105263157895,
+    "prec1": 0.48314606741573035,
+    "prec3": 0.3266814486326681,
+    "reach": 0.9385964912280702,
+    "s1": 0.5614035087719298,
+    "s3": 0.6929824561403509,
+    "shown3": 23.736842105263158,
+    "size1": 8.587719298245615,
+    "size3": 7.912280701754386
+   },
+   "testother166": {
+    "guard_prec_ok": true,
+    "guard_size_ok": true,
+    "n_pockets": 35.81927710843374,
+    "prec1": 0.5074424898511503,
+    "prec3": 0.36555528903813866,
+    "reach": 0.9578313253012049,
+    "s1": 0.6144578313253012,
+    "s3": 0.7831325301204819,
+    "shown3": 25.1144578313253,
+    "size1": 8.903614457831326,
+    "size3": 8.371485943775099
+   }
+  }
+ },
+ "config": {
+  "adopted": [
+   "grow",
+   30,
+   12.0,
+   3
+  ],
+  "bury": 55,
+  "cut": 8.0,
+  "link": 3.0,
+  "minsph": 4,
+  "rand_seeds": [
+   4210,
+   4211,
+   4212
+  ],
+  "t_contact": [
+   4.5,
+   5.0
+  ],
+  "window": [
+   3.4,
+   6.2
+  ]
+ },
+ "decision": {
+  "adoptable": null,
+  "conditions": {
+   "C10": {
+    "adoptable": false,
+    "counts": {
+     "clean37": 21,
+     "cv": 529,
+     "strict114": 75,
+     "testother166": 128
+    },
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "C9": {
+    "adoptable": false,
+    "counts": {
+     "clean37": 21,
+     "cv": 533,
+     "strict114": 73,
+     "testother166": 129
+    },
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L": {
+    "adoptable": false,
+    "counts": {
+     "clean37": 24,
+     "cv": 526,
+     "strict114": 81,
+     "testother166": 123
+    },
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_mean": {
+    "adoptable": false,
+    "counts": {
+     "clean37": 21,
+     "cv": 528,
+     "strict114": 79,
+     "testother166": 125
+    },
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_pad9": {
+    "adoptable": false,
+    "counts": {
+     "clean37": 21,
+     "cv": 531,
+     "strict114": 73,
+     "testother166": 129
+    },
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_pad9_mean": {
+    "adoptable": false,
+    "counts": {
+     "clean37": 21,
+     "cv": 531,
+     "strict114": 73,
+     "testother166": 129
+    },
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_t45": {
+    "adoptable": false,
+    "counts": {
+     "clean37": 24,
+     "cv": 523,
+     "strict114": 81,
+     "testother166": 129
+    },
+    "cryptic": true,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_t50": {
+    "adoptable": false,
+    "counts": {
+     "clean37": 23,
+     "cv": 524,
+     "strict114": 79,
+     "testother166": 125
+    },
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_trunc9": {
+    "adoptable": false,
+    "counts": {
+     "clean37": 24,
+     "cv": 534,
+     "strict114": 79,
+     "testother166": 130
+    },
+    "cryptic": true,
+    "guard": true,
+    "margin": false,
+    "paired": false
+   }
+  },
+  "correction": "Recomputed from integer chain counts. The v1 block used a 13-digit decimal for strict 114 (0.6929824561404) that exceeds the exact 79/114 by 4.9e-14, so an arm tying the published figure failed its >= test. The original block is kept above under decision_v1_truncated_literal.",
+  "published_counts": {
+   "clean37": [
+    23,
+    37
+   ],
+   "cv": [
+    528,
+    760
+   ],
+   "strict114": [
+    79,
+    114
+   ],
+   "testother166": [
+    129,
+    166
+   ]
+  },
+  "rule": "prereg421.md section 4: margin >= +0.02 AND paired p < 0.05 AND both guard limbs AND no cryptic instrument down -- all four required"
+ },
+ "decision_v1_truncated_literal": {
+  "adoptable": null,
+  "conditions": {
+   "C10": {
+    "adoptable": false,
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "C9": {
+    "adoptable": false,
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L": {
+    "adoptable": false,
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_mean": {
+    "adoptable": false,
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_pad9": {
+    "adoptable": false,
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_pad9_mean": {
+    "adoptable": false,
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_t45": {
+    "adoptable": false,
+    "cryptic": true,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_t50": {
+    "adoptable": false,
+    "cryptic": false,
+    "guard": false,
+    "margin": false,
+    "paired": false
+   },
+   "L_trunc9": {
+    "adoptable": false,
+    "cryptic": false,
+    "guard": true,
+    "margin": false,
+    "paired": false
+   }
+  },
+  "rule": "prereg421.md section 4: margin >= +0.02 AND paired p < 0.05 AND both guard limbs AND no cryptic instrument down -- all four required"
+ },
+ "declared": {
+  "post_hoc_arms": [
+   "L_mean",
+   "L_pad9_mean"
+  ],
+  "pre_registered_arms": [
+   "C9",
+   "C10",
+   "L",
+   "L_trunc9",
+   "L_pad9",
+   "L_t45",
+   "L_t50"
+  ],
+  "why_post_hoc": "Added after v1 showed L's top-3 size is 15.96 against a per-cavity mean of 7.4: ranking by SUMMED residue probability prefers larger residue sets, so with variable-size pockets the ranker is itself size-biased. L_mean ranks the same cavities by MEAN probability, which removes that bias. Phases 419 and 420 settled the ranker question for FIXED-size pockets only; this is a different question and it was not foreseen in prereg421.md."
+ },
+ "gates": {
+  "all_passed": true,
+  "failures": []
+ },
+ "guard_threshold": {
+  "clean37": 0.23351351351351354,
+  "cv": 0.3036842105263158,
+  "strict114": 0.3164912280701755,
+  "testother166": 0.34674698795180725
+ },
+ "n": {
+  "clean37": 37,
+  "cv": 760,
+  "strict114": 114,
+  "testother166": 166
+ },
+ "paired": {
+  "C10": {
+   "vs_C9": {
+    "clean37": {
+     "gained": 0,
+     "lost": 0,
+     "n_discordant": 0,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 15,
+     "lost": 19,
+     "n_discordant": 34,
+     "p": 0.6075913612730801
+    },
+    "strict114": {
+     "gained": 3,
+     "lost": 1,
+     "n_discordant": 4,
+     "p": 0.625
+    },
+    "testother166": {
+     "gained": 3,
+     "lost": 4,
+     "n_discordant": 7,
+     "p": 1.0
+    }
+   },
+   "vs_adopted": {
+    "clean37": {
+     "gained": 1,
+     "lost": 3,
+     "n_discordant": 4,
+     "p": 0.625
+    },
+    "cv": {
+     "gained": 63,
+     "lost": 62,
+     "n_discordant": 125,
+     "p": 1.0
+    },
+    "strict114": {
+     "gained": 5,
+     "lost": 9,
+     "n_discordant": 14,
+     "p": 0.4239501953125
+    },
+    "testother166": {
+     "gained": 10,
+     "lost": 11,
+     "n_discordant": 21,
+     "p": 1.0
+    }
+   }
+  },
+  "C9": {
+   "vs_C9": {
+    "clean37": {
+     "gained": 0,
+     "lost": 0,
+     "n_discordant": 0,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 0,
+     "lost": 0,
+     "n_discordant": 0,
+     "p": 1.0
+    },
+    "strict114": {
+     "gained": 0,
+     "lost": 0,
+     "n_discordant": 0,
+     "p": 1.0
+    },
+    "testother166": {
+     "gained": 0,
+     "lost": 0,
+     "n_discordant": 0,
+     "p": 1.0
+    }
+   },
+   "vs_adopted": {
+    "clean37": {
+     "gained": 1,
+     "lost": 3,
+     "n_discordant": 4,
+     "p": 0.625
+    },
+    "cv": {
+     "gained": 67,
+     "lost": 62,
+     "n_discordant": 129,
+     "p": 0.724854366971759
+    },
+    "strict114": {
+     "gained": 5,
+     "lost": 11,
+     "n_discordant": 16,
+     "p": 0.210113525390625
+    },
+    "testother166": {
+     "gained": 10,
+     "lost": 10,
+     "n_discordant": 20,
+     "p": 1.0
+    }
+   }
+  },
+  "L": {
+   "vs_C9": {
+    "clean37": {
+     "gained": 3,
+     "lost": 0,
+     "n_discordant": 3,
+     "p": 0.25
+    },
+    "cv": {
+     "gained": 39,
+     "lost": 46,
+     "n_discordant": 85,
+     "p": 0.5154257318839004
+    },
+    "strict114": {
+     "gained": 10,
+     "lost": 2,
+     "n_discordant": 12,
+     "p": 0.03857421875
+    },
+    "testother166": {
+     "gained": 9,
+     "lost": 15,
+     "n_discordant": 24,
+     "p": 0.30745625495910645
+    }
+   },
+   "vs_adopted": {
+    "clean37": {
+     "gained": 3,
+     "lost": 2,
+     "n_discordant": 5,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 66,
+     "lost": 68,
+     "n_discordant": 134,
+     "p": 0.9312017456335958
+    },
+    "strict114": {
+     "gained": 11,
+     "lost": 9,
+     "n_discordant": 20,
+     "p": 0.8238029479980469
+    },
+    "testother166": {
+     "gained": 11,
+     "lost": 17,
+     "n_discordant": 28,
+     "p": 0.34492845088243484
+    }
+   }
+  },
+  "L_mean": {
+   "vs_C9": {
+    "clean37": {
+     "gained": 0,
+     "lost": 0,
+     "n_discordant": 0,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 25,
+     "lost": 30,
+     "n_discordant": 55,
+     "p": 0.5900533317766357
+    },
+    "strict114": {
+     "gained": 7,
+     "lost": 1,
+     "n_discordant": 8,
+     "p": 0.0703125
+    },
+    "testother166": {
+     "gained": 6,
+     "lost": 10,
+     "n_discordant": 16,
+     "p": 0.454498291015625
+    }
+   },
+   "vs_adopted": {
+    "clean37": {
+     "gained": 1,
+     "lost": 3,
+     "n_discordant": 4,
+     "p": 0.625
+    },
+    "cv": {
+     "gained": 66,
+     "lost": 66,
+     "n_discordant": 132,
+     "p": 1.0
+    },
+    "strict114": {
+     "gained": 7,
+     "lost": 7,
+     "n_discordant": 14,
+     "p": 1.0
+    },
+    "testother166": {
+     "gained": 8,
+     "lost": 12,
+     "n_discordant": 20,
+     "p": 0.5034446716308594
+    }
+   }
+  },
+  "L_pad9": {
+   "vs_C9": {
+    "clean37": {
+     "gained": 0,
+     "lost": 0,
+     "n_discordant": 0,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 10,
+     "lost": 12,
+     "n_discordant": 22,
+     "p": 0.8318119049072266
+    },
+    "strict114": {
+     "gained": 1,
+     "lost": 1,
+     "n_discordant": 2,
+     "p": 1.0
+    },
+    "testother166": {
+     "gained": 2,
+     "lost": 2,
+     "n_discordant": 4,
+     "p": 1.0
+    }
+   },
+   "vs_adopted": {
+    "clean37": {
+     "gained": 1,
+     "lost": 3,
+     "n_discordant": 4,
+     "p": 0.625
+    },
+    "cv": {
+     "gained": 67,
+     "lost": 64,
+     "n_discordant": 131,
+     "p": 0.8613689310511555
+    },
+    "strict114": {
+     "gained": 4,
+     "lost": 10,
+     "n_discordant": 14,
+     "p": 0.1795654296875
+    },
+    "testother166": {
+     "gained": 9,
+     "lost": 9,
+     "n_discordant": 18,
+     "p": 1.0
+    }
+   }
+  },
+  "L_pad9_mean": {
+   "vs_C9": {
+    "clean37": {
+     "gained": 0,
+     "lost": 0,
+     "n_discordant": 0,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 10,
+     "lost": 12,
+     "n_discordant": 22,
+     "p": 0.8318119049072266
+    },
+    "strict114": {
+     "gained": 1,
+     "lost": 1,
+     "n_discordant": 2,
+     "p": 1.0
+    },
+    "testother166": {
+     "gained": 2,
+     "lost": 2,
+     "n_discordant": 4,
+     "p": 1.0
+    }
+   },
+   "vs_adopted": {
+    "clean37": {
+     "gained": 1,
+     "lost": 3,
+     "n_discordant": 4,
+     "p": 0.625
+    },
+    "cv": {
+     "gained": 67,
+     "lost": 64,
+     "n_discordant": 131,
+     "p": 0.8613689310511555
+    },
+    "strict114": {
+     "gained": 4,
+     "lost": 10,
+     "n_discordant": 14,
+     "p": 0.1795654296875
+    },
+    "testother166": {
+     "gained": 9,
+     "lost": 9,
+     "n_discordant": 18,
+     "p": 1.0
+    }
+   }
+  },
+  "L_t45": {
+   "vs_C9": {
+    "clean37": {
+     "gained": 3,
+     "lost": 0,
+     "n_discordant": 3,
+     "p": 0.25
+    },
+    "cv": {
+     "gained": 41,
+     "lost": 51,
+     "n_discordant": 92,
+     "p": 0.3481412903192065
+    },
+    "strict114": {
+     "gained": 10,
+     "lost": 2,
+     "n_discordant": 12,
+     "p": 0.03857421875
+    },
+    "testother166": {
+     "gained": 10,
+     "lost": 10,
+     "n_discordant": 20,
+     "p": 1.0
+    }
+   },
+   "vs_adopted": {
+    "clean37": {
+     "gained": 3,
+     "lost": 2,
+     "n_discordant": 5,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 69,
+     "lost": 74,
+     "n_discordant": 143,
+     "p": 0.7381368030418516
+    },
+    "strict114": {
+     "gained": 10,
+     "lost": 8,
+     "n_discordant": 18,
+     "p": 0.8145294189453125
+    },
+    "testother166": {
+     "gained": 10,
+     "lost": 10,
+     "n_discordant": 20,
+     "p": 1.0
+    }
+   }
+  },
+  "L_t50": {
+   "vs_C9": {
+    "clean37": {
+     "gained": 3,
+     "lost": 1,
+     "n_discordant": 4,
+     "p": 0.625
+    },
+    "cv": {
+     "gained": 44,
+     "lost": 53,
+     "n_discordant": 97,
+     "p": 0.4167748410890993
+    },
+    "strict114": {
+     "gained": 10,
+     "lost": 4,
+     "n_discordant": 14,
+     "p": 0.1795654296875
+    },
+    "testother166": {
+     "gained": 10,
+     "lost": 14,
+     "n_discordant": 24,
+     "p": 0.5412561893463135
+    }
+   },
+   "vs_adopted": {
+    "clean37": {
+     "gained": 3,
+     "lost": 3,
+     "n_discordant": 6,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 67,
+     "lost": 71,
+     "n_discordant": 138,
+     "p": 0.7985445343004947
+    },
+    "strict114": {
+     "gained": 9,
+     "lost": 9,
+     "n_discordant": 18,
+     "p": 1.0
+    },
+    "testother166": {
+     "gained": 11,
+     "lost": 15,
+     "n_discordant": 26,
+     "p": 0.557197093963623
+    }
+   }
+  },
+  "L_trunc9": {
+   "vs_C9": {
+    "clean37": {
+     "gained": 3,
+     "lost": 0,
+     "n_discordant": 3,
+     "p": 0.25
+    },
+    "cv": {
+     "gained": 48,
+     "lost": 47,
+     "n_discordant": 95,
+     "p": 1.0
+    },
+    "strict114": {
+     "gained": 7,
+     "lost": 1,
+     "n_discordant": 8,
+     "p": 0.0703125
+    },
+    "testother166": {
+     "gained": 12,
+     "lost": 11,
+     "n_discordant": 23,
+     "p": 1.0
+    }
+   },
+   "vs_adopted": {
+    "clean37": {
+     "gained": 3,
+     "lost": 2,
+     "n_discordant": 5,
+     "p": 1.0
+    },
+    "cv": {
+     "gained": 60,
+     "lost": 54,
+     "n_discordant": 114,
+     "p": 0.63976936864295
+    },
+    "strict114": {
+     "gained": 8,
+     "lost": 8,
+     "n_discordant": 16,
+     "p": 1.0
+    },
+    "testother166": {
+     "gained": 11,
+     "lost": 10,
+     "n_discordant": 21,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "reference": {
+  "clean37": {
+   "prec3": 0.2644281217208814,
+   "s1": 0.4594594594594595,
+   "s3": 0.6216216216216216,
+   "shown3": 25.756756756756758,
+   "size3": 10.734234234234233
+  },
+  "cv": {
+   "prec3": 0.32989995564536,
+   "s1": 0.5223684210526316,
+   "s3": 0.6947368421052632,
+   "shown3": 26.698684210526316,
+   "size3": 10.069956140350877
+  },
+  "strict114": {
+   "prec3": 0.3416721527320606,
+   "s1": 0.5,
+   "s3": 0.6929824561403509,
+   "shown3": 26.649122807017545,
+   "size3": 10.315789473684212
+  },
+  "testother166": {
+   "prec3": 0.3766999093381686,
+   "s1": 0.572289156626506,
+   "s3": 0.7771084337349398,
+   "shown3": 26.57831325301205,
+   "size3": 10.03413654618474
+  }
+ }
+}
