@@ -24,7 +24,10 @@ REC_P, CACHE, OUTDIR = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 OUTDIR.mkdir(parents=True, exist_ok=True)
 CACHE.mkdir(parents=True, exist_ok=True)
 
-PROBE = ["5tvi_V", "5b0e_B", "3pbf_A", "3nx1_B"]       # prereg425.md section 1: the four smallest, by size only
+import os
+PROBE = os.environ.get("P425_PROBE", "5tvi_V,5b0e_B,3pbf_A,3nx1_B").split(",")
+# prereg425.md section 1: the four smallest, by size only. P425_PROBE overrides it for the
+# exploratory 7o1i_A row that section 8 adds, so the pre-registered artifact is never rewritten.
 LIG_CUT = 5.0                                          # GATE L
 # crystallisation aids and buffer components, excluded as ligands (AlphaFold3's exclusion list, abridged)
 AIDS = set("HOH DOD SO4 PO4 GOL EDO PEG PG4 PGE 1PE 2PE MPD TRS EPE MES BME DTT ACT ACY FMT CIT TLA "

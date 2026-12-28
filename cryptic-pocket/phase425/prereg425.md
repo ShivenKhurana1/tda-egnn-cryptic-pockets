@@ -119,3 +119,53 @@ converts to success@3, which Phase 383a measured at +0.000. The contamination in
 that further compute reduces. And `--no_kernels` will be passed because the T4 is pre-Ampere and Boltz's
 troubleshooting names that fallback for old GPUs; the documentation does not say what it costs in accuracy
 beyond "slightly lower performance", so any null here carries that unquantified caveat too.
+
+---
+
+## 8. Amendment — stage 425b, the MSA arms (written after 425a, before 425b ran)
+
+425a's result was the third outcome section 6 names: **not answerable offline**. Five of eight runs fell
+below the pLDDT floor, so the user was asked for the one decision section 2 reserved for them, and
+**granted it**: the four sequences may go to `https://api.colabfold.com`.
+
+**What changes, and nothing else.** `msa: empty` is dropped from the YAML and `--use_msa_server` is
+passed. Same four chains, same two arms, same ligands by CCD code, same five diffusion samples, same
+`--no_kernels`, same boltz 2.2.1, same measurement, same pLDDT floor of 50, same gates. These are now
+the scope's **B1** (sequence + MSA) and **B2** (sequence + MSA + holo ligand), so from 425b onward the
+scope's own labels apply and the 425a arms stay named P0 and PL.
+
+**Egress, recorded plainly.** Four protein sequences, all of them public PDB entries, go to ColabFold's
+public MSA server. Nothing of the user's own goes with them: no identifiers, no file names, no contact
+details, no project context. The user authorised this specific step for these four sequences.
+
+**V1 is withdrawn and replaced.** 425a's V1 held on the letter and was meaningless: "PL beats P0 on 3 of
+4 chains" counted three chains where both predictions were wrong and PL was less wrong, and could not see
+that the one competent prediction was the one PL lost by 2.73. A predicate counted over chains cannot
+distinguish a pocket opening from a fold failure. Replacing it:
+
+- **V1b — among chains where BOTH arms clear the pLDDT floor, B2's best `frac` exceeds B1's on at least
+  half, and does so by more than the chain's own matched random control spread.** Chains where either arm
+  is below the floor are excluded from V1b and reported separately. If fewer than two chains qualify,
+  V1b is **unresolved**, not held and not refuted.
+
+V2 (best `frac` above 0.25 on at least two chains), V3, V4 and V5 stand as written, with V2 now read on
+the **median** of five samples as well as the best, since 425a showed a best-of-five on a noisy arm can
+sit 0.9 above its own median.
+
+**Two defects of 425a fixed, neither affecting its conclusions.**
+
+1. **Peak GPU memory was not measured.** `torch.cuda.max_memory_allocated()` read zero because `boltz`
+   runs in a subprocess with its own CUDA context. 425b samples `nvidia-smi --query-gpu=memory.used`
+   while each prediction runs and records the maximum, which measures the whole process.
+2. **Nothing was saved until every run finished.** 425b writes its artifact after each completed run, so
+   a late failure cannot discard earlier work. This is Phase 412's lesson, which 425a did not apply.
+
+**One exploratory addition, labelled as not part of the pre-registered probe.** `7o1i_A` (726 residues,
+holo `8oqp_A` released 2024-01-24) is the **only chain in Phase 383a's population that is outside
+Boltz-2's training cutoff** — `scope424.md` found 14 of 15 inside it. It is therefore the one chain where
+a result is not confounded by recall, and `scope424.md` section 7's W5 predicted 726 residues would not
+fit a T4. It runs **last**, after the four pre-registered chains are saved, so an out-of-memory failure
+cannot cost them. Its row is reported separately and is **not** counted in V1b, V2, V3 or V4: it is one
+chain, chosen for a property the other four lack, and reporting it inside the probe's verdicts would be
+selecting on the outcome. Its apo-to-holo site gap is 1.448 Å, the second smallest in the population, so
+there is comparatively little there to close.

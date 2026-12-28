@@ -1,0 +1,15 @@
+{
+ "id": "blackpearls1/phase425b-boltz-msa",
+ "title": "phase425b boltz msa",
+ "code_file": "phase425b_boltz_msa.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "machine_shape": "NvidiaTeslaT4",
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": []
+}
