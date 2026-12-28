@@ -5,13 +5,11 @@
  "language": "python",
  "kernel_type": "notebook",
  "is_private": true,
- "enable_gpu": true,
- "machine_shape": "NvidiaTeslaT4",
+ "enable_gpu": false,
+ "machine_shape": null,
  "enable_tpu": false,
  "enable_internet": false,
- "dataset_sources": [
-  "blackpearls1/phase422-cavity-tensors"
- ],
+ "dataset_sources": [],
  "competition_sources": [],
  "kernel_sources": []
 }
