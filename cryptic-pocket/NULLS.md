@@ -923,3 +923,50 @@ matching CV chains moves every figure by less than 0.02.
 
 Artifacts: `phase423/out/phase423a_fpocket.json`, `phase423/out/phase423_scored.json`,
 `phase423/RESULTS423.md`.
+
+---
+
+## Phase 425 — the Boltz-2 ligand-conditioning mechanism probe (4 chains, 8 runs, 12.6 min on a T4)
+
+**What it answers.** `scope424.md` section 10 item 2 authorised exactly one thing after the Boltz-2
+*method* was closed on contamination grounds: can a co-folding model place the open state at all when it
+is handed the ligand? A no closes the co-folding route without building a post-cutoff population; a yes
+says the route is worth that build.
+
+**NULL — and the specific finding is "not answerable offline", which the pre-registration fixed in
+advance as a distinct outcome from a null.** Both arms ran with `msa: empty`, because MSAs require
+`--use_msa_server` and that egress decision is the user's. **Five of eight runs fail the pre-registered
+pLDDT floor of 50**, and the two largest chains are globally wrong (`rmsd_all` 13.6–15.4 Å — not the
+right fold). `prereg425.md` section 6 says that case puts the MSA-server decision to the user rather
+than yielding a verdict.
+
+**On the one chain with both arms valid, ligand conditioning made it dramatically worse.** `5tvi_V`'s
+unliganded prediction is good (`rmsd_all` 1.55 Å, pLDDT 91.8) and closes **+0.0513** of the site gap,
+against a matched random control of −0.028 and the ENM's 0.064. Handed a 14-atom fatty acid it collapses
+to `rmsd_all` **10.95 Å** and `frac` **−2.6833**.
+
+**V1 held on the letter and is reported as an artifact, not a result.** "PL beats P0 on 3 of 4 chains"
+counts three chains where *both* predictions are wrong and PL is merely less wrong (−4.41 → −3.89), and
+misses that the one correct structure is the one PL loses, by 2.73. The defect is in how I wrote the
+predicate, not in Boltz-2 — same class as the G3 "cryptic gain" retracted in Phase 419. **V2 refuted**:
+the only row above +0.25 is one best-of-five sample (+0.368) whose own median is −0.533, indistinguishable
+from its random control (−0.509), and whose P0 partner is below the floor. **V3 refuted**, because the
+folds are wrong rather than the directions. **V4 held** emphatically.
+
+**The load-bearing column is the post-hoc random control** (Phase 415's lesson: a displacement must be
+judged against a random one of the same magnitude). Six of eight rows sit within 0.6 of it and three are
+*worse* than it. **Boltz-2 at `msa: empty` is not directionally better than random motion of the same
+size on seven of eight runs.**
+
+**What it does not establish:** ligand conditioning under competent prediction. Boltz calls `msa: empty`
+"not recommended" and the pLDDT column is that warning being right. The `scope424.md` contamination still
+attaches — all four holo structures are inside the 2023-06-01 cutoff — but it never became limiting,
+because the model did not get far enough for recall to be the explanation.
+
+**Measured, not estimated:** 70–137 s per arm for 90–165 residues on a T4 with `--no_kernels`, 5 diffusion
+samples. A four-chain MSA run is cheap; the cost is the MSA server, not the GPU. **Peak GPU memory was
+not measured** — `boltz` ran in a subprocess with its own CUDA context, so the parent probe read zero and
+the table prints −1.00 GiB. W5 (726 residues on a T4) remains untested.
+
+Artifacts: `phase425/out/phase425a_boltz.json`, `phase425/out/phase425_scored.json`,
+`phase425/RESULTS425.md`.
