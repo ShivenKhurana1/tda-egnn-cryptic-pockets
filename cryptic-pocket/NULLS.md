@@ -970,3 +970,39 @@ the table prints −1.00 GiB. W5 (726 residues on a T4) remains untested.
 
 Artifacts: `phase425/out/phase425a_boltz.json`, `phase425/out/phase425_scored.json`,
 `phase425/RESULTS425.md`.
+
+---
+
+## Phase 425b — the Boltz-2 MSA arms (NOT a null; recorded here for continuity)
+
+`phase425/RESULTS425b.md`. Kernel complete, 43.4 min, boltz 2.2.1, T4, 5 samples, `--use_msa_server`.
+GATE I/A/B/L/S/Q/G all passed.
+
+This entry is in NULLS.md because Phase 425a is, and the two are one experiment. **425b is not a null.**
+With MSAs every one of the ten runs clears the pLDDT floor (site 90.7–98.8, against 43.9–88.6 and five
+of eight below 50 at `msa: empty`), and the predictions move decisively toward holo: B2 closes 0.72,
+0.85 and 0.80 of the apo→holo site gap on three of four chains, against an ENM best-of-80 of 0.024–0.092
+on the *same* chains and matched random controls that are negative everywhere.
+
+**What it does not establish.** All four pre-registered holo structures are inside Boltz-2's 2023-06-01
+cutoff, and here, unlike in 425a, the predictions are good enough for recall to be the explanation.
+`5b0e_B` closes **0.897 with no ligand at all** (V3 refuted) — a near-holo conformation from sequence
+alone is the signature of recall, and nothing in this stage separates it from generalisation. The one
+chain outside the cutoff, `7o1i_A`, is exploratory, excluded from every verdict, has a 3-residue site,
+and gives B1 +0.5464 against its own control spread of 0.5035 and B2 below that spread.
+
+**V1b held marginally**: 2 of 4 qualifying chains, `5tvi_V` by +0.6867 over spread 0.1362 and `3nx1_B`
+by +0.2155 over spread **0.2106** — clearing by 0.0049. Weak evidence of ligand conditioning, not a
+demonstration. The large effect is B1, not B2.
+
+**`3pbf_A` is wrong in both arms** (frac −0.43/−0.47, `rmsd_all` 4.3 Å) at site pLDDT 94.6/96.5 — high
+confidence, wrong answer, and pLDDT does not flag it.
+
+**W5 refuted, measured**: 726 residues fit a T4 at 14,649 MiB of 15,360 (95.4%), 836–900 s per arm.
+Per-arm cost 78–110 s at 90–165 residues; peak 3.1–7.2 GiB. Both 425a defects fixed (memory sampled from
+`nvidia-smi`; artifact written after every run).
+
+**Consequence.** The live hypothesis is no longer ligand conditioning but B1 — sequence and MSA alone —
+and B1 cannot be read on contaminated chains. `scope424.md` section 10 item 1, a cryptic population whose
+holo entries postdate mid-2023, is now the blocking prerequisite rather than a nice-to-have. Nothing is
+adopted; the shipped pipeline is unchanged.
