@@ -142,3 +142,11 @@ changed**: the adopted configuration remains `("grow", K=30, d=12.0, min_size=3)
 - One seed. Nothing is retrained, so Phase 397's reseed variance does not apply to the stack
   arm; it does bound how much a single-cell CV difference of ~0.02 should be trusted, which is
   what the paired test was added to settle.
+
+> **[Corrected by Phase 423]** This phase describes its generator as "fpocket-style alpha spheres".
+> Phase 423 ran real fpocket 4.2.4 on all 1040 chains and measured the mean rank-1 Jaccard between it
+> and `cavity416.py` at **0.1934 on CV** (median 0.0417; 48.7% of chains share no rank-1 residue),
+> 0.2801 on strict 114 and 0.3349 on the clean 37. `cavity416.py` is therefore **not** a faithful
+> reimplementation of fpocket. What this phase measured stands — a Delaunay alpha-sphere cavity family
+> with a LIGSITE buriedness filter — but nothing here may be read as "fpocket was tried and failed".
+> Separately, that family ranked by raw sphere count scores 0.5092 on CV against real fpocket's 0.3566.

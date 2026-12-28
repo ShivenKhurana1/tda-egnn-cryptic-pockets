@@ -1,0 +1,51 @@
+[{"stream_name":"stderr","time":9.53345847,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.533511837,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.968997477,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.969035372,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.969042516,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.969047809,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.896280308,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.896313278000001,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.896318852,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.896323934,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.841145828,"data":"2.9.0\r\n"}
+,{"stream_name":"stdout","time":16.13631645,"data":"GATE I (part 1) PASSED -- micromamba 2.9.0, fpocket package sha256 matches the pin\n"}
+,{"stream_name":"stdout","time":34.711406344,"data":"***** POCKET HUNTING BEGINS ***** \r\n"}
+,{"stream_name":"stdout","time":34.711447769,"data":"! Invalid pdb name given.\r\n"}
+,{"stream_name":"stdout","time":34.711453581,"data":"\r\n"}
+,{"stream_name":"stdout","time":34.711458472,"data":":||: \u001b[1mfpocket 4.0\u001b[0m :||:\r\n"}
+,{"stream_name":"stdout","time":9683.054278074,"data":"fetching 1040 entries\n"}
+,{"stream_name":"stdout","time":9683.054443375,"data":"fetched in 1.1 min\n"}
+,{"stream_name":"stdout","time":9683.054452405,"data":"    50/1040  5.1 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054458434,"data":"   100/1040  10.5 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054463962,"data":"   150/1040  17.7 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054469412,"data":"   200/1040  24.8 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054475025,"data":"   250/1040  28.4 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054481162,"data":"   300/1040  34.8 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054487088,"data":"   350/1040  39.6 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054492868,"data":"   400/1040  45.2 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.0544988,"data":"   450/1040  51.2 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054504127,"data":"   500/1040  60.0 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054509252,"data":"   550/1040  64.8 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054514265,"data":"   600/1040  71.9 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054519712,"data":"   650/1040  78.5 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.05452493,"data":"   700/1040  87.7 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054530205,"data":"   750/1040  98.6 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054547804,"data":"   800/1040  105.7 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054552184,"data":"   850/1040  115.0 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054556445,"data":"   900/1040  123.5 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054560971,"data":"   950/1040  129.7 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054565451,"data":"  1000/1040  143.1 min  (failures 0)\n"}
+,{"stream_name":"stdout","time":9683.054569877,"data":"done: 1040 chains, 0 failures, 159.6 min\n"}
+,{"stream_name":"stdout","time":9683.054574535,"data":"wrote phase423a_fpocket.json (15.7 MB)\n"}
+,{"stream_name":"stdout","time":9683.054579502,"data":"\n"}
+,{"stream_name":"stdout","time":9683.054583695,"data":"STDERR TAIL: \n"}
+,{"stream_name":"stderr","time":9686.837663523,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":9686.837705421,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":9687.070147746,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":9687.070213954,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":9688.088135832,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":9688.192292627,"data":"[NbConvertApp] Writing 143013 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":9691.644460872,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":9692.511136243,"data":"[NbConvertApp] Writing 407077 bytes to __results__.html\n"}
+]

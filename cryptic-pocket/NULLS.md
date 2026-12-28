@@ -876,3 +876,50 @@ to about one chain in 182, not exactly.
 > **A defect in my own decision code, found here and corrected.** Phases 419, 420 and 421 all compared against a hard-coded `0.6929824561404` for the published strict-114 figure — a 13-digit truncation **larger** than the exact 79/114 by 4.9e-14, so an arm that *ties* the published figure failed its `>=` test. L_trunc9 is the first arm in any of the three phases to tie it. `fixpub421.py` recomputes every condition from integer chain counts, keeping the original block under `decision_v1_truncated_literal`; exactly one condition changed (`L_trunc9.cryptic False -> True`) and the decision is unchanged. **Phases 419 and 420 were checked and are unaffected** — their best strict-114 arms were 0.6754385964912 and 0.675439, both below 79/114.
 >
 > **Soundness.** GATE L checks the defining identity — all 411,484 contact atoms sit at exactly their sphere's circumradius — which is what would catch a misalignment between the simplex rows and the kept-sphere rows. A dispatch bug (`arm.startswith("L_t")` also matching `L_trunc9`) crashed v1 after three arms; it is recorded in the amendment, and C9, C10 and L were unaffected. The adopted configuration is unchanged.
+
+---
+
+## Phase 423 — real fpocket as an external baseline (1040 chains, 0 failures, 159.6 min)
+
+**What it answers.** Two gaps: this project reported only one external baseline (P2Rank), and
+`cavity416.py` — the generator behind Phases 416–421 — had never been checked against the tool it was
+written to imitate. fpocket 4.2.4 was installed from a sha256-pinned conda-forge package inside a
+disposable Kaggle kernel and run at its defaults on all 1040 chains, in two arms: the isolated apo chain
+and the whole deposited entry.
+
+**NULL, and a decisive one.** fpocket is worse than the adopted configuration on every instrument,
+paired and significant: CV 0.3566 vs 0.6947 (+44/−301, p = 3.2e-48), strict 114 0.4474 vs 0.6930
+(p = 2.5e-05), clean 37 0.4054 vs 0.6216 (+2/−10, p = 0.0386), test-other 0.3735 vs 0.7771
+(p = 9.1e-15). It fails **both** guard limbs on all four populations. It is also below **P2Rank raw**
+on the clean 37 (0.4054 vs 0.4324), which refutes U1.
+
+**But the null is about ranking, not detection.** fpocket's depth-3 pool reaches the site on **83.4% of
+CV chains — above the shipped pipeline's 71.2%** — and converts 35.7%. Reach minus s3 is **+0.478**
+against the adopted configuration's +0.017. The site is found and then buried under nineteen other
+pockets. The whole-entry arm sharpens this: its reach is *higher* still (0.8461) and its s3 *lower*
+(0.2776), because interface pockets crowd the ranking — refuting U2, which predicted entry would win.
+
+**The finding with the widest reach — `cavity416.py` is not fpocket.** Mean rank-1 Jaccard between the
+two is **0.1934 on CV** (median 0.0417; **48.7% of chains share no rank-1 residue at all**), 0.2801 on
+strict 114, 0.3349 on the clean 37, against the 0.3–0.7 I predicted. So Phases 416–421 remain valid as
+what they measured — a Delaunay alpha-sphere family with a LIGSITE buriedness filter — but **none of
+their nulls may be read as "fpocket was tried and failed"**. Correction applied to those entries.
+
+**And the family beats the tool.** `cavity416.py` ranked by raw sphere count scores 0.5092 on CV against
+fpocket's 0.3566 — a gap of **0.153**, refuting U4's ≤0.08. Not better engineering: fpocket's Score is a
+trained *druggability* score built to rank apparent, open pockets, which is exactly what a cryptic site
+is not. Sphere count is blunter and, here, better. fpocket's 0.8342 reach is the evidence that its
+detection is not what fails.
+
+**A defect of mine, caught by GATE M.** The scorer's first version assumed a positional residue join;
+63 chains differ in residue count and 131 more agree in count but differ by 0.02–0.15 Å, because the
+kernel driver required N/CA/C but accepted any residue *name*, while `chain_parse` filters by name and
+reads biopython's selected altloc. Fixed with the coordinate join the pre-registration had actually
+specified (nearest record CA within 0.2 Å, required unique). A tier-1 sensitivity over the 696 exactly
+matching CV chains moves every figure by less than 0.02.
+
+**Not resolved:** the pinned package is conda-forge's 4.2.4 by sha256, but the binary's banner prints
+"fpocket 4.0". Recorded in the artifact beside the label rather than asserted either way.
+
+Artifacts: `phase423/out/phase423a_fpocket.json`, `phase423/out/phase423_scored.json`,
+`phase423/RESULTS423.md`.

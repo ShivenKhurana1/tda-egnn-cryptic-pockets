@@ -1,0 +1,46 @@
+[{"stream_name":"stderr","time":7.066233361,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.066278593,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.027496742,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.027528432,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.027537388,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.027540127,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.644481305,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.644517147,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.644522011,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.644525956,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.809794335,"data":"name, memory.total [MiB], compute_cap\r\n"}
+,{"stream_name":"stdout","time":9.809836803,"data":"Tesla T4, 15360 MiB, 7.5\r\n"}
+,{"stream_name":"stdout","time":9.809842025,"data":"Tesla T4, 15360 MiB, 7.5\r\n"}
+,{"stream_name":"stdout","time":10.0195358,"data":"kaggle python 3.13.16\r\n"}
+,{"stream_name":"stdout","time":13.598615172,"data":"2.9.0\r\n"}
+,{"stream_name":"stdout","time":192.984110717,"data":"boltz 2.2.1\r\n"}
+,{"stream_name":"stdout","time":193.590556716,"data":"torch 2.16.0+cu132 cuda True\r\n"}
+,{"stream_name":"stdout","time":194.501653321,"data":"Name: boltz\r\n"}
+,{"stream_name":"stdout","time":194.501685396,"data":"Version: 2.2.1\r\n"}
+,{"stream_name":"stdout","time":194.501695114,"data":"ERROR: Pipe to stdout was broken\r\n"}
+,{"stream_name":"stdout","time":952.229454884,"data":"GATE I PASSED -- boltz 2.2.1\n"}
+,{"stream_name":"stdout","time":952.229513868,"data":"torch 2.16.0+cu132 | cuda True | device Tesla T4\n"}
+,{"stream_name":"stdout","time":952.229520589,"data":"  5tvi_V_P0      5 samples, n=[90], 136.2 s, peak -1.00 GiB\n"}
+,{"stream_name":"stdout","time":952.229525772,"data":"  5tvi_V_PL      5 samples, n=[90], 70.6 s, peak -1.00 GiB\n"}
+,{"stream_name":"stdout","time":952.229530809,"data":"  [5tvi_V done, 3.4 min total]\n"}
+,{"stream_name":"stdout","time":952.229535795,"data":"  5b0e_B_P0      5 samples, n=[104], 72.5 s, peak -1.00 GiB\n"}
+,{"stream_name":"stdout","time":952.229542872,"data":"  5b0e_B_PL      5 samples, n=[104], 78.9 s, peak -1.00 GiB\n"}
+,{"stream_name":"stdout","time":952.229551916,"data":"  [5b0e_B done, 6.0 min total]\n"}
+,{"stream_name":"stdout","time":952.229555484,"data":"  3pbf_A_P0      5 samples, n=[145], 89.0 s, peak -1.00 GiB\n"}
+,{"stream_name":"stdout","time":952.229558815,"data":"  3pbf_A_PL      5 samples, n=[145], 96.9 s, peak -1.00 GiB\n"}
+,{"stream_name":"stdout","time":952.229562184,"data":"  [3pbf_A done, 9.1 min total]\n"}
+,{"stream_name":"stdout","time":952.229565524,"data":"  3nx1_B_P0      5 samples, n=[165], 101.0 s, peak -1.00 GiB\n"}
+,{"stream_name":"stdout","time":952.229576508,"data":"  3nx1_B_PL      5 samples, n=[165], 109.6 s, peak -1.00 GiB\n"}
+,{"stream_name":"stdout","time":952.229579358,"data":"  [3nx1_B done, 12.6 min total]\n"}
+,{"stream_name":"stdout","time":952.229581904,"data":"wrote phase425a_boltz.json (0.22 MB), total 12.6 min\n"}
+,{"stream_name":"stdout","time":952.229584481,"data":"\n"}
+,{"stream_name":"stdout","time":952.229586993,"data":"STDERR TAIL: \n"}
+,{"stream_name":"stderr","time":955.095438543,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":955.095472109,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":955.280424975,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":955.280448339,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":956.077018579,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":956.151610049,"data":"[NbConvertApp] Writing 13109 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":958.635576631,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":959.178372335,"data":"[NbConvertApp] Writing 292350 bytes to __results__.html\n"}
+]
