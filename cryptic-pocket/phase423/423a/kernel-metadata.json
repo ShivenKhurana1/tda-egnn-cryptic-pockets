@@ -1,0 +1,15 @@
+{
+ "id": "blackpearls1/phase423a-fpocket-baseline",
+ "title": "phase423a fpocket baseline",
+ "code_file": "phase423a_fpocket_baseline.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "machine_shape": null,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": []
+}
