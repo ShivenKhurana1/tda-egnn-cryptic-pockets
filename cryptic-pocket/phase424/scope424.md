@@ -157,3 +157,73 @@ does not price it. Nothing here touches whether a reached conformation converts 
 383a measured at +0.000 and which remains the binding constraint on the deliverable. And the DCC <= 8 A
 criterion, the populations and the homology flags are all this repo's; nothing in this phase would be
 comparable to a published Boltz-2 figure.
+
+---
+
+## 10. Resolution — the prerequisite was measured, and it closes the run
+
+Written after section 9 and before any GPU was requested. Section 4 said the training cutoff had to be
+established from Boltz-2's own documents and the population stratified by it, and that I expected step 3 --
+too small a clean stratum to read -- was where this would land. It is.
+
+**The cutoff, quoted from the Boltz-2 technical report** (the GitHub README and `docs/training.md` are
+still Boltz-1's and state nothing; the bioRxiv Boltz-1 page rate-limited):
+
+> "The experimental data used for training comprises structures in the Protein Data Bank (PDB)
+> [Berman et al., 2000] released before 2023-06-01." — *Structural Data*
+
+> "We use every PDB structure up to the training date cutoff of 06/01/2023." — *A.1.1 PDB data*
+
+**The stratification**, from RCSB's `rcsb_accession_info.initial_release_date` for every holo entry in
+Phase 383a's population (`phase424/out/phase424_contamination.json`):
+
+| apo | holo | clean | holo released | in Boltz-2's training set | apo→holo site RMSD |
+|---|---|---|---|---|---|
+| 1bzj_A | 5qel_A | no | 2018-10-10 | **yes** | 4.764 |
+| 3ly8_A | 3lya_A | yes | 2011-02-09 | **yes** | 3.561 |
+| 6tx0_B | 6dwk_D | yes | 2018-10-10 | **yes** | 3.336 |
+| 2w8n_A | 2w8q_A | yes | 2009-06-09 | **yes** | 3.121 |
+| 5b0e_B | 5b09_A | yes | 2016-01-27 | **yes** | 2.705 |
+| 5tvi_V | 7w9a_A | yes | 2022-07-13 | **yes** | 2.617 |
+| 3nx1_B | 3nx2_A | yes | 2011-02-16 | **yes** | 2.248 |
+| 6n5j_B | 6fqd_A | no | 2018-05-09 | **yes** | 2.076 |
+| 3pbf_A | 4wux_A | yes | 2016-02-10 | **yes** | 1.880 |
+| 5e0v_A | 3vkx_A | yes | 2012-03-14 | **yes** | 1.763 |
+| **7o1i_A** | **8oqp_A** | **yes** | **2024-01-24** | **no** | **1.448** |
+| 7x0f_A | 7x0e_A | yes | 2022-07-06 | **yes** | 1.184 |
+| 7f2m_B | 6feb_A | no | 2019-04-10 | **yes** | 0.735 |
+| 3jzg_A | 7qk4_A | yes | 2022-04-13 | **yes** | 0.431 |
+| 5yj2_C | 7cuc_A | yes | 2020-11-25 | **yes** | 0.222 |
+
+**14 of 15 holo structures are in Boltz-2's training set. The homology-clean, uncontaminated stratum is
+`7o1i_A` alone — n = 1**, against the n >= 8 section 8 required, and it carries the second-smallest gap in
+the population (1.448 A), so it is also the chain where there is least to close.
+
+`8oqp` was *deposited* 2023-04-12, before the cutoff, and released 2024-01-24, after it. The report's
+wording is "released before", so release is the field that governs; on deposit date the clean stratum
+would be empty.
+
+Note also that the **apo** structures are themselves mostly pre-cutoff, so for 14 of 15 pairs Boltz-2 has
+seen *both* end states. That makes the contamination worse rather than better: a predicted conformation
+near either state is consistent with recall.
+
+**Decision: do not run.** Not on this population, at any budget. A result would be uninterpretable --
+success would be indistinguishable from reciting a structure the model was trained on, and failure would
+be indistinguishable from the model declining to recite it.
+
+**What would make it runnable**, in order of cost:
+
+1. **A post-cutoff cryptic population.** Apo/holo pairs whose holo entry was released on or after
+   2023-06-01, drawn from the PDB and labelled by the Phase 325 crypticity procedure. This project does
+   not have one and would have to build it; that build is the actual prerequisite, and it is worth scoping
+   on its own since **every** sequence-trained model this project might test from now on faces the same
+   contamination, not just Boltz-2.
+2. **B2 as a declared mechanism probe only**, on the contaminated population, reported as "can a co-folding
+   model place the open state when handed the ligand" with the recall confound stated in the same sentence
+   as the number, and never as a method figure. Cheap, and it would answer whether the route is worth the
+   population build. This is the only version I would run today, and only if the user wants it on those
+   terms.
+3. Nothing else. Sections 5-7 stand as written for whenever a clean population exists; the predictions
+   W1-W5 are left unamended so they can be scored if it ever does.
+
+The cost of finding this out was fifteen RCSB metadata calls and one PDF. That is what the scope was for.

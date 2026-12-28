@@ -1,0 +1,150 @@
+{
+ "cutoff": "2023-06-01",
+ "cutoff_evidence": [
+  "Boltz-2 technical report, Structural Data: \"The experimental data used for training comprises structures in the Protein Data Bank (PDB) [Berman et al., 2000] released before 2023-06-01.\"",
+  "Boltz-2 technical report, A.1.1 PDB data: \"We use every PDB structure up to the training date cutoff of 06/01/2023.\""
+ ],
+ "source": "https://cdn.prod.website-files.com/68404fd075dba49e58331ad9/6842ee1285b9af247ac5a122_boltz2.pdf",
+ "rows": [
+  {
+   "key": "1bzj_A",
+   "holo": "5qel_A",
+   "clean": false,
+   "rmsd_site": 4.76445173587881,
+   "holo_release": "2018-10-10",
+   "holo_deposit": "2018-08-30",
+   "in_training": true
+  },
+  {
+   "key": "2w8n_A",
+   "holo": "2w8q_A",
+   "clean": true,
+   "rmsd_site": 3.1214927599583517,
+   "holo_release": "2009-06-09",
+   "holo_deposit": "2009-01-19",
+   "in_training": true
+  },
+  {
+   "key": "3jzg_A",
+   "holo": "7qk4_A",
+   "clean": true,
+   "rmsd_site": 0.43144452923653487,
+   "holo_release": "2022-04-13",
+   "holo_deposit": "2021-12-17",
+   "in_training": true
+  },
+  {
+   "key": "3ly8_A",
+   "holo": "3lya_A",
+   "clean": true,
+   "rmsd_site": 3.5612810697024635,
+   "holo_release": "2011-02-09",
+   "holo_deposit": "2010-02-26",
+   "in_training": true
+  },
+  {
+   "key": "3nx1_B",
+   "holo": "3nx2_A",
+   "clean": true,
+   "rmsd_site": 2.248115103409428,
+   "holo_release": "2011-02-16",
+   "holo_deposit": "2010-07-12",
+   "in_training": true
+  },
+  {
+   "key": "3pbf_A",
+   "holo": "4wux_A",
+   "clean": true,
+   "rmsd_site": 1.879874461564409,
+   "holo_release": "2016-02-10",
+   "holo_deposit": "2014-11-03",
+   "in_training": true
+  },
+  {
+   "key": "5b0e_B",
+   "holo": "5b09_A",
+   "clean": true,
+   "rmsd_site": 2.7045716265865845,
+   "holo_release": "2016-01-27",
+   "holo_deposit": "2015-10-28",
+   "in_training": true
+  },
+  {
+   "key": "5e0v_A",
+   "holo": "3vkx_A",
+   "clean": true,
+   "rmsd_site": 1.762592220101126,
+   "holo_release": "2012-03-14",
+   "holo_deposit": "2011-11-26",
+   "in_training": true
+  },
+  {
+   "key": "5tvi_V",
+   "holo": "7w9a_A",
+   "clean": true,
+   "rmsd_site": 2.6170454384996433,
+   "holo_release": "2022-07-13",
+   "holo_deposit": "2021-12-09",
+   "in_training": true
+  },
+  {
+   "key": "5yj2_C",
+   "holo": "7cuc_A",
+   "clean": true,
+   "rmsd_site": 0.22240671534285558,
+   "holo_release": "2020-11-25",
+   "holo_deposit": "2020-08-22",
+   "in_training": true
+  },
+  {
+   "key": "6n5j_B",
+   "holo": "6fqd_A",
+   "clean": false,
+   "rmsd_site": 2.0756683844081167,
+   "holo_release": "2018-05-09",
+   "holo_deposit": "2018-02-13",
+   "in_training": true
+  },
+  {
+   "key": "6tx0_B",
+   "holo": "6dwk_D",
+   "clean": true,
+   "rmsd_site": 3.3357867911624806,
+   "holo_release": "2018-10-10",
+   "holo_deposit": "2018-06-26",
+   "in_training": true
+  },
+  {
+   "key": "7f2m_B",
+   "holo": "6feb_A",
+   "clean": false,
+   "rmsd_site": 0.734802977691584,
+   "holo_release": "2019-04-10",
+   "holo_deposit": "2017-12-31",
+   "in_training": true
+  },
+  {
+   "key": "7o1i_A",
+   "holo": "8oqp_A",
+   "clean": true,
+   "rmsd_site": 1.4479678109711955,
+   "holo_release": "2024-01-24",
+   "holo_deposit": "2023-04-12",
+   "in_training": false
+  },
+  {
+   "key": "7x0f_A",
+   "holo": "7x0e_A",
+   "clean": true,
+   "rmsd_site": 1.183645618092685,
+   "holo_release": "2022-07-06",
+   "holo_deposit": "2022-02-22",
+   "in_training": true
+  }
+ ],
+ "n_total": 15,
+ "n_in_training": 14,
+ "clean_uncontaminated": [
+  "7o1i_A"
+ ]
+}
