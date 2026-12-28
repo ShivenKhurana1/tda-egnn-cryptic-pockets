@@ -199,6 +199,15 @@ Phase 383a's population (`phase424/out/phase424_contamination.json`):
 `7o1i_A` alone — n = 1**, against the n >= 8 section 8 required, and it carries the second-smallest gap in
 the population (1.448 A), so it is also the chain where there is least to close.
 
+> **[Corrected by Phase 426]** `7o1i_A` is **not** uncontaminated. This paragraph screened the entry's
+> own release date and nothing else. `phase426/siblings426.py` screened the *protein*: UniProt **O53872**
+> has 32 PDB entries, 14 released before the cutoff, and **8 of those carry a non-trivial ligand** —
+> `4B3I`, `4B3J`, `7O1L`, `7O4R`, `7O4S`, `7O4T`, `7O4U`, `7O4V`, with `7O1L` released the same day as the
+> apo `7O1I`. A liganded conformation of this protein was in Boltz-2's training set under seven other
+> accessions. **The uncontaminated stratum of this population is empty, n = 0**, and the conclusion of
+> section 10 — do not run on this population — is strengthened, not weakened. See `phase426/scope426.md`
+> section 0. A release date is a property of an entry, not of a protein.
+
 `8oqp` was *deposited* 2023-04-12, before the cutoff, and released 2024-01-24, after it. The report's
 wording is "released before", so release is the field that governs; on deposit date the clean stratum
 would be empty.

@@ -106,6 +106,13 @@ site is **3 residues**, so the RMSD over it is noisy; and its gap is 1.448 Å, t
 the population. It is one chain, chosen for a property the others lack. It is consistent with the
 contaminated chains' behaviour and it is not evidence for it.
 
+> **[Corrected by Phase 426]** `7o1i_A` is **not outside the cutoff** in the sense that matters, and
+> calling it "the one chain where a result is not confounded by recall" was wrong. Its entry postdates
+> the cutoff; its *protein* does not. UniProt **O53872** has 8 pre-cutoff entries carrying a non-trivial
+> ligand (`4B3I`, `4B3J`, `7O1L`, `7O4R`, `7O4S`, `7O4T`, `7O4U`, `7O4V`), one of them released the same
+> day as the apo structure. **This stage therefore contains no uncontaminated chain at all.** Its figures
+> stand; the claim made about them does not. See `phase426/scope426.md` section 0.
+
 **High confidence does not mean a right answer.** `3pbf_A` is wrong in both arms — frac −0.43 and
 −0.47, `rmsd_all` 4.3 Å, a 4.2 Å displacement from the apo crystal in the wrong direction — at site
 pLDDT **94.6 and 96.5**. pLDDT does not flag it. Any pipeline built on this would need a filter that

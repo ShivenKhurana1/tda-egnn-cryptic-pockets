@@ -1006,3 +1006,40 @@ Per-arm cost 78–110 s at 90–165 residues; peak 3.1–7.2 GiB. Both 425a defe
 and B1 cannot be read on contaminated chains. `scope424.md` section 10 item 1, a cryptic population whose
 holo entries postdate mid-2023, is now the blocking prerequisite rather than a nice-to-have. Nothing is
 adopted; the shipped pipeline is unchanged.
+
+---
+
+## Phase 426 — scoping a post-cutoff cryptic population (scope only; one correction it forced)
+
+`phase426/scope426.md`. No GPU, no training. Three measurement scripts against RCSB's public APIs and
+artifacts already in this repository.
+
+**The correction, which is the main result.** `scope424.md` concluded that `7o1i_A` is the only clean
+uncontaminated chain in Phase 383a's population, and `RESULTS425b.md` repeated it as the one row not
+confounded by recall. Both are wrong: they screened the *entry's* release date. The protein, UniProt
+**O53872**, has 32 PDB entries, 14 pre-cutoff, **8 of them carrying a non-trivial ligand**, one released
+the same day as the apo structure. **Phase 425b contains no uncontaminated chain at all.** Both files are
+amended in place. Standing lesson: a release date is a property of an entry, not of a protein — screen
+contamination at the protein level or not at all.
+
+**The funnel, measured.** 942 CryptoBench pairs → **52** with post-cutoff holo entries (train 41, test 8,
+val 3; CryptoBench's own coverage stops 2024-05-01) → **21 screened-clean** of pre-cutoff liganded
+siblings (train 13, test 5, val 3), 29 contaminated, 2 unscreened → **2 cryptic** by the authors' own
+rule applied to this project's voxel counts (15 preformed, 4 degenerate). None of the 21 is in the
+strict 114; 16 are in the CV pool and 5 in `test other`. The two implementations of the crypticity rule
+**disagree on the deciding chain** (`8ias_B`: authors preformed 66/144, this project cryptic 0/184).
+
+**A defect found and fixed, not reported.** Two accessions returned zero entries from RCSB's search —
+not even the pair's own apo and holo — and the first screen marked them clean by default. Reclassified
+`unscreened`; original flags kept as `clean_v1_search_blind`.
+
+**A rebuild from RCSB**, at CryptoBench's own measured yield (942 pairs from 103,009 X-ray protein
+entries = 0.91%) over the 34,276 post-cutoff entries, projects ~310 pairs → ~125 sibling-clean → **~12
+cryptic**, and then the unscreened homology layer cuts again — plausibly to **~4**, on this project's own
+68% homology-removal rate. **Recommendation: do not build it.**
+
+**What to do instead**, if anything: Boltz-2's B1 arm on all 52 post-cutoff pairs, the 21 clean against
+the 29 contaminated — no curation, no new labels, ~5.6 GPU-hours at the n^1.5 fit to 425b's ten measured
+runs — with the minimum detectable effect computed *before* the spend, since 21-vs-29 may not carry it.
+36 of the 52 are preformed, so it is a contamination contrast and must never be reported as a
+cryptic-pocket result. Nothing adopted; the shipped pipeline is unchanged.
