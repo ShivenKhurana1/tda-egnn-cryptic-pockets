@@ -112,3 +112,32 @@ the depth are all held, so interactions with them would not be seen. The guard's
 exactly as Phase 408 defines it; a rule that passes it is not thereby shown to be better for any downstream
 use. And a pocket that shows fewer residues is easier to score precisely and harder to score inclusively, so
 `prec3` and success@3 must be read together, never one alone.
+
+---
+
+## Amendment, written after v1 crashed and before the post-hoc arms were computed
+
+**A dispatch bug, and a finding it exposed.** v1 reached arm `L_trunc9` and crashed: `arm.startswith("L_t")`
+also matches `L_trunc9`, so the truncation arm fell into the contact-distance branch and tried
+`float("runc9")`. Fixed to an explicit test. Arms `C9`, `C10` and `L` had already run and are unaffected; the
+reproduction gates and GATE L are unaffected.
+
+**What v1 showed before it died, which this document did not foresee.** `L`'s **top-3** mean pocket size is
+**15.96**, against the per-cavity mean of 7.4 that §1's probe measured. The cause is a selection effect in the
+ranker: pockets are ordered by **summed** residue probability, and a larger residue set has a larger sum, so
+with variable-size pockets **the ranker itself prefers large pockets**. §1 reasoned from the per-cavity mean
+and so predicted a precision gain; the top three are not a random sample of cavities.
+
+Phases 419 and 420 settled the ranker question for **fixed**-size pockets, where summing and averaging are
+equivalent up to a constant. For variable-size pockets they are not, and that was not anticipated here.
+
+**Two post-hoc arms are therefore added, and labelled as post-hoc in the artifact's `declared` field:**
+
+| arm | generator | ranker |
+|---|---|---|
+| **L_mean** | L | mean residue probability |
+| **L_pad9_mean** | L_pad9 | mean residue probability |
+
+They are not covered by §5's predictions and cannot satisfy §4 on their own merits without being named as
+post-hoc wherever reported. W1 is already refuted by `L`'s `prec3` of 0.2391 against the incumbent's 0.2978,
+and the refutation stands whatever the new arms show.

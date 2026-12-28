@@ -50,6 +50,17 @@ exec(compile(_lift("phase417/paired417.py", "def mcnemar(", "\n\nOUT = {"),
 exec(compile(_lift("phase411/sweep411.py", "def truncate(", "\n\n"),
              "sweep411.py::truncate", "exec"), _ns)                        # noqa: S102
 by_stack, measure, mcnemar, truncate = _ns["by_stack"], _ns["measure"], _ns["mcnemar"], _ns["truncate"]
+
+
+def by_mean(pk, r):
+    """Post-hoc: rank by MEAN residue probability, so a larger residue set gets no advantage from its size."""
+    v = r["p"]
+    return sorted(pk, key=lambda q: -float(v[q["idx"]].mean()) if len(q["idx"]) else 0.0)
+
+
+POSTHOC = [("L_mean", 9), ("L_pad9_mean", 9)]
+RANKER = {"L_mean": by_mean, "L_pad9_mean": by_mean}
+BASE_ARM = {"L_mean": "L", "L_pad9_mean": "L_pad9"}
 print("lifted by_stack + measure (sweep416), mcnemar (paired417), truncate (sweep411)", flush=True)
 
 HOM = load_flags(); describe(HOM)
@@ -118,9 +129,9 @@ def build(r, grp, lin4, arm, m=9):
     out = []
     for g, rw in zip(gs, rows):
         ctr = g.mean(0)
-        if arm.startswith("C"):
+        if arm in ("C9", "C10"):
             idx = np.argsort(np.linalg.norm(cen - ctr, axis=1), kind="stable")[:m]
-        elif arm.startswith("L_t"):
+        elif arm.startswith("L_t") and arm[3:].isdigit():      # L_t45, L_t50 -- NOT L_trunc9 (see RESULTS)
             t = float(arm[3:]) / 10.0
             hit = cKDTree(g).query_ball_point(A, t, return_length=True) > 0
             idx = np.unique(own[hit])
@@ -231,7 +242,15 @@ OUT["guard_threshold"] = THR
 
 # ================================================================ the arms
 ARMS = [("C9", 9), ("C10", 10), ("L", 9), ("L_trunc9", 9), ("L_pad9", 9)] + \
-       [("L_t%d" % int(t * 10), 9) for t in T_CONTACT]
+       [("L_t%d" % int(t * 10), 9) for t in T_CONTACT] + POSTHOC
+OUT["declared"] = {
+    "pre_registered_arms": ["C9", "C10", "L", "L_trunc9", "L_pad9"] + ["L_t%d" % int(t * 10) for t in T_CONTACT],
+    "post_hoc_arms": [a for a, _ in POSTHOC],
+    "why_post_hoc": "Added after v1 showed L's top-3 size is 15.96 against a per-cavity mean of 7.4: ranking "
+                    "by SUMMED residue probability prefers larger residue sets, so with variable-size pockets "
+                    "the ranker is itself size-biased. L_mean ranks the same cavities by MEAN probability, "
+                    "which removes that bias. Phases 419 and 420 settled the ranker question for FIXED-size "
+                    "pockets only; this is a different question and it was not foreseen in prereg421.md."}
 HIT = {}
 print("\n%-10s %8s %8s %8s %8s %8s %8s %7s %7s %-11s"
       % ("arm", "cv_s3", "rand", "strict", "clean37", "other", "prec3", "size3", "shown3", "guard"),
@@ -239,8 +258,10 @@ print("\n%-10s %8s %8s %8s %8s %8s %8s %7s %7s %-11s"
 for arm, m in ARMS:
     t0, rec, hits = time.time(), {}, {}
     for nm, rows in POP.items():
-        PK = [build(r, GRP[r["key"]], SPH[r["key"]][2], arm, m) for r in rows]
-        JS = [judge(r, by_stack(pk, r)) for r, pk in zip(rows, PK)]
+        gen = BASE_ARM.get(arm, arm)
+        rank = RANKER.get(arm, by_stack)
+        PK = [build(r, GRP[r["key"]], SPH[r["key"]][2], gen, m) for r in rows]
+        JS = [judge(r, rank(pk, r)) for r, pk in zip(rows, PK)]
         rec[nm] = {k: measure(JS)[k] for k in ("s1", "s3", "prec1", "prec3", "size1", "size3", "shown3",
                                                "reach", "n_pockets")}
         hits[nm] = [any(j["dcc"] <= CUT for j in J[:3]) for J in JS]
@@ -252,15 +273,15 @@ for arm, m in ARMS:
                                 "p90": float(np.percentile(sizes, 90)), "max": int(np.max(sizes))}
             if arm in ("C9", "C10") and any(s != m for s in sizes):
                 fails.append("GATE C: %s has a pocket without exactly %d residues" % (arm, m))
-            if arm == "L_pad9" and any(s != m for s in sizes):
+            if gen == "L_pad9" and any(s != m for s in sizes):
                 fails.append("GATE C: L_pad9 has a pocket without exactly %d residues" % m)
-            if arm == "L_trunc9" and any(s > m for s in sizes):
+            if gen == "L_trunc9" and any(s > m for s in sizes):
                 fails.append("GATE C: L_trunc9 has a pocket over %d residues" % m)
             rr = []
             for sd in RAND_SEEDS:
                 rng = np.random.RandomState(sd)
-                rr.append(measure([judge(r, by_stack(rand_matched(r["cen"], len(pk), [len(q["idx"]) for q in pk],
-                                                                  rng), r))
+                rr.append(measure([judge(r, rank(rand_matched(r["cen"], len(pk), [len(q["idx"]) for q in pk],
+                                                              rng), r))
                                    for r, pk in zip(rows, PK)])["s3"])
             rec["random"] = {"s3": rr, "mean_s3": float(np.mean(rr))}
     HIT[arm] = hits
@@ -293,13 +314,13 @@ print("\nGATE A %s -- C10 against Phase 416's stored geom|stack (%d cells) and C
 # ---- GATE B: no probability enters any arm but L_trunc9
 bf = []
 for arm, m in ARMS:
-    if arm == "L_trunc9":
+    if BASE_ARM.get(arm, arm) == "L_trunc9":
         continue
     n = 0
     for r in RECS[:80]:
         r2 = dict(r); r2["p"] = r["p"][::-1].copy()
-        a = build(r, GRP[r["key"]], SPH[r["key"]][2], arm, m)
-        b = build(r2, GRP[r2["key"]], SPH[r2["key"]][2], arm, m)
+        a = build(r, GRP[r["key"]], SPH[r["key"]][2], BASE_ARM.get(arm, arm), m)
+        b = build(r2, GRP[r2["key"]], SPH[r2["key"]][2], BASE_ARM.get(arm, arm), m)
         if len(a) != len(b) or any(not np.array_equal(np.sort(x["idx"]), np.sort(y["idx"]))
                                    for x, y in zip(a, b)):
             n += 1
