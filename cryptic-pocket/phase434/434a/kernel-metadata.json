@@ -1,0 +1,28 @@
+{
+ "id": "blackpearls1/phase-434a-learning-curve",
+ "title": "Phase 434a learning curve",
+ "code_file": "phase434a_learning_curve.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "machine_shape": "NvidiaTeslaT4",
+ "keywords": [],
+ "dataset_sources": [],
+ "competition_sources": [],
+ "model_sources": [],
+ "kernel_sources": [
+  "blackpearls1/tda-egnn-phase48-cryptobench-esm3b",
+  "blackpearls1/phase227-geometry-ingestion",
+  "blackpearls1/phase277a-pocketminer-featurize",
+  "blackpearls1/phase277b-csb-cryptic-featurize",
+  "blackpearls1/phase313b-prospective-graphs",
+  "blackpearls1/phase321a-siblings",
+  "blackpearls1/phase321e-siblings-external",
+  "blackpearls1/phase322a-afdb",
+  "blackpearls1/phase322d-afdb-external",
+  "blackpearls1/phase394a-pretrain-3b-clean114"
+ ]
+}
