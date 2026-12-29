@@ -110,10 +110,17 @@ for nm in (rows[0]["key"], rows[-1]["key"]):
 print("GATE C PASSED -- pack and sph reproduced by an independent path on %s, %s"
       % (rows[0]["key"], rows[-1]["key"]), flush=True)
 
-# ---- GATE D
-near1 = sum(1 for x in hits if x["dcc1"] is not None and x["dcc1"] <= CUT)
-assert near1 >= 20, (near1, len(hits))
-print("GATE D PASSED -- rank-1 is within %.0f A on %d of %d hit chains" % (CUT, near1, len(hits)), flush=True)
+# ---- GATE D: rank-1 must be within 8 A on exactly as many chains as the stored success@1 says,
+# and every one of them must be a hit. v1 of this gate guessed ">= 20 of 23" instead of reading
+# the artifact; the stored s1 is 0.4595 = 17/37, so at most 17 hits can be carried by rank 1 and
+# the guess was arithmetically impossible. Phase 430's GATE C failed the same way.
+near1 = sum(1 for x in rows if x["dcc1"] is not None and x["dcc1"] <= CUT)
+exp1 = int(round(REF["clean37"]["s1"] * len(rows)))
+assert near1 == exp1, (near1, exp1)
+assert all(x["hit"] for x in rows if x["dcc1"] is not None and x["dcc1"] <= CUT)
+print("GATE D PASSED -- rank-1 is within %.0f A on %d of %d chains, exactly the stored success@1 "
+      "(%.4f), and all %d are hits; the other %d hits are carried by rank 2 or 3"
+      % (CUT, near1, len(rows), REF["clean37"]["s1"], near1, len(hits) - near1), flush=True)
 
 
 def paired(rs, a, b, label):
