@@ -111,3 +111,35 @@ reweighted toward the closed-site end rather than new data), and **new cryptic t
 
 Nothing is adopted. The shipped pipeline is unchanged: `("grow", K=30, d=12.0, min_size=3)`,
 depth 3, summed residue probability, untruncated.
+
+## 5. A probe that turns the mechanism into an experiment (labelled: not pre-registered)
+
+Section 2 ends on an awkward note — `crypt_apo` explains the misses but cannot be fed to the
+model. This probe asks whether the model is already seeing apo closure through the features it
+does get. Spearman rank correlation between the apo pocket volume at the site and (a) the
+shipped pipeline's own mean probability over site residues, (b) the mean P2Rank residue score
+over the same residues:
+
+| population | n | rho(p at site, apo volume) | rho(P2Rank at site, apo volume) |
+|---|---|---|---|
+| CV 760 | 747 | **+0.586** (p 4.6e-70) | **+0.726** (p 2.0e-123) |
+| strict 114 | 16 | +0.781 (p 3.5e-04) | +0.508 (p 4.5e-02) |
+| test other | 163 | +0.440 (p 4.2e-09) | +0.679 (p 2.4e-23) |
+
+The answer is yes, strongly, and the structural feature carries it harder than the model's own
+output does. The apo-openness signal is **in the input**: on a site with no apo cavity, the
+features say nothing is there and `p` follows them down.
+
+That makes `crypt_apo`'s unusability as a feature beside the point, because it names two
+experiments that need no new data:
+
+- **Reweight.** The site is known at *training* time, so `crypt_apo` is a legitimate per-example
+  training weight even though it is not a legitimate input. Of the 760 CV chains, 379 sit below
+  Phase 300's TC = 414 and the most closed get the same gradient weight as a wide-open site.
+  Concentrating the loss on the closed end is one hyperparameter and one GPU run.
+- **Ablate.** A feature correlated rho = +0.73 with apo openness is informative on average and
+  *adversarial exactly where we fail*. Whether a map that leans less on it generalises better to
+  closed sites is a second arm of the same run.
+
+Neither has been tried. Both act on `p`, which Phase 431 section 1 shows is the only stage with
+headroom left.
