@@ -1,0 +1,3073 @@
+{
+ "cutoff": "2023-06-01",
+ "pool": 29224,
+ "seed": 4260,
+ "n_sample": 200,
+ "stages": {
+  "paired": 91,
+  "no_real_ligand": 57,
+  "accs_0": 4,
+  "accs_3": 2,
+  "no_apo_sibling": 34,
+  "accs_2": 11,
+  "accs_20": 1
+ },
+ "n_paired": 91,
+ "n_clean": 23,
+ "rate_paired": 0.455,
+ "rate_clean_given_paired": 0.4065934065934066,
+ "se_paired": 0.035211858797853886,
+ "distinct_uniprot_paired": 67,
+ "distinct_uniprot_clean": 19,
+ "sample": [
+  "10BM",
+  "11FC",
+  "12YZ",
+  "13IJ",
+  "13TS",
+  "14CO",
+  "14XE",
+  "15CO",
+  "15KE",
+  "15QT",
+  "21NV",
+  "24BL",
+  "24BW",
+  "24KK",
+  "28IV",
+  "28NM",
+  "29IA",
+  "29MD",
+  "36TD",
+  "37JY",
+  "39WZ",
+  "41AW",
+  "7FQB",
+  "7FWN",
+  "7G3I",
+  "7G78",
+  "7GEQ",
+  "7GFD",
+  "7GI2",
+  "7GJM",
+  "7GK9",
+  "7GV3",
+  "7GX4",
+  "7GYX",
+  "7H07",
+  "7H73",
+  "7HDR",
+  "7HWC",
+  "7HWF",
+  "7HZF",
+  "7I3B",
+  "7I7F",
+  "7Y8M",
+  "7YO7",
+  "7Z68",
+  "8ACU",
+  "8B2G",
+  "8BNW",
+  "8BUE",
+  "8C6R",
+  "8CCX",
+  "8CG9",
+  "8CGP",
+  "8CMG",
+  "8COE",
+  "8CR0",
+  "8D3H",
+  "8EIA",
+  "8EY6",
+  "8FE6",
+  "8FGL",
+  "8FHM",
+  "8G1T",
+  "8HRH",
+  "8HUU",
+  "8I05",
+  "8IGT",
+  "8IGV",
+  "8IR9",
+  "8JGO",
+  "8JMK",
+  "8JTP",
+  "8K7H",
+  "8OUM",
+  "8P5Y",
+  "8POS",
+  "8Q2T",
+  "8Q5T",
+  "8Q6Z",
+  "8QAR",
+  "8QD5",
+  "8QIQ",
+  "8QK2",
+  "8R0Z",
+  "8RJ0",
+  "8RSJ",
+  "8S2W",
+  "8S9W",
+  "8SCA",
+  "8SDR",
+  "8SFV",
+  "8SYA",
+  "8T4V",
+  "8TFQ",
+  "8TKB",
+  "8TMV",
+  "8TOR",
+  "8UDH",
+  "8UJH",
+  "8UQH",
+  "8V1K",
+  "8V5F",
+  "8V7F",
+  "8VA4",
+  "8VKB",
+  "8VQ6",
+  "8XN6",
+  "8XTB",
+  "8Y0L",
+  "8YDV",
+  "8YGW",
+  "8Z10",
+  "8Z17",
+  "8ZN3",
+  "8ZNY",
+  "8ZSU",
+  "9AY7",
+  "9B2W",
+  "9B7F",
+  "9BBB",
+  "9BFZ",
+  "9C5F",
+  "9CM6",
+  "9CSW",
+  "9CTE",
+  "9DEO",
+  "9DP5",
+  "9E8M",
+  "9EJ8",
+  "9EV6",
+  "9EXW",
+  "9F0Q",
+  "9F77",
+  "9FBM",
+  "9FCG",
+  "9FD7",
+  "9FDX",
+  "9FVH",
+  "9FXT",
+  "9G1F",
+  "9GGS",
+  "9GMM",
+  "9GRP",
+  "9GVP",
+  "9GZH",
+  "9HE5",
+  "9HI4",
+  "9HN6",
+  "9HQK",
+  "9IE6",
+  "9ILE",
+  "9IVV",
+  "9JGO",
+  "9KCE",
+  "9KN1",
+  "9KRR",
+  "9KXO",
+  "9KYR",
+  "9L7S",
+  "9LFJ",
+  "9LYF",
+  "9MAJ",
+  "9MAR",
+  "9MAW",
+  "9MRS",
+  "9MWB",
+  "9NJO",
+  "9NPJ",
+  "9ONO",
+  "9ORQ",
+  "9PL2",
+  "9PQG",
+  "9QKB",
+  "9QKW",
+  "9QOI",
+  "9RBG",
+  "9RFI",
+  "9RLL",
+  "9RNZ",
+  "9RP2",
+  "9RPZ",
+  "9RVX",
+  "9SPO",
+  "9T1T",
+  "9T3E",
+  "9T6A",
+  "9U8H",
+  "9UOA",
+  "9VDB",
+  "9VIG",
+  "9VRR",
+  "9W7F",
+  "9XBT",
+  "9XGT",
+  "9XQA",
+  "9YIT",
+  "9YKF",
+  "9ZPU",
+  "9ZW8",
+  "9ZW9"
+ ],
+ "rows": [
+  {
+   "pdb": "10BM",
+   "stage": "paired",
+   "uniprot": "Q13UJ9",
+   "ligand": [
+    "ADP",
+    "AMP"
+   ],
+   "n_sib": 10,
+   "n_apo": 3,
+   "apo": [
+    "35YG",
+    "36ZF",
+    "38YW"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "11FC",
+   "stage": "no_real_ligand",
+   "comps": [
+    "MLI",
+    "EDO"
+   ]
+  },
+  {
+   "pdb": "12YZ",
+   "stage": "paired",
+   "uniprot": "O95749",
+   "ligand": [
+    "GRG"
+   ],
+   "n_sib": 17,
+   "n_apo": 5,
+   "apo": [
+    "12ZR",
+    "6G32",
+    "9HJZ",
+    "9ZBC"
+   ],
+   "n_pre_ligand": 5,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "13IJ",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "A1DFW"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "13TS",
+   "stage": "no_real_ligand",
+   "comps": [
+    "DMS",
+    "BZX",
+    "D10"
+   ]
+  },
+  {
+   "pdb": "14CO",
+   "stage": "paired",
+   "uniprot": "P30613",
+   "ligand": [
+    "FBP",
+    "WVF"
+   ],
+   "n_sib": 79,
+   "n_apo": 4,
+   "apo": [
+    "6NN5",
+    "6NN7",
+    "6NN8",
+    "9VXP"
+   ],
+   "n_pre_ligand": 43,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "14XE",
+   "stage": "paired",
+   "uniprot": "P9WN94",
+   "ligand": [
+    "A1DOZ"
+   ],
+   "n_sib": 150,
+   "n_apo": 4,
+   "apo": [
+    "14UK",
+    "14UM",
+    "14VZ",
+    "15AA"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "15CO",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "A1DXX"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "15KE",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "A1D20"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "15QT",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "A1PRP"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "21NV",
+   "stage": "no_real_ligand",
+   "comps": [
+    "EDO",
+    "MG"
+   ]
+  },
+  {
+   "pdb": "24BL",
+   "stage": "paired",
+   "uniprot": "Q9HB07",
+   "ligand": [
+    "AMP"
+   ],
+   "n_sib": 21,
+   "n_apo": 6,
+   "apo": [
+    "24AH",
+    "24AJ",
+    "24BP",
+    "24BQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "24BW",
+   "stage": "no_real_ligand",
+   "comps": [
+    "MN"
+   ]
+  },
+  {
+   "pdb": "24KK",
+   "stage": "paired",
+   "uniprot": "P25440",
+   "ligand": [
+    "ID8"
+   ],
+   "n_sib": 177,
+   "n_apo": 31,
+   "apo": [
+    "1X0J",
+    "24KJ",
+    "2DVQ",
+    "2DVR"
+   ],
+   "n_pre_ligand": 132,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "28IV",
+   "stage": "paired",
+   "uniprot": "P9WGR1",
+   "ligand": [
+    "PIN",
+    "A1JY6",
+    "NAD"
+   ],
+   "n_sib": 135,
+   "n_apo": 11,
+   "apo": [
+    "2IED",
+    "4TRM",
+    "6GGM",
+    "6GH1"
+   ],
+   "n_pre_ligand": 100,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "28NM",
+   "stage": "no_real_ligand",
+   "comps": [
+    "CL"
+   ]
+  },
+  {
+   "pdb": "29IA",
+   "stage": "paired",
+   "uniprot": "Q8IXJ6",
+   "ligand": [
+    "A1J2Q"
+   ],
+   "n_sib": 89,
+   "n_apo": 10,
+   "apo": [
+    "1J8F",
+    "3ZGO",
+    "4L3O",
+    "4Y6L"
+   ],
+   "n_pre_ligand": 32,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "29MD",
+   "stage": "paired",
+   "uniprot": "Q8I8R2",
+   "ligand": [
+    "A1J26"
+   ],
+   "n_sib": 4,
+   "n_apo": 1,
+   "apo": [
+    "29LI"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "36TD",
+   "stage": "paired",
+   "uniprot": "P48735",
+   "ligand": [
+    "A1DLL",
+    "NAP"
+   ],
+   "n_sib": 13,
+   "n_apo": 3,
+   "apo": [
+    "5GIS",
+    "6UJ7",
+    "6UJ8"
+   ],
+   "n_pre_ligand": 8,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "37JY",
+   "stage": "accs_0",
+   "ligand": [
+    "A1AEP"
+   ]
+  },
+  {
+   "pdb": "39WZ",
+   "stage": "no_real_ligand",
+   "comps": [
+    "SO4"
+   ]
+  },
+  {
+   "pdb": "41AW",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "7YY"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "7FQB",
+   "stage": "paired",
+   "uniprot": "P0ABQ4",
+   "ligand": [
+    "NAP",
+    "FOL"
+   ],
+   "n_sib": 165,
+   "n_apo": 6,
+   "apo": [
+    "3K74",
+    "4EIG",
+    "4EIZ",
+    "5DFR"
+   ],
+   "n_pre_ligand": 105,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "7FWN",
+   "stage": "paired",
+   "uniprot": "P15090",
+   "ligand": [
+    "OKF"
+   ],
+   "n_sib": 248,
+   "n_apo": 10,
+   "apo": [
+    "3P6C",
+    "3Q6L",
+    "3RZY",
+    "7FW4"
+   ],
+   "n_pre_ligand": 35,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "7G3I",
+   "stage": "paired",
+   "uniprot": "Q64610",
+   "ligand": [
+    "XET"
+   ],
+   "n_sib": 234,
+   "n_apo": 2,
+   "apo": [
+    "2XR9",
+    "7G4Z"
+   ],
+   "n_pre_ligand": 23,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "7G78",
+   "stage": "paired",
+   "uniprot": "Q64610",
+   "ligand": [
+    "XSF"
+   ],
+   "n_sib": 234,
+   "n_apo": 2,
+   "apo": [
+    "2XR9",
+    "7G4Z"
+   ],
+   "n_pre_ligand": 23,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "7GEQ",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "NSR"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "7GFD",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "O8L"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "7GI2",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "PQ6"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "7GJM",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "QP0"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "7GK9",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "QV0"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "7GV3",
+   "stage": "paired",
+   "uniprot": "P41182",
+   "ligand": [
+    "A1ACA"
+   ],
+   "n_sib": 247,
+   "n_apo": 22,
+   "apo": [
+    "1R28",
+    "1R29",
+    "1R2B",
+    "2EN2"
+   ],
+   "n_pre_ligand": 86,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "7GX4",
+   "stage": "paired",
+   "uniprot": "P41182",
+   "ligand": [
+    "A1AB9"
+   ],
+   "n_sib": 247,
+   "n_apo": 22,
+   "apo": [
+    "1R28",
+    "1R29",
+    "1R2B",
+    "2EN2"
+   ],
+   "n_pre_ligand": 86,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "7GYX",
+   "stage": "paired",
+   "uniprot": "P0DMV8",
+   "ligand": [
+    "A1ACZ",
+    "1PS"
+   ],
+   "n_sib": 74,
+   "n_apo": 15,
+   "apo": [
+    "2E88",
+    "2LMG",
+    "3A8Y",
+    "4PO2"
+   ],
+   "n_pre_ligand": 29,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "7H07",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "A1AL4"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "7H73",
+   "stage": "paired",
+   "uniprot": "Q8JUX6",
+   "ligand": [
+    "Q7X"
+   ],
+   "n_sib": 178,
+   "n_apo": 62,
+   "apo": [
+    "3GPG",
+    "3GPQ",
+    "3TRK",
+    "4TU0"
+   ],
+   "n_pre_ligand": 19,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "7HDR",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "A1A8Z",
+    "A1A80"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "7HWC",
+   "stage": "paired",
+   "uniprot": "Q65900",
+   "ligand": [
+    "A1BTB"
+   ],
+   "n_sib": 469,
+   "n_apo": 16,
+   "apo": [
+    "29JC",
+    "7H3I",
+    "7H3T",
+    "7H3U"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "7HWF",
+   "stage": "paired",
+   "uniprot": "Q65900",
+   "ligand": [
+    "A1BO8"
+   ],
+   "n_sib": 469,
+   "n_apo": 16,
+   "apo": [
+    "29JC",
+    "7H3I",
+    "7H3T",
+    "7H3U"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "7HZF",
+   "stage": "paired",
+   "uniprot": "Q65900",
+   "ligand": [
+    "A1BN7"
+   ],
+   "n_sib": 469,
+   "n_apo": 16,
+   "apo": [
+    "29JC",
+    "7H3I",
+    "7H3T",
+    "7H3U"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "7I3B",
+   "stage": "paired",
+   "uniprot": "Q65900",
+   "ligand": [
+    "A1B1E"
+   ],
+   "n_sib": 469,
+   "n_apo": 16,
+   "apo": [
+    "29JC",
+    "7H3I",
+    "7H3T",
+    "7H3U"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "7I7F",
+   "stage": "paired",
+   "uniprot": "Q65900",
+   "ligand": [
+    "A1B5S"
+   ],
+   "n_sib": 469,
+   "n_apo": 16,
+   "apo": [
+    "29JC",
+    "7H3I",
+    "7H3T",
+    "7H3U"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "7Y8M",
+   "stage": "paired",
+   "uniprot": "E2PUR9",
+   "ligand": [
+    "Q0R",
+    "NDP"
+   ],
+   "n_sib": 5,
+   "n_apo": 1,
+   "apo": [
+    "7Y8K"
+   ],
+   "n_pre_ligand": 2,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "7YO7",
+   "stage": "paired",
+   "uniprot": "G8GLP2",
+   "ligand": [
+    "XLS",
+    "BKR"
+   ],
+   "n_sib": 7,
+   "n_apo": 1,
+   "apo": [
+    "6JBS"
+   ],
+   "n_pre_ligand": 3,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "7Z68",
+   "stage": "paired",
+   "uniprot": "P14756",
+   "ligand": [
+    "IEV"
+   ],
+   "n_sib": 21,
+   "n_apo": 4,
+   "apo": [
+    "1EZM",
+    "8CR3",
+    "8CR4",
+    "8CR7"
+   ],
+   "n_pre_ligand": 6,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8ACU",
+   "stage": "no_real_ligand",
+   "comps": [
+    "MN"
+   ]
+  },
+  {
+   "pdb": "8B2G",
+   "stage": "no_real_ligand",
+   "comps": [
+    "ZN",
+    "EDO"
+   ]
+  },
+  {
+   "pdb": "8BNW",
+   "stage": "no_real_ligand",
+   "comps": [
+    "NI",
+    "SO4"
+   ]
+  },
+  {
+   "pdb": "8BUE",
+   "stage": "accs_3",
+   "ligand": [
+    "RVU"
+   ]
+  },
+  {
+   "pdb": "8C6R",
+   "stage": "no_real_ligand",
+   "comps": [
+    "PGE",
+    "EDO",
+    "PEG"
+   ]
+  },
+  {
+   "pdb": "8CCX",
+   "stage": "no_real_ligand",
+   "comps": [
+    "CU",
+    "ZN",
+    "SO4",
+    "UDI",
+    "DMS"
+   ]
+  },
+  {
+   "pdb": "8CG9",
+   "stage": "paired",
+   "uniprot": "Q6PJP8",
+   "ligand": [
+    "R3Z",
+    "XOB"
+   ],
+   "n_sib": 320,
+   "n_apo": 283,
+   "apo": [
+    "4B87",
+    "5Q2A",
+    "5Q2B",
+    "5Q2D"
+   ],
+   "n_pre_ligand": 29,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8CGP",
+   "stage": "paired",
+   "uniprot": "Q9UIQ6",
+   "ligand": [
+    "UKG"
+   ],
+   "n_sib": 11,
+   "n_apo": 5,
+   "apo": [
+    "4P8Q",
+    "4PJ6",
+    "4Z7I",
+    "5C97"
+   ],
+   "n_pre_ligand": 3,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8CMG",
+   "stage": "no_real_ligand",
+   "comps": [
+    "SO4",
+    "EDO"
+   ]
+  },
+  {
+   "pdb": "8COE",
+   "stage": "no_real_ligand",
+   "comps": [
+    "NAG"
+   ]
+  },
+  {
+   "pdb": "8CR0",
+   "stage": "paired",
+   "uniprot": "P00918",
+   "ligand": [
+    "VI6"
+   ],
+   "n_sib": 500,
+   "n_apo": 176,
+   "apo": [
+    "12CA",
+    "1AM6",
+    "1AVN",
+    "1BCD"
+   ],
+   "n_pre_ligand": 313,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": true
+  },
+  {
+   "pdb": "8D3H",
+   "stage": "no_apo_sibling",
+   "uniprot": "O95831",
+   "ligand": [
+    "FAD",
+    "QBC"
+   ],
+   "n_sib": 30,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 12,
+   "clean": false
+  },
+  {
+   "pdb": "8EIA",
+   "stage": "accs_2",
+   "ligand": [
+    "WHL"
+   ]
+  },
+  {
+   "pdb": "8EY6",
+   "stage": "no_real_ligand",
+   "comps": [
+    "SO4"
+   ]
+  },
+  {
+   "pdb": "8FE6",
+   "stage": "paired",
+   "uniprot": "O15294",
+   "ligand": [
+    "UD1"
+   ],
+   "n_sib": 44,
+   "n_apo": 4,
+   "apo": [
+    "1W3B",
+    "6EOU",
+    "7NTF",
+    "7YEA"
+   ],
+   "n_pre_ligand": 35,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8FGL",
+   "stage": "paired",
+   "uniprot": "P29475",
+   "ligand": [
+    "HEM",
+    "H4B",
+    "XVK"
+   ],
+   "n_sib": 122,
+   "n_apo": 2,
+   "apo": [
+    "8BI8",
+    "8BI9"
+   ],
+   "n_pre_ligand": 84,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8FHM",
+   "stage": "paired",
+   "uniprot": "P61823",
+   "ligand": [
+    "U6F"
+   ],
+   "n_sib": 343,
+   "n_apo": 221,
+   "apo": [
+    "1A2W",
+    "1A5P",
+    "1A5Q",
+    "1AFU"
+   ],
+   "n_pre_ligand": 98,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8G1T",
+   "stage": "no_real_ligand",
+   "comps": [
+    "EDO"
+   ]
+  },
+  {
+   "pdb": "8HRH",
+   "stage": "accs_0",
+   "ligand": [
+    "N7P",
+    "ARG"
+   ]
+  },
+  {
+   "pdb": "8HUU",
+   "stage": "no_apo_sibling",
+   "uniprot": "P0C6X5",
+   "ligand": [
+    "7YY"
+   ],
+   "n_sib": 8,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 4,
+   "clean": false
+  },
+  {
+   "pdb": "8I05",
+   "stage": "no_apo_sibling",
+   "uniprot": "P0AEP7",
+   "ligand": [
+    "TPP",
+    "UQ0",
+    "FAD"
+   ],
+   "n_sib": 6,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 1,
+   "clean": false
+  },
+  {
+   "pdb": "8IGT",
+   "stage": "no_real_ligand",
+   "comps": [
+    "ZN"
+   ]
+  },
+  {
+   "pdb": "8IGV",
+   "stage": "accs_2",
+   "ligand": [
+    "ADP"
+   ]
+  },
+  {
+   "pdb": "8IR9",
+   "stage": "accs_20",
+   "ligand": [
+    "CLA",
+    "PHO",
+    "BCR"
+   ]
+  },
+  {
+   "pdb": "8JGO",
+   "stage": "no_real_ligand",
+   "comps": [
+    "MG",
+    "SO4"
+   ]
+  },
+  {
+   "pdb": "8JMK",
+   "stage": "no_apo_sibling",
+   "uniprot": "O25759",
+   "ligand": [
+    "ATP"
+   ],
+   "n_sib": 6,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 3,
+   "clean": false
+  },
+  {
+   "pdb": "8JTP",
+   "stage": "no_real_ligand",
+   "comps": [
+    "P6G"
+   ]
+  },
+  {
+   "pdb": "8K7H",
+   "stage": "no_real_ligand",
+   "comps": [
+    "NAG",
+    "SO4",
+    "VMO"
+   ]
+  },
+  {
+   "pdb": "8OUM",
+   "stage": "no_apo_sibling",
+   "uniprot": "A0A8J7ZFD1",
+   "ligand": [
+    "GTP"
+   ],
+   "n_sib": 2,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "8P5Y",
+   "stage": "paired",
+   "uniprot": "P22629",
+   "ligand": [
+    "WZQ"
+   ],
+   "n_sib": 316,
+   "n_apo": 112,
+   "apo": [
+    "1HQQ",
+    "1HXL",
+    "1HXZ",
+    "1HY2"
+   ],
+   "n_pre_ligand": 159,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8POS",
+   "stage": "paired",
+   "uniprot": "Q5GS31",
+   "ligand": [
+    "7RZ"
+   ],
+   "n_sib": 3,
+   "n_apo": 1,
+   "apo": [
+    "8POQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "8Q2T",
+   "stage": "paired",
+   "uniprot": "Q96MU7",
+   "ligand": [
+    "IUA"
+   ],
+   "n_sib": 112,
+   "n_apo": 23,
+   "apo": [
+    "4R3H",
+    "4R3I",
+    "6RT4",
+    "6RT6"
+   ],
+   "n_pre_ligand": 53,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8Q5T",
+   "stage": "no_apo_sibling",
+   "uniprot": "P25767",
+   "ligand": [
+    "SF4"
+   ],
+   "n_sib": 3,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "8Q6Z",
+   "stage": "no_apo_sibling",
+   "uniprot": "A0AAT8XUD6",
+   "ligand": [
+    "HEM"
+   ],
+   "n_sib": 1,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "8QAR",
+   "stage": "paired",
+   "uniprot": "O60885",
+   "ligand": [
+    "GI0"
+   ],
+   "n_sib": 500,
+   "n_apo": 54,
+   "apo": [
+    "2I8N",
+    "2LSP",
+    "2MJV",
+    "2N3K"
+   ],
+   "n_pre_ligand": 431,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": true
+  },
+  {
+   "pdb": "8QD5",
+   "stage": "no_real_ligand",
+   "comps": [
+    "NA",
+    "EDO",
+    "PG4",
+    "ACT"
+   ]
+  },
+  {
+   "pdb": "8QIQ",
+   "stage": "no_apo_sibling",
+   "uniprot": "Q8LPD9",
+   "ligand": [
+    "FMN"
+   ],
+   "n_sib": 24,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 3,
+   "clean": false
+  },
+  {
+   "pdb": "8QK2",
+   "stage": "no_apo_sibling",
+   "uniprot": "A6T5R0",
+   "ligand": [
+    "VTF"
+   ],
+   "n_sib": 15,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 6,
+   "clean": false
+  },
+  {
+   "pdb": "8R0Z",
+   "stage": "accs_2",
+   "ligand": [
+    "XJF"
+   ]
+  },
+  {
+   "pdb": "8RJ0",
+   "stage": "no_real_ligand",
+   "comps": [
+    "NA",
+    "PGE"
+   ]
+  },
+  {
+   "pdb": "8RSJ",
+   "stage": "paired",
+   "uniprot": "A0A166ACJ5",
+   "ligand": [
+    "JNT"
+   ],
+   "n_sib": 3,
+   "n_apo": 1,
+   "apo": [
+    "8RSI"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "8S2W",
+   "stage": "no_real_ligand",
+   "comps": [
+    "PO4"
+   ]
+  },
+  {
+   "pdb": "8S9W",
+   "stage": "no_real_ligand",
+   "comps": [
+    "GOL",
+    "CA",
+    "SCN",
+    "ACT",
+    "NA"
+   ]
+  },
+  {
+   "pdb": "8SCA",
+   "stage": "no_real_ligand",
+   "comps": [
+    "EDO"
+   ]
+  },
+  {
+   "pdb": "8SDR",
+   "stage": "paired",
+   "uniprot": "P24735",
+   "ligand": [
+    "CB4"
+   ],
+   "n_sib": 27,
+   "n_apo": 6,
+   "apo": [
+    "4GZB",
+    "6UQU",
+    "8SDL",
+    "8SDN"
+   ],
+   "n_pre_ligand": 13,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8SFV",
+   "stage": "no_real_ligand",
+   "comps": [
+    "NA",
+    "SO4",
+    "GOL"
+   ]
+  },
+  {
+   "pdb": "8SYA",
+   "stage": "paired",
+   "uniprot": "Q72KY0",
+   "ligand": [
+    "UDP",
+    "MJL"
+   ],
+   "n_sib": 10,
+   "n_apo": 2,
+   "apo": [
+    "8SXV",
+    "8SXW"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "8T4V",
+   "stage": "paired",
+   "uniprot": "P01116",
+   "ligand": [
+    "GDP",
+    "Y63"
+   ],
+   "n_sib": 500,
+   "n_apo": 27,
+   "apo": [
+    "6EPL",
+    "6H47",
+    "6JTN",
+    "6JTO"
+   ],
+   "n_pre_ligand": 245,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": true
+  },
+  {
+   "pdb": "8TFQ",
+   "stage": "accs_0",
+   "ligand": [
+    "7V7"
+   ]
+  },
+  {
+   "pdb": "8TKB",
+   "stage": "paired",
+   "uniprot": "O57899",
+   "ligand": [
+    "AMP"
+   ],
+   "n_sib": 6,
+   "n_apo": 1,
+   "apo": [
+    "8TFI"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "8TMV",
+   "stage": "no_real_ligand",
+   "comps": [
+    "PO4"
+   ]
+  },
+  {
+   "pdb": "8TOR",
+   "stage": "no_real_ligand",
+   "comps": [
+    "ZN",
+    "CL",
+    "NAG",
+    "GOL"
+   ]
+  },
+  {
+   "pdb": "8UDH",
+   "stage": "paired",
+   "uniprot": "T1K569",
+   "ligand": [
+    "WK6"
+   ],
+   "n_sib": 2,
+   "n_apo": 1,
+   "apo": [
+    "8UDE"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "8UJH",
+   "stage": "accs_2",
+   "ligand": [
+    "NGA",
+    "UDP"
+   ]
+  },
+  {
+   "pdb": "8UQH",
+   "stage": "no_apo_sibling",
+   "uniprot": "Q86X55",
+   "ligand": [
+    "X9L"
+   ],
+   "n_sib": 33,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 26,
+   "clean": false
+  },
+  {
+   "pdb": "8V1K",
+   "stage": "no_real_ligand",
+   "comps": [
+    "MPD"
+   ]
+  },
+  {
+   "pdb": "8V5F",
+   "stage": "no_real_ligand",
+   "comps": [
+    "CL",
+    "SO4",
+    "PO4"
+   ]
+  },
+  {
+   "pdb": "8V7F",
+   "stage": "paired",
+   "uniprot": "Q9Y253",
+   "ligand": [
+    "DZ4"
+   ],
+   "n_sib": 241,
+   "n_apo": 16,
+   "apo": [
+    "2LSK",
+    "3TQ1",
+    "3WUP",
+    "4ED6"
+   ],
+   "n_pre_ligand": 198,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8VA4",
+   "stage": "no_real_ligand",
+   "comps": [
+    "CA",
+    "PO4"
+   ]
+  },
+  {
+   "pdb": "8VKB",
+   "stage": "no_apo_sibling",
+   "uniprot": "A5K1A2",
+   "ligand": [
+    "A1AB8",
+    "MYA"
+   ],
+   "n_sib": 27,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 24,
+   "clean": false
+  },
+  {
+   "pdb": "8VQ6",
+   "stage": "paired",
+   "uniprot": "P00918",
+   "ligand": [
+    "ZYX"
+   ],
+   "n_sib": 500,
+   "n_apo": 176,
+   "apo": [
+    "12CA",
+    "1AM6",
+    "1AVN",
+    "1BCD"
+   ],
+   "n_pre_ligand": 313,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": true
+  },
+  {
+   "pdb": "8XN6",
+   "stage": "paired",
+   "uniprot": "P49841",
+   "ligand": [
+    "ANP"
+   ],
+   "n_sib": 123,
+   "n_apo": 11,
+   "apo": [
+    "1GNG",
+    "1H8F",
+    "1I09",
+    "1O9U"
+   ],
+   "n_pre_ligand": 96,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8XTB",
+   "stage": "no_apo_sibling",
+   "uniprot": "A0AC62AEA1",
+   "ligand": [
+    "A1D5H"
+   ],
+   "n_sib": 1,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "8Y0L",
+   "stage": "no_apo_sibling",
+   "uniprot": "Q0ZUL0",
+   "ligand": [
+    "NOJ"
+   ],
+   "n_sib": 2,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "8YDV",
+   "stage": "no_real_ligand",
+   "comps": [
+    "GOL"
+   ]
+  },
+  {
+   "pdb": "8YGW",
+   "stage": "no_apo_sibling",
+   "uniprot": "Q15759",
+   "ligand": [
+    "B96"
+   ],
+   "n_sib": 4,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 3,
+   "clean": false
+  },
+  {
+   "pdb": "8Z10",
+   "stage": "no_real_ligand",
+   "comps": [
+    "PRO"
+   ]
+  },
+  {
+   "pdb": "8Z17",
+   "stage": "no_apo_sibling",
+   "uniprot": "A0ABW8BB90",
+   "ligand": [
+    "FAD",
+    "A1D7R",
+    "NAP"
+   ],
+   "n_sib": 6,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "8ZN3",
+   "stage": "no_real_ligand",
+   "comps": [
+    "PAE",
+    "GOL",
+    "EDO"
+   ]
+  },
+  {
+   "pdb": "8ZNY",
+   "stage": "paired",
+   "uniprot": "P61586",
+   "ligand": [
+    "GDP"
+   ],
+   "n_sib": 131,
+   "n_apo": 16,
+   "apo": [
+    "1X86",
+    "1XCG",
+    "3T06",
+    "4XH9"
+   ],
+   "n_pre_ligand": 47,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "8ZSU",
+   "stage": "paired",
+   "uniprot": "P00698",
+   "ligand": [
+    "DO3"
+   ],
+   "n_sib": 500,
+   "n_apo": 415,
+   "apo": [
+    "132L",
+    "193L",
+    "194L",
+    "1A2Y"
+   ],
+   "n_pre_ligand": 73,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": true
+  },
+  {
+   "pdb": "9AY7",
+   "stage": "accs_2",
+   "ligand": [
+    "ANP",
+    "A1AHE"
+   ]
+  },
+  {
+   "pdb": "9B2W",
+   "stage": "no_real_ligand",
+   "comps": [
+    "SO4",
+    "NAG"
+   ]
+  },
+  {
+   "pdb": "9B7F",
+   "stage": "no_real_ligand",
+   "comps": [
+    "EDO",
+    "CL",
+    "NA"
+   ]
+  },
+  {
+   "pdb": "9BBB",
+   "stage": "no_apo_sibling",
+   "uniprot": "P08684",
+   "ligand": [
+    "HEM",
+    "A1APA"
+   ],
+   "n_sib": 131,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 97,
+   "clean": false
+  },
+  {
+   "pdb": "9BFZ",
+   "stage": "accs_2",
+   "ligand": [
+    "GNP",
+    "A1AOK"
+   ]
+  },
+  {
+   "pdb": "9C5F",
+   "stage": "no_real_ligand",
+   "comps": [
+    "SO4",
+    "CA"
+   ]
+  },
+  {
+   "pdb": "9CM6",
+   "stage": "paired",
+   "uniprot": "P00327",
+   "ligand": [
+    "NAI"
+   ],
+   "n_sib": 108,
+   "n_apo": 4,
+   "apo": [
+    "1YE3",
+    "7ADH",
+    "8ADH",
+    "1QLJ"
+   ],
+   "n_pre_ligand": 92,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9CSW",
+   "stage": "paired",
+   "uniprot": "P22629",
+   "ligand": [
+    "QG7"
+   ],
+   "n_sib": 316,
+   "n_apo": 112,
+   "apo": [
+    "1HQQ",
+    "1HXL",
+    "1HXZ",
+    "1HY2"
+   ],
+   "n_pre_ligand": 159,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9CTE",
+   "stage": "accs_0",
+   "ligand": [
+    "WUP"
+   ]
+  },
+  {
+   "pdb": "9DEO",
+   "stage": "no_real_ligand",
+   "comps": [
+    "SO4"
+   ]
+  },
+  {
+   "pdb": "9DP5",
+   "stage": "no_apo_sibling",
+   "uniprot": "T2M593",
+   "ligand": [
+    "IHP"
+   ],
+   "n_sib": 1,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9E8M",
+   "stage": "paired",
+   "uniprot": "P42336",
+   "ligand": [
+    "A1BF9"
+   ],
+   "n_sib": 148,
+   "n_apo": 43,
+   "apo": [
+    "2ENQ",
+    "2RD0",
+    "3HIZ",
+    "4L1B"
+   ],
+   "n_pre_ligand": 54,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9EJ8",
+   "stage": "no_apo_sibling",
+   "uniprot": "P21795",
+   "ligand": [
+    "FMN"
+   ],
+   "n_sib": 3,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 2,
+   "clean": false
+  },
+  {
+   "pdb": "9EV6",
+   "stage": "no_apo_sibling",
+   "uniprot": "Q8NMG5",
+   "ligand": [
+    "TPP",
+    "FAD"
+   ],
+   "n_sib": 4,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9EXW",
+   "stage": "paired",
+   "uniprot": "O96028",
+   "ligand": [
+    "A1H7X"
+   ],
+   "n_sib": 24,
+   "n_apo": 3,
+   "apo": [
+    "5VC8",
+    "9KN9",
+    "9GBF"
+   ],
+   "n_pre_ligand": 8,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9F0Q",
+   "stage": "no_apo_sibling",
+   "uniprot": "A0A0F7KYQ8",
+   "ligand": [
+    "A1IJ9",
+    "A1H8W"
+   ],
+   "n_sib": 12,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 3,
+   "clean": false
+  },
+  {
+   "pdb": "9F77",
+   "stage": "paired",
+   "uniprot": "Q9UIF9",
+   "ligand": [
+    "A1H99"
+   ],
+   "n_sib": 67,
+   "n_apo": 13,
+   "apo": [
+    "23AG",
+    "4LZ2",
+    "4Q6F",
+    "4QBM"
+   ],
+   "n_pre_ligand": 49,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9FBM",
+   "stage": "no_real_ligand",
+   "comps": [
+    "NIO",
+    "SO4",
+    "NA"
+   ]
+  },
+  {
+   "pdb": "9FCG",
+   "stage": "no_apo_sibling",
+   "uniprot": "G7IFI7",
+   "ligand": [
+    "2ER"
+   ],
+   "n_sib": 2,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9FD7",
+   "stage": "no_real_ligand",
+   "comps": [
+    "GOL"
+   ]
+  },
+  {
+   "pdb": "9FDX",
+   "stage": "paired",
+   "uniprot": "Q8IXJ6",
+   "ligand": [
+    "A1IBZ"
+   ],
+   "n_sib": 89,
+   "n_apo": 10,
+   "apo": [
+    "1J8F",
+    "3ZGO",
+    "4L3O",
+    "4Y6L"
+   ],
+   "n_pre_ligand": 32,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9FVH",
+   "stage": "accs_2",
+   "ligand": [
+    "A1IF5"
+   ]
+  },
+  {
+   "pdb": "9FXT",
+   "stage": "no_real_ligand",
+   "comps": [
+    "GOL",
+    "PEG",
+    "SER"
+   ]
+  },
+  {
+   "pdb": "9G1F",
+   "stage": "paired",
+   "uniprot": "A0A0E1CQ35",
+   "ligand": [
+    "SYV"
+   ],
+   "n_sib": 16,
+   "n_apo": 5,
+   "apo": [
+    "9G1A",
+    "9G1C",
+    "9G1I",
+    "9G1L"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "9GGS",
+   "stage": "paired",
+   "uniprot": "Q53HV7",
+   "ligand": [
+    "BCN"
+   ],
+   "n_sib": 5,
+   "n_apo": 3,
+   "apo": [
+    "9GK0",
+    "9GM2",
+    "9RQP"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "9GMM",
+   "stage": "no_real_ligand",
+   "comps": [
+    "GOL"
+   ]
+  },
+  {
+   "pdb": "9GRP",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "A1IOQ",
+    "SAM"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "9GVP",
+   "stage": "paired",
+   "uniprot": "P37231",
+   "ligand": [
+    "A1IPP"
+   ],
+   "n_sib": 384,
+   "n_apo": 32,
+   "apo": [
+    "1PRG",
+    "2QMV",
+    "2ZK0",
+    "3PRG"
+   ],
+   "n_pre_ligand": 261,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9GZH",
+   "stage": "paired",
+   "uniprot": "P16234",
+   "ligand": [
+    "A1IRC"
+   ],
+   "n_sib": 19,
+   "n_apo": 6,
+   "apo": [
+    "5K5X",
+    "6A32",
+    "7LBF",
+    "8PQJ"
+   ],
+   "n_pre_ligand": 5,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9HE5",
+   "stage": "accs_2",
+   "ligand": [
+    "SF4",
+    "FMN",
+    "FES"
+   ]
+  },
+  {
+   "pdb": "9HI4",
+   "stage": "no_real_ligand",
+   "comps": [
+    "ACT",
+    "NA"
+   ]
+  },
+  {
+   "pdb": "9HN6",
+   "stage": "no_real_ligand",
+   "comps": [
+    "CL",
+    "IOD",
+    "PT",
+    "NH3"
+   ]
+  },
+  {
+   "pdb": "9HQK",
+   "stage": "paired",
+   "uniprot": "Q5L7E3",
+   "ligand": [
+    "FCE"
+   ],
+   "n_sib": 2,
+   "n_apo": 1,
+   "apo": [
+    "9HQE"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "9IE6",
+   "stage": "paired",
+   "uniprot": "P49366",
+   "ligand": [
+    "NAD",
+    "A1I23"
+   ],
+   "n_sib": 89,
+   "n_apo": 5,
+   "apo": [
+    "6XXH",
+    "6XXK",
+    "6XXM",
+    "7A6S"
+   ],
+   "n_pre_ligand": 15,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9ILE",
+   "stage": "paired",
+   "uniprot": "P52682",
+   "ligand": [
+    "MK7"
+   ],
+   "n_sib": 31,
+   "n_apo": 3,
+   "apo": [
+    "1DY6",
+    "9JNC",
+    "9JND"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "9IVV",
+   "stage": "paired",
+   "uniprot": "Q16769",
+   "ligand": [
+    "A1D94"
+   ],
+   "n_sib": 59,
+   "n_apo": 21,
+   "apo": [
+    "2AFM",
+    "2AFO",
+    "2AFS",
+    "2AFZ"
+   ],
+   "n_pre_ligand": 10,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9JGO",
+   "stage": "no_real_ligand",
+   "comps": [
+    "PD",
+    "MG"
+   ]
+  },
+  {
+   "pdb": "9KCE",
+   "stage": "no_apo_sibling",
+   "uniprot": "Q9X105",
+   "ligand": [
+    "ANP"
+   ],
+   "n_sib": 1,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9KN1",
+   "stage": "paired",
+   "uniprot": "P0DTC9",
+   "ligand": [
+    "U"
+   ],
+   "n_sib": 161,
+   "n_apo": 95,
+   "apo": [
+    "21MG",
+    "21ML",
+    "21MM",
+    "26UI"
+   ],
+   "n_pre_ligand": 4,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9KRR",
+   "stage": "no_apo_sibling",
+   "uniprot": "P46445",
+   "ligand": [
+    "HEC"
+   ],
+   "n_sib": 1,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9KXO",
+   "stage": "paired",
+   "uniprot": "Q13526",
+   "ligand": [
+    "UUY",
+    "PE8"
+   ],
+   "n_sib": 196,
+   "n_apo": 49,
+   "apo": [
+    "1I6C",
+    "1I8G",
+    "1I8H",
+    "1NMV"
+   ],
+   "n_pre_ligand": 71,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9KYR",
+   "stage": "no_real_ligand",
+   "comps": [
+    "GOL",
+    "PEG",
+    "EDO"
+   ]
+  },
+  {
+   "pdb": "9L7S",
+   "stage": "no_apo_sibling",
+   "uniprot": "F2Q7T0",
+   "ligand": [
+    "HEM"
+   ],
+   "n_sib": 5,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 1,
+   "clean": false
+  },
+  {
+   "pdb": "9LFJ",
+   "stage": "no_apo_sibling",
+   "uniprot": "A0ABQ0AL46",
+   "ligand": [
+    "G3P"
+   ],
+   "n_sib": 2,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9LYF",
+   "stage": "paired",
+   "uniprot": "Q70CQ3",
+   "ligand": [
+    "A1L7W"
+   ],
+   "n_sib": 8,
+   "n_apo": 4,
+   "apo": [
+    "5OHN",
+    "9F6G",
+    "5OHP",
+    "5OHK"
+   ],
+   "n_pre_ligand": 2,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9MAJ",
+   "stage": "paired",
+   "uniprot": "P0DTD1",
+   "ligand": [
+    "E5X"
+   ],
+   "n_sib": 500,
+   "n_apo": 9,
+   "apo": [
+    "12VR",
+    "12VU",
+    "13MJ",
+    "13MQ"
+   ],
+   "n_pre_ligand": 0,
+   "clean": false,
+   "clean_v1_capped": true,
+   "unscreened": true
+  },
+  {
+   "pdb": "9MAR",
+   "stage": "paired",
+   "uniprot": "Q6XEC0",
+   "ligand": [
+    "A1ENI"
+   ],
+   "n_sib": 113,
+   "n_apo": 17,
+   "apo": [
+    "3HBR",
+    "4S2P",
+    "5HAP",
+    "5HAQ"
+   ],
+   "n_pre_ligand": 81,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9MAW",
+   "stage": "paired",
+   "uniprot": "Q92547",
+   "ligand": [
+    "A1ENP"
+   ],
+   "n_sib": 19,
+   "n_apo": 16,
+   "apo": [
+    "25QB",
+    "2XNH",
+    "2XNK",
+    "3AL2"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "9MRS",
+   "stage": "accs_2",
+   "ligand": [
+    "B12"
+   ]
+  },
+  {
+   "pdb": "9MWB",
+   "stage": "paired",
+   "uniprot": "P29475",
+   "ligand": [
+    "H4B",
+    "A1BTY",
+    "HEM"
+   ],
+   "n_sib": 122,
+   "n_apo": 2,
+   "apo": [
+    "8BI8",
+    "8BI9"
+   ],
+   "n_pre_ligand": 84,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9NJO",
+   "stage": "no_real_ligand",
+   "comps": [
+    "MN"
+   ]
+  },
+  {
+   "pdb": "9NPJ",
+   "stage": "no_apo_sibling",
+   "uniprot": "A0A0L7KJE1",
+   "ligand": [
+    "A1B0L"
+   ],
+   "n_sib": 1,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9ONO",
+   "stage": "no_real_ligand",
+   "comps": [
+    "FE"
+   ]
+  },
+  {
+   "pdb": "9ORQ",
+   "stage": "no_real_ligand",
+   "comps": [
+    "NAG"
+   ]
+  },
+  {
+   "pdb": "9PL2",
+   "stage": "no_real_ligand",
+   "comps": [
+    "PO4",
+    "NA"
+   ]
+  },
+  {
+   "pdb": "9PQG",
+   "stage": "no_apo_sibling",
+   "uniprot": "D3KDL2",
+   "ligand": [
+    "YDL"
+   ],
+   "n_sib": 4,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9QKB",
+   "stage": "paired",
+   "uniprot": "P62166",
+   "ligand": [
+    "A1I7A"
+   ],
+   "n_sib": 30,
+   "n_apo": 5,
+   "apo": [
+    "1G8I",
+    "2LCP",
+    "8AHY",
+    "8ALH"
+   ],
+   "n_pre_ligand": 3,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9QKW",
+   "stage": "no_apo_sibling",
+   "uniprot": "K7PQ54",
+   "ligand": [
+    "FAD",
+    "NAD"
+   ],
+   "n_sib": 19,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9QOI",
+   "stage": "paired",
+   "uniprot": "O68183",
+   "ligand": [
+    "A1I8G"
+   ],
+   "n_sib": 53,
+   "n_apo": 11,
+   "apo": [
+    "3N4T",
+    "3N4U",
+    "3N4V",
+    "4DBX"
+   ],
+   "n_pre_ligand": 12,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9RBG",
+   "stage": "paired",
+   "uniprot": "P00698",
+   "ligand": [
+    "A1JFD",
+    "DVT"
+   ],
+   "n_sib": 500,
+   "n_apo": 415,
+   "apo": [
+    "132L",
+    "193L",
+    "194L",
+    "1A2Y"
+   ],
+   "n_pre_ligand": 73,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": true
+  },
+  {
+   "pdb": "9RFI",
+   "stage": "no_apo_sibling",
+   "uniprot": "Q9XAY4",
+   "ligand": [
+    "A1JFQ"
+   ],
+   "n_sib": 73,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 6,
+   "clean": false
+  },
+  {
+   "pdb": "9RLL",
+   "stage": "no_real_ligand",
+   "comps": [
+    "SO4",
+    "CU"
+   ]
+  },
+  {
+   "pdb": "9RNZ",
+   "stage": "paired",
+   "uniprot": "Q89EJ6",
+   "ligand": [
+    "FRU"
+   ],
+   "n_sib": 27,
+   "n_apo": 19,
+   "apo": [
+    "8R8S",
+    "8RFL",
+    "8RFO",
+    "8RFP"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "9RP2",
+   "stage": "paired",
+   "uniprot": "C9K1X5",
+   "ligand": [
+    "AHD"
+   ],
+   "n_sib": 19,
+   "n_apo": 5,
+   "apo": [
+    "5GUC",
+    "7AO5",
+    "7AO4",
+    "6GGL"
+   ],
+   "n_pre_ligand": 9,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9RPZ",
+   "stage": "no_real_ligand",
+   "comps": [
+    "DMS",
+    "MN",
+    "EDO",
+    "PBC"
+   ]
+  },
+  {
+   "pdb": "9RVX",
+   "stage": "no_real_ligand",
+   "comps": [
+    "FLC"
+   ]
+  },
+  {
+   "pdb": "9SPO",
+   "stage": "no_real_ligand",
+   "comps": [
+    "ZN",
+    "EDO"
+   ]
+  },
+  {
+   "pdb": "9T1T",
+   "stage": "paired",
+   "uniprot": "Q06187",
+   "ligand": [
+    "A1JS0"
+   ],
+   "n_sib": 171,
+   "n_apo": 13,
+   "apo": [
+    "1AWW",
+    "1BTK",
+    "1K2P",
+    "1QLY"
+   ],
+   "n_pre_ligand": 116,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9T3E",
+   "stage": "accs_2",
+   "ligand": [
+    "GSP"
+   ]
+  },
+  {
+   "pdb": "9T6A",
+   "stage": "no_real_ligand",
+   "comps": [
+    "PEG",
+    "ACT"
+   ]
+  },
+  {
+   "pdb": "9U8H",
+   "stage": "paired",
+   "uniprot": "A0AAV5N9B3",
+   "ligand": [
+    "OLC"
+   ],
+   "n_sib": 4,
+   "n_apo": 2,
+   "apo": [
+    "9U82",
+    "9U84"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "9UOA",
+   "stage": "no_apo_sibling",
+   "uniprot": "Q72547",
+   "ligand": [
+    "A1L9C"
+   ],
+   "n_sib": 3,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 2,
+   "clean": false
+  },
+  {
+   "pdb": "9VDB",
+   "stage": "accs_2",
+   "ligand": [
+    "FES"
+   ]
+  },
+  {
+   "pdb": "9VIG",
+   "stage": "accs_3",
+   "ligand": [
+    "B12"
+   ]
+  },
+  {
+   "pdb": "9VRR",
+   "stage": "paired",
+   "uniprot": "P17706",
+   "ligand": [
+    "A1ETL"
+   ],
+   "n_sib": 14,
+   "n_apo": 5,
+   "apo": [
+    "1L8K",
+    "6ZZ4",
+    "7F5N",
+    "7F5O"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "9W7F",
+   "stage": "no_apo_sibling",
+   "uniprot": "A0A2X0RUW3",
+   "ligand": [
+    "SAM"
+   ],
+   "n_sib": 3,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9XBT",
+   "stage": "paired",
+   "uniprot": "Q9NXA8",
+   "ligand": [
+    "A1EZP"
+   ],
+   "n_sib": 29,
+   "n_apo": 11,
+   "apo": [
+    "4F4U",
+    "6ACE",
+    "6ACL",
+    "6ACO"
+   ],
+   "n_pre_ligand": 12,
+   "clean": false,
+   "clean_v1_capped": false,
+   "unscreened": false
+  },
+  {
+   "pdb": "9XGT",
+   "stage": "no_real_ligand",
+   "comps": [
+    "GOL"
+   ]
+  },
+  {
+   "pdb": "9XQA",
+   "stage": "no_real_ligand",
+   "comps": [
+    "MG",
+    "CL"
+   ]
+  },
+  {
+   "pdb": "9YIT",
+   "stage": "paired",
+   "uniprot": "A0A0K3AUK4",
+   "ligand": [
+    "NAP"
+   ],
+   "n_sib": 2,
+   "n_apo": 1,
+   "apo": [
+    "9YIS"
+   ],
+   "n_pre_ligand": 0,
+   "clean": true,
+   "clean_v1_capped": true,
+   "unscreened": false
+  },
+  {
+   "pdb": "9YKF",
+   "stage": "no_real_ligand",
+   "comps": [
+    "EDO",
+    "MG",
+    "CL"
+   ]
+  },
+  {
+   "pdb": "9ZPU",
+   "stage": "no_apo_sibling",
+   "uniprot": "A0A0H3GDY9",
+   "ligand": [
+    "ADP"
+   ],
+   "n_sib": 3,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9ZW8",
+   "stage": "no_apo_sibling",
+   "uniprot": "O51628",
+   "ligand": [
+    "COZ",
+    "COA"
+   ],
+   "n_sib": 4,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  },
+  {
+   "pdb": "9ZW9",
+   "stage": "no_apo_sibling",
+   "uniprot": "O51628",
+   "ligand": [
+    "COA"
+   ],
+   "n_sib": 4,
+   "n_apo": 0,
+   "apo": [],
+   "n_pre_ligand": 0,
+   "clean": false
+  }
+ ],
+ "complete": true,
+ "cap": 500,
+ "fixup": "rows whose per-accession sibling search reached the 500-row pagination cap are `unscreened`, not clean; original flags kept as clean_v1_capped",
+ "n_unscreened": 20,
+ "rate_clean_given_screened": 0.323943661971831
+}
