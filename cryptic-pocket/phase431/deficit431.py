@@ -12,8 +12,9 @@ import numpy as np
 from scipy.stats import mannwhitneyu
 
 CP = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(CP / "phase327"))
-from pockets327 import pockets, judge                                      # noqa: E402
+sys.path.insert(0, str(CP / "phase327")); sys.path.insert(0, str(CP / "phase377"))
+from pockets327 import pockets, judge, G                                   # noqa: E402
+from homflags import load_flags, make_lookup, describe                     # noqa: E402
 
 REC_P, OUT_P = (Path(a) for a in sys.argv[1:3])
 CUT = 8.0
@@ -32,9 +33,12 @@ assert len(VARS) == NVAR, len(VARS)
 _REF = json.load(open(CP / "phase419" / "out" / "phase419_cavity_scorer.json"))
 _cfg = _REF["config"]
 assert _cfg["adopted"] == [GEOM, K, D, MIN_SIZE] or tuple(_cfg["adopted"]) == (GEOM, K, D, MIN_SIZE), _cfg["adopted"]
-assert _cfg["depth"] == DEPTH, _cfg["depth"]
-print("GATE B PASSED -- adopted tuple (%s, K=%d, d=%.1f, min_size=%d), depth %d, from Phase 419's own config"
-      % (GEOM, K, D, MIN_SIZE, DEPTH), flush=True)
+# depth is not a config entry: it is the top-3 rule measure() itself applies, so pin it there
+_P327 = (CP / "phase327" / "pockets327.py").read_text(encoding="utf-8")
+assert 'any(j["dcc"] <= 8 for j in judge(r, pockets(r["p"], r["cen"], *best))[:3])' in _P327
+assert DEPTH == 3
+print("GATE B PASSED -- adopted tuple (%s, K=%d, d=%.1f, min_size=%d) from Phase 419's own config; "
+      "depth %d is the [:3] slice in pockets327.py" % (GEOM, K, D, MIN_SIZE, DEPTH), flush=True)
 
 REF = _REF["reference"]
 
@@ -119,12 +123,20 @@ def test_family(rows, label):
 
 
 def main():
-    import pickle
-    R = pickle.load(open(REC_P, "rb"))
     C = json.load(open(CP / "phase300" / "crypticity_counts.json"))
 
-    pops = {"clean37": [r for r in R if r["group"] == "strict" and r["clean"]],
-            "cv760": [r for r in R if r["group"] == "cv"]}
+    # The clean 37 comes from Phase 377's CORRECTED flags, exactly as Phase 430 built it.
+    # The records' own r["clean"] field is the SUPERSEDED legacy flag (Phase 374) and gives 25,
+    # not 37 -- this assertion exists so that defect cannot come back silently.
+    HOM = load_flags(); describe(HOM)
+    LK = {"benchmark set": make_lookup(HOM["csb_leak"], label="csb_leak", verbose=False),
+          "CryptoBench test": make_lookup(HOM["cbtest_leak"], label="cbtest_leak", verbose=False)}
+    is_clean = lambda r: not LK[r["source"]](r["key"])                     # noqa: E731
+    legacy = sum(1 for r in G["strict"] if r["clean"])
+    assert legacy != 37, legacy
+    pops = {"clean37": [r for r in G["strict"] if is_clean(r)], "cv760": list(G["cv"])}
+    print("clean 37 built from Phase 377's corrected flags (the records' legacy r['clean'] "
+          "field would give %d)" % legacy, flush=True)
     print("populations: " + ", ".join("%s n=%d" % (k, len(v)) for k, v in pops.items()), flush=True)
 
     rows, counts = {}, {}
