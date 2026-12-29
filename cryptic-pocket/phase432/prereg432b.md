@@ -155,3 +155,19 @@ Everything else in section 3 stands: the candidate is named on the cryptic-enric
 out-of-fold AUC before any clean-37 figure is read, the guard is checked on `size3`, the
 clean-37 endpoint is reported once with McNemar baseline-first, and the adoption bar is the
 standing +0.02 on CV success@3.
+
+### 7a. One measured detail of the focal arms, recorded before the run
+
+Focal loss changes the magnitude of the loss, not only its shape. Measured locally on CPU with
+the published `pos_weight` of 20.73: the raw focal loss is **0.414x** the BCE at gamma = 2 and
+**0.219x** at gamma = 4, so at a fixed learning rate the W arms would have been training at an
+effectively lower rate, confounding reweighting with a smaller step. The kernel therefore
+normalises the modulation to mean 1 per batch, which leaves gamma = 0 exactly equal to the
+published BCE (GATE W) and brings the scale to **1.384x** and **1.615x**.
+
+The residual is not zero and is not claimed to be: the modulation is positively correlated with
+the per-residue loss, so no reweighting of this family can change relative emphasis while
+holding the mean fixed. Two things bound it. The direction is now *upward* rather than a
+four-fold shrink, and the optimiser is AdamW, which normalises updates by gradient magnitude,
+so a near-uniform rescale of the loss largely cancels in the step. GATE W prints both ratios so
+the record carries the number rather than the claim.
