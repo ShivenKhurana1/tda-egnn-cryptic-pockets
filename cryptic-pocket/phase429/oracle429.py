@@ -9,7 +9,8 @@ Lifted by text so nothing can drift:
   pockets, judge                            phase327/pockets327.py (imported)
   measure                                   phase416/sweep416.py
 
-usage: oracle429.py <phase312_holo_preds.pt> <records.pkl> <out.json>
+usage: oracle429.py <records.pkl> <phase312_holo_preds.pt> <out.json>
+  records.pkl MUST be argv[1]: pockets327.py loads it from sys.argv[1] at import time.
 """
 import json, pickle, sys
 from pathlib import Path
@@ -22,7 +23,7 @@ sys.path.insert(0, str(CP / "phase327")); sys.path.insert(0, str(CP / "phase377"
 from pockets327 import pockets, judge, G                                   # noqa: E402
 from homflags import load_flags, make_lookup, describe                     # noqa: E402
 
-DUMP, REC_P, OUT_P = (Path(a) for a in sys.argv[1:4])
+REC_P, DUMP, OUT_P = (Path(a) for a in sys.argv[1:4])
 CUT = 8.0
 ADOPTED = ("grow", 30, 12.0, 3)
 B, SEED = 10000, 0

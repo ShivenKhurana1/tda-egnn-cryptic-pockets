@@ -1111,3 +1111,35 @@ candidate first and reversed every label. Phases 417, 420 and 421 pass the basel
 unaffected. **Phase 423 does not**, so the `gained`/`lost` fields stored in its JSON are reversed with
 respect to their names — its own results table and conclusions are correct and are annotated to say so.
 GATE F now makes a paired test unable to disagree with the table beside it.
+
+---
+
+## Phase 429 — the holo oracle on success@3: NOT a null, and it amends the Boltz closure
+
+`phase429/RESULTS429.md`. No GPU — the Phase 312 dump was still on Kaggle. This phase was written to
+audit my own conclusion, and it overturned part of it.
+
+`BOLTZ.md` section 3 closed the conformer route on `holo_struct − apo_re` **residue AUC = +0.0366
+[−0.0188, +0.0959]**, while stating in its own text that the success@3 oracle had never been computed
+and that the bound was therefore "strong but not complete". **On success@3 the same oracle, from the
+same dump, gives +0.1667 [+0.0000, +0.4167]** — 4.6x larger, and above the +0.08 bar `prereg429.md`
+fixed in advance for reopening. My prediction Y2 ("it is below +0.08, so the closure stands") is
+**refuted**; Y6 ("the relative gain will be larger on a thresholded metric") held. GATE H reproduced
+Phase 384's published AUC figures from the same dump to 1e-4, so the cohort and estimator are the
+published ones.
+
+**Three bounds that travel with the number, and must.** It is **2 chains of 12** (4/12 to 6/12), with no
+chain moving the other way, which is why the interval's lower bound is exactly zero. **Only 2 of 8
+individual seeds improve** — per-seed differences `+0.000 −0.083 +0.083 +0.083 +0.000 +0.000 +0.000
++0.000`, mean **+0.0104**, sixteen times smaller than the ensemble's figure; GATE L was pre-registered to
+catch exactly this. And the baseline is Phase 312's **0.3333**, not the shipped pipeline's 0.6216, so
+**headroom measured at 0.33 does not transfer to 0.62** (GATE K). **O2 is not met**: +0.1667 is below the
++0.178 the clean 37 needs to reach 0.80, so even a perfect conformer would not close that gap alone.
+
+**Status of the conformer route: open and bounded, not closed.** The Boltz-2 *method* stays closed on
+contamination (Phases 424–427, unaffected). What would settle the ceiling is the same oracle computed
+against the **shipped** stack instead of Phase 312's single run, which needs that kernel re-run on a GPU.
+Controls behaved as predicted: the non-cryptic `rest` cohort gains +0.0352 with 5 of 8 seeds positive,
+`holo_all` is within 0.03 of `holo_struct`, `apo` and `apo_re` are identical, and the leaked cryptic
+chains gain more than the clean ones (+0.2500 against +0.1667) — leakage inflates the apparent ceiling,
+as Phase 384 found for AUC.

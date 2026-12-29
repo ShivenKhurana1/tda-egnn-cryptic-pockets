@@ -54,6 +54,22 @@ liganded entries: 45.5% pairable, **32.4%** sibling-clean (cross-checking Crypto
 
 ## 3. Why the line closes, and it is not because the confound is unresolved
 
+> **[AMENDED BY PHASE 429 — this section's argument does not hold as written.]** The limit this section
+> states at its end turned out to be the decisive one. Phase 429 computed the missing success@3 oracle
+> from the same dump and found **+0.1667 [+0.0000, +0.4167]** on the homology-clean cryptic cohort —
+> **4.6x the +0.0366 this section relies on**, and above the +0.08 bar that was fixed in advance as the
+> threshold for reopening. **The conformer route is therefore not closed by the argument below.**
+>
+> It is also not shown to reach the target: +0.1667 is below the +0.178 the clean 37 needs for 0.80, and
+> three things bound it — it is 2 chains of 12, only 2 of 8 individual seeds improve (per-seed mean
+> +0.0104), and the baseline is Phase 312's 0.3333 rather than the shipped pipeline's 0.6216, so
+> headroom measured at 0.33 does not transfer to 0.62. See `phase429/RESULTS429.md`.
+>
+> The honest status of the conformer route is **open and bounded**, not closed. Sections 1, 2, 4 and 5
+> below are unaffected: they record what the Boltz line measured, and nothing in Phase 429 changes any
+> of it. What changes is the reason this line stops, which is now the contamination confound of
+> sections 2 and 4 plus a ceiling that is uncertain rather than small.
+
 The contamination question was never the binding constraint. **The ceiling of the entire
 conformer-generation route was already measured, before Boltz-2 was considered, and it is small.**
 
@@ -116,10 +132,13 @@ future reader mistakes it for complete.
 - A co-folding model whose training cutoff postdates this project's cryptic populations, making the
   existing instruments clean **by date** and the whole Phase 427 build unnecessary.
 - A published post-cutoff cryptic benchmark from someone else.
-- A success@3 holo oracle on the homology-clean cryptic chains that comes in materially above +0.08,
-  which would overturn the section 3 argument. This is cheap and uses dumps this project already has;
-  it is the one piece of work that could reopen the line on its merits rather than on new data.
+- ~~A success@3 holo oracle on the homology-clean cryptic chains that comes in materially above
+  +0.08.~~ **Done in Phase 429: it came in at +0.1667 and this bar is met.** What would now settle
+  the ceiling is the same oracle on the **shipped** pipeline rather than Phase 312's single run,
+  since the +0.1667 is measured against a 0.3333 baseline. That needs the Phase 312 kernel re-run
+  against the shipped stack, which is GPU work.
 
-Until then: **closed.** No kernel is queued, no poll is running, and the adopted configuration —
+Until then: the **Boltz-2 method** stays closed on contamination, and the **conformer route**
+is open with an uncertain ceiling (Phase 429). No kernel is queued, no poll is running, and the adopted configuration —
 `("grow", K=30, d=12.0, min_size=3)`, depth 3, ranked by summed residue probability, untruncated —
 stands exactly as it did before Phase 424 opened.
