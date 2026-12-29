@@ -1,0 +1,307 @@
+{
+ "config": {
+  "geom": "grow",
+  "K": 30,
+  "d": 12.0,
+  "min_size": 3,
+  "cut": 8.0,
+  "TC": 414,
+  "n_seeds": 8
+ },
+ "gates": {
+  "passed": true,
+  "failures": []
+ },
+ "E1": {
+  "clean37_in_dump": {
+   "n_chains": 12,
+   "pooled_miss_rate": 0.5625,
+   "per_seed_success": [
+    0.5,
+    0.4166666666666667,
+    0.3333333333333333,
+    0.4166666666666667,
+    0.4166666666666667,
+    0.5,
+    0.4166666666666667,
+    0.5
+   ],
+   "success_mean": 0.4375,
+   "success_sd": 0.05892556509887895,
+   "var_obs": 0.22869318181818182,
+   "var_binom": 0.03076171875,
+   "VR": 7.434343434343434,
+   "n_extreme": 10,
+   "frac_extreme": 0.8333333333333334,
+   "hist": {
+    "0": 4,
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 6
+   },
+   "chi2": 81.77777777777777,
+   "df": 11,
+   "p_chi2": 6.680274329665273e-13,
+   "chains": [
+    {
+     "key": "2w8n_A",
+     "n_miss": 0
+    },
+    {
+     "key": "3jzg_A",
+     "n_miss": 2
+    },
+    {
+     "key": "3ly8_A",
+     "n_miss": 8
+    },
+    {
+     "key": "3nx1_B",
+     "n_miss": 0
+    },
+    {
+     "key": "3pbf_A",
+     "n_miss": 8
+    },
+    {
+     "key": "5b0e_B",
+     "n_miss": 0
+    },
+    {
+     "key": "5e0v_A",
+     "n_miss": 4
+    },
+    {
+     "key": "5tvi_V",
+     "n_miss": 0
+    },
+    {
+     "key": "5yj2_C",
+     "n_miss": 8
+    },
+    {
+     "key": "6tx0_B",
+     "n_miss": 8
+    },
+    {
+     "key": "7o1i_A",
+     "n_miss": 8
+    },
+    {
+     "key": "7x0f_A",
+     "n_miss": 8
+    }
+   ]
+  },
+  "strict114_in_dump": {
+   "n_chains": 16,
+   "pooled_miss_rate": 0.546875,
+   "per_seed_success": [
+    0.5,
+    0.4375,
+    0.375,
+    0.4375,
+    0.4375,
+    0.5,
+    0.4375,
+    0.5
+   ],
+   "success_mean": 0.453125,
+   "success_sd": 0.04419417382415922,
+   "var_obs": 0.23515625,
+   "var_binom": 0.030975341796875,
+   "VR": 7.591724137931035,
+   "n_extreme": 14,
+   "frac_extreme": 0.875,
+   "hist": {
+    "0": 6,
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 8
+   },
+   "chi2": 113.87586206896552,
+   "df": 15,
+   "p_chi2": 2.895551796114513e-17,
+   "chains": [
+    {
+     "key": "1bzj_A",
+     "n_miss": 8
+    },
+    {
+     "key": "2rfj_B",
+     "n_miss": 0
+    },
+    {
+     "key": "2w8n_A",
+     "n_miss": 0
+    },
+    {
+     "key": "3jzg_A",
+     "n_miss": 2
+    },
+    {
+     "key": "3ly8_A",
+     "n_miss": 8
+    },
+    {
+     "key": "3nx1_B",
+     "n_miss": 0
+    },
+    {
+     "key": "3pbf_A",
+     "n_miss": 8
+    },
+    {
+     "key": "5b0e_B",
+     "n_miss": 0
+    },
+    {
+     "key": "5e0v_A",
+     "n_miss": 4
+    },
+    {
+     "key": "5tvi_V",
+     "n_miss": 0
+    },
+    {
+     "key": "5yj2_C",
+     "n_miss": 8
+    },
+    {
+     "key": "6n5j_B",
+     "n_miss": 0
+    },
+    {
+     "key": "6tx0_B",
+     "n_miss": 8
+    },
+    {
+     "key": "7f2m_B",
+     "n_miss": 8
+    },
+    {
+     "key": "7o1i_A",
+     "n_miss": 8
+    },
+    {
+     "key": "7x0f_A",
+     "n_miss": 8
+    }
+   ]
+  }
+ },
+ "E2": {
+  "cv760": {
+   "n": 760,
+   "n_counted": 747,
+   "n_closed": 379,
+   "frac_counted": 0.9828947368421053,
+   "frac_closed_of_counted": 0.5073627844712182,
+   "q10": 0.0,
+   "median": 407.0,
+   "q90": 983.1999999999997,
+   "n_zero": 137
+  },
+  "clean37": {
+   "n": 37,
+   "n_counted": 12,
+   "n_closed": 11,
+   "frac_counted": 0.32432432432432434,
+   "frac_closed_of_counted": 0.9166666666666666,
+   "q10": 0.0,
+   "median": 67.5,
+   "q90": 295.1,
+   "n_zero": 5
+  },
+  "strict114": {
+   "n": 114,
+   "n_counted": 16,
+   "n_closed": 14,
+   "frac_counted": 0.14035087719298245,
+   "frac_closed_of_counted": 0.875,
+   "q10": 0.0,
+   "median": 74.0,
+   "q90": 393.5,
+   "n_zero": 6
+  },
+  "testother166": {
+   "n": 166,
+   "n_counted": 163,
+   "n_closed": 79,
+   "frac_counted": 0.9819277108433735,
+   "frac_closed_of_counted": 0.48466257668711654,
+   "q10": 0.0,
+   "median": 428.0,
+   "q90": 1061.6000000000001,
+   "n_zero": 28
+  }
+ },
+ "E3": {
+  "edges": [
+   0,
+   11.400000000000034,
+   275.0,
+   535.0,
+   790.6000000000005,
+   2252.0
+  ],
+  "n_counted": 747,
+  "bins": [
+   {
+    "lo": 0,
+    "hi": 11.400000000000034,
+    "n": 150,
+    "success3": 0.35333333333333333
+   },
+   {
+    "lo": 11.400000000000034,
+    "hi": 275.0,
+    "n": 150,
+    "success3": 0.56
+   },
+   {
+    "lo": 275.0,
+    "hi": 535.0,
+    "n": 149,
+    "success3": 0.7919463087248322
+   },
+   {
+    "lo": 535.0,
+    "hi": 790.6000000000005,
+    "n": 148,
+    "success3": 0.8783783783783784
+   },
+   {
+    "lo": 790.6000000000005,
+    "hi": 2252.0,
+    "n": 150,
+    "success3": 0.9133333333333333
+   }
+  ],
+  "spearman_rho": 0.451321773629509,
+  "spearman_p": 9.158433931716287e-39,
+  "span_most_open_minus_most_closed": 0.56,
+  "monotone": true
+ },
+ "verdicts": {
+  "E1a_overdispersed_VR_gt_2": true,
+  "E1b_half_at_extremes": true,
+  "E2_train_pool_above_40pc_closed": true,
+  "E3_monotone_and_span_ge_0.15": true
+ },
+ "limits": [
+  "E1 reads the Phase 312 dump, whose test p differs from the shipped stack's by up to 0.63 (Phase 429); seed-to-seed agreement WITHIN the dump is the comparison, and no absolute level here is comparable to a published figure.",
+  "E2 reports the CV pool, not the 673 chains 394b trains on after the Phase 386 finetune exclusion; the difference is 87 chains and is not resolved here.",
+  "No learning curve is computed: the slope needs retraining at several sizes on a GPU."
+ ]
+}

@@ -1223,3 +1223,29 @@ all four reclassify as reach failures.
 cells at K=30 run 0.5676 to 0.6216 and none exceeds the untruncated 0.6216.
 
 Nothing adopted.
+
+---
+
+## Phase 433 — the deficit is the probability map on closed sites, and it is systematic (terminal)
+
+Three pre-registered local tests plus one post-hoc follow-up, no GPU. All four predictions held.
+
+- **Not seed noise.** Across the eight independently seeded runs in the Phase 312 dump, the
+  per-chain miss fraction is **7.4×** over-dispersed relative to binomial (chi² p 6.7e-13), and
+  **10 of 12** clean cryptic chains are missed by all eight seeds or by none.
+- **Not closed-example scarcity.** The CV training pool is **50.7% closed-site** (379 of 747
+  counted) with 137 chains at zero apo cavity, against ~90% closed in the cryptic instruments.
+- **A 0.56 monotone openness gradient.** Adopted success@3 on the CV pool runs 0.3533 → 0.5600
+  → 0.7919 → 0.8784 → 0.9133 across apo-voxel quintiles; Spearman rho +0.4513, p 9.2e-39.
+  The cryptic instrument is the closed tail of the same task, not a different task.
+- **Detection is not the lever.** POST-HOC: on the most-closed quintile the fpocket union arm
+  raises reach 0.3733 → 0.7667 and success@3 *falls* 0.3533 → 0.3267, against a random control
+  of 0.2933 on the same pool. The same ranking rule gains +0.0533 on the most-open quintile.
+
+> [Corrected by Phase 433] Phase 432a concluded that no input-side structural descriptor
+> separates hit from miss. That holds on the clean 37, where the crypticity count covers 12
+> chains of narrow range. On 747 CV chains with full range, apo openness separates decisively.
+> The Phase 432a negative is a property of its population, not of the variable.
+
+What remains untested is the slope: whether more closed-site data moves 0.353. That needs a
+learning curve, and a learning curve needs a GPU.
