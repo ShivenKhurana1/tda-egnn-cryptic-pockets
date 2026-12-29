@@ -22,5 +22,7 @@
   "blackpearls1/phase322a-afdb",
   "blackpearls1/phase322d-afdb-external",
   "blackpearls1/phase394a-pretrain-3b-clean114"
- ]
+ ],
+ "enable_tpu": false,
+ "keywords": []
 }
