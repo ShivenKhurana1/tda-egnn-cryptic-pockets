@@ -1,8 +1,8 @@
 # Phase 417 results — the geometric union survives at equal output budget, and the paired test says not to act on it
 
-Pre-registration: `phase417/prereg417.md` (`4f86968`, budget constants corrected `1d39a2c`).
-Script: `phase417/union417.py` (`b596329`, hoisted `1c9e5b8`, GATE B fix `7e20229`).
-Post-hoc paired test: `phase417/paired417.py` (`7488830`).
+Pre-registration: `phase417/prereg417.md` (`29150fb`, budget constants corrected `85b542a`).
+Script: `phase417/union417.py` (`2662317`, hoisted `bcc773e`, GATE B fix `4239f94`).
+Post-hoc paired test: `phase417/paired417.py` (`1516497`).
 Artifacts: `out/phase417_union.json`, `out/phase417_paired.json`.
 
 ## Gates

@@ -1,7 +1,7 @@
 # Phase 416 results — a purely geometric generator ties the stack on CV and beats noise by 0.25
 
-Pre-registered in `prereg416.md` (`447a26b`); generator and sweep committed at `f84c443`, cache fix
-`ea80e18`, the omitted X5 at `d9782d0` — all before the figures existed. Artifacts:
+Pre-registered in `prereg416.md` (`df1cd87`); generator and sweep committed at `b4d3090`, cache fix
+`1a5501f`, the omitted X5 at `30a3c27` — all before the figures existed. Artifacts:
 `out/phase416_cavity.json`, `out/phase416_overlap.json`.
 
 Nothing was trained and no model ran. Cavities come from atomic coordinates alone
@@ -85,7 +85,7 @@ is the phase's cleanest structural finding.
 ## A defect of mine
 
 **X5 was pre-registered in §4 and `sweep416.py` never implemented it** — the same omission as
-Phase 410's GATE 5. I found it while the sweep was running and wrote `overlap416.py` (`d9782d0`)
+Phase 410's GATE 5. I found it while the sweep was running and wrote `overlap416.py` (`30a3c27`)
 rather than patching the sweep, so the verdict is computed by code committed separately and the gap
 is on the record rather than hidden.
 

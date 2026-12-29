@@ -1,6 +1,6 @@
 # Phase 414 results — cross-signal ranking is closed; the headroom has moved to generation
 
-Pre-registered in `prereg414.md` (`43ba635`); script committed at `f0a1a54` before any number
+Pre-registered in `prereg414.md` (`2d97d7a`); script committed at `c4d61b7` before any number
 existed. Artifact: `out/phase414_cross.json`.
 
 Nothing was trained and no model ran. Five per-residue probability signals — the shipped four-encoder
@@ -88,7 +88,7 @@ The best cell in the whole grid, `stack -> T_s1` at K = 30, gains +0.0055 — ba
 
 ## The union diagnostic — where the headroom actually is
 
-> **Corrected by Phase 415 (`5f2ee7e`).** A signal-free generator — residues ranked by a
+> **Corrected by Phase 415 (`a5e5cd5`).** A signal-free generator — residues ranked by a
 > uniform random permutation — reaches 0.7653 on CV at K = 30, equal to stack+T_s1 and above
 > stack+T_s0, and 28 of 37 on the clean 37 against the tuned encoder's 26. The reach gains in
 > this section are therefore a property of candidate count, not of complementary signal, and

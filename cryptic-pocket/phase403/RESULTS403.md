@@ -1,7 +1,7 @@
 # Phase 403 results — micromamba is pinned, and this one actually changed something
 
-Pre-registered in `prereg403.md` (commit `640540b`) before anything was downloaded. Pinned in
-`07be1c6`.
+Pre-registered in `prereg403.md` (commit `b7fc2e2`) before anything was downloaded. Pinned in
+`e24ed8e`.
 
 ## What was wrong
 

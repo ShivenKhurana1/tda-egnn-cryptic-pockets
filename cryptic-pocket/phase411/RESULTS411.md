@@ -1,7 +1,7 @@
 # Phase 411 results — the guard limb is recoverable, and it was never the binding constraint
 
-Pre-registered in `prereg411.md` (`34690b9`, corrected before any code at `bbc37ff`); script
-`sweep411.py` committed at `bb6ed6c` before any result existed. Artifact:
+Pre-registered in `prereg411.md` (`874f623`, corrected before any code at `ed550c3`); script
+`sweep411.py` committed at `ea815c6` before any result existed. Artifact:
 `out/phase411_truncate.json`. No GPU, no training; 280 cells, under a minute.
 
 ## 1. Gates

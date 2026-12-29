@@ -1,7 +1,7 @@
 # Phase 408 — the coverage ceiling is a budget, not the probabilities
 
-All three gates passed. `prereg408.md` was committed before anything was computed (`9c5bca4`) and
-`diag408.py` before any result existed (`ca78ac8`).
+All three gates passed. `prereg408.md` was committed before anything was computed (`959d019`) and
+`diag408.py` before any result existed (`18ded65`).
 
 ```
 GATE A PASSED -- strict114 0.6929824561404 (published 0.6929824561404) | cv 0.6947368421053 (published 0.6947368421053)

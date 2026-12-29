@@ -1,6 +1,6 @@
 # Phase 387 — neither screen behind the shipped pool is a fixpoint
 
-Pre-registered in `prereg387.md` (`32b9378`); kernel committed (`9bf81a4`) before any fixpoint figure
+Pre-registered in `prereg387.md` (`f3d65b7`); kernel committed (`7d85ab5`) before any fixpoint figure
 existed. One CPU kernel, 17 mmseqs2 clusterings. `phase387/out/phase387_fixpoint.json`.
 
 This audits the pool the **deployed checkpoints actually trained on**, not a future retrain.

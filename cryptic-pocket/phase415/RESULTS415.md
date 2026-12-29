@@ -1,6 +1,6 @@
 # Phase 415 results — the guard was not the blocker, and the union's reach is an artifact
 
-Pre-registered in `prereg415.md` (`ad8878d`); script committed at `8432db5` before any number
+Pre-registered in `prereg415.md` (`71703ba`); script committed at `35d081d` before any number
 existed. Artifact: `out/phase415_union.json`.
 
 Nothing was trained and no model ran. Per cell: build both generators' pockets at

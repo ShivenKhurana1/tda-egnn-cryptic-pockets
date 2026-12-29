@@ -1,7 +1,7 @@
 # Phase 413 results — the K=120 coverage is not convertible by re-ordering
 
-Pre-registered in `prereg413.md` (`1f82ea6`); sweep committed at `59a9e1c` and post-hoc diagnostic at
-`7492faa`, both before any number existed. Artifacts: `out/phase413_convert.json`,
+Pre-registered in `prereg413.md` (`94cf1c7`); sweep committed at `1cf97e3` and post-hoc diagnostic at
+`c714249`, both before any number existed. Artifacts: `out/phase413_convert.json`,
 `out/phase413_overlap.json`.
 
 **Nothing was trained and no model ran.** The Phase 412a dump supplies the probabilities, the Phase

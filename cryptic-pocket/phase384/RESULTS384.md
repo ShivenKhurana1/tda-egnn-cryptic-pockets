@@ -1,6 +1,6 @@
 # Phase 384 results — the two oracles re-read on homology-clean chains
 
-Pre-registered in `phase384/prereg384.md` (commit `faa84a2`), before the Phase 312 dump was downloaded and
+Pre-registered in `phase384/prereg384.md` (commit `130ef29`), before the Phase 312 dump was downloaded and
 before `p338_feats.pkl` was rebuilt. Both arms' scripts were committed before their figures existed.
 
 ## 1. Arm A — the conformation-sampling ceiling. Both gates passed.
@@ -71,7 +71,7 @@ is reported as a failure "and no oracle figure is reported with it." A strict re
 below. They are reported anyway, labelled, because the logistic arm reproduces bit-exactly and gives a
 re-read on a verified instrument, and because the two arms agree on the clean split to three decimals — so
 withholding the numbers would hide a result that does not depend on the part that failed. `oracle341.py`
-gained an `--arm=` override for this (commit `c313f81`); its default selection is untouched.
+gained an `--arm=` override for this (commit `f8f5c33`); its default selection is untouched.
 
 | strict (113 of 114; one chain's ligand is unbuildable) | n | baseline | oracle | difference [95%] |
 |---|---|---|---|---|

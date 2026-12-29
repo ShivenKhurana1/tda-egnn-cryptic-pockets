@@ -1,6 +1,6 @@
 # Phase 407 results — the HuggingFace encoder weights are pinned
 
-Pre-registered in `prereg407.md` (`eb8fd3a`). No model is run, so no measured value can change; the claim is
+Pre-registered in `prereg407.md` (`57a6061`). No model is run, so no measured value can change; the claim is
 only that a rerun fetches the same bytes.
 
 ## V1 — have the weights moved?

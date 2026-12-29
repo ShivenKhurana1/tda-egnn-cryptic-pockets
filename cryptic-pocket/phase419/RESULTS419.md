@@ -1,7 +1,7 @@
 # Phase 419 results — the learned cavity scorer is a null, and learning makes the ranking worse
 
-Pre-registered in `prereg419.md` (`034d804`), amended twice before the arms it affected ran (`1223e59`,
-`070e7b4`); scripts committed before any figure existed (`294f8dc`, `96d0fb8`). Artifacts:
+Pre-registered in `prereg419.md` (`991753d`), amended twice before the arms it affected ran (`6e77631`,
+`aa6a4dc`); scripts committed before any figure existed (`43fe1ad`, `a8351a4`). Artifacts:
 `out/phase419_cavity_scorer.json`, `out/phase419_paired_g3.json`. Total compute 114.4 min plus a 6 min
 paired run.
 

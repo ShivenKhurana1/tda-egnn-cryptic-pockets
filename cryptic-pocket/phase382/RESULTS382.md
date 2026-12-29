@@ -1,6 +1,6 @@
 # Phase 382 — a learned pocket scorer does not close the gap, and the cryptic chains get nothing
 
-Pre-registered in `prereg382.md` (`088cff2`); script committed (`d8c1905`) before any fitted figure
+Pre-registered in `prereg382.md` (`1e466ab`); script committed (`dce0392`) before any fitted figure
 existed. No EGNN retrained, no grouping changed: for each geometry the Phase 327 code produced exactly the
 pockets it always does, and a model learned from 27 label-free features re-ordered them.
 

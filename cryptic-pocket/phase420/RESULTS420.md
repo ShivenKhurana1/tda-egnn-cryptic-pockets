@@ -1,7 +1,7 @@
 # Phase 420 results — fpocket's window is the optimum, and its upper bound does nothing
 
-Pre-registered in `prereg420.md` (`e1e854e`); the sweep script committed before any window was measured
-(`91354c8`). Artifact: `out/phase420_window.json`. 36 windows, 10.4 min.
+Pre-registered in `prereg420.md` (`f562d32`); the sweep script committed before any window was measured
+(`f1cdb70`). Artifact: `out/phase420_window.json`. 36 windows, 10.4 min.
 
 ## Gates
 

@@ -1,7 +1,7 @@
 # Phase 421 results — lining is parsimony, not better residues; and the first arm to pass both guard limbs
 
-Pre-registered in `prereg421.md` (`7c9c72a`), amended mid-run (`7169435`); script committed before any arm was
-measured (`069425e`). Artifact: `out/phase421_lining.json`. Nine arms, 6.0 min.
+Pre-registered in `prereg421.md` (`d1444bc`), amended mid-run (`e635af8`); script committed before any arm was
+measured (`c74a6d9`). Artifact: `out/phase421_lining.json`. Nine arms, 6.0 min.
 
 ## Gates
 

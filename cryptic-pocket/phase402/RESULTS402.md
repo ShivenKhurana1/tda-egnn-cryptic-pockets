@@ -1,6 +1,6 @@
 # Phase 402 results — the PocketMiner dataset is pinned
 
-Pre-registered in `prereg402.md` (commit `bf29fc1`) before anything was fetched. Pinned in `3494e2e`.
+Pre-registered in `prereg402.md` (commit `957e635`) before anything was fetched. Pinned in `360699b`.
 
 ## What was wrong
 

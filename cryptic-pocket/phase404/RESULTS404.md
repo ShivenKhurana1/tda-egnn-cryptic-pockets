@@ -1,7 +1,7 @@
 # Phase 404 results — CryptoBench's fold partition is pinned, by hash rather than by URL
 
-Pre-registered in `prereg404.md` (commit `880e693`) before the file was downloaded. Pinned in
-`00fd6e7`.
+Pre-registered in `prereg404.md` (commit `86bfb5e`) before the file was downloaded. Pinned in
+`75642a2`.
 
 ## Why this one needed a different kind of pin
 

@@ -1,8 +1,8 @@
 # Phase 412a results — unfreezing the encoder
 
-Pre-registered in `prereg412.md` (`0022100`, amended `6571bca` and `5635b3d`). Kernel
+Pre-registered in `prereg412.md` (`0099f36`, amended `1d95529` and `ca752d6`). Kernel
 `blackpearls1/phase412a-encoder-finetune`, `kernelId 154956571`, v3, complete in 315.7 min.
-Scored locally by `score412.py` (`0d39cfa`) against `p327_records.pkl` and the Phase 327 pocket
+Scored locally by `score412.py` (`e792753`) against `p327_records.pkl` and the Phase 327 pocket
 code imported verbatim. Artifact: `out/phase412a_scored.json`; kernel log `out/log_412a_v3.txt`.
 
 ## Gates

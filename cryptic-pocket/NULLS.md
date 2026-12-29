@@ -91,7 +91,7 @@ the clean 37 the best guard-passing reach is 0.811 against 0.568 - and then noth
 it. Phase 381's rule family closes 6.8-7.9% of the gap at the rich geometries; Phase 382's learned scorer
 closes **5.3%** of a 0.493 rank-1 gap out-of-fold.
 
-> **Phase 408 (`0af6267`) quantified the cause this paragraph names, and added what it did not say.**
+> **Phase 408 (`5523e08`) quantified the cause this paragraph names, and added what it did not say.**
 > The three-pocket budget is a property of `pockets()`: the candidate set is the **K most probable
 > residues**, K = 30 adopted. Varying only K, pool reach on the clean 37 climbs 0.6216 (K=30) ->
 > 0.7027 (40) -> 0.7838 (120) -> **0.8378** (480), and on strict 114 to **0.8860**, while **hit@3
@@ -111,7 +111,7 @@ closes **5.3%** of a 0.493 rank-1 gap out-of-fold.
 > Separately, P2Rank reaches 5 of those 14 and 15 of strict 114's 34, giving union coverage of
 > **0.7568** and **0.8333** — the two generators are complementary, not nested.
 >
-> **Phase 409 (`5b42ef9`) closed the scope limit above, and the two nulls survive it.** Both published
+> **Phase 409 (`c38d82c`) closed the scope limit above, and the two nulls survive it.** Both published
 > scripts were re-run with K = 40/80/120/240 added to their grid (the published grids and both output
 > files reproduce **byte-identically** with the override unset). At K = 120 the oracle headroom at
 > depth 3 is **+0.1434** on CV, +0.1404 on strict 114 and +0.1351 on the clean 37 — about sixteen times
@@ -128,7 +128,7 @@ closes **5.3%** of a 0.493 rank-1 gap out-of-fold.
 > guard's precision limb on CV, so none was adoptable in any case, as Phase 409 pre-registered before
 > computing anything.
 
-> **Phase 410 (`e7806ba`) closed the last object in this group.** Phases 380-382 and 409 all sweep or fit
+> **Phase 410 (`2a77ec1`) closed the last object in this group.** Phases 380-382 and 409 all sweep or fit
 > over the same two things: 27 hand-made scalars and a monotone function of residue probability. Phase 410
 > tested the remaining one — the pocket as a **geometric set of residues** (per-residue atom counts, atomic
 > radius of gyration, burial at 6/8/10/12 A) through three E(3)-invariant message-passing layers, trained
@@ -147,7 +147,7 @@ closes **5.3%** of a 0.493 rank-1 gap out-of-fold.
 > 0.2842 against `sum` 0.6921, a gain of -0.4079, which passes the pre-registered "gains at most 0.02" and
 > fails `abs(gap) <= 0.02`. As pre-registered the control passes: permuted targets find nothing.
 
-> **Phase 411 (`95a30b7`) closed the standing guard item, and it was not the guard.** Three routes had
+> **Phase 411 (`4a8ffbd`) closed the standing guard item, and it was not the guard.** Three routes had
 > died on the same half of the Phase 327 guard — Phase 337's P2Rank union ("the added P2Rank pockets are
 > larger and dilute the top-3 residue list"), Phase 408's budget ladder (the precision limb fails from
 > K = 40 while the size limb passes to K = 320) and Phase 409's high-K ranking. Phase 411 swept the one
@@ -390,17 +390,17 @@ model change shrinks.
 
 | phase | pre-registration | result | re-read on corrected flags |
 |---|---|---|---|
-| 312 | - | `phase312_summary.json` | Phase 384 arm A (`a5055c4`) |
+| 312 | - | `phase312_summary.json` | Phase 384 arm A (`8370a56`) |
 | 335 | `phase335/prereg335.md` | `p335_tier1.log`, `phase335_tier1.json` | - |
-| 341 | `phase341/prereg341.md` | `phase341_result.json`, `p341_oracle.log` | Phase 384 arm B (`a5055c4`) |
-| 350 | `phase350/prereg350.md` | `phase350_result.json`, `p350_rank.log` | Phase 385 (`eb4668d`) |
-| 379 | `phase379/prereg379.md` (`da0ab0f`) | `phase379/RESULTS379.md` | computed on corrected flags |
-| 380 | `phase380/prereg380.md` (`33004e4`) | `phase380/RESULTS380.md` | computed on corrected flags |
-| 381 | `phase381/prereg381.md` (`0b3f449`) | `phase381/RESULTS381.md` | computed on corrected flags |
-| 382 | `phase382/prereg382.md` (`088cff2`) | `phase382/RESULTS382.md` | computed on corrected flags |
+| 341 | `phase341/prereg341.md` | `phase341_result.json`, `p341_oracle.log` | Phase 384 arm B (`8370a56`) |
+| 350 | `phase350/prereg350.md` | `phase350_result.json`, `p350_rank.log` | Phase 385 (`4c974c3`) |
+| 379 | `phase379/prereg379.md` (`f64d6b3`) | `phase379/RESULTS379.md` | computed on corrected flags |
+| 380 | `phase380/prereg380.md` (`20876de`) | `phase380/RESULTS380.md` | computed on corrected flags |
+| 381 | `phase381/prereg381.md` (`78495f7`) | `phase381/RESULTS381.md` | computed on corrected flags |
+| 382 | `phase382/prereg382.md` (`1e466ab`) | `phase382/RESULTS382.md` | computed on corrected flags |
 | 383 | - (scope document) | `phase383/scope383.md` | - |
 | 384 | `phase384/prereg384.md` | `phase384/RESULTS384.md` | - |
-| 385 | `phase385/prereg385.md` (`f2a174b`) | `phase385/RESULTS385.md` | - |
+| 385 | `phase385/prereg385.md` (`0fd9548`) | `phase385/RESULTS385.md` | - |
 
 Authoritative homology flags: `phase374/out/phase374_homology.json` (`csb_leak`, `cbtest_leak`) and
 `phase376/out/phase376_homology.json` (`pm_leak`). Superseded: `phase277/results/phase277c_homology.json`,
@@ -585,7 +585,7 @@ to about one chain in 182, not exactly.
 
 ---
 
-> **Phase 412a (`7b18b08`): the encoder is the first thing that moves coverage — and it does not move
+> **Phase 412a (`dac0d36`): the encoder is the first thing that moves coverage — and it does not move
 > the cryptic figure.** Every route in this file from Phase 379 onward rearranges the output of a
 > frozen featurizer, and all of them are closed. Phase 412a changed the featurizer: ESM-2 650M with a
 > linear readout, arm F frozen against arm T with the top 6 of 33 blocks unfrozen, identical folds,
@@ -607,7 +607,7 @@ to about one chain in 182, not exactly.
 > second independent demonstration that **candidate coverage and top-3 success are decoupled in this
 > system**. Nothing in this file is reversed; the ranking nulls are strengthened.
 
-> **Phase 413 (`09f5a7e`): no ranking rule converts the K = 120 coverage, and the bottleneck is now
+> **Phase 413 (`7a40a6e`): no ranking rule converts the K = 120 coverage, and the bottleneck is now
 > located in the pocket definition itself.** The Phase 381 rule family was lifted out of
 > `sweep381.py` by text and run on the Phase 412a dump's probabilities — 16 published label-free
 > rules, 2 references and 3 cross-arm rules added by this phase, at K = 30, 40 and 120, on four arms
@@ -642,7 +642,7 @@ to about one chain in 182, not exactly.
 > the pocket was not built from. No cell in Phase 413 passes the guard at any K, and none of its
 > figures may be compared to a published one.
 
-> **Phase 414 (`a46e113`): cross-signal ranking adds nothing, and the headroom moves to generation.**
+> **Phase 414 (`a0c89f3`): cross-signal ranking adds nothing, and the headroom moves to generation.**
 > Five probability signals — the shipped stack's 8-seed mean and Phase 412a's four probe arms — were
 > crossed as generator against ranker at K = 30, 40 and 120. All six gates passed, including three
 > independent reproductions: the stack path reproduces Phase 409's published cells on the full
@@ -670,7 +670,7 @@ to about one chain in 182, not exactly.
 > Phase 337's P2Rank union these are the same kind of object — same `pockets()` call, same d and
 > min_size — averaging 6.5 per chain at K = 30 against 3.0.
 >
-> **[Corrected by Phase 415 (`5f2ee7e`).]** The union rows above are a property of candidate
+> **[Corrected by Phase 415 (`a5e5cd5`).]** The union rows above are a property of candidate
 > count, not of complementary signal. Phase 415 added the control this entry lacked: a generator
 > whose residue ranking is a uniform random permutation. At K = 30 on CV it reaches **0.7653 —
 > equal to stack+T_s1 and above stack+T_s0** — and on the clean 37 it reaches **28 of 37 against
@@ -684,7 +684,7 @@ to about one chain in 182, not exactly.
 > what killed Phases 337, 408, 409 and 411. The next test is exact: does a two-generator union at
 > K = 30, ranked by the stack, convert +0.0586 of reach into success@3 without breaching the guard?
 
-> **Phase 415 (`5f2ee7e`): the guard was never the blocker, and Phase 414's union reach was an
+> **Phase 415 (`a5e5cd5`): the guard was never the blocker, and Phase 414's union reach was an
 > artifact of candidate count.** The two-generator union was scored in full at K = 30 and 40 — six
 > generators including two controls, three containment-dedup thresholds, four output-budget
 > truncations, 360 cells — with all six gates passing, including reproductions of Phase 414's grid
@@ -718,7 +718,7 @@ to about one chain in 182, not exactly.
 > 409, 413), a learned scalar scorer (382), a structural set encoder (410), the budget (408), the
 > output truncation (411), the ranking signal (414) and now the generator pool (415).
 
-> **Phase 416 (`9b7d57f`): the first candidate family that beats its own random control — and it
+> **Phase 416 (`c593a29`): the first candidate family that beats its own random control — and it
 > still does not move the cryptic figure.** A purely geometric generator was built: fpocket-style
 > alpha spheres from a Delaunay tetrahedralization of the heavy atoms, radius window [3.4, 6.2] Å, a
 > LIGSITE-style buriedness filter, single-linkage clustering, and the `m` residues nearest each
@@ -752,12 +752,12 @@ to about one chain in 182, not exactly.
 > headroom. Reach complementarity is candidate count; success@3 complementarity is signal.
 >
 > **A defect of mine:** X5 was pre-registered and `sweep416.py` never implemented it, as with
-> Phase 410's GATE 5. It was supplied by a separately committed script (`d9782d0`) rather than folded
+> Phase 410's GATE 5. It was supplied by a separately committed script (`30a3c27`) rather than folded
 > into the sweep.
 
 ---
 
-> **Phase 417 (`a763163`): the first cell in 39 phases to clear every pre-registered condition — and a paired test that says not to act on it.** Phase 416 left one blocker: the geometric union gained +0.0250 to +0.0276 on CV with both guard limbs passing, while showing 35.1–35.3 residues against the shipped 26.70. Phase 411's per-pocket truncation was applied to it, across all 24 cells × 6 truncation levels × 4 populations, with the stack arm, a geometry-alone arm and a five-draw matched-random **union** control. All six gates passed.
+> **Phase 417 (`37ca65a`): the first cell in 39 phases to clear every pre-registered condition — and a paired test that says not to act on it.** Phase 416 left one blocker: the geometric union gained +0.0250 to +0.0276 on CV with both guard limbs passing, while showing 35.1–35.3 residues against the shipped 26.70. Phase 411's per-pocket truncation was applied to it, across all 24 cells × 6 truncation levels × 4 populations, with the stack arm, a geometry-alone arm and a five-draw matched-random **union** control. All six gates passed.
 >
 > **Y1 was refuted and I had predicted the opposite.** At `b55_l3_m12_s4`, m_t = 8, the union scores **0.7184 on CV, +0.0237 over the shipped 0.6947, showing 23.96 residues** — a tenth below budget — with size3 and prec3 (0.3644) both inside the guard, and a margin of **+0.0400 over its own count-matched random union**. Three cells of 144 satisfy all four §5 conditions, including the new one Phase 415 forced: a pooled generator must beat its own matched control, not just the baseline. Nothing had ever passed that set before. I had predicted −0.010 to +0.015 on the reasoning that truncation costs coverage; it does, but the union pays less for it than the stack does, because its extra candidates are fixed-size geometric pockets that lose only periphery.
 >
@@ -767,13 +767,13 @@ to about one chain in 182, not exactly.
 >
 > **Y4 held, and the cryptic side is where this still fails.** The best in-budget cell loses on all three non-CV instruments: strict 114 −0.0439, clean 37 −0.0270, test-other 166 −0.0120. Those losses are **not resolvable either** — 11 discordant pairs on strict 114 (p = 0.2266) and **3** on the clean 37 (p = 1.0000). The point estimates move down; the evidence establishes neither harm nor gain. A gain that appears only on the selection instrument, at p = 0.066, and points the wrong way on every cryptic instrument, is not an improvement to the thing this project is for.
 >
-> **GATE B earned its place.** Version 1 deduped the geometry-alone arm; Phase 416 deduped only its union arm. All 40 stored failures were on that completeness arm (n_pockets 34.48 vs 36.72) and **every union cell reproduced bit-identically**, so the arm under test was never affected. Separately, two of the four §2 budget constants had been typed from a two-decimal printout and were corrected (`1d39a2c`) before any code existed; GATE A now asserts them against the computed values.
+> **GATE B earned its place.** Version 1 deduped the geometry-alone arm; Phase 416 deduped only its union arm. All 40 stored failures were on that completeness arm (n_pockets 34.48 vs 36.72) and **every union cell reproduced bit-identically**, so the arm under test was never affected. Separately, two of the four §2 budget constants had been typed from a two-decimal printout and were corrected (`85b542a`) before any code existed; GATE A now asserts them against the computed values.
 >
 > **[Corrected here]** The Phase 416 entry above gives the union's cross-population figures as "+0.0301 on test-other, 0.0000 on the clean 37, −0.0175 on strict 114" next to CV gains of "+0.0250 and +0.0276". Those three are all from `b55_l3_m10_s4`, the +0.0250 cell. `b65_l3_m10_s4`, the +0.0276 cell, gives +0.0241, −0.0270 and −0.0088. The numbers were right; attaching them to both cells was not.
 
 ---
 
-> **Phase 383a (`51a5a0b`): the conformer route closes on geometry, before a GPU-hour.** `scope383.md` §6 said to correct the oracles and let the corrected ceiling decide. Phases 384 and 385 did that — the conformation-sampling ceiling is **+0.0366 [−0.0188, +0.0959]** on the clean 12 and Phase 341's conversion to top-3 was **+0.000** — so this stage asked the question upstream of all of it: can Phase 350's elastic network **reach** the open state? Local, CPU, no training, no model. For each strictly cryptic CryptoBench test chain, the apo→holo displacement against the twenty equal-energy conformers the project would generate, with a matched-random control on both the RMSD and the overlap. All five gates passed.
+> **Phase 383a (`82bb690`): the conformer route closes on geometry, before a GPU-hour.** `scope383.md` §6 said to correct the oracles and let the corrected ceiling decide. Phases 384 and 385 did that — the conformation-sampling ceiling is **+0.0366 [−0.0188, +0.0959]** on the clean 12 and Phase 341's conversion to top-3 was **+0.000** — so this stage asked the question upstream of all of it: can Phase 350's elastic network **reach** the open state? Local, CPU, no training, no model. For each strictly cryptic CryptoBench test chain, the apo→holo displacement against the twenty equal-energy conformers the project would generate, with a matched-random control on both the RMSD and the overlap. All five gates passed.
 >
 > **The instrument works and the route still closes.** Whole-chain cumulative overlap with the ten softest modes is **0.493 against a null of 0.106** (11/12, p = 0.0010), and the unconstrained subspace fit reduces **global** CA RMSD on **12 of 12** chains, median +0.094 Å. At the site it collapses: the best of twenty conformers recovers **6.4%** of the site displacement where a matched-random deformation already recovers **3.6%**, giving a margin of **+0.0282** against §5's proceed bar of 0.25 and close bar of 0.10 → **CLOSED**. Paired, post-hoc: **+0.0141, 6 of 12 chains, Wilcoxon p = 0.1549** — indistinguishable from noise.
 >
@@ -787,7 +787,7 @@ to about one chain in 182, not exactly.
 
 ---
 
-> **Phase 407 (`95f51d5`): the encoder weights are pinned, and the ids turned out to have moved.** The last authorised reproducibility gap: 38 `from_pretrained` calls across 18 builders, not one passing `revision=`, feeding the ESM-2, SaProt, ProtT5, ProstT5 and Ankh branches behind every figure in this project. `transformers` was already version-pinned; the weights were not. Each site now carries `revision=HF_REV[X]`, keyed on the id so that changing a model id without changing the sha raises `KeyError` instead of silently fetching another repository's commit.
+> **Phase 407 (`9b2061b`): the encoder weights are pinned, and the ids turned out to have moved.** The last authorised reproducibility gap: 38 `from_pretrained` calls across 18 builders, not one passing `revision=`, feeding the ESM-2, SaProt, ProtT5, ProstT5 and Ankh branches behind every figure in this project. `transformers` was already version-pinned; the weights were not. Each site now carries `revision=HF_REV[X]`, keyed on the id so that changing a model id without changing the sha raises `KeyError` instead of silently fetching another repository's commit.
 >
 > **V1's real finding is one §4 did not predict: both `facebook/esm2_*` ids now redirect to `biohub/`.** The repositories were transferred to a different owner. Loads still work — HuggingFace follows the redirect and it carries the revision, checked on all six ids before the patch was applied — but the id alone no longer names an owner. §4's prediction that "for at least five of six the weight files were written once at repo creation and not since" is **refuted**: it holds for four of six, with both ESM-2 repositories having had weight files rewritten (the known December 2022 upstream correction). **No published figure here rests on weights that moved during this project** — every write is 2022 or 2023 against runs in 2025–2026 — and the 650M sha now pinned is the commit that *added* `model.safetensors`, the file `transformers` prefers, never rewritten since.
 >

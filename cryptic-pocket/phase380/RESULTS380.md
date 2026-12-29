@@ -1,6 +1,6 @@
 # Phase 380 — the grouping geometry is a live lever, and Phase 379's "no headroom" was geometry-specific
 
-Pre-registered in `prereg380.md` (`33004e4`), before the records pickle was touched. 168 geometry cells x
+Pre-registered in `prereg380.md` (`20876de`), before the records pickle was touched. 168 geometry cells x
 4 report depths x 5 populations, scored with the Phase 327 grouping code imported verbatim. No model was
 run and no retraining happened.
 
@@ -19,7 +19,7 @@ G4 reselection over Phase 327a's 18 configs: grow_K30_d12_m3 of 12 guard-passing
 G4 matters most: the rebuilt instrument, handed Phase 327a's own grid, reselects Phase 327's
 configuration. The geometry axis is being measured the way Phase 327 measured it.
 
-## 2. The CV disagreement, located (`cvdiag380.py`, `03cc439`)
+## 2. The CV disagreement, located (`cvdiag380.py`, `b98fbce`)
 
 `p327a.log` prints CV success@3 **0.699**; `p335_precheck.log` prints `cv: n 760 | hit 528` = **0.6947**
 for the same configuration and the same chains. Two published artifacts disagree by about 3 chains. The

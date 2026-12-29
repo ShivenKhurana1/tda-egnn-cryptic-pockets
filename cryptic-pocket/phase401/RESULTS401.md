@@ -1,6 +1,6 @@
 # Phase 401 results — the COACH420 and HOLO4K chain lists are pinned
 
-Pre-registered in `prereg401.md` (commit `5854422`) before anything was fetched. Pinned in `b1533f5`.
+Pre-registered in `prereg401.md` (commit `2cb44a6`) before anything was fetched. Pinned in `08aa527`.
 
 ## What was wrong
 

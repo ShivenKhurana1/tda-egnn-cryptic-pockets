@@ -1,7 +1,7 @@
 # Phase 409 — the high-K coverage does not convert, and the reason is the pocket representation
 
-All four gates passed. `prereg409.md` was committed before anything was computed (`07edbd1`), the
-override before any result existed (`d65da59`, corrected `93bf770`).
+All four gates passed. `prereg409.md` was committed before anything was computed (`a1f4ecc`), the
+override before any result existed (`fcbfbfa`, corrected `5f40b28`).
 
 ```
 GATE R1 PASSED -- sweep381.py with P409_GEOMS unset reproduces phase381_sweep.json BYTE-IDENTICAL

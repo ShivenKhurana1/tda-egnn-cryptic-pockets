@@ -1,6 +1,6 @@
 # Phase 381 — the ranking rule is not the lever, and the headroom lives entirely at rank 1
 
-Pre-registered in `prereg381.md` (`0b3f449`) before any ranking figure existed. 4 geometries x 18 rules x
+Pre-registered in `prereg381.md` (`78495f7`) before any ranking figure existed. 4 geometries x 18 rules x
 4 depths x 5 populations. No model was run, no grouping changed: for each geometry the Phase 327 code
 produced exactly the pockets it always does, and this phase only re-ordered them.
 

@@ -13,7 +13,7 @@ rewrites only the filename, so the generated notebooks each carry
 `grep torch.save phase246/build_nb_loc_scale.py` found nothing because the line is never a literal
 in the builder. All 64 checkpoints exist; the rescore is six minutes and is **gateable**, which the
 retrain could not have been. Corrected in `prereg391.md`, `RESULTS391.md`, both
-`PHASE391_NOTE.txt` files and `NULLS.md` (commit `183ccc6`).
+`PHASE391_NOTE.txt` files and `NULLS.md` (commit `5fec516`).
 
 Two safeguards followed from it. The arm definitions are **lifted out of each phase's own training
 cell** (its preamble, cut at `ORIG_X`, asserted to contain `WORK`/`ARMS`/`TOPO_COLS`/`GEOM_COLS`/

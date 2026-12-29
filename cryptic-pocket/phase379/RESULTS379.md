@@ -9,8 +9,8 @@
 > a dead one. Everything measured here about the **candidate count** stands; so does the conclusion that
 > the guard binds before the candidate count pays. See `phase380/RESULTS380.md` section 6.
 
-Pre-registered in `prereg379.md` (`da0ab0f`) before the records pickle was rebuilt. Sweep script committed
-(`29ed0ac`) before any sweep number existed. `phase379/out/phase379_sweep.json`, log in `out/sweep.log`.
+Pre-registered in `prereg379.md` (`f64d6b3`) before the records pickle was rebuilt. Sweep script committed
+(`8f4715e`) before any sweep number existed. `phase379/out/phase379_sweep.json`, log in `out/sweep.log`.
 
 > **Correction (Phase 380).** "Reproduces the published one" is right for strict and test-other and
 > wrong for CV: G2 here covered only the two test groups. The rebuilt CV gives success@3 0.6947 where

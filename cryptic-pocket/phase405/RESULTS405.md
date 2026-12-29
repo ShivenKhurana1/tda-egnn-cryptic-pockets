@@ -1,6 +1,6 @@
 # Phase 405 — the last two OSF file ids pinned: CryptoBench's dataset and its non-cryptic pockets
 
-Pre-registered in `prereg405.md` (`beb654a`), verifier committed before any result (`bc5a60d`), pin applied (`ccc842d`).
+Pre-registered in `prereg405.md` (`3f0c16f`), verifier committed before any result (`b09f75b`), pin applied (`de224da`).
 Both blocking verdicts passed and the pin is adopted.
 
 ## 1. V1 — the bytes

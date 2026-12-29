@@ -3,7 +3,7 @@
 All four gates passed. GATE 4 failed twice first and both failures were defects in my own metric
 definition, not in the models; §5 records them, because the second one changes how the headline reads.
 
-Pre-registered in `prereg395.md` (`f5e0fbe`) before any value was computed. No model was trained or
+Pre-registered in `prereg395.md` (`8e5bcb3`) before any value was computed. No model was trained or
 re-run: the Phase 327 pocket code is imported verbatim and NSE and success@3 come from ONE `pockets()`
 call per chain, so they differ only in how a ranked list is scored.
 

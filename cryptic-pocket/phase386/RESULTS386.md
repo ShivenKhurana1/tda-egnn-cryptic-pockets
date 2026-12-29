@@ -1,6 +1,6 @@
 # Phase 386 — the exclusion screen extended to the 98 benchmark cryptic chains
 
-Pre-registered in `prereg386.md` (`66afc6c`); kernel committed (`9acf86e`) before any exclusion figure
+Pre-registered in `prereg386.md` (`477f44d`); kernel committed (`8461472`) before any exclusion figure
 existed. One CPU kernel, five mmseqs2 clusterings, 324 s.
 Deliverable: `phase386/out/phase386_pool_exclusions.json`. Raw run: `out/phase386_exclusions.json`.
 

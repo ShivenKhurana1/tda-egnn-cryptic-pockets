@@ -1,7 +1,7 @@
 # Phase 410 results — the structural pocket ranker does not convert the coverage
 
-Pre-registered in `prereg410.md` (commit `7997044`) before any fitting; script `model410.py`
-committed at `a88e154` and trimmed at `c5406ce`. Artifact: `out/phase410_ranker.json`.
+Pre-registered in `prereg410.md` (commit `580b9ef`) before any fitting; script `model410.py`
+committed at `8a82a4d` and trimmed at `7879298`. Artifact: `out/phase410_ranker.json`.
 Run time 133.5 min, CPU, 4 threads.
 
 ## 0. The question

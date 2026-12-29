@@ -4,7 +4,7 @@ Written before any code for this phase exists. Commit this file first.
 
 ## 0. Why
 
-Phase 416 (`9b7d57f`) found the first candidate family that beats its own matched-random
+Phase 416 (`c593a29`) found the first candidate family that beats its own matched-random
 control: geometric alpha-sphere cavities, built with no probability input at all (GATE D
 proved it by recomputing under reversed probability vectors), beat count- and size-matched
 random pockets by **+0.2516** on CV success@3, in all 24 parameter cells, every one outside
@@ -25,7 +25,7 @@ The only thing blocking adoption is the **output budget**: the shipped configura
 a third more residues is not competing on equal terms, which is exactly why Phase 327's
 guard exists and why the budget column is in the table at all.
 
-Phase 411 (`70923a5`) built the machinery to fix this — per-pocket truncation to the *m*
+Phase 411 (`6f5cffa`) built the machinery to fix this — per-pocket truncation to the *m*
 most probable residues, with Phase 327's probability-weighted centre recomputed. Leaving
 truncation out of `prereg416.md` §1 was a mistake I recorded in `RESULTS416.md`. This phase
 repairs it.

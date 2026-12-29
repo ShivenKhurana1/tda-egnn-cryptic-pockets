@@ -1,6 +1,6 @@
 # Phase 406 — the hit criterion audited: it moves the all-114 headline and leaves the clean 37 untouched
 
-Pre-registered in `prereg406.md` (`5e9ddf6`), script committed before any result (`10a5e7a`), results (`6e23287`).
+Pre-registered in `prereg406.md` (`b195cb2`), script committed before any result (`e332d06`), results (`f24de3e`).
 Both gates passed. No model was run, no label changed and no probability recomputed: only the function that turns a
 pocket into a hit varies.
 
