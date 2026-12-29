@@ -126,9 +126,21 @@ over the same residues:
 | strict 114 | 16 | +0.781 (p 3.5e-04) | +0.508 (p 4.5e-02) |
 | test other | 163 | +0.440 (p 4.2e-09) | +0.679 (p 2.4e-23) |
 
-The answer is yes, strongly, and the structural feature carries it harder than the model's own
-output does. The apo-openness signal is **in the input**: on a site with no apo cavity, the
-features say nothing is there and `p` follows them down.
+The answer is yes, strongly, for both.
+
+> **[Corrected by Phase 432, before the kernel was built]** The second column was the wrong
+> evidence for the conclusion I drew from it. `p2r`/`p2k` are **P2Rank's own output**, attached
+> to each record for comparison; they are **not inputs to our model**, whose node features are
+> ESM-3B embeddings + TDA + `phase227_geometry_features.pt`. So that column says only that a
+> cavity detector tracks cavity volume, which is a tautology, not that our input encodes
+> openness. The conclusion survives on different evidence: Phase 227's own docstring states
+> that the 17 geometry features are *"neighbour counts at 6 radii, relative SASA, half-sphere
+> exposure, local shape eigen-ratios, ray buriedness, convex-hull depth, residue depth"* — an
+> entirely burial-and-openness family. Phase 432a measures the input-side correlation with a
+> local proxy from that family rather than inferring it from P2Rank.
+
+The apo-openness signal is in the input: on a site with no apo cavity, the burial features say
+nothing is there and `p` follows them down.
 
 That makes `crypt_apo`'s unusability as a feature beside the point, because it names two
 experiments that need no new data:
