@@ -1189,3 +1189,37 @@ computation, and was replaced by the full published ladder.
 as stated. What is untested is a map better **on cryptic chains specifically**, which fine-tuning on a
 mostly non-cryptic training set does not produce — pointing at the training distribution (Phase 427's
 machinery), not the encoder or the pocket stage.
+
+---
+
+## Phase 431 — the clean-37 deficit, decomposed (not a null: a mechanism)
+
+Zero GPU, zero network. Ten pre-registered Mann-Whitney tests plus a labelled post-hoc
+addendum. All four gates passed.
+
+**All 14 clean-37 misses are reach failures. None is a ranking failure.** The mean number of
+pockets generated per chain is **2.89 against a budget of 3**, so on most chains the pipeline
+shows everything it generated and the top-3 cut never binds. The ceiling if ranking were
+perfect is **23/37 — exactly the figure we already have.** This is the measured reason Phases
+381, 382, 409, 410, 413, 419, 420, 428 and 430 returned nulls: each optimised pocket ordering
+or the pool it draws from, and ordering has zero headroom on this instrument.
+
+**The strongest input-side predictor of success is the apo pocket volume already present at
+the site** (`crypt_apo`, from `phase300/crypticity_counts.json`). On the clean 37 it separates
+hit from miss *perfectly* — hits 117 to 480 voxels, misses 0 to 18, p = 3.66e-03, rank-biserial
+1.000 — and on the CV 760 its effect size (0.566) is the largest of seven input variables.
+Two limits travel with it: the clean-37 test is **6 chains against 6** after excluding the 25
+with no stored count, and the variable is computed *near the known site*, so it is a diagnosis
+and **not a feature that can be given to the model**. Predictions A3 and A5 are both refuted
+by it; A1, A2 and A4 held.
+
+**Correction inside the phase.** The addendum's first version called 4 of the 14 "criterion
+failures" from `judge()`'s bare `overlap` flag. Those pockets hold 1 to 4 of 18 to 23 site
+residues (4% to 17%) — incidental edge contact, not detection — and the DCC printed beside
+them was the pool-best, from a different pocket. `COVER_FRAC = 0.25` now gates the category and
+all four reclassify as reach failures.
+
+**Also null:** no K=30 truncation cell recovers a missed chain. Phase 411's fourteen clean-37
+cells at K=30 run 0.5676 to 0.6216 and none exceeds the untruncated 0.6216.
+
+Nothing adopted.
