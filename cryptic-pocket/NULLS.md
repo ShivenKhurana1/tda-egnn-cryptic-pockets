@@ -1056,3 +1056,29 @@ cryptic-pocket result. Nothing adopted; the shipped pipeline is unchanged.
 > extraction, the sibling screen, no crypticity criterion — yields **~125 clean / ~188 contaminated** from
 > the 34,276 post-cutoff entries and does reach 49 per stratum. That, or nothing: Phase 425b then stands
 > as a measurement whose dominant confound is unresolved and, on the data available, unresolvable.
+
+---
+
+## The Boltz-2 line — CLOSED (phases 424–427)
+
+See **`BOLTZ.md`** for the full record. Closed at the user's instruction on 2026-12-28 after 56 minutes
+of T4 time across the whole line.
+
+**It does not close because the contamination confound is unresolved** — though it is, and Phases 426
+and 427 showed it is not resolvable at useful power on obtainable data (MDE 0.4219 against a 0.10
+target; ICC 0.9636 so more diffusion samples buy nothing; 434 chains per stratum for 0.10; a rebuild
+reaching 109 per stratum costs ~5,400 entries screened and 21.2 GPU-hours).
+
+**It closes because the route's ceiling was already measured and is small.** Phase 312 handed the model
+the true holo structure — a perfect conformer, which no generator can beat — and Phase 384 re-read it on
+homology-clean chains: **+0.0366 residue AUC [−0.0188, +0.0959]**, an interval containing zero, against
+the **+0.08** that Phase 384's own pre-registered V4 had fixed in advance as the threshold for
+overturning Phase 383's conclusion. V4 was recorded as "no" then and nothing since has changed it. Even
+the most favourable answer to the Boltz question leads to a bounded and small gain. Stated limit: that
+bound is on residue AUC, and the success@3 oracle was never computed on the homology-clean cryptic
+chains — which is the one cheap piece of work that could reopen the line on its merits.
+
+What the line did establish: Boltz-2 with MSAs predicts conformations **far** closer to holo than an ENM
+can reach on the same chains (0.72–0.85 of the gap against the ENM's 0.024–0.092, 9–36x, with every
+matched random control negative) — the largest conformational effect this project has measured — and
+**it does not need the ligand to do it**. Nothing is adopted; the shipped pipeline is unchanged.
