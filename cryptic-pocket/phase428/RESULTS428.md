@@ -11,6 +11,7 @@ GATE B PASSED -- F1's pocket membership is identical to F0's on every clean-37 c
 GATE C PASSED -- every truncated pocket is a subset of its untruncated original
 GATE E PASSED -- the random control draws the same candidate count and size multiset
 GATE F PASSED -- every paired test reconciles with its arm's own success@3
+GATE G PASSED -- the size limb is Phase 327's own: MEAN top-3 pocket size (size3) <= 25
 ```
 
 ## 1. The ranking rule transfers to someone else's detector, and the gain is large
@@ -36,14 +37,19 @@ closer to the site. Re-centring alone adds 0.037 of reach without changing a sin
 
 ## 2. It still does not beat the shipped pipeline, and the reason is the familiar one
 
-| arm | CV s3 | CV reach | clean 37 s3 | clean 37 reach | guard |
-|---|---|---|---|---|---|
-| **adopted** | **0.6947** | 0.7118 | **0.6216** | 0.6216 | both |
-| F1 untruncated | 0.6816 | 0.8711 | 0.5676 | 0.7027 | neither |
-| F2 truncated to 9 | 0.6658 | 0.8605 | 0.5946 | 0.7297 | both on clean 37 only |
-| F3 truncated to 12 | 0.6697 | 0.8658 | **0.6216** | 0.7568 | neither |
-| F4 union, truncated | 0.6855 | 0.9132 | 0.5405 | 0.8108 | precision only |
-| R4 F4's random control | 0.5211 | 0.8021 | **0.5676** | 0.7730 | — |
+| arm | CV s3 | CV reach | clean 37 s3 | clean 37 reach | CV size3 | CV prec3 | guard |
+|---|---|---|---|---|---|---|---|
+| **adopted** | **0.6947** | 0.7118 | **0.6216** | 0.6216 | 10.07 | 0.3299 | both |
+| F1 untruncated | 0.6816 | 0.8711 | 0.5676 | 0.7027 | 15.04 | 0.2403 | size only |
+| F2 truncated to 9 | 0.6658 | 0.8605 | 0.5946 | 0.7297 | 8.62 | 0.3133 | both on CV and clean 37 |
+| F3 truncated to 12 | 0.6697 | 0.8658 | **0.6216** | 0.7568 | 10.50 | 0.2914 | size only |
+| **F4 union, truncated** | 0.6855 | **0.9132** | 0.5405 | **0.8108** | 8.83 | **0.4025** | **both, all four** |
+| R4 F4's random control | 0.5211 | 0.8021 | **0.5676** | 0.7730 | 7.52 | 0.0548 | size only |
+
+**F4 is a fully guard-legal arm** — mean top-3 pocket size 8.6-8.8 against the cap of 25, and top-3 site
+precision 0.31-0.46 against thresholds of 0.23-0.35, on **all four** populations — with the highest pool
+reach in the project. It is not adoptable because it does not beat the adopted configuration's
+success@3, not because the pockets are unusable. F1 and F3 fail on **precision**, not size.
 
 Paired against the adopted configuration, **nothing is significant on any instrument** (smallest
 p = 0.0614, and that one is the adopted configuration winning). F3 ties exactly on the clean 37 —
@@ -74,6 +80,14 @@ silently reverses both labels. Phases 417, 420 and 421 all pass the baseline fir
 configuration's wins, not fpocket's. `RESULTS423.md`'s table reports it correctly as fpocket +44/−301,
 and the p-value is symmetric, so no Phase 423 conclusion changes; only a reader of that JSON could be
 misled, and a note now says so in both places.
+
+**A second defect, found the same way.** Phase 327's guard is `res[c]["size"] <= 25` — the **mean
+top-3 pocket size**, which `measure` calls `size3`. `score423.py` tested **`shown3`**, the *sum* over the
+top three, which is about three times stricter, and v1 of this script lifted that idiom and inherited it.
+Phases 419, 420 and 421 all test `size3` and are unaffected. Correcting it changes this phase's guard
+column substantially — F4 goes from "precision only" to passing **both limbs on all four populations** —
+but not its decision, because no arm meets the CV +0.02 bar (F4's margin is −0.0092). **GATE G** now
+asserts the limb against two literal strings in `phase327/pockets327.py` itself.
 
 **GATE F exists because of this**: every paired test must reconcile with the success@3 of the arm it
 sits beside, to 1e-9, or the phase fails. A test that cannot disagree with its own table.

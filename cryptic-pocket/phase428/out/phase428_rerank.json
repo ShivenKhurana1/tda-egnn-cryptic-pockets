@@ -455,29 +455,33 @@
  "guard": {
   "F0": {
    "cv": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 12.80986842105263,
     "shown3": 38.35131578947368,
     "prec3": 0.1322949188595739,
     "threshold": 0.3036842105263158
    },
    "strict114": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 11.14327485380117,
     "shown3": 33.23684210526316,
     "prec3": 0.14990762734230667,
     "threshold": 0.3164912280701755
    },
    "clean37": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 10.846846846846848,
     "shown3": 32.54054054054054,
     "prec3": 0.15282392026578073,
     "threshold": 0.23351351351351354
    },
    "testother166": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 12.900602409638553,
     "shown3": 38.66265060240964,
     "prec3": 0.1421003427859146,
     "threshold": 0.34674698795180725
@@ -485,29 +489,33 @@
   },
   "F1": {
    "cv": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 15.040131578947369,
     "shown3": 45.04210526315789,
     "prec3": 0.2403014723066137,
     "threshold": 0.3036842105263158
    },
    "strict114": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 11.423976608187134,
     "shown3": 34.078947368421055,
     "prec3": 0.22574002574002575,
     "threshold": 0.3164912280701755
    },
    "clean37": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 12.0990990990991,
     "shown3": 36.2972972972973,
     "prec3": 0.18242740134028296,
     "threshold": 0.23351351351351354
    },
    "testother166": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 14.824297188755018,
     "shown3": 44.433734939759034,
     "prec3": 0.2563720173535792,
     "threshold": 0.34674698795180725
@@ -515,8 +523,9 @@
   },
   "F2": {
    "cv": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": true,
+    "size3": 8.62061403508772,
     "shown3": 25.78815789473684,
     "prec3": 0.31328128986172765,
     "threshold": 0.3036842105263158
@@ -524,6 +533,7 @@
    "strict114": {
     "size_ok": true,
     "prec_ok": false,
+    "size3": 8.298245614035087,
     "shown3": 24.736842105263158,
     "prec3": 0.28404255319148936,
     "threshold": 0.3164912280701755
@@ -531,13 +541,15 @@
    "clean37": {
     "size_ok": true,
     "prec_ok": true,
+    "size3": 8.315315315315315,
     "shown3": 24.945945945945947,
     "prec3": 0.24052004333694474,
     "threshold": 0.23351351351351354
    },
    "testother166": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 8.617469879518072,
     "shown3": 25.813253012048193,
     "prec3": 0.34515752625437573,
     "threshold": 0.34674698795180725
@@ -545,29 +557,33 @@
   },
   "F3": {
    "cv": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 10.500877192982456,
     "shown3": 31.425,
     "prec3": 0.2913788050077461,
     "threshold": 0.3036842105263158
    },
    "strict114": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 9.64035087719298,
     "shown3": 28.728070175438596,
     "prec3": 0.26045801526717555,
     "threshold": 0.3164912280701755
    },
    "clean37": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 9.765765765765765,
     "shown3": 29.2972972972973,
     "prec3": 0.22140221402214022,
     "threshold": 0.23351351351351354
    },
    "testother166": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": false,
+    "size3": 10.575301204819278,
     "shown3": 31.686746987951807,
     "prec3": 0.31311787072243347,
     "threshold": 0.34674698795180725
@@ -575,29 +591,33 @@
   },
   "F4": {
    "cv": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": true,
+    "size3": 8.832894736842105,
     "shown3": 26.498684210526317,
     "prec3": 0.40245295198371317,
     "threshold": 0.3036842105263158
    },
    "strict114": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": true,
+    "size3": 8.646198830409356,
     "shown3": 25.93859649122807,
     "prec3": 0.40987487318227933,
     "threshold": 0.3164912280701755
    },
    "clean37": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": true,
+    "size3": 8.612612612612612,
     "shown3": 25.83783783783784,
     "prec3": 0.3064853556485356,
     "threshold": 0.23351351351351354
    },
    "testother166": {
-    "size_ok": false,
+    "size_ok": true,
     "prec_ok": true,
+    "size3": 8.832329317269076,
     "shown3": 26.451807228915662,
     "prec3": 0.45616032794352085,
     "threshold": 0.34674698795180725
@@ -607,6 +627,7 @@
    "cv": {
     "size_ok": true,
     "prec_ok": false,
+    "size3": 7.524649122807017,
     "shown3": 22.573947368421052,
     "prec3": 0.05482450661282866,
     "threshold": 0.3036842105263158
@@ -614,6 +635,7 @@
    "strict114": {
     "size_ok": true,
     "prec_ok": false,
+    "size3": 7.3959064327485375,
     "shown3": 22.18771929824561,
     "prec3": 0.08199953242574906,
     "threshold": 0.3164912280701755
@@ -621,6 +643,7 @@
    "clean37": {
     "size_ok": true,
     "prec_ok": false,
+    "size3": 7.365765765765767,
     "shown3": 22.0972972972973,
     "prec3": 0.08081540463052556,
     "threshold": 0.23351351351351354
@@ -628,6 +651,7 @@
    "testother166": {
     "size_ok": true,
     "prec_ok": false,
+    "size3": 7.554016064257029,
     "shown3": 22.61686746987952,
     "prec3": 0.0551752395227759,
     "threshold": 0.34674698795180725
@@ -798,7 +822,7 @@
    "adoptable": false
   },
   "F4": {
-   "guard_ok": false,
+   "guard_ok": true,
    "cv_margin": -0.009210526315789558,
    "worse_on_cryptic": [
     "strict114",

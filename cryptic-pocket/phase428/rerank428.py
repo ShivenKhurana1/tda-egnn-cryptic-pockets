@@ -216,14 +216,24 @@ ARMS["F4"] = F4
 ARMS["R4"] = R4
 
 # ---------------------------------------------------------------- the guard, Phase 408's thresholds
+_P327 = (CP / "phase327" / "pockets327.py").read_text(encoding="utf-8")
+assert 'res[c]["size"] <= 25' in _P327, "Phase 327's size limb is not on size <= 25"
+assert "mean top-3 pocket size is <= 25 residues" in _P327, "Phase 327's guard docstring changed"
+print("GATE G PASSED -- the size limb is Phase 327's own: MEAN top-3 pocket size (size3) <= 25",
+      flush=True)
 P408 = json.loads((CP / "phase408" / "out" / "phase408_coverage.json").read_text())
 P408KEY = {"cv": "cv760", "strict114": "strict114", "clean37": "clean37",
            "testother166": "testother166"}
 THR = {nm: float(P408["d1"][P408KEY[nm]][0]["guard_prec_threshold"]) for nm in POP}
 GUARD = {}
 for arm in ARMS:
-    GUARD[arm] = {nm: dict(size_ok=bool(ARMS[arm][nm]["shown3"] <= 25.0),
+    # GATE G: the size limb is Phase 327's own -- res[c]["size"] <= 25, the MEAN top-3 pocket size,
+    # which measure() calls size3. score423.py tested shown3, the SUM over the top 3, which is about
+    # three times stricter; v1 of this script lifted that idiom and inherited the defect. Phases 419,
+    # 420 and 421 all test size3 and are unaffected. shown3 is still reported, as context, not a limb.
+    GUARD[arm] = {nm: dict(size_ok=bool(ARMS[arm][nm]["size3"] <= 25.0),
                            prec_ok=bool(ARMS[arm][nm]["prec3"] >= THR[nm]),
+                           size3=float(ARMS[arm][nm]["size3"]),
                            shown3=float(ARMS[arm][nm]["shown3"]),
                            prec3=float(ARMS[arm][nm]["prec3"]), threshold=THR[nm]) for nm in POP}
 
@@ -290,15 +300,15 @@ print()
 for k in sorted(V):
     print("  %s %-7s %s" % (k, "HELD" if V[k]["held"] else "REFUTED", V[k]["statement"]), flush=True)
 print()
-print("%-4s %-9s %8s %8s %8s %8s %8s %7s %7s" % ("arm", "pop", "s1", "s3", "reach", "prec3",
-                                                 "shown3", "npk", "guard"))
+print("%-4s %-9s %8s %8s %8s %8s %8s %8s %7s" % ("arm", "pop", "s1", "s3", "reach", "prec3",
+                                                 "size3", "shown3", "guard"))
 for arm in ("F0", "F1", "F2", "F3", "F4", "R4"):
     for nm in ("cv", "strict114", "clean37", "testother166"):
         a, g = ARMS[arm][nm], GUARD[arm][nm]
-        print("%-4s %-9s %8.4f %8.4f %8s %8.4f %8.2f %7.2f %7s"
+        print("%-4s %-9s %8.4f %8.4f %8s %8.4f %8.2f %8.2f %7s"
               % (arm, nm, a["s1"], a["s3"],
                  ("%8.4f" % a["reach"]) if "reach" in a else "      --",
-                 a["prec3"], a["shown3"], a["n_pockets"],
+                 a["prec3"], a["size3"], a["shown3"],
                  "both" if (g["size_ok"] and g["prec_ok"]) else
                  ("size" if g["size_ok"] else ("prec" if g["prec_ok"] else "none"))))
 print()

@@ -1143,3 +1143,15 @@ Controls behaved as predicted: the non-cryptic `rest` cohort gains +0.0352 with 
 `holo_all` is within 0.03 of `holo_struct`, `apo` and `apo_re` are identical, and the leaked cryptic
 chains gain more than the clean ones (+0.2500 against +0.1667) — leakage inflates the apparent ceiling,
 as Phase 384 found for AUC.
+
+> **[Corrected by Phase 428]** Two defects in how Phase 423 and the first version of Phase 428 reported
+> their arms, both found by arithmetic that did not reconcile rather than by re-reading the code.
+> **(1)** `mcnemar(a, b)` takes the baseline first; `score423.py` and `rerank428.py` v1 passed the
+> candidate first, so the `gained`/`lost` fields stored in `phase423_scored.json` are reversed with
+> respect to their names. **(2)** Phase 327's size limb is the **mean** top-3 pocket size (`size3`) <= 25;
+> both scripts tested `shown3`, the **sum** over the top three, which is about three times stricter — so
+> every fpocket arm actually **passes** the size limb and fails only on precision, and Phase 428's F4
+> passes **both** limbs on all four populations. Phases 417, 419, 420 and 421 use the correct field and
+> argument order throughout and are unaffected. No verdict in Phase 423 or 428 changes: 423's verdicts do
+> not depend on the guard, and no 428 arm meets the CV +0.02 bar. GATE F and GATE G now make a paired test
+> unable to disagree with its own table, and the size limb unable to drift from Phase 327's source.

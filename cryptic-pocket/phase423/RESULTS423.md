@@ -55,6 +55,13 @@ Against the adopted configuration the deficit is decisive on every instrument, p
 | clean 37 | 0.4054 | 0.6216 | +2 / −10 | 0.0386 |
 | test-other 166 | 0.3735 | 0.7771 | +8 / −75 | 9.1e-15 |
 
+> **[Corrected by Phase 428]** The sentence below tests the wrong field. Phase 327's size limb is
+> `res[c]["size"] <= 25`, the **mean top-3 pocket size** (`size3`), not `shown3`, the sum over the
+> top three. On the correct field fpocket **passes** the size limb everywhere (CV `size3` 12.81,
+> clean 37 10.85) and fails only on **precision**. `score423.py` and `phase423_scored.json`'s
+> `guard.*.size_ok` carry the same defect. No Phase 423 verdict depends on the guard, so U1-U5 are
+> unchanged; the claim below is not.
+
 fpocket also fails **both** guard limbs on all four populations (CV: `shown3` 38.35 against 25,
 `prec3` 0.1323 against the 0.3037 threshold).
 
