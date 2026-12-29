@@ -1155,3 +1155,37 @@ as Phase 384 found for AUC.
 > argument order throughout and are unaffected. No verdict in Phase 423 or 428 changes: 423's verdicts do
 > not depend on the guard, and no 428 arm meets the CV +0.02 bar. GATE F and GATE G now make a paired test
 > unable to disagree with its own table, and the size limb unable to drift from Phase 327's source.
+
+---
+
+## Phase 430 — the fine-tuned map crossed with the guard-legal pocket stage: NULL, and it closes a hypothesis
+
+`phase430/RESULTS430.md`. No GPU — Phase 412a's dump was on disk. All six gates passed, including **GATE
+C, which reproduces all 24 of Phase 412a's published per-seed reach figures** at K = 30, 40 and 120.
+
+**The central number.** Across the whole 15-cell grid (K in {30,40,60} x m in {none,8,10,12,15}) and both
+arms, clean-37 **reach spans 0.5405 to 0.7297 — seven chains — while clean-37 success@3 takes exactly two
+values: 20/37 or 19/37.** At K=60 the tuned encoder reaches 27 of 37 and converts 19, the same 19 the
+frozen encoder converts from a pool of 24. Reach is not the binding constraint; this is the third
+independent confirmation, after Phase 409 (ranking rules at high K) and Phase 428 (fpocket's pool).
+
+**Z2 refuted, and it matters.** Arm T beats arm F on CV success@3 by **+0.0259**, above the +0.02 bar I
+fixed in advance and did not expect it to reach — but p = 0.1182, and it is **worse on both cryptic
+instruments** (strict 114 0.6316 to 0.5789, clean 37 0.5405 to 0.5135). Z3 is refuted only on
+`testother166`: T converts better at 16 of 18 such cells and **never** on the clean 37. Fine-tuning buys
+non-cryptic performance and loses cryptic performance.
+
+**Z1 refuted by something worth remembering**: a seed-mean arm is **not** bounded below by its seeds —
+T's clean-37 reach at K=30 is 0.5135 under the seed-mean while both its seeds beat both of F's, because
+averaging probability vectors changes which residues enter the top K. Every phase here that uses a
+seed-mean estimator inherits this.
+
+**A correction to this phase's own pre-registration**: its motivation quoted `RESULTS412.md`'s "23/37 to
+31/37 at K=120", which mixes estimators — 31 is arm T seed 0, 23 is arm F seed 1; the per-seed figures
+are F 22/23 and T 31/29. GATE C v1 inherited the mixture and failed on its expectation rather than the
+computation, and was replaced by the full published ladder.
+
+**What it closes:** "the residue map is the bottleneck, so a better map will convert" is tested and false
+as stated. What is untested is a map better **on cryptic chains specifically**, which fine-tuning on a
+mostly non-cryptic training set does not produce — pointing at the training distribution (Phase 427's
+machinery), not the encoder or the pocket stage.

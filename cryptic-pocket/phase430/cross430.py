@@ -143,18 +143,36 @@ for k, v in RES.items():
     GUARD[k] = dict(size_ok=bool(v["size3"] <= 25.0), prec_ok=bool(v["prec3"] >= THR[nm]),
                     size3=float(v["size3"]), prec3=float(v["prec3"]), threshold=THR[nm])
 
-# ---- GATE C: the published Phase 412a reach at K=120
-C120 = {}
-for arm in ("F", "T"):
-    J = cell(ROWS[arm]["clean37"], 120, None)
-    C120[arm] = dict(reach=float(np.mean([any(j["dcc"] <= CUT for j in x) for x in J])),
-                     n=len(J), hits=int(sum(any(j["dcc"] <= CUT for j in x) for x in J)))
-gC = C120["F"]["hits"] == 23 and C120["T"]["hits"] == 31
-fails += [] if gC else ["GATE C: K=120 clean-cryptic reach is F %d, T %d (published 23 and 31)"
-                        % (C120["F"]["hits"], C120["T"]["hits"])]
-print("GATE C %s -- K=120 clean-cryptic reach: F %d/%d, T %d/%d (Phase 412a published 23 and 31)"
-      % ("PASSED" if gC else "FAILED", C120["F"]["hits"], C120["F"]["n"],
-         C120["T"]["hits"], C120["T"]["n"]), flush=True)
+# ---- GATE C: reproduce Phase 412a's PUBLISHED per-seed reach ladder, all 12 figures.
+# v1 of this gate expected F 23/37 and T 31/37 at K=120. Those are RESULTS412.md's own words, but they
+# mix estimators: 31/37 is arm T SEED 0 (0.8378) and 23/37 is arm F SEED 1 (0.6216). A seed-mean gives
+# F 22 and T 31, so v1 failed on its own expectation, not on the computation. The gate below checks the
+# per-seed table as published, which is 12 numbers instead of 2.
+PUB412 = {("cv", 30): ((0.6180, 0.6139), (0.6412, 0.6398)),
+          ("cv", 40): ((0.6548, 0.6521), (0.6726, 0.6685)),
+          ("cv", 120): ((0.7231, 0.7176), (0.7872, 0.7763)),
+          ("clean37", 30): ((0.5405, 0.5676), (0.5676, 0.5676)),
+          ("clean37", 40): ((0.5946, 0.5946), (0.6216, 0.5946)),
+          ("clean37", 120): ((0.5946, 0.6216), (0.8378, 0.7838))}
+C120, failC = {}, []
+for (nm, K), exp in PUB412.items():
+    for ai, arm in enumerate(("F", "T")):
+        for si in (0, 1):
+            cvp, extp = ARMP[arm]["seeds"][si]
+            both = dict(cvp); both.update(extp)
+            rows = swap(POPDEF[nm], both)
+            J = cell(rows, K, None)
+            got = float(np.mean([any(j["dcc"] <= CUT for j in x) for x in J]))
+            C120["%s|%s|K%d|s%d" % (arm, nm, K, si)] = dict(
+                reach=got, hits=int(round(got * len(rows))), n=len(rows))
+            if abs(got - exp[ai][si]) > 5e-5:
+                failC.append("%s %s K%d s%d: %.4f vs published %.4f" % (arm, nm, K, si, got, exp[ai][si]))
+fails += ["GATE C: " + m for m in failC[:3]]
+print("GATE C %s -- Phase 412a's published per-seed reach ladder, 24 figures across K=30/40/120"
+      % ("PASSED" if not failC else "FAILED :: " + failC[0]), flush=True)
+print("   clean-37 reach at K=120: F %d and %d of 37 | T %d and %d of 37"
+      % (C120["F|clean37|K120|s0"]["hits"], C120["F|clean37|K120|s1"]["hits"],
+         C120["T|clean37|K120|s0"]["hits"], C120["T|clean37|K120|s1"]["hits"]), flush=True)
 
 # ---------------------------------------------------------------- T against F, paired
 PAIR = {}
@@ -202,7 +220,8 @@ for K in GRID_K:
                 f_gap=float(f["reach"] - f["s3"]), t_gap=float(t["reach"] - t["s3"]),
                 f_reach=float(f["reach"]), t_reach=float(t["reach"]),
                 f_s3=float(f["s3"]), t_s3=float(t["s3"]),
-                t_converts_more=bool((t["reach"] - t["s3"]) <= (f["reach"] - f["s3"])))
+                t_converts_more=bool((t["reach"] - t["s3"]) < (f["reach"] - f["s3"])),
+                tie=bool(abs((t["reach"] - t["s3"]) - (f["reach"] - f["s3"])) < 1e-12))
 
 # ---------------------------------------------------------------- the bar
 ADOPT = {}
@@ -256,7 +275,7 @@ for nm_, suf in (("adopted", pr), ("411 best", se)):
         c = CONV["%s|%s" % (suf, nm)]
         print("  %-9s %-9s F reach %.4f gap %.4f | T reach %.4f gap %.4f  -> T converts %s"
               % (nm_, nm, c["f_reach"], c["f_gap"], c["t_reach"], c["t_gap"],
-                 "MORE" if c["t_converts_more"] else "less"))
+                 "MORE" if c["t_converts_more"] else ("equally" if c["tie"] else "less")))
 
 print("\n  predictions: " + " ".join("%s=%s" % (k, "held" if Z[k] else "REFUTED") for k in sorted(Z)))
 dec = ("nothing adoptable -- NULL" if Z["Z4"] else
