@@ -118,3 +118,40 @@ If D2 and D5 hold, the two cheap training-side levers are spent, and the remaini
 new cryptic training data through Phase 427's pairing machinery — which needs weeks and a fresh
 egress decision from the user for 100 to 220 sequences to `api.colabfold.com`. This phase is
 what makes that cost defensible or unnecessary, so it is worth its 55 minutes either way.
+
+---
+
+## 7. Amendment to section 3, written before the kernel exists and before any figure
+
+Section 3 named the selection instrument as "out-of-fold per-chain residue AUC on the
+cryptic-enriched subset of the CV pool". Building it exposed a problem section 3 did not
+anticipate, so the design is fixed here rather than bent later.
+
+Phase 394b's published `fit_es` trains on `splits["train"]` (673) and **early-stops on
+`splits["val"]` (60)**. There is no out-of-fold prediction in that path at all, and the val
+split cannot serve as the selection instrument either, because early stopping has already
+consumed it — selecting an arm on the same 60 chains that chose its stopping epoch is not a
+held-out measurement.
+
+The fix, fixed here:
+
+- **Stage 1, GATE R only.** G0 on the published path exactly: `fit_es`, 8 seeds,
+  `splits["train"]` and `splits["val"]`. Its only job is to reproduce the published per-seed
+  val PR and so tie this kernel to the literature. No arm is compared on this path.
+- **Stage 2, every arm including G0.** 4-fold cross-validation over the 733 CV chains that
+  carry a CryptoBench fold (the same 733 Phase 412a produced out-of-fold predictions for),
+  with **fixed epochs and no early stopping**, so no fold needs a validation set and nothing
+  is selected on data it was stopped on. The epoch count is **10**, the median of 394b's own
+  eight published early-stopping epochs (10, 9, 10, 11, 11, 11, 11, 11), chosen here before
+  any arm is run and not tuned.
+- **GATE X**, added here: G0's fold-path CV success@3 must fall within Phase 397c's measured
+  reseed variance (0.0263) of the published 0.6947. This is what ties the fixed-epoch fold path
+  to the shipped figure; without it a fold-path arm is comparable only to other fold-path arms.
+- **Seeds**: 4 per arm on the fold path (5 arms x 4 seeds x 4 folds x ~1.3 min is about 105
+  minutes), 8 on the published path for G0. Arms are compared on the seed mean, and every
+  per-seed figure is saved so a seed-level paired test is possible later.
+
+Everything else in section 3 stands: the candidate is named on the cryptic-enriched
+out-of-fold AUC before any clean-37 figure is read, the guard is checked on `size3`, the
+clean-37 endpoint is reported once with McNemar baseline-first, and the adoption bar is the
+standing +0.02 on CV success@3.
