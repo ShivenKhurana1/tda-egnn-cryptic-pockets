@@ -1082,3 +1082,32 @@ What the line did establish: Boltz-2 with MSAs predicts conformations **far** cl
 can reach on the same chains (0.72–0.85 of the gap against the ENM's 0.024–0.092, 9–36x, with every
 matched random control negative) — the largest conformational effect this project has measured — and
 **it does not need the ligand to do it**. Nothing is adopted; the shipped pipeline is unchanged.
+
+---
+
+## Phase 428 — re-ranking fpocket's pockets with the residue probabilities: NULL, with one real finding
+
+`phase428/RESULTS428.md`. No GPU. Phase 423 ran six fpocket arms and every one kept fpocket's own rank
+order; this supplied the ordering Phase 395 gave P2Rank and never gave fpocket.
+
+**The finding, and it is not a null:** summed residue probability nearly doubles fpocket's conversion —
+CV 0.3566 to **0.6816**, test-other 0.3735 to **0.7108** — at **membership identical to fpocket's own
+on every clean-37 chain** (GATE B). The whole gain is the ranking rule, on a candidate pool this
+project did not generate, so the rule is not an artefact of the generator it was tuned on. Re-centring
+each pocket on the probability-weighted mean also adds 0.037 of pool reach at unchanged membership,
+because DCC is measured to the centre.
+
+**The null:** nothing beats the shipped pipeline and nothing is significant on any instrument (smallest
+p = 0.0614, the adopted configuration winning). F3 ties exactly on the clean 37, 23/37 both ways,
+p = 1.0000. F1 reaches 0.8711 on CV and converts 0.6816 — **fpocket's extra detection does not convert
+even with the ranker that works**, which reproduces the shipped generator's own failure on an
+independent pool and makes it a property of the probability map rather than of either generator. The
+union arm F4 has the highest pool reach in the project (0.8108 on the clean 37) and is **below its own
+count- and size-matched random control there** (0.5405 against 0.5676).
+
+**A defect of mine, in this script's reporting:** v1 printed F4's clean-37 paired result as +3/−0 beside
+a table showing 20/37 against the adopted 23/37. `mcnemar(a, b)` takes the baseline first; v1 passed the
+candidate first and reversed every label. Phases 417, 420 and 421 pass the baseline first and are
+unaffected. **Phase 423 does not**, so the `gained`/`lost` fields stored in its JSON are reversed with
+respect to their names — its own results table and conclusions are correct and are annotated to say so.
+GATE F now makes a paired test unable to disagree with the table beside it.

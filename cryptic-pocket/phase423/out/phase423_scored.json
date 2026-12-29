@@ -2112,5 +2112,6 @@
   30,
   12.0,
   3
- ]
+ ],
+ "paired_field_note": "score423.py calls mcnemar(h, base) -- the CANDIDATE first. paired417.py's mcnemar(a, b) defines gained as 'a missed, b found', so these stored gained/lost fields are reversed with respect to their names: gained is the ADOPTED configuration's wins, lost is fpocket's. RESULTS423.md's table reports the correct interpretation (fpocket +44/-301 on CV) and the p-value is symmetric, so no conclusion changes. Found in Phase 428, which added GATE F to make a paired test unable to disagree with its own table."
 }

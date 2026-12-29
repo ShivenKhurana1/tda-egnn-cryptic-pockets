@@ -42,6 +42,12 @@ found and then buried under nineteen other pockets.
 
 Against the adopted configuration the deficit is decisive on every instrument, paired:
 
+> **[Noted by Phase 428]** The table below is correct as written. The *stored* `gained`/`lost`
+> fields in `out/phase423_scored.json` are reversed with respect to their names, because
+> `score423.py` passes the candidate to `mcnemar` first while `paired417.py` defines `gained`
+> as "a missed, b found": stored `gained: 301` is the adopted configuration's wins. The p-value
+> is symmetric and no conclusion here changes.
+
 | population | fpocket | adopted | gained / lost | p |
 |---|---|---|---|---|
 | CV 760 | 0.3566 | 0.6947 | +44 / −301 | 3.2e-48 |

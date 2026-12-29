@@ -141,14 +141,14 @@ for name in ("F0", "F1", "F2", "F3"):
     print("  %s cv s3 %.4f | strict114 %.4f | clean37 %.4f | testother %.4f | reach %.4f"
           % (name, ARMS[name]["cv"]["s3"], ARMS[name]["strict114"]["s3"],
              ARMS[name]["clean37"]["s3"], ARMS[name]["testother166"]["s3"],
-             ARMS[name]["cv"]["reach_dcc"]), flush=True)
+             ARMS[name]["cv"]["reach"]), flush=True)
 
 # ---- GATE A: F0 reproduces Phase 423's FP-chain exactly
 P423 = json.loads((CP / "phase423" / "out" / "phase423_scored.json").read_text())
 failA = []
 for nm in POP:
     a, b = ARMS["F0"][nm], P423["arms"]["FP-chain"][nm]
-    for k in ("s1", "s3", "reach_dcc", "prec3", "size3", "shown3", "n"):
+    for k in ("s1", "s3", "reach", "prec3", "size3", "shown3", "n"):
         if abs(float(a[k]) - float(b[k])) > 1e-12:
             failA.append("%s %s %.13f vs %.13f" % (nm, k, a[k], b[k]))
 fails += ["GATE A: " + m for m in failA[:4]]
@@ -201,7 +201,7 @@ for nm, rows in POP.items():
             JSR[s].append(judge(r, sorted(rp, key=lambda z: -z["score"])))
     F4[nm] = measure(JS4); F4[nm]["dropped_chains"] = nd
     rs = [measure(JSR[s]) for s in RSEEDS]
-    R4[nm] = {k: float(np.mean([x[k] for x in rs])) for k in ("s1", "s3", "reach_dcc", "prec3",
+    R4[nm] = {k: float(np.mean([x[k] for x in rs])) for k in ("s1", "s3", "reach", "prec3",
                                                               "size3", "shown3", "n_pockets")}
     R4[nm]["s3_seeds"] = [float(x["s3"]) for x in rs]
 print("  F4 cv s3 %.4f (random %.4f) | clean37 %.4f (random %.4f) | candidates/chain cv %.2f"
@@ -228,6 +228,11 @@ for arm in ARMS:
                            prec3=float(ARMS[arm][nm]["prec3"]), threshold=THR[nm]) for nm in POP}
 
 # ---------------------------------------------------------------- paired against the adopted config
+def hit3(J):
+    """measure()'s own top-3 rule, so the paired test and the table cannot disagree."""
+    return bool(any(j["dcc"] <= CUT for j in J[:3]))
+
+
 PAIR = {}
 for arm in ("F1", "F2", "F3", "F4"):
     for nm, rows in POP.items():
@@ -237,7 +242,7 @@ for arm in ("F1", "F2", "F3", "F4"):
             if pk is None:
                 continue
             own = pockets(r["p"], r["cen"], *ADOPTED)
-            ref.append(judge(r, own)["hit3"])
+            ref.append(hit3(judge(r, own)))
             if arm == "F1":
                 use = reorder(r, pk)
             elif arm in ("F2", "F3"):
@@ -246,8 +251,14 @@ for arm in ("F1", "F2", "F3", "F4"):
                 own2 = [dict(idx=np.asarray(q["idx"], int)) for q in own]
                 use = dedupe(reorder(r, [dict(idx=np.asarray(q["idx"], int)) for q in pk] + own2,
                                      trunc=TRUNC[0]))
-            alt.append(judge(r, use)["hit3"])
-        PAIR["%s|%s" % (arm, nm)] = mcnemar(np.array(alt, bool), np.array(ref, bool))
+            alt.append(hit3(judge(r, use)))
+        # mcnemar(a, b) counts gained = "a missed, b found", so the BASELINE goes first and
+        # `gained` is then the candidate's wins, which is what the printed +/- claims. Passing the
+        # candidate first silently reverses both labels: v1 of this script did, and printed F4 as
+        # +3/-0 on the clean 37 while its own table had F4 at 20/37 against the adopted 23/37.
+        PAIR["%s|%s" % (arm, nm)] = mcnemar(np.array(ref, bool), np.array(alt, bool))
+        PAIR["%s|%s" % (arm, nm)]["arm_s3"] = float(np.mean(alt))
+        PAIR["%s|%s" % (arm, nm)]["adopted_s3"] = float(np.mean(ref))
 
 # ---------------------------------------------------------------- the bar (prereg428.md section 4)
 ADOPT = {}
@@ -266,8 +277,8 @@ V = {
             held=bool(all(ARMS["F1"][nm]["s3"] > ARMS["F0"][nm]["s3"] for nm in POP)),
             vals={nm: [ARMS["F0"][nm]["s3"], ARMS["F1"][nm]["s3"]] for nm in POP}),
  "P2": dict(statement="F1 does not reach fpocket's pool reach",
-            held=bool(all(ARMS["F1"][nm]["s3"] < ARMS["F1"][nm]["reach_dcc"] - 1e-9 for nm in POP)),
-            vals={nm: [ARMS["F1"][nm]["s3"], ARMS["F1"][nm]["reach_dcc"]] for nm in POP}),
+            held=bool(all(ARMS["F1"][nm]["s3"] < ARMS["F1"][nm]["reach"] - 1e-9 for nm in POP)),
+            vals={nm: [ARMS["F1"][nm]["s3"], ARMS["F1"][nm]["reach"]] for nm in POP}),
  "P3": dict(statement="F1 and F3 fail the guard; F2 is the only arm with a chance",
             held=bool(not ADOPT["F1"]["guard_ok"] and not ADOPT["F3"]["guard_ok"])),
  "P4": dict(statement="F4 does not beat the adopted configuration at a matched budget",
@@ -286,7 +297,7 @@ for arm in ("F0", "F1", "F2", "F3", "F4", "R4"):
         a, g = ARMS[arm][nm], GUARD[arm][nm]
         print("%-4s %-9s %8.4f %8.4f %8s %8.4f %8.2f %7.2f %7s"
               % (arm, nm, a["s1"], a["s3"],
-                 ("%8.4f" % a["reach_dcc"]) if "reach_dcc" in a else "      --",
+                 ("%8.4f" % a["reach"]) if "reach" in a else "      --",
                  a["prec3"], a["shown3"], a["n_pockets"],
                  "both" if (g["size_ok"] and g["prec_ok"]) else
                  ("size" if g["size_ok"] else ("prec" if g["prec_ok"] else "none"))))
@@ -297,6 +308,18 @@ for arm in ("F1", "F2", "F3", "F4"):
         p = PAIR["%s|%s" % (arm, nm)]
         print("  %-3s %-13s +%-4d -%-4d n=%-4d p=%.4f" % (arm, nm, p["gained"], p["lost"],
                                                           p["n_discordant"], p["p"]))
+
+# ---- GATE F: every paired test must reconcile with the arm table it sits beside
+failF = []
+for arm in ("F1", "F2", "F3", "F4"):
+    for nm in POP:
+        p_ = PAIR["%s|%s" % (arm, nm)]
+        implied = p_["adopted_s3"] + (p_["gained"] - p_["lost"]) / ARMS[arm][nm]["n"]
+        if abs(implied - ARMS[arm][nm]["s3"]) > 1e-9:
+            failF.append("%s|%s implied %.6f vs table %.6f" % (arm, nm, implied, ARMS[arm][nm]["s3"]))
+fails += ["GATE F: " + m for m in failF[:3]]
+print("\nGATE F %s -- every paired test reconciles with its arm's own success@3"
+      % ("PASSED" if not failF else "FAILED :: " + failF[0]), flush=True)
 
 dec = "nothing adoptable -- NULL" if V["P5"]["held"] else \
       "ADOPTABLE: " + ",".join(a for a in ADOPT if ADOPT[a]["adoptable"])
